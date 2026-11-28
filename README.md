@@ -6,14 +6,14 @@ Proyecto académico de Deep Learning para Finanzas: construir un agente que obse
 
 ## Estado del proyecto
 
-**Estado:** inicialización del frontend completada y Prompt 005 aprobado mediante revisión técnica externa, confirmada por la responsable en Prompt 005.1. React + TypeScript + Vite, pantalla inicial de Paper Trading, sin backend integrado. Lint, tipos, build y HTTP local verificados en Prompt 005; renderizado, responsive, ausencia de desplazamiento horizontal innecesario y comprobaciones manuales de accesibilidad confirmados por la responsable. Dashboard definitivo, backend, entorno virtual, artefactos definitivos, Ollama y evaluación pendientes. Siguiente etapa: inicialización del backend, pendiente de autorización. Publicación de commits mediante GitHub Desktop por la responsable.
+**Estado:** frontend aprobado en Prompt 005.1 y backend inicial implementado en Prompt 006: FastAPI, configuración, salud y OpenAPI, con 16 pruebas aprobadas. Integración frontend/backend, API financiera, autenticación, persistencia, agente, modelos y Ollama pendientes. La arquitectura e implementación inicial del backend fueron aprobadas mediante revisión técnica externa de los 46 archivos del ZIP, según confirmación de la responsable en Prompt 006.1. Correcciones de aislamiento verificadas; esta aprobación técnica no implica aprobación académica ni autorización de la siguiente etapa.
 
 ## Technology Stack: UI, Backend y Local LLM
 
 | Área | Tecnología seleccionada | Estado |
 |---|---|---|
 | UI | React + TypeScript + Vite | Base implementada; dashboard e integración pendientes |
-| Backend | Python 3.12 + FastAPI, PyTorch, Pandas, NumPy, Scikit-learn, SQLite | Previsto |
+| Backend | Python 3.12 + FastAPI, PyTorch, Pandas, NumPy, Scikit-learn, SQLite | Base FastAPI implementada; componentes financieros pendientes |
 | Local LLM | Ollama y modelo local por seleccionar | Pendiente |
 
 ## Arquitectura objetivo
@@ -67,7 +67,7 @@ Live Paper: datos actuales, una decisión por vela diaria cerrada, sin precios r
 
 ## Estructura del repositorio
 
-`frontend/` contiene la base implementada. Los demás componentes de aplicación siguen previstos:
+`frontend/` y la base de `backend/` están implementados. El árbol objetivo siguiente incluye componentes pendientes; el árbol real del backend está en [el informe de Prompt 006](docs/backend-006-review.md).
 
 ```text
 frontend/
@@ -101,7 +101,18 @@ npm.cmd run typecheck
 npm.cmd run build
 ```
 
-`npm ci` reproduce las versiones de `package-lock.json`; `npm install` se utilizó únicamente para la instalación inicial. `dist/` contiene el build y no se versiona, al igual que `node_modules/`. No hay backend ni conexiones a MEXC u Ollama. Antes de instalar, consultar [desarrollo local](docs/local-development.md) para medir espacio y configurar cachés y temporales en D: en este equipo.
+`npm ci` reproduce las versiones de `package-lock.json`; `npm install` se utilizó únicamente para la instalación inicial. `dist/` contiene el build y no se versiona, al igual que `node_modules/`. El backend inicial se ejecuta por separado; sin integración con el frontend ni conexiones a MEXC u Ollama. Antes de instalar, consultar [desarrollo local](docs/local-development.md) para medir espacio y configurar cachés y temporales en D: en este equipo.
+
+## Backend inicial
+
+Python 3.12.10 con FastAPI. Tras preparar `.venv` e instalar `backend/requirements-dev.txt` según [desarrollo local](docs/local-development.md#backend-inicial--prompt-006), desde la raíz:
+
+```powershell
+cd backend
+..\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+```
+
+Salud: http://127.0.0.1:8000/api/v1/health. Documentación: `/docs`, `/redoc`, `/openapi.json`. Salud solo acredita disponibilidad del backend. Swagger y ReDoc usan recursos CDN por defecto; su visualización completa requiere red. [Versiones y resultados](docs/backend-006-review.md).
 
 ## Pruebas y evaluación
 

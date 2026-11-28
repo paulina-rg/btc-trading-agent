@@ -1,6 +1,6 @@
 # Desarrollo local
 
-Entorno reportado por la auditoría anterior: Windows y PowerShell; Python 3.12.10 disponible mediante intérprete absoluto configurable, aunque `py` puede no detectarlo. No usar inicialmente Python global 3.14. Node.js 24.22.1 y npm 11.6.2 reportados; usar `npm.cmd` si `npm.ps1` está bloqueado. No cambiar la política de ejecución ni instalar globalmente. Node.js 24.22.1 y npm.cmd 11.6.2 se verificaron al implementar Prompt 005; Python no se utilizó.
+Entorno reportado por la auditoría anterior: Windows y PowerShell; Python 3.12.10 disponible mediante intérprete absoluto configurable, aunque `py` puede no detectarlo. No usar inicialmente Python global 3.14. Node.js 24.22.1 y npm 11.6.2 reportados; usar `npm.cmd` si `npm.ps1` está bloqueado. No cambiar la política de ejecución ni instalar globalmente. Node.js 24.22.1 y npm.cmd 11.6.2 se verificaron al implementar Prompt 005; Python no se utilizó en Prompt 005; en Prompt 006 se creó y verificó `.venv` con Python 3.12.10.
 
 Equipo reportado: Intel Core i7-11370H, 4 núcleos/8 hilos, 15.77 GiB RAM, Intel Iris Xe; sin NVIDIA detectada. Diseñar para inferencia CPU, evitar CUDA innecesario y no afirmar rendimiento ni aceleración sin pruebas. Evaluar posteriormente candidatos LLM cuantizados de aproximadamente 3B–7B; modelo definitivo pendiente.
 
@@ -16,7 +16,7 @@ Ejemplo de consulta de solo lectura en PowerShell:
 [System.IO.DriveInfo]::new('C:\'),[System.IO.DriveInfo]::new('D:\') | Select-Object Name,AvailableFreeSpace,@{Name='FreeGiB';Expression={$_.AvailableFreeSpace / 1GB}}
 ```
 
-Rutas configurables reportadas (no requisitos personales): repositorio en D:, futura `.venv` dentro del repositorio, caché pip `D:\pip_cache`, npm `D:\AI-Dev\cache\npm`, TORCH_HOME `D:\AI-Dev\cache\torch`, temporales `D:\AI-Dev\temp`, aplicación Ollama `D:\AI-Dev\ollama\app` y modelos `D:\AI-Dev\ollama\models`. Las rutas externas fueron reportadas como creadas; las variables solo se verificaron a nivel de proceso y no son permanentes. No se modifican aquí.
+Rutas configurables reportadas (no requisitos personales): repositorio en D:, `.venv` existente dentro del repositorio desde Prompt 006, caché pip `D:\pip_cache`, npm `D:\AI-Dev\cache\npm`, TORCH_HOME `D:\AI-Dev\cache\torch`, temporales `D:\AI-Dev\temp`, aplicación Ollama `D:\AI-Dev\ollama\app` y modelos `D:\AI-Dev\ollama\models`. Las rutas externas fueron reportadas como creadas; las variables solo se verificaron a nivel de proceso y no son permanentes. No se modifican aquí.
 
 En una etapa autorizada se podrán asignar variables solo a la sesión: `PIP_CACHE_DIR`, `npm_config_cache`, `TORCH_HOME`, `TEMP`, `TMP` y `OLLAMA_MODELS`, usando rutas configurables en D:. Elegir el intérprete mediante una variable local y su ruta absoluta verificada; no imponer una ruta de usuario.
 
@@ -73,8 +73,55 @@ Prompt 005 aprobado mediante revisión técnica externa. En Prompt 005.1, la res
 
 ## Consolidación y deuda técnica menor
 
-La responsable publica los commits mediante GitHub Desktop. Prompt 005.1 autoriza a Codex a preparar explícitamente los archivos aprobados y crear el commit local, sin push ni cambios de credenciales o configuración global.
+Política vigente (Prompt 006.1): la responsable puede publicar commits aprobados mediante Git desde la terminal o GitHub Desktop. Codex requiere autorización para git add, commit o push; no modifica credenciales, autoría, historia, ramas ni remotos sin autorización. No modificar, eliminar ni publicar `backup/before-author-correction`. La autorización de Prompt 005.1 se conserva como antecedente histórico en el estado de desarrollo. Prompt 006.1 autoriza preparar explícitamente y crear solo el commit local del backend y su documentación tras verificaciones satisfactorias; sin push.
 
 Deuda técnica menor: alinear en una etapa futura autorizada `@types/node` (actualmente 26.6.11, tipos de Node.js 26) con el entorno Node.js 24.22.1. No se modifican dependencias ni package-lock.json en esta consolidación.
 
-Siguiente etapa: inicialización del backend, pendiente de autorización para Prompt 006. No crear backend, .venv ni instalar Ollama en Prompt 005.1.
+Estado vigente: backend inicial y `.venv` implementados en Prompt 006, con arquitectura e implementación aprobadas por revisión técnica externa confirmada en Prompt 006.1. La integración frontend/backend y los componentes financieros siguen pendientes. No avanzar a Prompt 007 sin autorización.
+
+## Backend inicial — Prompt 006
+
+La base ya está implementada y aprobada técnicamente. Los comandos de creación e instalación siguientes son instrucciones para una preparación nueva; no recrear ni instalar sobre el entorno verificado durante Prompt 006.1.
+
+Requisito: Python **3.12.10**. Desde la raíz, medir primero espacio con DriveInfo (mínimo 4 GiB en C:) y verificar la exclusión de `.venv`. Seleccionar la ruta absoluta del intérprete 3.12.10 de cada equipo; no usar Python 3.14 ni depender de `py` o de activar PowerShell.
+
+```powershell
+$python312 = Read-Host 'Ruta absoluta al python.exe 3.12.10'
+& $python312 --version
+# Continuar únicamente si informa 3.12.10.
+git check-ignore .venv/probe
+$env:PIP_CACHE_DIR = 'D:\pip_cache'
+$env:TORCH_HOME = 'D:\AI-Dev\cache\torch'
+$env:TEMP = 'D:\AI-Dev\temp'
+$env:TMP = 'D:\AI-Dev\temp'
+& $python312 -m venv .venv
+.\.venv\Scripts\python.exe -c "import sys; print(sys.version); print(sys.executable); print(sys.prefix)"
+.\.venv\Scripts\python.exe -m pip install -r backend/requirements-dev.txt
+.\.venv\Scripts\python.exe -m pip check
+.\.venv\Scripts\python.exe -m pip list --format=freeze
+```
+
+Adaptar las rutas D: a almacenamiento autorizado si se usa otro equipo; los directorios deben existir. Las asignaciones son temporales y deben repetirse en cada proceso de instalación. Volver a medir espacio al terminar. Para ejecución sin herramientas de desarrollo, instalar solo `backend/requirements.txt`. Ambos archivos fijan versiones directas y transitivas para Windows/Python 3.12; desarrollo incluye ejecución con `-r requirements.txt`, sin gestor ni lockfile adicional. No constituyen un archivo de paquetes offline ni una garantía de compatibilidad con otras plataformas. No actualizar pip por rutina.
+
+Desde la raíz:
+
+```powershell
+cd backend
+..\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+```
+
+Detener con Ctrl+C en la misma terminal. No usar 0.0.0.0 ni túneles. En otra terminal, `Invoke-RestMethod http://127.0.0.1:8000/api/v1/health` devuelve exclusivamente `status=ok`, `service=btcusdt-ai-trading-agent` y `version=0.1.0`. No comprueba otros servicios. `/docs` y `/redoc` sirven HTML local pero usan recursos visuales CDN por defecto: visualización completa sin conexión no garantizada. `/openapi.json` se genera localmente.
+
+Desde `backend/`, sin servidor ni Internet:
+
+```powershell
+..\.venv\Scripts\python.exe -m pytest
+..\.venv\Scripts\python.exe -m ruff check .
+..\.venv\Scripts\python.exe -m ruff format --check .
+```
+
+Configuración implementada: `APP_SERVICE_NAME`, `APP_VERSION`, `APP_ENV` (`development`, `test`, `production`) y `APP_API_PREFIX`. Se leen del entorno del proceso al crear cada aplicación; sin caché global ni carga automática de archivos `.env`, independientemente del directorio de trabajo. `.env.example` conserva variables futuras que todavía no se leen. No hacen falta secretos. El prefijo exige segmentos de ruta sin barra final ni query; nombre y versión no pueden estar vacíos. Para cambiar una variable en PowerShell, asignar por ejemplo `$env:APP_ENV = 'test'` antes de iniciar el servidor.
+
+[Versiones y evidencia real de Prompt 006](backend-006-review.md). La advertencia de Starlette sobre HTTPX en TestClient se conserva visible; no se instaló HTTPX2 porque está fuera de las dependencias autorizadas. Las pruebas pasan con HTTPX autorizado. No se ha verificado una reinstalación en una segunda máquina ni una visualización de los CDN en navegador.
+
+Prompt 006.1: los imports de `app.main` en pruebas se difieren hasta después del aislamiento de `APP_*`; en la fixture `client` se expresa además la dependencia de `isolate_environment`. Se conservan las 16 pruebas. Tres procesos Pytest independientes (normal, `APP_ENV=invalid` y `APP_API_PREFIX=invalid`) pasan sin modificar el entorno original. La validación de producción sigue rechazando valores inválidos. Evaluación de compatibilidad TestClient/HTTPX pendiente, sin filtros de advertencias ni cambios de paquetes.
