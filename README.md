@@ -6,13 +6,13 @@ Proyecto académico de Deep Learning para Finanzas: construir un agente que obse
 
 ## Estado del proyecto
 
-**Estado:** documentación inicial; implementación no iniciada. No hay frontend, backend, entorno virtual ni artefactos definitivos verificados. Ollama, dependencias, pruebas y evaluación pendientes.
+**Estado:** inicialización del frontend completada y Prompt 005 aprobado mediante revisión técnica externa, confirmada por la responsable en Prompt 005.1. React + TypeScript + Vite, pantalla inicial de Paper Trading, sin backend integrado. Lint, tipos, build y HTTP local verificados en Prompt 005; renderizado, responsive, ausencia de desplazamiento horizontal innecesario y comprobaciones manuales de accesibilidad confirmados por la responsable. Dashboard definitivo, backend, entorno virtual, artefactos definitivos, Ollama y evaluación pendientes. Siguiente etapa: inicialización del backend, pendiente de autorización. Publicación de commits mediante GitHub Desktop por la responsable.
 
 ## Technology Stack: UI, Backend y Local LLM
 
 | Área | Tecnología seleccionada | Estado |
 |---|---|---|
-| UI | React + TypeScript + Vite | Prevista |
+| UI | React + TypeScript + Vite | Base implementada; dashboard e integración pendientes |
 | Backend | Python 3.12 + FastAPI, PyTorch, Pandas, NumPy, Scikit-learn, SQLite | Previsto |
 | Local LLM | Ollama y modelo local por seleccionar | Pendiente |
 
@@ -67,7 +67,7 @@ Live Paper: datos actuales, una decisión por vela diaria cerrada, sin precios r
 
 ## Estructura del repositorio
 
-Directorios previstos, todavía sin aplicación:
+`frontend/` contiene la base implementada. Los demás componentes de aplicación siguen previstos:
 
 ```text
 frontend/
@@ -85,7 +85,23 @@ reports/
 
 ## Instalación y ejecución
 
-Pendientes de implementación; todavía no hay comandos operativos de aplicación. Consultar los requisitos y la preparación del entorno en [desarrollo local](docs/local-development.md).
+Frontend probado con Node.js 24.22.1 y npm 11.6.2. Desde la raíz del repositorio, en PowerShell:
+
+```powershell
+cd frontend
+npm.cmd ci
+npm.cmd run dev
+```
+
+Abrir http://localhost:5173. El servidor está limitado a `localhost` y falla si el puerto está ocupado. Detener con Ctrl+C.
+
+```powershell
+npm.cmd run lint
+npm.cmd run typecheck
+npm.cmd run build
+```
+
+`npm ci` reproduce las versiones de `package-lock.json`; `npm install` se utilizó únicamente para la instalación inicial. `dist/` contiene el build y no se versiona, al igual que `node_modules/`. No hay backend ni conexiones a MEXC u Ollama. Antes de instalar, consultar [desarrollo local](docs/local-development.md) para medir espacio y configurar cachés y temporales en D: en este equipo.
 
 ## Pruebas y evaluación
 
