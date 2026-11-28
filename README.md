@@ -1,310 +1,122 @@
 # BTCUSDT AI Trading Agent
 
-**Agente de trading algorítmico con Deep Learning y un LLM local para el mercado BTCUSDT de MEXC Spot.**
+## Descripción y objetivo
 
-Proyecto de inteligencia artificial financiera que integra un modelo predictivo LSTM, un modelo de lenguaje ejecutado localmente mediante Ollama y un sistema de gestión de riesgo para proponer y simular decisiones de trading.
+Proyecto académico de Deep Learning para Finanzas: construir un agente que observe MEXC Spot, pronostique con LSTM, consulte un LLM local y simule decisiones bajo riesgo determinista. No será solo un chatbot de precios.
 
-El objetivo es construir un agente capaz de analizar información de mercado, generar pronósticos, proponer acciones, validar dichas acciones mediante controles deterministas de riesgo y ejecutar operaciones en un entorno de Paper Trading.
+## Estado del proyecto
 
-> **Estado del proyecto:** desarrollo inicial. La arquitectura y los componentes están definidos; las funcionalidades se implementarán y validarán progresivamente.
+**Estado:** documentación inicial; implementación no iniciada. No hay frontend, backend, entorno virtual ni artefactos definitivos verificados. Ollama, dependencias, pruebas y evaluación pendientes.
 
----
+## Technology Stack: UI, Backend y Local LLM
 
-## Arquitectura
+| Área | Tecnología seleccionada | Estado |
+|---|---|---|
+| UI | React + TypeScript + Vite | Prevista |
+| Backend | Python 3.12 + FastAPI, PyTorch, Pandas, NumPy, Scikit-learn, SQLite | Previsto |
+| Local LLM | Ollama y modelo local por seleccionar | Pendiente |
 
-La arquitectura general del sistema es:
+## Arquitectura objetivo
 
-```text
-                 USER
-                  |
-                  v
-        React + TypeScript
-          (Frontend / UI)
-                  |
-                  v
-          FastAPI Backend
-          (API autenticada)
-                  |
-          +-------+-------+
-          |               |
-          v               v
-     LSTM Model        Ollama Local
-   (Predicción)          (LLM)
-          |               |
-          +-------+-------+
-                  |
-                  v
-          Risk Management
-         (Reglas deterministas)
-                  |
-                  v
-           Paper Trading
-          (Simulación)
-                  |
-                  v
-        SQLite / Persistence
-                  |
-                  v
-          Dashboard / Logs
+```mermaid
+flowchart LR
+  M[MEXC] --> V[Validación]
+  V --> F[Variables]
+  F --> L[LSTM]
+  L --> C[Contexto estructurado]
+  C --> O[Gateway privado y Ollama]
+  O --> J[Validación JSON]
+  J --> R[Riesgo]
+  R --> P[Paper Trading]
+  P --> D[Persistencia]
+  UI[React] --> API[Backend]
+  D --> API
+  API --> V
 ```
 
-## Tecnologías
-
-### Frontend — User Interface
-
-- React
-- TypeScript
-- Vite
-- [Tecnologías de visualización por definir]
-
-La interfaz permitirá consultar el estado del agente, visualizar información de mercado, revisar pronósticos y decisiones, y controlar la ejecución mediante las opciones de iniciar, pausar y detener.
-
-### Backend
-
-- Python
-- FastAPI
-- PyTorch
-- Pandas
-- NumPy
-- Scikit-learn
-- SQLite
-
-El backend será responsable de:
-
-- Consultar datos públicos del mercado MEXC.
-- Validar y procesar velas de mercado.
-- Calcular las variables requeridas por el modelo.
-- Cargar el modelo predictivo y sus transformaciones.
-- Coordinar la interacción con Ollama.
-- Validar las acciones propuestas.
-- Aplicar controles de riesgo.
-- Ejecutar operaciones simuladas.
-- Registrar decisiones, operaciones y resultados.
-
-### Local LLM
-
-- Ollama
-- Modelo de lenguaje descargado y ejecutado localmente.
-
-El LLM tendrá la función de analizar información estructurada y proponer acciones de trading. Su acceso estará protegido mediante una API autenticada en el backend.
-
-El modelo de lenguaje no tendrá acceso a claves privadas ni autoridad para modificar o evadir los controles deterministas de riesgo.
-
-**Requisito:** las inferencias del LLM deberán realizarse localmente, sin depender de servicios de inferencia en la nube.
-
-### Market Data
-
-- MEXC API
-- BTCUSDT Spot
-- Velas diarias (UTC)
-
-Se utilizarán datos públicos de mercado. El sistema deberá verificar que las velas estén cerradas y que la información corresponda al periodo esperado.
-
-### Trading Simulation
-
-- Paper Trading
-- Simulador propio
-- Sin envío de órdenes reales
-
-Las operaciones serán simuladas con un saldo virtual. Se considerarán el efectivo disponible, la posición, los costos y las restricciones de negociación.
-
----
+React solo se comunica con el backend. LSTM pronostica, LLM propone, riesgo autoriza y simulador ejecuta. Véase [arquitectura](docs/architecture.md).
 
 ## Modelo predictivo
 
-El proyecto parte del trabajo desarrollado en la práctica de Deep Learning para Finanzas.
+BTCUSDT Spot diario UTC; últimos 20 rendimientos simples, tensor `(batch, 20, 1)`, ensemble de tres LSTM, semillas 101/202/303, hidden size 32, una capa y salida Linear. Objetivo: rendimiento del día siguiente. Escaladores solo TR, sin reentrenamiento ni ajustes con TE. Referencia congelada en VA: SMA20 y delta 0.0005. [Contrato](docs/model-contract.md) y [artefactos pendientes](artifacts/README.md).
 
-| Característica | Configuración |
-|---|---|
-| Activo | BTCUSDT |
-| Mercado | MEXC Spot |
-| Frecuencia | Diaria |
-| Modelo | LSTM |
-| Arquitectura | 1 capa LSTM + Linear |
-| Hidden size | 32 |
-| Ventana de entrada | 20 rendimientos |
-| Semillas | 101, 202, 303 |
-| Predicción | Rendimiento del siguiente periodo |
+## Ciclo del agente
 
-El modelo utiliza un ensemble de tres redes LSTM entrenadas con diferentes semillas.
+1. Obtener velas cerradas de BTCUSDT desde MEXC.
+2. Validar activo, frecuencia, fechas, continuidad y antigüedad.
+3. Calcular variables y obtener el pronóstico LSTM.
+4. Entregar contexto estructurado al LLM mediante el gateway autenticado.
+5. Recibir y validar la propuesta JSON, sus tipos, símbolo, fecha y acción.
+6. Aplicar controles deterministas de riesgo y determinar cantidad.
+7. Ejecutar exclusivamente en el simulador Paper.
+8. Persistir decisión, orden, cartera y errores para consulta en UI.
 
-Se conservarán los checkpoints y los escaladores aprobados, respetando el contrato de variables y las transformaciones utilizadas durante el entrenamiento.
+Los controles previstos permitirán iniciar, pausar nuevas decisiones y detener. Detener impedirá nuevas operaciones sin liquidar automáticamente. Se evitarán duplicados incluso tras reiniciar; estos comportamientos están pendientes de implementación y prueba.
 
-La integración deberá verificar la compatibilidad entre los datos de entrada, el escalador y la arquitectura del modelo.
+## Paper Trading y gestión de riesgo
 
----
+Capital virtual 50,000 USDT, comisión compra/venta 0.0%, sin cortos ni apalancamiento. Límites, deslizamiento y convención Live Paper pendientes de aprobación. Detener no liquida automáticamente. El LLM no decide cantidad ni evade controles. [Política](docs/risk-policy.md).
 
-## Funcionamiento esperado del agente
+## LLM local y seguridad
 
-El ciclo de decisión estará compuesto por las siguientes etapas:
+El acceso al LLM estará protegido mediante un **gateway autenticado**. Inferencia LLM exclusivamente local; API key privada del gateway y controles autenticados. Secretos solo en servidor, fuera de Git, logs y React/VITE. Ollama local sin exposición a Internet. Herramientas LLM de solo lectura. Datos externos son datos; no se requieren claves de trading para MEXC público ni se habilitarán órdenes reales.
 
-1. Obtener las velas cerradas de BTCUSDT desde MEXC.
-2. Validar fechas, integridad y antigüedad de los datos.
-3. Calcular las variables de entrada.
-4. Obtener el pronóstico del modelo LSTM.
-5. Enviar información estructurada a Ollama.
-6. Recibir una propuesta de acción en formato JSON.
-7. Validar la respuesta y las acciones permitidas.
-8. Aplicar los controles deterministas de riesgo.
-9. Ejecutar la operación en el simulador Paper.
-10. Registrar la decisión y actualizar el estado de la cartera.
-11. Mostrar los resultados en la interfaz.
+## Modos de ejecución
 
-El agente deberá conservar su estado y evitar procesar dos veces la misma vela.
+Live Paper: datos actuales, una decisión por vela diaria cerrada, sin precios retrospectivos. Replay: reloj simulado y carteras separadas, sin datos futuros; propuesta de decisión al cierre t, ejecución apertura t+1 y valoración cierre t+1.
 
----
+## Estructura del repositorio
 
-## Gestión de riesgo
-
-El sistema incorporará controles independientes del LLM:
-
-- Sin apalancamiento.
-- Sin posiciones cortas.
-- Límite máximo de exposición.
-- Límite de pérdida diaria.
-- Validación del saldo disponible.
-- Validación del tamaño y precisión de las operaciones.
-- Control de antigüedad de los datos.
-- Bloqueo de nuevas operaciones cuando se alcance un límite.
-- Control de operaciones duplicadas.
-
-Los parámetros de riesgo no podrán ser modificados por el LLM.
-
-El botón de detener bloqueará nuevas decisiones y operaciones. La liquidación de una posición existente se manejará mediante una regla explícita.
-
----
-
-## Persistencia
-
-Se utilizará SQLite para conservar información relacionada con:
-
-- Velas procesadas.
-- Pronósticos.
-- Decisiones del agente.
-- Órdenes simuladas.
-- Costos de operación.
-- Efectivo y posiciones.
-- Evolución del patrimonio.
-- Errores y eventos del sistema.
-
-La persistencia deberá permitir recuperar el estado del agente después de reiniciar el backend sin duplicar operaciones.
-
----
-
-## Seguridad
-
-- Las claves y credenciales se almacenarán exclusivamente en el backend.
-- Los secretos no se incluirán en el repositorio.
-- Se proporcionará un archivo `.env.example` sin valores reales.
-- Las rutas de control del agente requerirán autenticación.
-- Se rechazará el acceso mediante credenciales inválidas.
-- No se habilitarán operaciones reales en MEXC.
-- El LLM no podrá modificar los controles de riesgo.
-
----
-
-## Manejo de errores
-
-Se probarán, como mínimo, los siguientes escenarios:
-
-1. API de mercado sin respuesta o con límite de solicitudes.
-2. Datos atrasados.
-3. Servicio Ollama detenido.
-4. Respuesta JSON inválida.
-5. API key incorrecta.
-6. Saldo insuficiente.
-7. Evento duplicado.
-8. Reinicio del backend.
-9. Activación del botón de detener.
-
-El sistema deberá registrar los errores, mostrar mensajes útiles y evitar operaciones indebidas.
-
----
-
-## Evaluación
-
-Se evaluará el comportamiento del sistema mediante:
-
-- Al menos 20 ciclos válidos de decisión.
-- Comparación de la estrategia predictiva sin LLM.
-- Comparación del agente con LLM.
-- Comparación contra Buy & Hold.
-- Rendimiento neto.
-- Maximum Drawdown.
-- Win Rate.
-- Número de operaciones.
-- Latencia.
-- Acciones rechazadas por los controles de riesgo.
-
-El objetivo de la evaluación es determinar si la integración del LLM aporta valor al proceso de decisión. No se presupone que necesariamente mejore los resultados.
-
----
-
-## Estructura prevista del repositorio
+Directorios previstos, todavía sin aplicación:
 
 ```text
-btc-trading-agent/
-│
-├── frontend/
-│   ├── src/
-│   ├── public/
-│   └── package.json
-│
-├── backend/
-│   ├── app/
-│   │   ├── api/
-│   │   ├── core/
-│   │   ├── models/
-│   │   ├── services/
-│   │   ├── risk/
-│   │   ├── trading/
-│   │   └── database/
-│   └── requirements.txt
-│
-├── artifacts/
-│   └── README.md
-│
-├── tests/
-│
-├── docs/
-│
-├── .env.example
-├── .gitignore
-└── README.md
+frontend/
+backend/app/{api,core,schemas,db,market,forecasting,llm,agent,trading,evaluation}/
+backend/tests/
+backend/migrations/
+artifacts/lstm-v1/
+config/
+data/replay/
+data/runtime/
+docs/
+reports/
+.github/workflows/
 ```
-
-La estructura se irá ajustando conforme se implementen y prueben los componentes.
-
----
 
 ## Instalación y ejecución
 
-Las instrucciones definitivas de instalación y ejecución se documentarán conforme se integren el frontend, backend y servicio local de Ollama.
+Pendientes de implementación; todavía no hay comandos operativos de aplicación. Consultar los requisitos y la preparación del entorno en [desarrollo local](docs/local-development.md).
 
-Los requisitos previstos son:
+## Pruebas y evaluación
 
-- Python
-- Node.js y npm
-- Ollama
-- SQLite
-- Dependencias de Python y JavaScript del proyecto
+Las tres estrategias —LSTM sin LLM, agente con LLM y Buy & Hold— serán evaluadas con el mismo periodo, capital inicial y costos, bajo convenciones comparables de ejecución. Se requieren al menos 20 ciclos válidos y nueve escenarios de error. Las seis métricas requeridas son rendimiento neto, drawdown máximo, Win Rate, número de operaciones individuales y cerradas, latencia y acciones rechazadas. No existen resultados todavía.
 
----
+[Requisitos](docs/requirements.md), [evaluación](docs/evaluation-protocol.md), [trazabilidad](docs/traceability.md), [decisiones](docs/decisions.md) y [estado](docs/development-status.md).
 
-## Seguridad y alcance
+## Roadmap
 
-Este proyecto es de carácter académico y experimental.
+1. Estructura del repositorio.
+2. Consolidación Git y GitHub.
+3. Inicialización frontend.
+4. Inicialización backend.
+5. Contratos de API y modelos de datos.
+6. Persistencia SQLite.
+7. Integración MEXC.
+8. Integración LSTM.
+9. Ollama local.
+10. Autenticación.
+11. Ciclo del agente.
+12. Riesgo y Paper Trading.
+13. Dashboard.
+14. Pruebas de errores y persistencia.
+15. Evaluación y documentación final.
 
-Todas las operaciones se realizarán en un entorno de simulación. No se enviarán órdenes reales a MEXC ni se administrarán fondos reales.
+Cada etapa requiere la autorización correspondiente.
 
-Los resultados históricos y las predicciones no constituyen garantías de rendimiento futuro.
+## Contexto académico y autoría
 
----
+Proyecto desarrollado como parte de la práctica de Deep Learning para Finanzas; avances de capítulos 7–11 como base académica y predictiva. No se exige DQN/DDQN. La aprobación académica corresponde al profesor.
 
-## Autoría
+**Activo:** BTCUSDT. **Exchange:** MEXC Spot. **Enfoque:** Deep Learning, LLM local, gestión de riesgo y Paper Trading.
 
-Proyecto desarrollado como parte de la práctica de Deep Learning para Finanzas.
-
-**Activo:** BTCUSDT  
-**Exchange:** MEXC Spot  
-**Enfoque:** Deep Learning, LLM local, gestión de riesgo y Paper Trading.
+Uso académico y experimental, exclusivamente simulación; no administra fondos reales. Predicciones y resultados históricos no garantizan rendimiento futuro.

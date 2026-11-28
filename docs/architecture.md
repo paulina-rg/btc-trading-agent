@@ -1,0 +1,31 @@
+# Arquitectura objetivo
+
+Diseño previsto, sin componentes implementados. Monorepositorio con backend modular; Ollama será un servicio local separado.
+
+```mermaid
+flowchart TD
+  UI[React] --> API[FastAPI autenticado]
+  M[MEXC público] --> V[Validación de velas cerradas]
+  V --> F[Cálculo de variables]
+  F --> L[LSTM]
+  L --> C[Contexto estructurado]
+  C --> G[Gateway autenticado]
+  G --> O[Ollama local]
+  O --> J[Validación de propuesta JSON]
+  J --> R[Riesgo determinista]
+  R --> P[Simulador Paper]
+  P --> DB[SQLite]
+  API --> A[Orquestador y programador]
+  A --> V
+  DB --> API
+```
+
+React se comunica exclusivamente con backend. `api` expone controles y consultas; `core` configuración y seguridad; `schemas` contratos; `db` persistencia; `market` datos y variables; `forecasting` modelo; `llm` gateway y validación; `agent` orquestación/programación; `trading` riesgo y simulación; `evaluation` replay y métricas. LSTM pronostica, LLM propone, riesgo autoriza y simulador ejecuta.
+
+Fronteras: mercado y respuesta LLM son datos no confiables. Validar formato, tipos, símbolo, fecha de vela y acciones. Gateway requiere API key privada independiente; administrador autenticado para control/configuración. Cookie HttpOnly y CSRF son propuestas. Ollama en loopback, sin exposición a Internet; secretos solo en servidor, nunca React/VITE ni logs. Herramientas propuestas de solo lectura: get_market_snapshot, get_portfolio_state, get_reference_signal; limitadas al instante de decisión, sin secretos, comandos ni capacidad de ordenar.
+
+Persistencia propuesta: market_candles, agent_runs, agent_state, predictions, decisions, paper_orders, portfolios, equity_snapshots, error_events. Transacciones atómicas para orden y cartera; restricción persistente de idempotencia por vela y sesión/cartera. Esquema definitivo pendiente. Recuperación conserva cartera y evita duplicados después de reiniciar.
+
+Concurrencia prevista: serializar ciclos de una cartera, coordinar programador y controles, impedir solapamientos y respaldar exclusión con restricciones en SQLite. Registrar estado, errores y reintentos limitados con espera creciente; pausar nuevas decisiones ante fallos persistentes.
+
+Live Paper: datos actuales, una decisión por vela diaria cerrada y precios disponibles en el instante; convención exacta de ejecución pendiente. Replay: reloj simulado, decisión al cierre t, ejecución propuesta en apertura t+1, valoración al cierre t+1, sin datos futuros y con carteras separadas. No acelerar la frecuencia diaria para aparentar nuevas observaciones.

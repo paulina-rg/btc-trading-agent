@@ -1,0 +1,25 @@
+# Evaluación prevista
+
+Comparar A: LSTM sin LLM con SMA20 y delta 0.0005 congelados; B: agente con LLM; C: Buy & Hold. Las tres estrategias serán evaluadas con el mismo periodo, capital inicial y costos, bajo convenciones comparables de ejecución. A y B comparten restricciones de riesgo; documentar diferencias de exposición de Buy & Hold.
+
+Periodo independiente pendiente de verificación y aprobación; no elegirlo por rentabilidad observada. No ajustar con TE. Separar TR, VA y TE según evidencia original; escaladores solo TR. Replay cronológico con reloj simulado: decisión al cierre t, ejecución propuesta apertura t+1 y valoración cierre t+1. Herramientas y prompts no deben ver datos futuros. Separar resultados de Live Paper.
+
+Métricas obligatorias: rendimiento neto (patrimonio final / inicial - 1), Maximum Drawdown (máxima caída desde máximo previo), Win Rate (operaciones cerradas ganadoras / operaciones cerradas), número de operaciones individuales y cerradas, latencia y acciones rechazadas. Precisar unidades y reglas de agregación antes de ejecutar; denominador cero o ausencia de observaciones implica métrica no definida.
+
+Conservar entradas, respuestas, prompts, parámetros y versiones del LLM, timestamps, costos, órdenes, cartera y errores. Temperatura baja o semilla no garantizan reproducibilidad exacta. Evidencia requerida: al menos 20 ciclos válidos, nueve escenarios de error y entrenamiento previo en NVIDIA T4. No existen resultados aún; no inventar métricas ni garantizar ganancias.
+
+La referencia al objetivo de rentabilidad positiva del 20% y superioridad frente a regresión lineal en la página 1 del protocolo proviene del prompt; aplicación exacta al final pendiente de aclaración. La aprobación académica corresponde al profesor.
+
+## Decisiones metodológicas pendientes de aprobación
+
+Antes de ejecutar la evaluación, acordar y registrar:
+
+- Tratamiento de posiciones abiertas al finalizar: valorar sin cerrar o liquidar bajo una convención explícita, incluyendo costos; no asumir una opción como aprobada.
+- Convención de signo del drawdown (caída positiva o serie negativa), denominador y consideración del patrimonio inicial como punto de partida de la curva y del máximo previo.
+- Definición de ciclo válido, ciclo fallido y operación ejecutada; distinguir propuestas, rechazos y ejecuciones para contar los 20 ciclos y las operaciones sin duplicación.
+- Medición de latencia separada para LSTM, LLM y ciclo completo, con inicio/fin y unidades explícitos.
+- Clasificación de rechazos por formato, estado y riesgo, con reglas para evitar doble conteo.
+- Diferenciación entre replay con nueva inferencia del LLM y reproducción de decisiones previamente registradas; identificar el modo en resultados y evidencia.
+- Posible conocimiento histórico procedente del preentrenamiento del LLM como limitación experimental: el aislamiento de herramientas no elimina ese conocimiento ni garantiza una evaluación histórica libre de contaminación.
+
+Estas decisiones no seleccionan fechas ni modifican la estrategia congelada. Permanecen pendientes de aprobación.

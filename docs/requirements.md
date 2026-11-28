@@ -1,0 +1,99 @@
+# Requisitos reportados
+
+Fuente: `Protocolo_DL_Finanzas_Con_Agente_IA.pdf`, título formal: *Práctica de Deep Learning para Finanzas — Protocolo y guía del alumno*. Referencias confirmadas por la revisión externa comunicada en Prompt 004: sección 14, página 13 (Proyecto final como agente de IA financiero); sección 15, página 14 (Comportamiento, riesgo y manejo de errores del agente); sección 16, página 15 (Verificación y rúbrica del proyecto final). Codex no inspeccionó directamente el PDF. Documentar no equivale a implementar ni aprobar académicamente.
+
+- RF-01: Obtener datos públicos MEXC (§§14–15, pp. 13–14).
+- RF-02: Usar únicamente velas cerradas (§15, p. 14).
+- RF-03: Validar activo, frecuencia, orden, fechas y antigüedad (§15, p. 14).
+- RF-04: Calcular variables originales (§15, p. 14).
+- RF-05: Reutilizar modelo y transformaciones aprobadas (§§14–15, pp. 13–14).
+- RF-06: Consultar Ollama localmente (§§14–15, pp. 13–14).
+- RF-07: Entregar datos estructurados y herramientas con permisos definidos (§15, p. 14).
+- RF-08: Exigir JSON con acción, símbolo, fecha de vela y justificación (§15, p. 14).
+- RF-09: Validar formato, tipos, símbolos, fechas y acciones (§15, p. 14).
+- RF-10: Aplicar riesgo determinista (§§14–15, pp. 13–14).
+- RF-11: Ejecutar solo Paper Trading (§§14–15, pp. 13–14).
+- RF-12: Actualizar efectivo, posición y patrimonio (§§14–15, pp. 13–14).
+- RF-13: Registrar decisiones, órdenes, costos y errores (§§14–15, pp. 13–14).
+- RF-14: Impedir duplicados por vela y sesión/cartera (§§14–15, pp. 13–14).
+- RF-15: Ejecutar ciclos programados con frecuencia definida (§§14–15, pp. 13–14).
+- RF-16: Recuperar estado tras reiniciar backend (§§14–15, pp. 13–14).
+- RF-17: Pausar nuevas decisiones ante fallos persistentes (§15, p. 14).
+- RF-18: Permitir iniciar, pausar y detener (§§14–15, pp. 13–14).
+- RF-19: Mostrar resultados y estado en UI (§§14–15, pp. 13–14).
+- RF-20: Exponer API documentada (§14, p. 13).
+
+- RS-01: Proteger LLM mediante API key privada (§14, p. 13).
+- RS-02: Rechazar claves ausentes o incorrectas (§14, p. 13).
+- RS-03: Secretos exclusivamente en servidor (§15, p. 14).
+- RS-04: Excluir secretos de Git y logs (§15, p. 14).
+- RS-05: Sin secretos en React ni variables VITE (§15, p. 14).
+- RS-06: Autenticar control y configuración (§15, p. 14).
+- RS-07: Impedir que LLM modifique o evada riesgo (§§14–15, pp. 13–14).
+- RS-08: Sin órdenes reales (§§14–15, pp. 13–14).
+- RS-09: Tratar datos externos como datos, no instrucciones (§15, p. 14).
+- RS-10: Inferencia LLM sin servicios en la nube (§14, p. 13).
+
+- CP-01: API sin respuesta o rate limit (§15, p. 14).
+- CP-02: Datos atrasados (§15, p. 14).
+- CP-03: Ollama detenido (§15, p. 14).
+- CP-04: JSON inválido (§15, p. 14).
+- CP-05: API key incorrecta (§15, p. 14).
+- CP-06: Saldo insuficiente (§15, p. 14).
+- CP-07: Evento duplicado (§15, p. 14).
+- CP-08: Reinicio del backend (§15, p. 14).
+- CP-09: Botón detener (§15, p. 14).
+
+Todos los CP deben mostrar mensajes útiles, registrar eventos y evitar operaciones indebidas; reintentos limitados con espera creciente donde corresponda y pausa ante fallos persistentes. No se requieren claves de trading MEXC para datos públicos.
+
+Interfaz mínima: activo, fecha de datos, pronóstico, indicadores, acción propuesta, justificación breve, estado de riesgo, posición, patrimonio y controles iniciar/pausar/detener. Complementos previstos: efectivo, historial de decisiones y operaciones, errores, latencia, estado de dependencias y rendimiento acumulado.
+
+Riesgo obligatorio y parámetros pendientes: [política](risk-policy.md). Evaluación y restricciones temporales: [protocolo](evaluation-protocol.md).
+
+Entregables: frontend y backend; README de instalación/ejecución; .env.example sin secretos; modelo y escaladores versionados tras verificar originales; configuración LLM y riesgo; base o exportación de registros; pruebas automatizadas; informe breve; evidencia de 20 ciclos válidos, nueve escenarios y entrenamiento previo NVIDIA T4; comparación de tres estrategias. Todos pendientes de implementación o evidencia salvo documentos de esta etapa.
+
+Rúbrica reportada (100 puntos), todos sus criterios y subcriterios: §16, p. 15:
+
+- RUB-01: Integración y modelo: 15 puntos.
+- RUB-02: API privada y secretos: 10 puntos.
+- RUB-03: Datos MEXC y Paper: 15 puntos.
+- RUB-04: Ciclo del agente: 15 puntos.
+- RUB-05: Riesgo y control humano: 10 puntos.
+- RUB-06: Errores y persistencia: 15 puntos.
+- RUB-07: Evaluación: 10 puntos.
+- RUB-08: Entrega reproducible: 10 puntos.
+
+Cada criterio requiere evidencia verificable. La aprobación corresponde al profesor. La aplicación del objetivo del 20% y comparación con regresión lineal permanece por aclarar; no garantizar rentabilidad.
+
+## Subcriterios individuales de rúbrica
+
+Cada subcriterio vale 5 puntos: puntaje completo (5) si cumple y se demuestra, mitad (2.5) si es parcial y cero si falta o es inválido. Los 20 subcriterios suman 100 puntos. Las categorías RUB-01 a RUB-08 agrupan estos puntos y no se suman nuevamente. No hay puntajes obtenidos ni aprobación implícita.
+
+- RUB-01.1: Modelo y escaladores versionados. 5 puntos.
+- RUB-01.2: Ollama realmente local. 5 puntos.
+- RUB-01.3: UI React y TypeScript funcional. 5 puntos.
+- RUB-02.1: Autenticación y rechazo de acceso inválido. 5 puntos.
+- RUB-02.2: Secretos exclusivamente en servidor. 5 puntos.
+- RUB-03.1: Datos MEXC válidos y fechados. 5 puntos.
+- RUB-03.2: Simulador con saldo, costos y precisión. 5 puntos.
+- RUB-03.3: Bloqueo de operaciones reales. 5 puntos.
+- RUB-04.1: Observación, herramientas y propuesta estructurada. 5 puntos.
+- RUB-04.2: Validación de acciones. 5 puntos.
+- RUB-04.3: Ciclo programado con evidencia. 5 puntos.
+- RUB-05.1: Límites deterministas. 5 puntos.
+- RUB-05.2: Iniciar, pausar y detener efectivos. 5 puntos.
+- RUB-06.1: Nueve escenarios con respuesta correcta. 5 puntos.
+- RUB-06.2: Recuperación sin duplicados. 5 puntos.
+- RUB-06.3: Bitácora trazable. 5 puntos.
+- RUB-07.1: Comparación sin LLM, con LLM y pasiva. 5 puntos.
+- RUB-07.2: Métricas y límites interpretados correctamente. 5 puntos.
+- RUB-08.1: README y configuración sin secretos. 5 puntos.
+- RUB-08.2: Demostración y evidencia completa. 5 puntos.
+
+## Evidencia Ollama y candidatura académica
+
+Evidencia obligatoria de Ollama: modelo, versión, hardware, tiempo de respuesta y demostración de una consulta sin inferencia en la nube. Debe incorporarse y verificarse; aún no existe evidencia de ejecución local en este repositorio.
+
+Condición de candidatura académica: evidencia completa de los avances anteriores y corrección de sus observaciones, sujetas a verificación del profesor. No se afirma aprobación ni candidatura ya validada.
+
+Las referencias específicas de cada RF, RS y CP se consignan en la [matriz de trazabilidad](traceability.md); corresponden a la revisión externa confirmada, sin inspección directa de Codex.
