@@ -1,5 +1,23 @@
 # Arquitectura objetivo
 
+## Inferencia aprobada — Prompts 010/010.1, consolidación 010.2
+
+ADR-011 aprobado tras revisión externa satisfactoria comunicada por la responsable.
+577 pruebas oficiales Windows, paridad histórica y tensor idéntico entre rutas;
+Prediction persistida corresponde con la certificada y las 21 velas recuperadas
+coinciden integralmente. Las garantías de 010.1 no se atribuyen a evidencia 010 previa.
+La siguiente etapa es Ollama local, aún sin iniciar; no hay agente operativo completo.
+
+`app/forecasting/{config,model,artifacts,inference,service,errors,diagnostics}.py`
+separa arquitectura, integridad, carga explícita, transformaciones, ensemble,
+persistencia y diagnóstico offline. `ForecastService.initialize()` carga los cinco
+originales una vez por instancia; `predict(MarketSnapshot)` utiliza solo returns20.
+`predict_and_save` termina inferencia antes de la transacción breve del repositorio.
+Sin carga por imports/arranque FastAPI ni endpoint nuevo. Paridad histórica CPU y
+reapertura SQLite verificadas; sin ciclo del agente, LLM, riesgo, scheduler o simulador.
+[Detalles](forecasting-integration.md). Los apartados siguientes conservan antecedentes
+y arquitectura objetivo.
+
 ## Mercado implementado — Prompt 009
 
 `app/market/{config,client,errors,types,normalization,indicators,service,diagnostics}.py`

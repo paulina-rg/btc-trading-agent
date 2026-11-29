@@ -1,5 +1,58 @@
 # Estado de desarrollo
 
+## Estado vigente — Consolidación 010.2 (29 de noviembre de 2026, UTC−6)
+
+Prompts 010/010.1 aprobados externamente; ADR-011 aprobado, con 010.1 como
+actualización del mismo ADR. Cinco originales verificados, carga segura CPU,
+transformaciones congeladas, paridad histórica e igualdad del tensor MarketSnapshot;
+persistencia/recuperación Prediction, correspondencia certificada y 21 velas completas
+iguales consolidadas. 577 pruebas oficiales Windows pasan en tres modos. Revisión
+independiente: 501 previas + 12 compatibles = 513, más nueve comprobaciones directas;
+no se ejecutaron las 577 con la versión externa de Scikit-learn. [Informe](forecasting-010-review.md#consolidación-0102).
+
+Se autoriza un único commit local de la implementación aprobada, sin push. La siguiente
+etapa es instalación/configuración de Ollama local, sin iniciarla en este prompt.
+Pendientes: selección/evaluación LLM, JSON estructurado, herramientas de solo lectura,
+autenticación gateway, ciclo, scheduler, política de reintentos/pausa/stop, reconciliación
+financiera, riesgo, exposición/pérdida diaria/antigüedad/deslizamiento definitivos,
+precisión/incrementos MEXC, Paper Trading, dashboard, escenarios completos de fallo,
+evaluación financiera independiente, advertencias HTTPX/Pydantic, alineación @types/node
+y versiones históricas de entrenamiento aún no confirmadas. No hay agente operativo
+completo ni aprobación de parámetros financieros. Los apartados siguientes son históricos.
+
+## Fortalecimiento vigente — Prompt 010.1 (29 de noviembre de 2026, UTC−6)
+
+Corregida la insuficiencia diagnóstica: la tercera inferencia realmente persistida
+se contrasta con la Prediction certificada de MarketSnapshot; el roundtrip completo
+se comprueba aparte y las 21 velas se comparan integralmente. Tolerancia 1e-8/relativa
+cero intacta. Dos nuevas evidencias normal/`-O` verificadas; anteriores preservadas.
+24 regresiones nuevas pasan, conservando las 553 anteriores: 577 passed, cero fallos
+en los tres modos (normal, APP_ENV inválido y APP_API_PREFIX inválido). Ruff/pip/Alembic,
+integridad referencial y comprobaciones Git correctas, advertencias visibles.
+[Informe](forecasting-010-review.md#fortalecimiento-0101).
+La revisión externa comunicada aprobó arquitectura, originales, carga y transformaciones;
+ADR-011 e integración completa siguen sujetos a aprobación externa. Las 501 pruebas
+externas (Python 3.13.5/Scikit-learn 1.8.0) se distinguen de las suites oficiales Windows.
+Sin dependencias nuevas, reentrenamiento, reajuste, TE, trading o Prompt 011.
+Los estados siguientes se conservan como antecedentes.
+
+## Estado vigente — Prompt 010 (28–29 de noviembre de 2026, UTC−6)
+
+LSTM autorizado e implementado, sujeto a revisión externa: cinco originales
+verificados, manifiesto/fixture incorporados, carga CPU explícita reutilizable,
+paridad de ambas rutas MarketSnapshot y persistencia/reapertura Prediction comprobadas.
+553 pruebas (501 anteriores + 52 nuevas), cero fallos en tres modos: normal,
+APP_ENV inválido y APP_API_PREFIX inválido. Ruff check/format, pip check, Alembic check
+e integridad referencial correctos. Diagnósticos normal y `-O` verificados, sin
+advertencias de versión de escaladores; advertencias HTTPX y sintética Pydantic visibles.
+[Informe](forecasting-010-review.md).
+
+Versiones históricas PyTorch/NumPy/Joblib y evidencia académica completa siguen pendientes.
+Sin entrenamiento, reajuste ni TE. Inferencia del ciclo, Ollama, autenticación, scheduler,
+riesgo, simulador y evaluación pendientes. ADR-011 bajo revisión, sin aprobación automática.
+Sin git add, commit, push o Prompt 011. Roadmap vigente: etapa 8 implementada bajo
+revisión; 9–15 pendientes de autorización. Los apartados siguientes son antecedentes.
+
 Estado vigente: integración pública MEXC 009 y fortalecimiento de integridad 009.1
 aprobados externamente y consolidados en Prompt 009.2. 501 pruebas verificadas: 469 anteriores y
 32 regresiones sintéticas nuevas. La revisión externa comunicada confirmó arquitectura del

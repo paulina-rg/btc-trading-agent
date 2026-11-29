@@ -1,0 +1,249 @@
+{
+  "model_id": "lstm-v1",
+  "provenance": "Original Avance 5 LSTM base; recovered and approved by responsible in Prompt 010; independently reproduced before integration. No training/refit.",
+  "source_package": {
+    "name": "insumos_lstm_prompt_010.zip",
+    "sha256": "ea7477eee553075d73e5f7b9150f99418bdba1849e8d38e520e4a3313ef529f2",
+    "zip_hash_status": "Computed locally; no prior approved ZIP hash supplied; members match approved hashes."
+  },
+  "source_dataset": {
+    "name": "BTCUSDT_daily_processed_extended.csv",
+    "sha256": "1525d16639e91cc5fae79e9ba3f0d38268679e3faa7bd0088f4844690323751d",
+    "status": "Recovery/hash match reported by responsible; full CSV not inspected locally or included."
+  },
+  "architecture": {
+    "lookback": 20,
+    "input_size": 1,
+    "hidden_size": 32,
+    "num_layers": 1,
+    "batch_first": true,
+    "output": "Linear(32,1) on final timestep",
+    "seeds": [
+      101,
+      202,
+      303
+    ],
+    "aggregation": "Arithmetic mean after individual inverse transform"
+  },
+  "original_versions": {
+    "scikit-learn": "1.6.1",
+    "torch": null,
+    "numpy": null,
+    "joblib": null
+  },
+  "selected_runtime": {
+    "python": "3.12.10",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.5.3",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0"
+  },
+  "files": [
+    {
+      "name": "lstm1_seed_101.pt",
+      "sha256": "faefd4282417f88a6296d62b0986b9c78b7d75213ad1e559d465529661c33d5c",
+      "size_bytes": 20768,
+      "verified_metadata": {
+        "seed": 101,
+        "epochs": 21,
+        "hidden_size": 32,
+        "learning_rate": 0.001,
+        "lookback": 20,
+        "gpu": "Tesla T4"
+      },
+      "state_dict": {
+        "lstm.weight_ih_l0": {
+          "shape": [
+            128,
+            1
+          ],
+          "dtype": "torch.float32"
+        },
+        "lstm.weight_hh_l0": {
+          "shape": [
+            128,
+            32
+          ],
+          "dtype": "torch.float32"
+        },
+        "lstm.bias_ih_l0": {
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32"
+        },
+        "lstm.bias_hh_l0": {
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32"
+        },
+        "output.weight": {
+          "shape": [
+            1,
+            32
+          ],
+          "dtype": "torch.float32"
+        },
+        "output.bias": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32"
+        }
+      }
+    },
+    {
+      "name": "lstm1_seed_202.pt",
+      "sha256": "cfa71c008febf3523b21334f136059bbd0610861bccaf162a040875db1df1363",
+      "size_bytes": 20768,
+      "verified_metadata": {
+        "seed": 202,
+        "epochs": 8,
+        "hidden_size": 32,
+        "learning_rate": 0.001,
+        "lookback": 20,
+        "gpu": "Tesla T4"
+      },
+      "state_dict": {
+        "lstm.weight_ih_l0": {
+          "shape": [
+            128,
+            1
+          ],
+          "dtype": "torch.float32"
+        },
+        "lstm.weight_hh_l0": {
+          "shape": [
+            128,
+            32
+          ],
+          "dtype": "torch.float32"
+        },
+        "lstm.bias_ih_l0": {
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32"
+        },
+        "lstm.bias_hh_l0": {
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32"
+        },
+        "output.weight": {
+          "shape": [
+            1,
+            32
+          ],
+          "dtype": "torch.float32"
+        },
+        "output.bias": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32"
+        }
+      }
+    },
+    {
+      "name": "lstm1_seed_303.pt",
+      "sha256": "3afd98c1701b0965de2056c54809a6bd7af1a8e2c9daf0d55c3a41c7f52fd986",
+      "size_bytes": 20768,
+      "verified_metadata": {
+        "seed": 303,
+        "epochs": 4,
+        "hidden_size": 32,
+        "learning_rate": 0.001,
+        "lookback": 20,
+        "gpu": "Tesla T4"
+      },
+      "state_dict": {
+        "lstm.weight_ih_l0": {
+          "shape": [
+            128,
+            1
+          ],
+          "dtype": "torch.float32"
+        },
+        "lstm.weight_hh_l0": {
+          "shape": [
+            128,
+            32
+          ],
+          "dtype": "torch.float32"
+        },
+        "lstm.bias_ih_l0": {
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32"
+        },
+        "lstm.bias_hh_l0": {
+          "shape": [
+            128
+          ],
+          "dtype": "torch.float32"
+        },
+        "output.weight": {
+          "shape": [
+            1,
+            32
+          ],
+          "dtype": "torch.float32"
+        },
+        "output.bias": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32"
+        }
+      }
+    },
+    {
+      "name": "scaler_X_TR.joblib",
+      "sha256": "776822c6ce005d25ea2d62c1e4931a80f3e6cfb542bfa642cd98ddc7e18f220d",
+      "size_bytes": 623,
+      "verified_metadata": {
+        "type": "sklearn.preprocessing.StandardScaler",
+        "with_mean": true,
+        "with_std": true,
+        "n_features_in": 1,
+        "n_samples_seen": 45300,
+        "mean": [
+          0.0016694318524739045
+        ],
+        "variance": [
+          0.0015258069950749985
+        ],
+        "scale": [
+          0.0390615795261149
+        ]
+      }
+    },
+    {
+      "name": "scaler_y_TR.joblib",
+      "sha256": "864365c4e8083e1dbd8ed6fdf7a6bae982ddeed2abb1cd7292cee46f595bd5a7",
+      "size_bytes": 623,
+      "verified_metadata": {
+        "type": "sklearn.preprocessing.StandardScaler",
+        "with_mean": true,
+        "with_std": true,
+        "n_features_in": 1,
+        "n_samples_seen": 2265,
+        "mean": [
+          0.0016396414805148454
+        ],
+        "variance": [
+          0.0015060023646789086
+        ],
+        "scale": [
+          0.038807246290852804
+        ]
+      }
+    }
+  ]
+}

@@ -1,5 +1,69 @@
 # Desarrollo local
 
+## Consolidación 010.2
+
+Integración 010/010.1 y ADR-011 aprobados externamente. Entorno oficial conservado:
+Python 3.12.10, torch 2.10.0+cpu, NumPy 2.3.5, Scikit-learn 1.6.1, Joblib 1.5.3,
+SciPy 1.18.1 y threadpoolctl 3.8.0; resto de versiones exactas en requirements.
+577 pruebas Windows verificadas en tres modos. No confundir con las 513 pruebas
+compatibles y nueve comprobaciones directas independientes con otra versión de
+Scikit-learn. Los comandos siguientes se conservan como procedimiento reproducible;
+en 010.2 no se instala ni actualiza nada. Las cuatro evidencias forecasting son
+históricas: las verificaciones adicionales no deben sobrescribirlas.
+Ollama local es la siguiente etapa y requiere autorización para iniciarse.
+
+## Inferencia CPU explícita — Prompt 010
+
+Entorno existente: `D:\GitHub\btc-trading-agent\.venv`, Python 3.12.10 x86-64.
+Wheels Windows CPython 3.12; no instalar globalmente ni actualizar paquetes previos.
+Medir espacio antes y después de descargas/instalaciones; mínimo permanente 4 GiB
+en C:. Get-CimInstance no tuvo permiso; alternativa fiable usada:
+
+```powershell
+[System.IO.DriveInfo]::GetDrives() | Where-Object Name -in 'C:\','D:\' |
+  Select-Object Name,AvailableFreeSpace
+if ([System.IO.DriveInfo]::new('C:\').AvailableFreeSpace -lt 4GB) {
+  throw 'Espacio en C: inferior al mínimo autorizado'
+}
+$env:PIP_CACHE_DIR = 'D:\pip_cache'
+$env:TORCH_HOME = 'D:\AI-Dev\cache\torch'
+$env:TEMP = 'D:\AI-Dev\temp'
+$env:TMP = 'D:\AI-Dev\temp'
+.venv\Scripts\python.exe -m pip install --dry-run --only-binary=:all: --timeout 120 -r backend/requirements-dev.txt
+# Revisar resolución y espacio antes de ejecutar la instalación efectiva:
+.venv\Scripts\python.exe -m pip install --only-binary=:all: --timeout 120 -r backend/requirements-dev.txt
+.venv\Scripts\python.exe -m pip check
+```
+
+Variables solo del proceso. Los directorios de D: deben existir y ser escribibles;
+no cambiar variables permanentes ni limpiar cachés automáticamente. requirements.txt
+fija el wheel CPU por URL oficial exacta (cp312-win_amd64), evitando una distribución
+GPU por defecto. La instalación original se resolvió por separado para torch con
+`--index-url https://download.pytorch.org/whl/cpu`; los demás paquetes desde PyPI,
+con restricciones de todas las versiones anteriores. Las versiones instaladas y
+compatibilidad real figuran en [integración](forecasting-integration.md).
+
+Desde `backend`, sin Internet ni consultas MEXC:
+
+```powershell
+..\.venv\Scripts\python.exe -m app.forecasting.diagnostics
+..\.venv\Scripts\python.exe -O -m app.forecasting.diagnostics
+..\.venv\Scripts\python.exe -m pytest -q
+..\.venv\Scripts\python.exe -m ruff check .
+..\.venv\Scripts\python.exe -m ruff format --check .
+```
+
+El diagnóstico crea/migra una base desechable en `data/runtime/` y la elimina al
+terminar, sin usar la ruta SQLite operativa del entorno. Comprueba paridad, versiones,
+CPU, persistencia/reapertura, PRAGMA y Alembic check; salida 1 ante fallo. Los JSON
+registrados están en `docs/evidence/forecasting-010-parity*.json`. Para código Python:
+`ForecastService().initialize().predict(snapshot)`; para persistir, llamar
+`predict_and_save(snapshot, engine)` con vela observada ya guardada y base migrada.
+ARTIFACTS_PATH permanece reservada y no se lee: los artefactos aprobados son internos.
+No arrancar automáticamente el modelo con FastAPI. Sin endpoints financieros.
+
+Las instrucciones siguientes conservan antecedentes de las etapas anteriores.
+
 ## Mercado público — Prompt 009
 
 Integración 009/009.1 aprobada externamente y consolidada en 009.2; 501 pruebas

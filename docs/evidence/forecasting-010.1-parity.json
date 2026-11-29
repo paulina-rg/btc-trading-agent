@@ -1,0 +1,125 @@
+{
+  "verified": true,
+  "diagnostic_version": "010.1",
+  "recorded_at": "2026-11-29T22:27:52.149538+00:00",
+  "scope": "Single historical window inference parity; no training, scaler refit, backtesting, TE evaluation or trading.",
+  "versions": {
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.5.3",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0"
+  },
+  "python": "3.12.10",
+  "device": "cpu",
+  "torch_cuda_version": null,
+  "cuda_available": false,
+  "load_ms": 12.295999797061086,
+  "input": {
+    "shape": [
+      1,
+      20,
+      1
+    ],
+    "dtype": "torch.float32",
+    "device": "cpu"
+  },
+  "returns_max_abs_difference": 1.693523793422358e-16,
+  "scaled_tensor_equal": true,
+  "prediction_original_returns": {
+    "prediction_id": "517cee6b-5240-4fec-8490-0295e0cd1fd8",
+    "symbol": "BTCUSDT",
+    "observed_candle_date": "2026-11-18",
+    "target_date": "2026-11-19",
+    "predicted_return": 0.0018271446072806914,
+    "model_version": "lstm-v1",
+    "generated_at": "2026-11-29T22:27:52.337127Z",
+    "inference_ms": 155,
+    "seed_predictions": {
+      "seed_101": 0.002219266025349498,
+      "seed_202": 0.0016888872487470508,
+      "seed_303": 0.0015732805477455258
+    }
+  },
+  "prediction_market_snapshot": {
+    "prediction_id": "c5fe9ccf-2c94-405e-8c29-e9c415c2e4b5",
+    "symbol": "BTCUSDT",
+    "observed_candle_date": "2026-11-18",
+    "target_date": "2026-11-19",
+    "predicted_return": 0.0018271446072806914,
+    "model_version": "lstm-v1",
+    "generated_at": "2026-11-29T22:27:52.339129Z",
+    "inference_ms": 2,
+    "seed_predictions": {
+      "seed_101": 0.002219266025349498,
+      "seed_202": 0.0016888872487470508,
+      "seed_303": 0.0015732805477455258
+    }
+  },
+  "absolute_tolerance": 1e-08,
+  "relative_tolerance": 0,
+  "absolute_errors": {
+    "seed_101": 2.3283064365386963e-10,
+    "seed_202": 0.0,
+    "seed_303": 0.0,
+    "ensemble": 7.761021447900973e-11
+  },
+  "notebook_parity_verified": true,
+  "hashes_verified": true,
+  "scalers": {
+    "X": {
+      "mean": [
+        0.0016694318524739045
+      ],
+      "variance": [
+        0.0015258069950749985
+      ],
+      "scale": [
+        0.0390615795261149
+      ],
+      "n_samples_seen": 45300,
+      "n_features_in": 1
+    },
+    "y": {
+      "mean": [
+        0.0016396414805148454
+      ],
+      "variance": [
+        0.0015060023646789086
+      ],
+      "scale": [
+        0.038807246290852804
+      ],
+      "n_samples_seen": 2265,
+      "n_features_in": 1
+    }
+  },
+  "persistence": {
+    "verified": true,
+    "prediction_correspondence": {
+      "metadata_equal": true,
+      "absolute_errors": {
+        "seed_101": 0.0,
+        "seed_202": 0.0,
+        "seed_303": 0.0,
+        "ensemble": 0.0
+      },
+      "absolute_tolerance": 1e-08,
+      "relative_tolerance": 0,
+      "matches_certified": true
+    },
+    "roundtrip_equal": true,
+    "candles": {
+      "original_count": 21,
+      "recovered_count": 21,
+      "full_contracts_equal": true
+    },
+    "integrity_check": [
+      "ok"
+    ],
+    "foreign_key_check": [],
+    "operational_records": 0,
+    "alembic_check": "No new upgrade operations detected."
+  }
+}

@@ -1,5 +1,40 @@
 # Trazabilidad documental
 
+## Aprobación 010.2
+
+Prompts 010/010.1 y ADR-011 aprobados externamente. RF-05 y RUB-01.1 reciben evidencia
+de originales, hashes, arquitectura/carga/inferencia CPU congeladas y paridad histórica;
+RF-04, RF-13/16 reciben evidencia de MarketSnapshot, correspondencia certificada,
+recuperación completa y comparación integral de 21 velas. 577 pruebas oficiales
+Windows en tres modos; 513 pruebas externas compatibles y nueve comprobaciones
+directas, sin atribuir ejecución externa de la suite completa ni garantías retroactivas
+a JSON 010. [Informe](forecasting-010-review.md#consolidación-0102). No completa el ciclo
+operativo, escenarios CP-07/08, agente, rúbrica académica o parámetros financieros.
+Ollama es la siguiente etapa y no se inicia en esta consolidación.
+
+## Fortalecimiento 010.1
+
+Evidencia parcial RF-05/13/16: correspondencia de la inferencia persistida con la
+Prediction certificada, roundtrip íntegro y comparación integral de las 21 velas.
+24 regresiones nuevas; 577 pruebas pasan en tres modos, cero fallos, y evidencias CPU
+normal/`-O` verificadas; [resultados](forecasting-010-review.md#fortalecimiento-0101).
+No se completan ciclo operativo, CP-07/08, rúbrica ni parámetros financieros.
+Los JSON 010 anteriores conservan su alcance histórico; no se atribuyen garantías
+retroactivas. Aprobación comunicada de arquitectura/carga/transformaciones no implica
+aprobación completa de ADR-011 ni ejecución externa de las 553 pruebas oficiales.
+
+## Evidencia vigente parcial — Prompt 010
+
+RF-05 y RUB-01.1 reciben evidencia de originales verificados, manifiesto, carga CPU,
+transformaciones congeladas y paridad de una ventana; preparados para versionar, sin
+commit. RF-04 conserva indicadores aprobados, comprobados desde MarketSnapshot.
+RF-13/16 reciben solo evidencia adicional de guardar/reabrir Prediction por repositorios.
+52 pruebas nuevas, 553 totales en tres modos; [informe](forecasting-010-review.md) y
+[evidencia](evidence/forecasting-010-parity.json). No se declaran completos RF-05
+operativo, RF-13/14/16 del agente, CP-07/08 o rúbrica académica: faltan ciclo, cartera
+y ejecución. Sin entrenamiento, reajuste, TE, backtesting, trading ni aprobación de
+parámetros. ADR-011 bajo revisión. La matriz previa conserva antecedentes sin puntajes.
+
 ## Aprobación y consolidación — Prompt 009.2
 
 Revisión externa satisfactoria de 009/009.1 comunicada por la responsable: 87 archivos

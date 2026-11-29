@@ -1,5 +1,57 @@
 # Decisiones
 
+## ADR-011 — Ensemble LSTM congelado (Prompt 010)
+
+**Estado vigente: aprobado y consolidado en Prompt 010.2.** Revisión externa de
+010/010.1 satisfactoria confirmada por la responsable. Se mantiene 010.1 como
+actualización del mismo ADR. ZIP 010.1: 111 archivos, CRC y hash correctos, 102
+idénticos, seis modificados y tres nuevos respecto a 010, ninguno eliminado.
+Originales/fixture, arquitectura, cargador, inferencia, servicio, dependencias y
+evidencias intactos. Revisión independiente: 501 pruebas previas (14.16 s) y 12
+nuevas compatibles (7.05 s), total 513, más nueve comprobaciones directas SQLite.
+No ejecutó las 577 completas por diferencia de Scikit-learn; las tres ejecuciones
+de 577 corresponden a Windows oficial. Diagnósticos 010.1 normal/optimizado
+satisfactorios. Se consolida un único commit local autorizado, sin push ni Prompt 011.
+Ollama local es la siguiente etapa, pendiente de autorización. ADR-004/005 conservan
+sus parámetros financieros pendientes. [Informe](forecasting-010-review.md#consolidación-0102).
+
+### Fortalecimiento 010.1
+
+**Estado: actualización aprobada en Prompt 010.2.** La responsable comunicó aprobación
+externa de arquitectura, originales, carga y transformaciones; no se cambian esas
+partes; la integración completa se aprobó posteriormente en 010.2. Contexto: roundtrip de
+una tercera inferencia no demostraba correspondencia con el pronóstico certificado;
+contar velas no demostraba fidelidad integral. Decisión: referencia explícita a la
+Prediction certificada de MarketSnapshot, comparación de metadatos/semillas/ensemble
+con 1e-8 absoluto y relativo cero, y posterior igualdad completa del contrato recuperado.
+UUID/reloj/latencia pueden variar entre inferencias, pero deben conservarse en SQLite.
+Comparación integral por identidad y contratos de 21 velas, sin convertir Decimal a float.
+Justificación: separar paridad histórica, correspondencia y almacenamiento fiel.
+Consecuencias: cualquier discrepancia deja verified=false y salida no cero; informes
+con errores numéricos, metadatos, roundtrip y velas; evidencias nuevas sin reescribir
+las históricas. Diagnóstico offline, servicio y modelo intactos. Sin cambios financieros
+ni Prompt 011. [Resultados y límites](forecasting-010-review.md#fortalecimiento-0101).
+
+### Antecedente 010
+
+**Estado: diseño aprobado en Prompt 010.2 tras revisión externa, sin cambios de implementación.**
+Contexto: integración autorizada de los originales recuperados del Avance 5 con hashes
+y fixture de una ventana, conservando el modelo congelado. Decisión: PyTorch CPU,
+Scikit-learn 1.6.1 y wheels Windows/CPython 3.12; verificar los cinco archivos antes de
+deserializar los mismos bytes; weights_only=True y Joblib de procedencia conocida,
+sin fallback inseguro. Carga explícita completa por instancia, inference_mode CPU,
+inversión individual antes de media y persistencia posterior en transacción breve.
+
+Justificación: reproducir las transformaciones originales, detectar alteraciones antes
+de pickle y evitar inferencia dentro de bloqueos SQLite. Consecuencias: rutas internas
+fijas, dependencia exacta del entorno científico y fallo cerrado ante incompatibilidades,
+semillas ausentes o resultados no finitos. Tolerancia absoluta 1e-8, relativa cero,
+preestablecida en Prompt 010 y verificada sin ampliarla. Procedencia confiable no equivale
+a seguridad absoluta de pickle. Solo se conoce Scikit-learn 1.6.1 como versión histórica;
+PyTorch/NumPy/Joblib originales no confirmados. No completa ciclo operativo ni aprueba
+ADR-004/005, TE o evaluación académica. Sin Prompt 011.
+[Diseño, fuentes, evidencia y límites](forecasting-integration.md).
+
 ## ADR-010 — Integración pública de mercado (Prompt 009)
 
 **Estado: aprobado y consolidado en Prompt 009.2.** Revisión externa satisfactoria

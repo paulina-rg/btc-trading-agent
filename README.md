@@ -6,6 +6,17 @@ Proyecto académico de Deep Learning para Finanzas: construir un agente que obse
 
 ## Estado del proyecto
 
+**Aprobación Prompt 010.2:** integración 010/010.1 aprobada externamente; ADR-011 aprobado.
+Ensemble LSTM congelado integrado en CPU con carga
+explícita, cinco originales verificados, paridad histórica y persistencia Prediction.
+577 pruebas pasan en tres modos en Windows; revisión independiente: 513 pruebas y
+nueve comprobaciones directas, sin ejecutar la suite completa por diferencia de Scikit-learn.
+Correspondencia de Prediction certificada/persistida, recuperación íntegra y comparación
+integral de 21 velas verificadas. No hay ciclo
+operativo, Ollama, riesgo ni Paper Trading. [Integración](docs/forecasting-integration.md)
+y [verificación](docs/forecasting-010-review.md). Los resultados anteriores siguientes
+se conservan como antecedentes de las etapas aprobadas.
+
 **Estado:** frontend y backend inicial aprobados; contratos Pydantic y enumeraciones
 consolidados. La suite completa tiene 501 pruebas verificadas: 469 previas y 32 regresiones de integridad de Prompt 009.1. Prompt 007 y Prompt 007.1 aprobados mediante revisión técnica externa, confirmada por la responsable en Prompt 007.2.
 El diseño inicial del catálogo de API está aprobado; solo salud tiene endpoint real.
@@ -18,7 +29,7 @@ datos obsoletos, 20 rendimientos simples desde 21 cierres, SMA20, distancia rela
 volatilidad muestral; persistencia atómica/idempotente y comparación integral del lote
 original. 501 pruebas aprobadas y conectividad real comprobada previamente. [Integración](docs/market-integration.md)
 y [verificación de entrega](docs/market-009-review.md). Las rutas financieras,
-autenticación, agente, modelos y Ollama permanecen pendientes.
+autenticación, agente y Ollama permanecen pendientes; LSTM se integra en Prompt 010.
 La aprobación técnica no implica aprobación académica.
 
 ## Technology Stack: UI, Backend y Local LLM
@@ -51,7 +62,7 @@ React solo se comunica con el backend. LSTM pronostica, LLM propone, riesgo auto
 
 ## Modelo predictivo
 
-BTCUSDT Spot diario UTC; últimos 20 rendimientos simples, tensor `(batch, 20, 1)`, ensemble de tres LSTM, semillas 101/202/303, hidden size 32, una capa y salida Linear. Objetivo: rendimiento del día siguiente. Escaladores solo TR, sin reentrenamiento ni ajustes con TE. Referencia congelada en VA: SMA20 y delta 0.0005. [Contrato](docs/model-contract.md) y [artefactos pendientes](artifacts/README.md).
+BTCUSDT Spot diario UTC; últimos 20 rendimientos simples, tensor `(batch, 20, 1)`, ensemble de tres LSTM, semillas 101/202/303, hidden size 32, una capa y salida Linear. Objetivo: rendimiento del día siguiente. Escaladores solo TR, sin reentrenamiento ni ajustes con TE. Referencia congelada en VA: SMA20 y delta 0.0005. [Contrato](docs/model-contract.md) y [artefactos verificados](artifacts/README.md).
 
 ## Ciclo del agente
 
@@ -142,7 +153,7 @@ Las tres estrategias —LSTM sin LLM, agente con LLM y Buy & Hold— serán eval
 5. Contratos de API y modelos de datos — aprobados en Prompt 007.2.
 6. Persistencia SQLite — aprobada y consolidada en Prompt 008.2.
 7. Integración MEXC — aprobada y consolidada en Prompt 009.2.
-8. Integración del ensemble LSTM congelado — siguiente etapa, requiere autorización.
+8. Integración del ensemble LSTM congelado — aprobada y consolidada en Prompt 010.2.
 9. Ollama local.
 10. Autenticación.
 11. Ciclo del agente.
