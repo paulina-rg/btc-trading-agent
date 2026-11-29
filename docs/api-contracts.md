@@ -1,0 +1,74 @@
+# Diseño de API — Prompt 007
+
+Diseño inicial del catálogo aprobado mediante revisión técnica externa en Prompt 007.2. Solo salud está implementada; no se registran
+rutas vacías ni respuestas financieras ficticias. Contratos en [datos](data-contracts.md).
+La base FastAPI mantiene respuestas y validación existentes sin handlers globales nuevos.
+
+## Rutas
+
+Todas las rutas propuestas tienen prefijo `/api/v1`; el contrato de salud actual se conserva.
+“Privada” propone administrador autenticado para consultas; “Admin” exige administrador
+para controles. Cookie HttpOnly/CSRF y mecanismo definitivo pendientes de aprobación.
+“Gateway” exige API key privada independiente en servidor. No se comparte con el navegador.
+
+| Método y ruta | Responsabilidad | Entrada prevista | Salida prevista | Autenticación | HTTP relevantes / sin datos | Implementación |
+|---|---|---|---|---|---|---|
+| GET /api/v1/health | Disponibilidad del backend | Sin cuerpo | HealthResponse existente | Pública local | 200; no consulta mercado/cartera | Implementada, sin cambios |
+| GET /api/v1/agent/status | Consultar estado | Sin cuerpo | AgentState | Privada | 200; 404 si aún no existe estado | Propuesta |
+| POST /api/v1/agent/start | Solicitar inicio | Referencias UUID de sesión/cartera y modo; modelo de solicitud pendiente | AgentState | Admin | 200; 404 sin sesión/cartera; 409 conflicto | Propuesta |
+| POST /api/v1/agent/pause | Pausar nuevas decisiones | Sin cuerpo; sesión activa contextual | AgentState | Admin | 200; 404 sin estado; 409 conflicto | Propuesta |
+| POST /api/v1/agent/stop | Detener sin liquidación automática | Sin cuerpo; sesión activa contextual | AgentState | Admin | 200; 404 sin estado; 409 conflicto | Propuesta |
+| GET /api/v1/market/latest | Última vela y contexto disponible | Sin cuerpo | MarketCandle y MarketSnapshot opcional en envoltorio por definir | Privada | 200; 404 sin vela | Propuesta |
+| GET /api/v1/predictions/latest | Última predicción registrada | cartera/sesión UUID como query, alcance por definir | Prediction | Privada | 200; 404 sin predicción | Propuesta |
+| GET /api/v1/portfolio | Estado de cartera virtual | portfolio_id UUID | Portfolio | Privada | 200; 404 sin cartera | Propuesta |
+| GET /api/v1/portfolio/equity | Serie de patrimonio | portfolio_id UUID y paginación | Página de EquitySnapshot | Privada | 200 lista vacía; 404 cartera inexistente | Propuesta |
+| GET /api/v1/history/decisions | Decisiones registradas | portfolio_id/session_id y paginación | Página de AgentDecision | Privada | 200 lista vacía | Propuesta |
+| GET /api/v1/history/orders | Ejecuciones simuladas | portfolio_id/session_id y paginación | Página de PaperOrder | Privada | 200 lista vacía | Propuesta |
+| GET /api/v1/history/events | Eventos sanitizados | portfolio_id/session_id y paginación | Página de ErrorEvent | Privada | 200 lista vacía | Propuesta |
+| POST /api/v1/llm/propose | Solicitar propuesta a gateway local | Contexto estructurado de snapshot/predicción/cartera, envoltorio por definir | LLMProposal validada | Gateway | 200; 422 contexto inválido; 502 respuesta LLM inválida; 503 dependencia ausente; 504 timeout | Propuesta |
+
+Los modelos de solicitud/envoltorios y semántica de selección de sesión no se implementan
+hasta contar con servicios reales. Un registro válido no acredita ejecución. Ninguna ruta
+propuesta devuelve ceros o valores inventados para representar ausencia de datos.
+React accederá exclusivamente a API pública del backend, nunca al gateway privado,
+Ollama ni MEXC directamente. El endpoint privado no concede autoridad de riesgo al LLM.
+
+## Errores y paginación propuestos
+
+Mantener la forma FastAPI: errores HTTP con `detail` seguro y errores de validación con
+`detail` como lista. Añadir códigos estables y correlación a errores de dominio mediante
+un objeto `detail` propuesto `{code, message, event_id}` en la etapa correspondiente.
+No reemplazar ahora los handlers ni el comportamiento de salud/422 existente.
+No reflejar automáticamente entradas, credenciales o excepciones internas en respuestas.
+La sanitización futura también debe atender `input` de errores de validación Pydantic.
+
+En recursos privados: 401 credencial ausente/inválida, 403 permiso insuficiente, 422
+solicitud inválida y 500 fallo interno seguro; 409 conflicto y 503 dependencia no disponible
+cuando corresponda. No son mecanismos implementados. No confundir ErrorEvent persistido
+con respuesta pública: esta última solo expone la información segura necesaria.
+
+Historiales: propuesta de cursor opaco, límite por defecto 50 y máximo 200 (parámetros
+técnicos del diseño inicial aprobado), filtros tipados por sesión/cartera y rango UTC. Orden
+ascendente estable por timestamp y UUID de desempate; equity por valued_at/equity_snapshot_id,
+decisiones por decided_at/decision_id, órdenes por executed_at/order_id y eventos por
+timestamp/event_id. EquitySnapshot exige equity_snapshot_id UUID suministrado
+por backend; se propone como desempate estable sin implementar tablas ni índices. Respuesta futura `{items, next_cursor}`, sin total fabricado.
+La consistencia entre páginas se definirá con persistencia; el orden forma parte del diseño inicial aprobado, pendiente de implementación.
+
+## Validación y límites
+
+Esquemas tipados no equivalen a endpoints publicados. OpenAPI actual solo documenta salud.
+Los contratos nuevos generan JSON Schema de validación y serialización en pruebas;
+Decimal de salida se documentará como cadena al incorporar endpoints reales.
+No hay autenticación, consultas a MEXC/Ollama, riesgo operativo, ORM ni ejecución.
+
+El futuro gateway deberá rechazar claves JSON duplicadas antes de validar LLMProposal;
+la validación convencional puede ver solo el último valor. JSON Schema no refleja
+por sí solo todas las validaciones personalizadas, especialmente Decimal e invariantes.
+
+
+Prompts 007/007.1 y sus contratos Pydantic quedan consolidados en Prompt 007.2, con
+188 pruebas verificadas. La aprobación del diseño no implementa rutas financieras ni
+aprueba límites financieros o mecanismos de autenticación pendientes. SQLite es la
+siguiente etapa, sin iniciar Prompt 008. Detección de claves duplicadas, sanitización,
+integridad referencial e idempotencia persistente siguen pendientes.

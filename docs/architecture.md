@@ -1,6 +1,6 @@
 # Arquitectura objetivo
 
-Diseño previsto, sin componentes implementados. Monorepositorio con backend modular; Ollama será un servicio local separado.
+Arquitectura objetivo con base React/TypeScript y FastAPI implementadas. Salud y configuración están disponibles; los contratos Pydantic y enumeraciones de Prompts 007/007.1 están aprobados y consolidados en Prompt 007.2, con 188 pruebas verificadas, sin servicios financieros. Ollama será un servicio local separado. El diagrama representa componentes objetivo, no integración existente.
 
 ```mermaid
 flowchart TD
@@ -29,3 +29,14 @@ Persistencia propuesta: market_candles, agent_runs, agent_state, predictions, de
 Concurrencia prevista: serializar ciclos de una cartera, coordinar programador y controles, impedir solapamientos y respaldar exclusión con restricciones en SQLite. Registrar estado, errores y reintentos limitados con espera creciente; pausar nuevas decisiones ante fallos persistentes.
 
 Live Paper: datos actuales, una decisión por vela diaria cerrada y precios disponibles en el instante; convención exacta de ejecución pendiente. Replay: reloj simulado, decisión al cierre t, ejecución propuesta en apertura t+1, valoración al cierre t+1, sin datos futuros y con carteras separadas. No acelerar la frecuencia diaria para aparentar nuevas observaciones.
+
+## Contratos implementados — Prompt 007
+
+`schemas/{common,market,prediction,decision,trading,portfolio,agent,events}.py`
+separa entrada LLM, datos normalizados, autorizaciones y registros backend. No hay ORM
+ni rutas financieras. [Relaciones y límites](data-contracts.md), [catálogo API](api-contracts.md).
+
+
+El diseño inicial del catálogo API fue aprobado mediante revisión técnica externa.
+La siguiente etapa es persistencia SQLite, pendiente de autorización; no se inicia
+Prompt 008 ni se implementan rutas financieras durante esta consolidación.

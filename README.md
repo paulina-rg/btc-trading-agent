@@ -6,7 +6,12 @@ Proyecto académico de Deep Learning para Finanzas: construir un agente que obse
 
 ## Estado del proyecto
 
-**Estado:** frontend aprobado en Prompt 005.1 y backend inicial implementado en Prompt 006: FastAPI, configuración, salud y OpenAPI, con 16 pruebas aprobadas. Integración frontend/backend, API financiera, autenticación, persistencia, agente, modelos y Ollama pendientes. La arquitectura e implementación inicial del backend fueron aprobadas mediante revisión técnica externa de los 46 archivos del ZIP, según confirmación de la responsable en Prompt 006.1. Correcciones de aislamiento verificadas; esta aprobación técnica no implica aprobación académica ni autorización de la siguiente etapa.
+**Estado:** frontend y backend inicial aprobados; contratos Pydantic y enumeraciones
+consolidados, con 188 pruebas automatizadas verificadas. Prompt 007 y Prompt 007.1 aprobados mediante revisión técnica externa, confirmada por la responsable en Prompt 007.2.
+El diseño inicial del catálogo de API está aprobado; solo salud tiene endpoint real.
+Persistencia SQLite es la siguiente etapa, pendiente de autorización. Integración,
+rutas financieras, autenticación, agente, modelos y Ollama permanecen pendientes.
+La aprobación técnica no implica aprobación académica.
 
 ## Technology Stack: UI, Backend y Local LLM
 
@@ -126,7 +131,7 @@ Las tres estrategias —LSTM sin LLM, agente con LLM y Buy & Hold— serán eval
 2. Consolidación Git y GitHub.
 3. Inicialización frontend.
 4. Inicialización backend.
-5. Contratos de API y modelos de datos.
+5. Contratos de API y modelos de datos — aprobados en Prompt 007.2.
 6. Persistencia SQLite.
 7. Integración MEXC.
 8. Integración LSTM.
@@ -147,3 +152,11 @@ Proyecto desarrollado como parte de la práctica de Deep Learning para Finanzas;
 **Activo:** BTCUSDT. **Exchange:** MEXC Spot. **Enfoque:** Deep Learning, LLM local, gestión de riesgo y Paper Trading.
 
 Uso académico y experimental, exclusivamente simulación; no administra fondos reales. Predicciones y resultados históricos no garantizan rendimiento futuro.
+
+## Contratos consolidados — Prompts 007 y 007.1
+
+Prompt 007 y Prompt 007.1 aprobados mediante revisión técnica externa, confirmada por la responsable en Prompt 007.2.
+13 modelos Pydantic y enumeraciones aprobados; 188 pruebas verificadas.
+[Datos](docs/data-contracts.md) y [diseño inicial de API](docs/api-contracts.md).
+Contratos TypeScript, rutas financieras, persistencia e integraciones pendientes.
+Siguiente etapa: SQLite, sin iniciar Prompt 008.

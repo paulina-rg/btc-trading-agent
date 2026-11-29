@@ -75,3 +75,30 @@ Todas las implementaciones, pruebas y evidencias permanecen pendientes. Las prue
 | RUB-08.2 | Demostración y evidencia completa | 5 | Prompt 004, revisión externa confirmada; §16, p. 15 | reports | Entrega incluye ciclos, escenarios, entrenamiento y evidencia Ollama | Auditar manifiesto de evidencias y candidatura sin asumir aprobación | Reporte y demostración verificables del subcriterio | Pendiente |
 
 Los 20 subcriterios suman 100 puntos, sin volver a sumar categorías. Cada uno recibe 5 si cumple y se demuestra, 2.5 si es parcial o 0 si falta/es inválido. La valoración corresponde al profesor.
+
+## Evidencia parcial de contratos — Prompt 007
+
+[Contratos de datos](data-contracts.md) y pruebas sintéticas en
+`backend/tests/unit/test_contracts.py`: soporte estructural parcial para RF-03/08/09
+(mercado/propuesta), RF-13 (registros correlacionados), RF-20 (diseño de API) y RS-07/09
+(frontera de propuesta). No completan estos requisitos ni CP-01 a CP-09: los códigos de
+evento solo permiten representarlos, sin demostrar respuesta operativa. Persistencia,
+integraciones, riesgo, ejecución y evidencias académicas permanecen pendientes.
+
+### Fortalecimiento 007.1
+
+La evidencia estructural anterior se amplía con coherencia de resultados/ciclos/contexto,
+entrada temporal estricta, reconstrucción Python/JSON, rechazo de motivos en blanco y
+patrimonio según disponibilidad. EquitySnapshot dispone de identificador obligatorio.
+Estas pruebas no completan RF-10/12/14/16 ni escenarios CP: faltan motor financiero,
+persistencia y respuesta operativa real. Ajustes de diseño sujetos a revisión externa.
+
+
+### Aprobación y consolidación 007.2
+
+Prompt 007 y Prompt 007.1 aprobados mediante revisión técnica externa, confirmada por la responsable en Prompt 007.2.
+Contratos Pydantic y enumeraciones consolidados y diseño inicial del catálogo API
+aprobado; 188 pruebas automatizadas verificadas. La evidencia independiente en tres
+modos utilizó versiones distintas al entorno Windows oficial. Los requisitos con
+servicios, persistencia y ejecución conservan su estado pendiente/parcial; no se concede
+puntaje académico. Siguiente etapa: SQLite, pendiente de autorización.

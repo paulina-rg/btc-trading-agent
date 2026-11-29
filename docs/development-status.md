@@ -14,7 +14,7 @@
 2. Consolidación Git y GitHub.
 3. Inicialización frontend — completada y aprobada en Prompt 005.1.
 4. Inicialización backend — implementada en Prompt 006; arquitectura e implementación aprobadas técnicamente según confirmación de la responsable en Prompt 006.1.
-5. Contratos de API y modelos de datos.
+5. Contratos de API y modelos de datos — aprobados y consolidados en Prompt 007.2.
 6. Persistencia SQLite.
 7. Integración MEXC.
 8. Integración LSTM.
@@ -102,3 +102,170 @@ Deuda técnica vigente:
 AGENTS.md y desarrollo local reflejan la política vigente: publicación de la responsable mediante terminal o GitHub Desktop, operaciones Git de Codex solo autorizadas y rama de respaldo protegida. Los registros de prompts anteriores conservan su carácter histórico.
 
 Consolidación autorizada únicamente tras comprobaciones satisfactorias: archivos explícitos de backend, configuración y documentación de Prompt 006 y sus correcciones; mensaje `feat(backend): initialize FastAPI application and health endpoint`. Sin push, cambios de credenciales, autoría ni historia previa. No se inicia Prompt 007. [Detalle y verificaciones](backend-006-review.md#prompt-0061--correcciones-verificadas).
+
+## Prompt 007 — Contratos de API y datos (2026-11-28)
+
+Autorizado por prompt adjunto de la responsable. Inicio limpio en `main`, commit
+`9eca780772ec3c9c611612830519e2f4d3919a7d`, sin rebase activo. `.venv` existente con
+Python 3.12.10; pip check inicial correcto y 16 pruebas iniciales aprobadas (0.15 s).
+No se instalaron ni actualizaron paquetes.
+
+Implementados MarketCandle, MarketSnapshot, Prediction, SeedPredictions, LLMProposal,
+RiskValidation, AgentDecision, PaperOrder, Portfolio, EquitySnapshot, AgentRun, AgentState
+y ErrorEvent. Enumeraciones compartidas en common.py y EventCode en events.py.
+[Catálogo de datos, campos e invariantes](data-contracts.md) y
+[catálogo API previsto](api-contracts.md). El diseño implementado está sujeto a revisión
+externa. No se aprobaron límites financieros ni se implementó una máquina de estados.
+
+### Archivos de esta etapa
+
+```text
+README.md                                      modificado
+backend/app/schemas/
+  common.py                                    nuevo
+  market.py                                    nuevo
+  prediction.py                                nuevo
+  decision.py                                  nuevo
+  trading.py                                   nuevo
+  portfolio.py                                 nuevo
+  agent.py                                     nuevo
+  events.py                                    nuevo
+backend/tests/unit/test_contracts.py            nuevo
+docs/
+  api-contracts.md                             nuevo
+  data-contracts.md                            nuevo
+  architecture.md                              modificado
+  decisions.md                                 modificado
+  development-status.md                        modificado
+  traceability.md                              modificado
+```
+
+### Evidencia final
+
+- Pytest completo: **141 passed, 1 warning**, 0.39 s; incluye las 16 pruebas originales
+  y 125 casos nuevos exclusivamente sintéticos, sin TE ni resultados de evaluación.
+- APP_ENV=invalid inicial: **141 passed, 1 warning**, 0.37 s.
+- APP_API_PREFIX=invalid inicial: **141 passed, 1 warning**, 0.37 s.
+  Se usaron entornos copiados en procesos hijos, sin alterar configuración global.
+- La advertencia conocida StarletteDeprecationWarning sobre HTTPX permanece visible
+  en las tres ejecuciones; no se filtró ni se instaló HTTPX2.
+- pip check: `No broken requirements found.`
+- Ruff check correcto y Ruff format --check correcto: 22 archivos.
+- Los 13 modelos nuevos generan JSON Schema de entrada/salida y pasan roundtrip JSON;
+  imports conjuntos sin ciclos. Decimal exacto serializado como cadena, sin conversión a float.
+- Frontend, requirements, contrato de salud y pruebas originales permanecen intactos.
+- Git sin staging, commit ni push; rama de respaldo e historia sin modificaciones.
+
+### Límites, decisiones y revisión
+
+Pendientes validaciones de continuidad/cierre real, antigüedad con reloj explícito,
+procedencia/agregación del modelo, contexto del orquestador, saldos, exposición, pérdida,
+redondeos y precisión, conciliación de patrimonio/costos, existencia de referencias,
+transacciones, idempotencia persistente y sanitización de texto libre. Las comprobaciones
+actuales son estructurales. Capital 50,000 USDT y comisión 0% se conservan como requisitos
+de servicios futuros; no hay inicialización de cartera ni parámetros financieros por defecto.
+
+Se ajusta la estructura orientativa únicamente con SeedPredictions, Strategy y EventCode
+para tipar metadatos, estrategias y eventos. No se implementan envoltorios de solicitudes
+sin servicios: se documentan como pendientes. No representa avance al Prompt 008.
+Sin endpoints nuevos, ORM, conexión MEXC, carga de checkpoints, Ollama, autenticación,
+riesgo operativo ni Paper Trading. Sin cambios a frontend, .venv o decisiones congeladas.
+ZIP de revisión solicitado: `D:\GitHub\btc-trading-agent-review-007.zip`, con archivos
+versionables y comprobación de integridad/contenido; excluye Git, entornos, dependencias,
+cachés, secretos, generados y temporales. La autorización del prompt incluye esta salida
+fuera del directorio del repositorio.
+
+## Prompt 007.1 — Fortalecimiento de contratos (2026-11-28)
+
+Autorizado mediante prompt adjunto. Revisión técnica externa comunicada: ZIP 007 con
+57 archivos íntegros, 13 modelos, arquitectura aceptada y 141 pruebas aprobadas también
+en entorno independiente con dependencias distintas. Esa evidencia se atribuye a la
+revisión externa. Se conserva el estado pendiente de parámetros financieros.
+
+Inicio en main, HEAD `9eca780772ec3c9c611612830519e2f4d3919a7d`, sin rebase activo;
+los cambios sin consolidar del Prompt 007 estaban presentes y se conservaron.
+
+Archivos corregidos respecto al ZIP 007:
+
+- backend/app/schemas/common.py: Instant valida tipos/formato antes de coerción.
+- backend/app/schemas/decision.py: rechazo financiero coherente, códigos no blancos,
+  default_factory, reconstrucción Python/date y comparación temporal según modo.
+- backend/app/schemas/agent.py: contexto obligatorio de COMPLETED y RUNNING.
+- backend/app/schemas/portfolio.py: disponibilidad de patrimonio, coherencia sin BTC,
+  equity_snapshot_id obligatorio y comparación temporal según modo.
+- backend/tests/unit/test_contracts.py: fixtures adaptados, reconstrucción Python para
+  todos los modelos y 47 casos nuevos de regresión; se conservan los 141 anteriores.
+- docs/data-contracts.md y docs/api-contracts.md: invariantes, relojes, UTF-8 corregido,
+  limitaciones JSON Schema, claves duplicadas y desempate por equity_snapshot_id.
+- docs/decisions.md, docs/traceability.md y docs/development-status.md: trazabilidad.
+
+Resultados finales reales:
+
+| Verificación | Resultado |
+|---|---|
+| Pytest completo | 188 passed, 1 warning; 0.56 s |
+| APP_ENV=invalid inicial | 188 passed, 1 warning; 0.41 s |
+| APP_API_PREFIX=invalid inicial | 188 passed, 1 warning; 0.49 s |
+| pip check | No broken requirements found. |
+| Ruff check | All checks passed! |
+| Ruff format --check | 22 files already formatted |
+| git diff --check | Correcto; avisos Git de normalización CRLF/LF visibles |
+| Frontend, requirements y salud frente a HEAD | Sin diferencias |
+
+Las variables inválidas se suministraron a procesos hijos mediante copias del entorno.
+Advertencia conocida de HTTPX/Starlette visible en las tres ejecuciones, sin filtros.
+Los modelos generan JSON Schema de entrada/salida, se reconstruyen desde JSON y
+model_dump y se importan juntos sin ciclos. Los casos nuevos comprueban rechazos,
+contexto de ciclo/estado, tipos temporales explícitos, UTC, propuestas anidadas,
+patrimonio condicional, UUID obligatorio y distinción de relojes Live/Replay.
+
+Limitaciones: no se implementa detección de claves duplicadas en gateway, ni existencia
+de referencias en persistencia, reconciliación con posición valorada, redondeos o motor
+financiero. JSON Schema no cubre todas las validaciones personalizadas. Diseño sujeto a
+revisión externa. Sin desviaciones funcionales del alcance autorizado.
+
+No se instalaron paquetes ni se modificaron frontend, requirements o salud. Sin SQLite,
+ORM, autenticación, servicios externos, modelos, TE, cálculos financieros operativos,
+trading ni cambios de parámetros. Sin staging, commit, push o avance al Prompt 008;
+historia y rama de respaldo intactas. README y arquitectura conservan los cambios 007,
+sin modificaciones adicionales en 007.1.
+
+Entrega solicitada: `D:\GitHub\btc-trading-agent-review-007.1.zip`, archivos versionables
+actualizados; integridad ZIP y coincidencia byte por byte verificadas al empaquetar.
+
+## Prompt 007.2 — Aprobación y consolidación (2026-11-28)
+
+La responsable confirmó revisión técnica externa satisfactoria de Prompts 007/007.1:
+57 archivos revisados, ZIP íntegro, 13 modelos con JSON Schema, 188 pruebas aprobadas
+en ejecución normal, con APP_ENV inválido inicial y con APP_API_PREFIX inválido inicial.
+Esas pruebas independientes emplearon versiones distintas al entorno Windows oficial;
+no se atribuyen a una nueva ejecución local ni justifican cambiar dependencias.
+Contratos Pydantic y enumeraciones consolidados; diseño inicial del catálogo API aprobado.
+ADR-008 queda aprobado para esta etapa y el fortalecimiento 007.1 es su actualización.
+Las rutas financieras continúan pendientes de implementación.
+
+Antes de editar: main en `9eca780772ec3c9c611612830519e2f4d3919a7d`, sin rebase activo.
+Los 57 archivos versionables coincidían byte por byte con el ZIP 007.1 aprobado, sin
+cambios ajenos. Los esquemas y pruebas se conservaron íntegros. En esta consolidación
+solo se actualizaron README, arquitectura, decisiones, contratos de datos/API, estado
+y trazabilidad; se corrigió el encabezado UTF-8 de relojes.
+
+Verificación local Windows oficial: Python 3.12.10; Pytest completo **188 passed,
+1 warning, 0.52 s**. La advertencia HTTPX/Starlette permanece visible. pip check:
+`No broken requirements found.`; Ruff check correcto; Ruff format --check correcto
+(22 archivos). git diff --check correcto; frontend, requirements y salud sin diferencias.
+Los enlaces locales y patrones de claves privadas/tokens se revisaron sin hallazgos.
+La generación de JSON Schema y reconstrucción de contratos están cubiertas por pruebas.
+
+Se autoriza preparar explícitamente ocho módulos nuevos de schemas, test_contracts.py
+y los siete documentos indicados, e inspeccionar el índice antes del commit local
+`feat(backend): define validated data and API contracts`. La responsable realizará
+la publicación; no se autoriza push ni modificación de historia o rama de respaldo.
+
+Pendientes conservados: integridad referencial; consistencia de decisiones, ciclos y
+órdenes persistidas; idempotencia persistente; reconciliación monetaria y de patrimonio;
+normalización de datos externos; detección de claves JSON duplicadas en gateway LLM;
+sanitización de errores/texto libre; advertencia HTTPX; alineación de @types/node;
+recuperación y verificación de artefactos originales del LSTM. Sin implementarlos.
+No se aprueban parámetros financieros ni se instalan/actualizan dependencias.
+Siguiente etapa: persistencia SQLite; no se inicia Prompt 008 en esta consolidación.

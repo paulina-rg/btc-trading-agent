@@ -29,3 +29,39 @@ Antecedente histórico, conservado sin convertirlo en el umbral vigente:
 **Estado: propuesta.** Contexto: herramientas de soporte aún no instaladas. Propuesta: Recharts, Uvicorn, Pydantic, Pydantic Settings, HTTPX, Joblib, SQLAlchemy, Alembic, APScheduler, Pytest, Ruff, ESLint y GitHub Actions; Decimal para dinero. Justificación: validación, persistencia y pruebas. Consecuencias: validar compatibilidad posteriormente, sin fijar versiones ahora.
 
 Actualización de alcance en Prompt 005.1: ESLint ya fue autorizado, instalado y verificado como parte de la plantilla base de Prompt 005. Las demás tecnologías de esta propuesta conservan su estado pendiente; la aprobación del frontend no las aprueba automáticamente.
+
+## ADR-008 — Contratos tipados (Prompt 007)
+
+**Estado: diseño aprobado para la etapa de contratos (Prompt 007.2).** Contexto: establecer límites
+entre mercado, inferencia, propuestas no confiables y registros backend. Decisión de diseño:
+Pydantic v2, campos adicionales prohibidos, Decimal exacto sin float de entrada, fechas UTC,
+UUID suministrados por backend y enumeraciones explícitas. Justificación: evitar pérdida de
+precisión y confundir propuesta, autorización y ejecución. Consecuencias: reason máximo
+1000 caracteres, estados y códigos propuestos en [datos](data-contracts.md); rutas y
+paginación propuestas en [API](api-contracts.md). No implementa transiciones ni aprueba
+parámetros financieros. El requisito de 50,000 USDT y comisión 0% se conserva para los
+servicios futuros; no se crean defaults de cartera ni cálculos financieros en esquemas.
+
+### Actualización del ADR-008 — Fortalecimiento 007.1
+
+**Actualización aprobada mediante revisión técnica externa en Prompt 007.2.** La revisión
+externa comunicada confirmó arquitectura modular y 141 pruebas de la entrega anterior;
+no constituye aprobación de parámetros financieros. Se exige coherencia de rechazo de
+riesgo, contexto en ciclos completados y estado RUNNING; se rechazan timestamps numéricos
+antes de coerción. Se admite reconstrucción Python de date, conservando la frontera JSON
+estricta de LLMProposal. Se exige patrimonio según disponibilidad y UUID de snapshot.
+Se distinguen instantes efectivos del reloj real de registro/procesamiento en replay.
+Justificación: impedir registros contradictorios y comparaciones entre relojes distintos.
+Consecuencias: fixtures actualizados, nuevos casos de regresión y futura detección de claves
+JSON duplicadas en gateway. Sin transiciones, cálculos financieros, persistencia o índices.
+
+
+### Consolidación 007.2
+
+Prompt 007 y Prompt 007.1 aprobados mediante revisión técnica externa, confirmada por la responsable en Prompt 007.2.
+Se consolidan los 13 modelos, enumeraciones y diseño inicial del catálogo API.
+La verificación independiente confirmó 57 archivos, integridad del ZIP, JSON Schema
+y 188 pruebas en modo normal y con cada variable APP_ENV/APP_API_PREFIX inválida.
+Se realizó con versiones distintas del entorno Windows oficial; no se confunden ambos
+entornos ni se cambian dependencias. SQLite es la siguiente etapa, sin autorización
+de implementación en este prompt. ADR-004/005 conservan sus parámetros pendientes.
