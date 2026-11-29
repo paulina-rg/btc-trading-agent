@@ -1,0 +1,40 @@
+{
+  "kind": "real_public_connectivity_not_backtesting",
+  "started_at": "2026-11-29 04:07:44.034939+00:00",
+  "failure": {
+    "category": "connectivity",
+    "retry_after": null,
+    "message": "Market failure: connectivity"
+  },
+  "verified": false,
+  "requests": [
+    {
+      "endpoint": "/api/v3/time",
+      "parameters": {},
+      "status": null,
+      "duration_ms": 7187.000000150874,
+      "attempt": 1,
+      "observed_at": "2026-11-29 04:07:51.488257+00:00",
+      "failure": "connectivity"
+    },
+    {
+      "endpoint": "/api/v3/time",
+      "parameters": {},
+      "status": null,
+      "duration_ms": 46.99999978765845,
+      "attempt": 2,
+      "observed_at": "2026-11-29 04:07:52.530575+00:00",
+      "failure": "connectivity"
+    },
+    {
+      "endpoint": "/api/v3/time",
+      "parameters": {},
+      "status": null,
+      "duration_ms": 31.00000019185245,
+      "attempt": 3,
+      "observed_at": "2026-11-29 04:07:54.560536+00:00",
+      "failure": "connectivity"
+    }
+  ],
+  "finished_at": "2026-11-29 04:07:54.560536+00:00"
+}

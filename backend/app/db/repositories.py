@@ -160,6 +160,24 @@ class MarketRepository:
             )
         ]
 
+    def candles_through(self, day, *, limit=22):
+        """BTCUSDT diario hasta fecha inclusiva; consulta acotada, orden ascendente."""
+        if type(limit) is not int or not 1 <= limit <= 500:
+            raise ValueError("Invalid candle limit")
+        rows = list(
+            self.session.scalars(
+                select(CandleRow)
+                .where(
+                    CandleRow.symbol == "BTCUSDT",
+                    CandleRow.interval == "1d",
+                    CandleRow.candle_date <= day,
+                )
+                .order_by(CandleRow.candle_date.desc())
+                .limit(limit)
+            )
+        )
+        return [contract(row, MarketCandle) for row in reversed(rows)]
+
     def save_prediction(self, prediction: Prediction):
         prediction = Prediction.model_validate(prediction.model_dump())
         self.session.add(PredictionRow(**values(prediction)))

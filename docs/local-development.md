@@ -1,5 +1,48 @@
 # Desarrollo local
 
+## Mercado público — Prompt 009
+
+Integración 009/009.1 aprobada externamente y consolidada en 009.2; 501 pruebas
+automatizadas aprobadas. El diagnóstico compara íntegramente el lote original cerrado
+contra SQLite, separado de las 21 velas predictivas. Conectividad real previamente
+comprobada; en 009.2 no se repiten consultas ni se sobrescriben evidencias. Código,
+pruebas y requirements conservan los bytes de ZIP 009.1. Las versiones externas de la
+revisión no sustituyen al entorno Windows oficial. Siguiente etapa: ensemble LSTM
+congelado, requiere autorización y recuperar/auditar artefactos y versiones originales.
+[Alcance, pendientes y resultados](market-009-review.md#consolidación-0092).
+
+Desde `backend/`, invocar voluntariamente:
+
+```powershell
+..\.venv\Scripts\python.exe -m app.market.diagnostics --output ../docs/evidence/market-diagnostic.json
+```
+
+Solo cuatro GET públicos MEXC; requiere red directa al dominio oficial. No usa claves,
+proxies del entorno ni archivos .env. La utilidad crea una base única en `.cache/` en D:,
+migra y verifica esa base; no utiliza SQLITE_PATH habitual. No se borran cachés ni bases.
+HTTPX 0.29.0, httpcore 1.0.9 y certifi 2026.11.20 pasan de requirements-dev.txt a
+requirements.txt; todas las dependencias de ejecución transitivas ya están fijadas allí.
+No instalar ni actualizar paquetes para esta entrega. Advertencia HTTPX visible.
+
+Variables de proceso independientes: MEXC_BASE_URL (solo https://api.mexc.com),
+MEXC_TIMEOUT_SECONDS=10, MEXC_MAX_ATTEMPTS=3 totales y MEXC_BACKOFF_SECONDS=1.
+Son valores técnicos consolidados para el cliente; la política operativa del agente sigue pendiente.
+Relojes, transporte y espera inyectables. Los tests no requieren Internet:
+
+```powershell
+$testRoot009 = Join-Path (Get-Location) ('..\.cache\pytest-009-' + [guid]::NewGuid().ToString('N'))
+..\.venv\Scripts\python.exe -m pytest --basetemp $testRoot009
+..\.venv\Scripts\python.exe -m ruff check .
+..\.venv\Scripts\python.exe -m ruff format --check .
+```
+
+[Fuentes, seguridad, formatos y resultados reales](market-integration.md).
+C: se midió inicialmente en 3.891 GiB, por debajo del mínimo operativo de 4 GiB;
+se continuó solo con código, comprobaciones y pequeñas respuestas públicas, sin
+instalaciones/descargas importantes. Las verificaciones nuevas usan temporales en D:.
+La ejecución inicial de la suite anterior utilizó el temporal predeterminado de pytest.
+Los apartados siguientes conservan antecedentes, no autorizan nuevas instalaciones.
+
 ## Persistencia — Prompt 008
 
 Infraestructura de Prompts 008/008.1 aprobada externamente y consolidada en Prompt 008.2:

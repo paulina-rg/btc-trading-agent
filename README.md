@@ -7,12 +7,17 @@ Proyecto académico de Deep Learning para Finanzas: construir un agente que obse
 ## Estado del proyecto
 
 **Estado:** frontend y backend inicial aprobados; contratos Pydantic y enumeraciones
-consolidados. La suite completa tiene 335 pruebas verificadas. Prompt 007 y Prompt 007.1 aprobados mediante revisión técnica externa, confirmada por la responsable en Prompt 007.2.
+consolidados. La suite completa tiene 501 pruebas verificadas: 469 previas y 32 regresiones de integridad de Prompt 009.1. Prompt 007 y Prompt 007.1 aprobados mediante revisión técnica externa, confirmada por la responsable en Prompt 007.2.
 El diseño inicial del catálogo de API está aprobado; solo salud tiene endpoint real.
 Persistencia SQLite de Prompts 008/008.1 aprobada externamente y consolidada en Prompt 008.2.
 Diez entidades ORM, migración e958db89272a, dinero exacto en TEXT, SQLAlchemy síncrono,
 BEGIN IMMEDIATE, índices únicos parciales, atomicidad y recuperación verificadas.
-Integración MEXC es la siguiente etapa, pendiente de autorización. Las rutas financieras,
+Integración pública MEXC de Prompts 009/009.1 aprobada externamente y consolidada
+en Prompt 009.2: cuatro GET, OHLCV diario UTC, exclusión de abiertas y detección de
+datos obsoletos, 20 rendimientos simples desde 21 cierres, SMA20, distancia relativa y
+volatilidad muestral; persistencia atómica/idempotente y comparación integral del lote
+original. 501 pruebas aprobadas y conectividad real comprobada previamente. [Integración](docs/market-integration.md)
+y [verificación de entrega](docs/market-009-review.md). Las rutas financieras,
 autenticación, agente, modelos y Ollama permanecen pendientes.
 La aprobación técnica no implica aprobación académica.
 
@@ -109,7 +114,7 @@ npm.cmd run typecheck
 npm.cmd run build
 ```
 
-`npm ci` reproduce las versiones de `package-lock.json`; `npm install` se utilizó únicamente para la instalación inicial. `dist/` contiene el build y no se versiona, al igual que `node_modules/`. El backend inicial se ejecuta por separado; sin integración con el frontend ni conexiones a MEXC u Ollama. Antes de instalar, consultar [desarrollo local](docs/local-development.md) para medir espacio y configurar cachés y temporales en D: en este equipo.
+`npm ci` reproduce las versiones de `package-lock.json`; `npm install` se utilizó únicamente para la instalación inicial. `dist/` contiene el build y no se versiona, al igual que `node_modules/`. El backend se ejecuta por separado; frontend sin integrar. MEXC se consulta únicamente mediante invocación explícita del módulo market; Ollama permanece pendiente. Antes de instalar, consultar [desarrollo local](docs/local-development.md) para medir espacio y configurar cachés y temporales en D: en este equipo.
 
 ## Backend inicial
 
@@ -136,8 +141,8 @@ Las tres estrategias —LSTM sin LLM, agente con LLM y Buy & Hold— serán eval
 4. Inicialización backend.
 5. Contratos de API y modelos de datos — aprobados en Prompt 007.2.
 6. Persistencia SQLite — aprobada y consolidada en Prompt 008.2.
-7. Integración MEXC.
-8. Integración LSTM.
+7. Integración MEXC — aprobada y consolidada en Prompt 009.2.
+8. Integración del ensemble LSTM congelado — siguiente etapa, requiere autorización.
 9. Ollama local.
 10. Autenticación.
 11. Ciclo del agente.

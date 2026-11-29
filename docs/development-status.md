@@ -1,9 +1,15 @@
 # Estado de desarrollo
 
-Estado vigente: infraestructura SQLite de Prompts 008/008.1 aprobada externamente y
-consolidada mediante Prompt 008.2, con diez entidades ORM y 335 pruebas verificadas.
-[Diseño](database-design.md). No hay servicios financieros operativos ni avance
-al Prompt 009; las aprobaciones anteriores y mediciones históricas se conservan.
+Estado vigente: integración pública MEXC 009 y fortalecimiento de integridad 009.1
+aprobados externamente y consolidados en Prompt 009.2. 501 pruebas verificadas: 469 anteriores y
+32 regresiones sintéticas nuevas. La revisión externa comunicada confirmó arquitectura del
+cliente y 469 passed en 12.05 s, detectando la insuficiencia diagnóstica corregida aquí.
+Cuatro GET reales HTTP 200 corresponden a 009; no hubo otra consulta en 009.1.
+La evidencia histórica no acredita comparación integral del lote original.
+[Integración](market-integration.md) e
+[informe final](market-009-review.md). La infraestructura SQLite de 008/008.1 continúa
+aprobada y consolidada en 008.2. No hay servicios financieros operativos ni avance al
+Prompt 010; se conservan las aprobaciones anteriores y mediciones históricas.
 
 - Revisión documental del contexto aportado completada; PDF académico no inspeccionado directamente.
 - Prompt 001 completado según estado comunicado.
@@ -13,6 +19,27 @@ al Prompt 009; las aprobaciones anteriores y mediciones históricas se conservan
 - Artefactos definitivos, evidencia Avance 5 y entrenamiento previo NVIDIA T4 pendientes de verificar/incorporar.
 - Ollama, selección del LLM, dependencias financieras del backend, pruebas funcionales del agente, nueve escenarios, 20 ciclos y evaluación pendientes. Dependencias y comprobaciones de la base frontend realizadas en Prompt 005. Sin resultados financieros.
 
+## Consolidación 009.2
+
+Revisión externa satisfactoria comunicada: 87 archivos y CRC correcto, 77 idénticos,
+nueve modificados y uno añadido frente a ZIP 009, sin eliminaciones; 501 passed en
+20.88 s. Entorno independiente: Python 3.13.5, Pydantic 2.13.5, SQLAlchemy 2.0.50,
+Alembic 1.18.4, FastAPI 0.128.2 y HTTPX 0.28.1. Estos resultados no son ejecuciones
+Windows locales ni justifican cambios de requirements. Las tres ejecuciones Windows
+de 009.1 se conservan separadas; la comprobación nueva de 009.2 figura en el informe.
+ADR-010 aprobado; 009.1 permanece como actualización del mismo ADR. Solo se modifica
+documentación; código, pruebas y requirements coinciden con ZIP 009.1. Sin consultas
+externas nuevas ni modificación de los JSON históricos. Se autoriza un único commit
+local, sin push. [Verificación y alcance](market-009-review.md#consolidación-0092).
+
+Pendientes: recuperación/auditoría de artefactos originales del Avance 5, versiones
+científicas originales, paridad numérica con notebook e inferencia del ensemble LSTM
+congelado; precisión/incrementos MEXC definitivos; selección/pruebas de LLM local,
+autenticación, política operativa de reintentos/pausa/stop, scheduler, reconciliación
+financiera, parámetros definitivos de riesgo, periodo independiente de evaluación,
+advertencia HTTPX y alineación @types/node. Siguiente etapa: ensemble LSTM, sin iniciar
+Prompt 010 ni aprobar parámetros financieros o escenarios completos del agente.
+
 ## Roadmap aprobado
 
 1. Estructura del repositorio.
@@ -21,8 +48,8 @@ al Prompt 009; las aprobaciones anteriores y mediciones históricas se conservan
 4. Inicialización backend — implementada en Prompt 006; arquitectura e implementación aprobadas técnicamente según confirmación de la responsable en Prompt 006.1.
 5. Contratos de API y modelos de datos — aprobados y consolidados en Prompt 007.2.
 6. Persistencia SQLite — aprobada y consolidada en Prompt 008.2.
-7. Integración MEXC.
-8. Integración LSTM.
+7. Integración MEXC — aprobada y consolidada en Prompt 009.2.
+8. Integración del ensemble LSTM congelado — siguiente etapa, requiere autorización.
 9. Ollama local.
 10. Autenticación.
 11. Ciclo del agente.

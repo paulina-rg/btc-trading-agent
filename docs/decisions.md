@@ -1,5 +1,61 @@
 # Decisiones
 
+## ADR-010 — Integración pública de mercado (Prompt 009)
+
+**Estado: aprobado y consolidado en Prompt 009.2.** Revisión externa satisfactoria
+de 009/009.1 confirmada por la responsable: 87 archivos con CRC correcto; 77 idénticos,
+nueve modificados y uno añadido frente al ZIP 009; ninguno eliminado. 501 pruebas
+independientes aprobadas (20.88 s). Las versiones y ejecuciones externas se distinguen
+del entorno Windows oficial en [el informe](market-009-review.md#consolidación-0092).
+Contexto: adquisición
+BTCUSDT Spot diaria UTC autorizada por Prompt 009, preservando contratos y persistencia
+aprobados. Decisión: HTTPX síncrono con cuatro métodos GET explícitos en dominio oficial
+HTTPS, TLS activo, sin redirects/proxies del entorno/credenciales. Normalización Decimal,
+corte del servidor anterior a klines, validación de continuidad y última vela esperada,
+21 cierres para indicadores puros y transacción corta atómica del lote validado.
+
+Justificación: impedir destinos arbitrarios, anticipación temporal, ventanas antiguas
+silenciosas y bloqueos SQLite durante E/S remota. Valores técnicos iniciales 10 s,
+tres intentos totales y esperas 1/2 s consolidados para el cliente técnico; no son
+la política operativa definitiva del agente. Se reintentan solo fallos transitorios
+de transporte/5xx. 429 respeta Retry-After mediante bloqueo del cliente; inválido o
+ausente bloquea sin plazo; 418 bloquea sin reintento. La futura pausa/retención de
+restricciones entre clientes corresponde al orquestador.
+
+Consecuencias: módulo desacoplado de FastAPI, diagnósticos voluntarios y transportes
+simulados en pruebas; URL exacta y ventanas recientes, sin consultas de rango histórico.
+Extensión mínima `MarketRepository.candles_through`, sin ORM/migraciones nuevos.
+La comprobación real observó ocho campos y cierre exclusivo, cuatro HTTP 200 y
+persistencia idempotente en base temporal. La compatibilidad de cierre inclusivo
+solo tiene evidencia sintética. Reglas observadas son metadatos; incrementos y
+aplicabilidad al simulador siguen pendientes. No cambia comisión académica 0%,
+modelo congelado, ADR-004/005 ni parámetros financieros. No se inicia Prompt 010.
+[Detalles, fuentes, limitaciones y evidencia](market-integration.md).
+
+### Fortalecimiento 009.1 del ADR-010
+
+**Estado: actualización aprobada del mismo ADR-010 en Prompt 009.2.** La revisión
+externa posterior confirmó satisfactoriamente las correcciones y 32 regresiones nuevas,
+con 501 pruebas totales y evidencias históricas intactas. Antecedente: la responsable comunicó
+aceptación externa de la arquitectura del cliente y 469 pruebas independientes (12.05 s),
+con insuficiencia del diagnóstico: reinsertar lo recuperado no compara con el lote
+original y los indicadores no detectan todos los cambios de OHLC/volúmenes.
+Decisión: Acquisition conserva closed_candles completo además de candles (21 predictivas).
+El diagnóstico compara identidades y todos los campos antes y después de reinsertar
+el lote original, exige cero inserciones, reconstruye el snapshot y conserva PRAGMA y
+ausencia de registros operativos. Igualdad Decimal sin float, sin reparación silenciosa
+ni asserts operativos. Fallos conocidos mantienen verified=false, metadatos HTTP y
+salida no cero; excepciones inesperadas no se ocultan.
+
+Justificación: detectar alteración/pérdida de cualquier campo, incluso en la primera
+de 22 velas cerradas, fuera de la ventana predictiva. Consecuencias: solo tipos internos,
+coordinación y diagnóstico; contratos públicos, selección, indicadores y dependencias
+intactos. Evidencia histórica preservada sin garantías retroactivas. No hubo nuevas
+consultas externas; pruebas exclusivamente sintéticas. Esta aprobación de infraestructura
+no aprueba límites financieros, precisión/incrementos definitivos, reconciliación,
+política operativa de reintentos/pausa/stop o paridad LSTM. Advertencia HTTPX y alineación
+@types/node siguen pendientes. No se inicia Prompt 010.
+
 ## ADR-009 — Persistencia SQLite (Prompt 008)
 
 **Estado: aprobado para la infraestructura de persistencia (Prompt 008.2).**

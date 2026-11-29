@@ -1,5 +1,26 @@
 # Arquitectura objetivo
 
+## Mercado implementado — Prompt 009
+
+`app/market/{config,client,errors,types,normalization,indicators,service,diagnostics}.py`
+separa configuración, GET públicos, resultados internos, validación temporal, indicadores
+y persistencia. No está conectado al arranque de FastAPI ni al frontend. MarketService
+obtiene el corte del servidor antes de adquirir velas, valida toda la ventana y calcula
+MarketSnapshot antes de abrir una transacción corta SQLite del lote. Regla/ticker son
+consultas separadas. Recuperación histórica explícita sin fallback operativo automático.
+No hay llamadas al modelo, LLM, riesgo ni simulador. Cuatro endpoints MEXC públicos
+verificados realmente, con una base temporal migrada; pruebas sintéticas separadas.
+[Diseño y evidencia](market-integration.md), ADR-010 aprobado en Prompt 009.2 tras
+revisión externa de 009/009.1. Cliente público consolidado: GET /api/v3/time,
+/api/v3/klines, /api/v3/exchangeInfo y /api/v3/ticker/price. Normalización OHLCV,
+exclusión de abiertas, continuidad/antigüedad, 20 rendimientos desde 21 cierres, SMA20,
+distancia y volatilidad muestral. Persistencia atómica/idempotente y diagnóstico de
+comparación integral del lote original completo, separado de la ventana predictiva.
+501 pruebas aprobadas. La evidencia real de 009 no demuestra retroactivamente la
+comparación integral añadida en 009.1; no se repiten consultas en 009.2.
+Siguiente etapa: ensemble LSTM congelado, pendiente de autorización y auditoría de artefactos.
+Los apartados siguientes conservan antecedentes de las etapas aprobadas anteriores.
+
 ## Persistencia implementada — Prompt 008
 
 `app/db/{base,models,types,session,repositories,finalization}.py` separa ORM,

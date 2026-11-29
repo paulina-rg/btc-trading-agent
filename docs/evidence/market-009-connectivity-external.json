@@ -1,0 +1,464 @@
+{
+  "kind": "real_public_connectivity_not_backtesting",
+  "started_at": "2026-11-29 04:13:40.368184+00:00",
+  "acquisition": {
+    "snapshot": {
+      "symbol": "BTCUSDT",
+      "candle_date": "2026-11-28",
+      "close": "59376.18",
+      "returns20": [
+        0.006729446328172777,
+        -0.020677574868912047,
+        0.002964694441048848,
+        -0.03433357916546971,
+        -0.04408502983437907,
+        -0.06109203136852158,
+        0.01886109711440602,
+        -0.007287167146096967,
+        0.0010181017096709951,
+        -0.028798141840780552,
+        -0.017298465598323428,
+        -0.04882071685507285,
+        0.02133712563515062,
+        0.017549695710720244,
+        0.0001767610616435841,
+        -0.023653238790221538,
+        0.010428291518825428,
+        0.001727747374717225,
+        -0.010506632469650615,
+        -0.009119093924798349
+      ],
+      "sma20": "64457.283",
+      "sma20_distance": -0.07882899749280466,
+      "volatility20": 0.02334816787181154
+    },
+    "candles": [
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-08",
+        "open_time": "2026-11-08T00:00:00Z",
+        "close_time": "2026-11-09T00:00:00Z",
+        "open": "75865.47",
+        "high": "76178.78",
+        "low": "73628.8",
+        "close": "74842.71",
+        "volume_base": "2776.63443755",
+        "volume_quote": "209081105.3"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-09",
+        "open_time": "2026-11-09T00:00:00Z",
+        "close_time": "2026-11-10T00:00:00Z",
+        "open": "74842.71",
+        "high": "75600.95",
+        "low": "73753",
+        "close": "75346.36",
+        "volume_base": "4809.39822727",
+        "volume_quote": "359168777.96"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-10",
+        "open_time": "2026-11-10T00:00:00Z",
+        "close_time": "2026-11-11T00:00:00Z",
+        "open": "75346.36",
+        "high": "75425.82",
+        "low": "72763",
+        "close": "73788.38",
+        "volume_base": "4920.89891876",
+        "volume_quote": "363959029.44"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-11",
+        "open_time": "2026-11-11T00:00:00Z",
+        "close_time": "2026-11-12T00:00:00Z",
+        "open": "73788.38",
+        "high": "74788.61",
+        "low": "73217.09",
+        "close": "74007.14",
+        "volume_base": "3441.27229083",
+        "volume_quote": "254326622.77"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-12",
+        "open_time": "2026-11-12T00:00:00Z",
+        "close_time": "2026-11-13T00:00:00Z",
+        "open": "74007.14",
+        "high": "74219.11",
+        "low": "71150.01",
+        "close": "71466.21",
+        "volume_base": "2370.94862391",
+        "volume_quote": "171699498.18"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-13",
+        "open_time": "2026-11-13T00:00:00Z",
+        "close_time": "2026-11-14T00:00:00Z",
+        "open": "71466.21",
+        "high": "71536.78",
+        "low": "67718.67",
+        "close": "68315.62",
+        "volume_base": "4566.28615728",
+        "volume_quote": "315769185.8"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-14",
+        "open_time": "2026-11-14T00:00:00Z",
+        "close_time": "2026-11-15T00:00:00Z",
+        "open": "68315.62",
+        "high": "68448.84",
+        "low": "63365.44",
+        "close": "64142.08",
+        "volume_base": "4955.45076361",
+        "volume_quote": "326812394.14"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-15",
+        "open_time": "2026-11-15T00:00:00Z",
+        "close_time": "2026-11-16T00:00:00Z",
+        "open": "64142.08",
+        "high": "66118.25",
+        "low": "62071.86",
+        "close": "65351.87",
+        "volume_base": "4534.19973788",
+        "volume_quote": "292333734.64"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-16",
+        "open_time": "2026-11-16T00:00:00Z",
+        "close_time": "2026-11-17T00:00:00Z",
+        "open": "65351.87",
+        "high": "65620.31",
+        "low": "63903.3",
+        "close": "64875.64",
+        "volume_base": "3358.31963193",
+        "volume_quote": "217573766.04"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-17",
+        "open_time": "2026-11-17T00:00:00Z",
+        "close_time": "2026-11-18T00:00:00Z",
+        "open": "64875.64",
+        "high": "65452.98",
+        "low": "63374",
+        "close": "64941.69",
+        "volume_base": "7061.74949305",
+        "volume_quote": "455392437.67"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-18",
+        "open_time": "2026-11-18T00:00:00Z",
+        "close_time": "2026-11-19T00:00:00Z",
+        "open": "64941.69",
+        "high": "64987.5",
+        "low": "62100",
+        "close": "63071.49",
+        "volume_base": "4775.19812223",
+        "volume_quote": "303564505.95"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-19",
+        "open_time": "2026-11-19T00:00:00Z",
+        "close_time": "2026-11-20T00:00:00Z",
+        "open": "63071.49",
+        "high": "64081.64",
+        "low": "61441.68",
+        "close": "61980.45",
+        "volume_base": "5066.45279858",
+        "volume_quote": "318838201.56"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-20",
+        "open_time": "2026-11-20T00:00:00Z",
+        "close_time": "2026-11-21T00:00:00Z",
+        "open": "61980.45",
+        "high": "62617.05",
+        "low": "58000",
+        "close": "58954.52",
+        "volume_base": "9867.81467008",
+        "volume_quote": "593044170.39"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-21",
+        "open_time": "2026-11-21T00:00:00Z",
+        "close_time": "2026-11-22T00:00:00Z",
+        "open": "58954.52",
+        "high": "60940",
+        "low": "55230",
+        "close": "60212.44",
+        "volume_base": "11613.9396272",
+        "volume_quote": "675491217.33"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-22",
+        "open_time": "2026-11-22T00:00:00Z",
+        "close_time": "2026-11-23T00:00:00Z",
+        "open": "60212.44",
+        "high": "61635",
+        "low": "58786.89",
+        "close": "61269.15",
+        "volume_base": "5195.37735434",
+        "volume_quote": "313697553.49"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-23",
+        "open_time": "2026-11-23T00:00:00Z",
+        "close_time": "2026-11-24T00:00:00Z",
+        "open": "61269.15",
+        "high": "64617.98",
+        "low": "60400",
+        "close": "61279.98",
+        "volume_base": "10778.54287358",
+        "volume_quote": "670194721.02"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-24",
+        "open_time": "2026-11-24T00:00:00Z",
+        "close_time": "2026-11-25T00:00:00Z",
+        "open": "61279.98",
+        "high": "61660",
+        "low": "59276.68",
+        "close": "59830.51",
+        "volume_base": "5576.9254571",
+        "volume_quote": "335925455.97"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-25",
+        "open_time": "2026-11-25T00:00:00Z",
+        "close_time": "2026-11-26T00:00:00Z",
+        "open": "59830.51",
+        "high": "60555",
+        "low": "57326.21",
+        "close": "60454.44",
+        "volume_base": "7840.05640963",
+        "volume_quote": "462578783.27"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-26",
+        "open_time": "2026-11-26T00:00:00Z",
+        "close_time": "2026-11-27T00:00:00Z",
+        "open": "60454.44",
+        "high": "61600",
+        "low": "59950",
+        "close": "60558.89",
+        "volume_base": "3397.75350998",
+        "volume_quote": "206365493.89"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-27",
+        "open_time": "2026-11-27T00:00:00Z",
+        "close_time": "2026-11-28T00:00:00Z",
+        "open": "60558.89",
+        "high": "62186.14",
+        "low": "58855.67",
+        "close": "59922.62",
+        "volume_base": "4308.68327144",
+        "volume_quote": "261763503.49"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-28",
+        "open_time": "2026-11-28T00:00:00Z",
+        "close_time": "2026-11-29T00:00:00Z",
+        "open": "59922.62",
+        "high": "60268.22",
+        "low": "58950",
+        "close": "59376.18",
+        "volume_base": "1912.88707514",
+        "volume_quote": "113909685.95"
+      }
+    ],
+    "cutoff": "2026-11-29 04:13:41.396000+00:00",
+    "acquired_at": "2026-11-29 04:13:41.942152+00:00",
+    "recorded_at": "2026-11-29 04:13:41.973020+00:00",
+    "received_count": 22,
+    "closed_count": 21,
+    "inserted_count": 21,
+    "close_conventions": [
+      "exclusive"
+    ],
+    "server_offset_seconds": -0.346338
+  },
+  "rules": {
+    "fields": {
+      "symbol": "BTCUSDT",
+      "status": "1",
+      "baseAsset": "BTC",
+      "quoteAsset": "USDT",
+      "baseAssetPrecision": 8,
+      "quotePrecision": 2,
+      "quoteAssetPrecision": 2,
+      "baseSizePrecision": "0.000001",
+      "quoteAmountPrecision": "1",
+      "quoteAmountPrecisionMarket": "1",
+      "maxQuoteAmount": "4000000",
+      "maxQuoteAmountMarket": "4000000",
+      "tradeSideType": 1,
+      "isSpotTradingAllowed": true,
+      "orderTypes": [
+        "LIMIT",
+        "MARKET",
+        "LIMIT_MAKER"
+      ],
+      "filters": [
+        {
+          "filterType": "PERCENT_PRICE_BY_SIDE",
+          "bidMultiplierUp": "0.005",
+          "askMultiplierDown": "0.005"
+        }
+      ],
+      "makerCommission": "0",
+      "takerCommission": "0.0005"
+    },
+    "present_fields": [
+      "baseAsset",
+      "baseAssetPrecision",
+      "baseCommissionPrecision",
+      "baseSizePrecision",
+      "conceptPlateIds",
+      "conceptPlates",
+      "contractAddress",
+      "filters",
+      "firstOpenTime",
+      "fullName",
+      "isMarginTradingAllowed",
+      "isSpotTradingAllowed",
+      "makerCommission",
+      "maxQuoteAmount",
+      "maxQuoteAmountMarket",
+      "orderTypes",
+      "permissions",
+      "quoteAmountPrecision",
+      "quoteAmountPrecisionMarket",
+      "quoteAsset",
+      "quoteAssetPrecision",
+      "quoteCommissionPrecision",
+      "quotePrecision",
+      "st",
+      "status",
+      "symbol",
+      "takerCommission",
+      "tradeSideType"
+    ],
+    "source": "https://api.mexc.com/api/v3/exchangeInfo?symbol=BTCUSDT",
+    "acquired_at": "2026-11-29 04:13:49.775540+00:00"
+  },
+  "ticker": {
+    "price": "59307.3",
+    "acquired_at": "2026-11-29 04:13:50.018219+00:00",
+    "symbol": "BTCUSDT"
+  },
+  "klines_format": {
+    "row_length": 8,
+    "observed_close_conventions": [
+      "exclusive"
+    ]
+  },
+  "persistence": {
+    "recovered_count": 21,
+    "reinserted_count": 0,
+    "snapshot_reconstructed": true,
+    "integrity_check": "ok",
+    "foreign_keys": 1,
+    "foreign_key_violations": 0,
+    "nonmarket_counts": {
+      "agent_runs": 0,
+      "agent_state": 0,
+      "decisions": 0,
+      "equity_snapshots": 0,
+      "error_events": 0,
+      "paper_orders": 0,
+      "portfolios": 0,
+      "predictions": 0,
+      "sessions": 0
+    }
+  },
+  "temporary_database": ".cache\\market-diagnostic-074b51b413904eb997c29acce7059f9f\\market.sqlite3",
+  "verified": true,
+  "requests": [
+    {
+      "endpoint": "/api/v3/time",
+      "parameters": {},
+      "status": 200,
+      "duration_ms": 1125.0,
+      "attempt": 1,
+      "observed_at": "2026-11-29 04:13:41.742338+00:00",
+      "failure": null
+    },
+    {
+      "endpoint": "/api/v3/klines",
+      "parameters": {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "limit": 22
+      },
+      "status": 200,
+      "duration_ms": 202.9999999795109,
+      "attempt": 1,
+      "observed_at": "2026-11-29 04:13:41.942152+00:00",
+      "failure": null
+    },
+    {
+      "endpoint": "/api/v3/exchangeInfo",
+      "parameters": {
+        "symbol": "BTCUSDT"
+      },
+      "status": 200,
+      "duration_ms": 7812.999999849126,
+      "attempt": 1,
+      "observed_at": "2026-11-29 04:13:49.775540+00:00",
+      "failure": null
+    },
+    {
+      "endpoint": "/api/v3/ticker/price",
+      "parameters": {
+        "symbol": "BTCUSDT"
+      },
+      "status": 200,
+      "duration_ms": 233.9999999385327,
+      "attempt": 1,
+      "observed_at": "2026-11-29 04:13:50.018219+00:00",
+      "failure": null
+    }
+  ],
+  "finished_at": "2026-11-29 04:13:50.051874+00:00"
+}

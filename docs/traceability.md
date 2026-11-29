@@ -1,5 +1,55 @@
 # Trazabilidad documental
 
+## Aprobación y consolidación — Prompt 009.2
+
+Revisión externa satisfactoria de 009/009.1 comunicada por la responsable: 87 archivos
+con CRC correcto, 77 idénticos, nueve modificados y uno añadido frente a ZIP 009, ninguno
+eliminado; 501 passed en 20.88 s. Entorno independiente distinto del Windows oficial,
+con versiones documentadas en [el informe](market-009-review.md#consolidación-0092).
+ADR-010 aprobado; fortalecimiento 009.1 como actualización del mismo ADR. RF-01/02/03/04
+cuentan con evidencia del módulo market: cuatro GET, OHLCV cerrado validado, datos
+obsoletos rechazados, 20 rendimientos desde 21 cierres e indicadores. RF-13/16 conservan
+evidencia parcial de persistencia atómica/idempotente y comparación integral del lote.
+No acredita escenarios completos del agente, puntaje ni aprobación académica. La
+evidencia real 009 conserva su alcance original; sin consultas nuevas en 009.2.
+Siguiente etapa: ensemble LSTM, pendiente de autorización, artefactos y paridad original.
+Los demás pendientes obligatorios se conservan en el estado de desarrollo.
+
+## Integridad del diagnóstico — Prompt 009.1
+
+RF-13/16 reciben evidencia parcial más precisa: el lote original cerrado se conserva
+separado de las 21 predictivas y se compara íntegramente con SQLite antes y después
+de reinsertar el original, con igualdad numérica Decimal. 32 regresiones sintéticas
+añaden volúmenes/OHLC alterados, faltantes/adicionales, 22 cierres, snapshot incompatible,
+salida no cero y metadatos preservados; validación activa con Python -O. Las 469 pruebas
+previas están intactas. No completa bitácora/reinicio del agente, reconciliación financiera
+ni CP-01 a CP-09. ADR-010 y la corrección quedan aprobados en Prompt 009.2.
+
+Revisión externa comunicada: 86 archivos, arquitectura y 469 passed (12.05 s), con la
+insuficiencia diagnóstica descrita. JSON reales y ZIP 009 intactos: acreditan conectividad
+y resultados de entonces, sin garantía retroactiva de comparación integral. Sin nuevas
+consultas externas. [Informe de corrección](market-009-review.md#fortalecimiento-0091).
+
+## Evidencia de integración pública — Prompt 009
+
+Implementación aprobada externamente en Prompt 009.2; sin aprobación académica ni parámetros
+financieros adicionales. [Diseño y evidencia](market-integration.md),
+[verificaciones finales](market-009-review.md).
+
+| Requisito | Evidencia actual | Límite |
+|---|---|---|
+| RF-01 | Cuatro GET MEXC públicos, HTTP 200 reales, transporte restringido | Sin integración al ciclo del agente |
+| RF-02/03 | Corte previo, exclusión de abiertas/futuras, continuidad, actualidad y reloj explícito | Política de tolerancia/gracia y respuesta operativa pendientes |
+| RF-04 | 20 rendimientos, SMA20, distancia y volatilidad muestral con referencias racionales sintéticas | Paridad con notebooks originales pendiente de integración LSTM |
+| RF-13/16 | Lote de velas atómico, idempotencia, conflicto, reapertura y reconstrucción SQLite | Evidencia parcial de mercado; no bitácora/reinicio completo del agente |
+| CP-01/02 | Pruebas sintéticas de transporte/reintentos/429/418/obsolescencia | Sin orquestador, pausa ni eventos operativos completos |
+| RS-04/08/09 | Sin secretos ni endpoints privados, sin ejecución, validación estricta de datos externos | Gateway LLM y controles siguen pendientes |
+
+134 pruebas nuevas sintéticas complementan las 335 anteriores; no consultan Internet.
+El diagnóstico real se ejecutó voluntariamente aparte y conserva su informe pequeño.
+No hay operaciones, resultados financieros, nueve escenarios completos ni 20 ciclos.
+Las matrices siguientes conservan el estado histórico de planificación.
+
 ## Infraestructura aprobada — Prompt 008.2
 
 La responsable confirmó revisión externa satisfactoria de 008/008.1: 71 archivos íntegros,
