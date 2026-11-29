@@ -7,10 +7,13 @@ Proyecto académico de Deep Learning para Finanzas: construir un agente que obse
 ## Estado del proyecto
 
 **Estado:** frontend y backend inicial aprobados; contratos Pydantic y enumeraciones
-consolidados, con 188 pruebas automatizadas verificadas. Prompt 007 y Prompt 007.1 aprobados mediante revisión técnica externa, confirmada por la responsable en Prompt 007.2.
+consolidados. La suite completa tiene 335 pruebas verificadas. Prompt 007 y Prompt 007.1 aprobados mediante revisión técnica externa, confirmada por la responsable en Prompt 007.2.
 El diseño inicial del catálogo de API está aprobado; solo salud tiene endpoint real.
-Persistencia SQLite es la siguiente etapa, pendiente de autorización. Integración,
-rutas financieras, autenticación, agente, modelos y Ollama permanecen pendientes.
+Persistencia SQLite de Prompts 008/008.1 aprobada externamente y consolidada en Prompt 008.2.
+Diez entidades ORM, migración e958db89272a, dinero exacto en TEXT, SQLAlchemy síncrono,
+BEGIN IMMEDIATE, índices únicos parciales, atomicidad y recuperación verificadas.
+Integración MEXC es la siguiente etapa, pendiente de autorización. Las rutas financieras,
+autenticación, agente, modelos y Ollama permanecen pendientes.
 La aprobación técnica no implica aprobación académica.
 
 ## Technology Stack: UI, Backend y Local LLM
@@ -132,7 +135,7 @@ Las tres estrategias —LSTM sin LLM, agente con LLM y Buy & Hold— serán eval
 3. Inicialización frontend.
 4. Inicialización backend.
 5. Contratos de API y modelos de datos — aprobados en Prompt 007.2.
-6. Persistencia SQLite.
+6. Persistencia SQLite — aprobada y consolidada en Prompt 008.2.
 7. Integración MEXC.
 8. Integración LSTM.
 9. Ollama local.
@@ -158,5 +161,7 @@ Uso académico y experimental, exclusivamente simulación; no administra fondos 
 Prompt 007 y Prompt 007.1 aprobados mediante revisión técnica externa, confirmada por la responsable en Prompt 007.2.
 13 modelos Pydantic y enumeraciones aprobados; 188 pruebas verificadas.
 [Datos](docs/data-contracts.md) y [diseño inicial de API](docs/api-contracts.md).
-Contratos TypeScript, rutas financieras, persistencia e integraciones pendientes.
-Siguiente etapa: SQLite, sin iniciar Prompt 008.
+Contratos TypeScript, rutas financieras e integraciones pendientes.
+Persistencia SQLite: [diseño y límites](docs/database-design.md).
+Comandos Alembic: [desarrollo local](docs/local-development.md#persistencia--prompt-008).
+No se avanza a la siguiente etapa.

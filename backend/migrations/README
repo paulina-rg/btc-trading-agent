@@ -1,0 +1,7 @@
+SQLite persistence migrations. Run explicitly with the repository Python 3.12 environment.
+Configuration: SQLITE_PATH and SQLITE_BUSY_TIMEOUT_MS (process environment, no .env).
+Relative database paths resolve against the repository root, independently of cwd.
+Connections share foreign_keys=ON, synchronous=FULL and explicit transaction control
+with app.db.session. No FastAPI import or automatic startup migration.
+Only online migrations are supported. Downgrade is for disposable test databases only.
+See docs/local-development.md and docs/database-design.md for commands and limitations.

@@ -1,5 +1,61 @@
 # Desarrollo local
 
+## Persistencia — Prompt 008
+
+Infraestructura de Prompts 008/008.1 aprobada externamente y consolidada en Prompt 008.2:
+diez entidades ORM, migración e958db89272a y 335 pruebas verificadas. Representación
+monetaria exacta TEXT, SQLAlchemy síncrono, BEGIN IMMEDIATE e índices únicos parciales;
+idempotencia, atomicidad de evidencia/cartera/ciclos, decisiones fallidas, correlación de
+eventos y recuperación verificadas. SQL directo puede eludir invariantes de repositorio.
+MEXC es la siguiente etapa, pendiente de autorización; no se integra en esta consolidación.
+
+La revisión independiente comunicada usó Python 3.13.5, SQLAlchemy 2.0.50,
+Alembic 1.18.4 y Pydantic 2.13.5. Es evidencia externa distinta del entorno Windows
+oficial descrito abajo; no se cambian dependencias ni se reinstala el entorno aprobado.
+
+SQLAlchemy 2.0.58 y Alembic 1.20.1 síncronos; SQLite 3.49.1 integrado en Python
+3.12.10. Nuevas transitivas: greenlet 3.5.6, Mako 1.4.3, MarkupSafe 3.0.4.
+Versiones fijadas en requirements.txt; requirements-dev.txt las incluye sin duplicación.
+Las instrucciones anteriores de caché/temporales D: y medición de espacio siguen vigentes.
+
+Desde la raíz del repositorio, ejecutar explícitamente:
+
+```powershell
+# Sin esta asignación se usa data/runtime/agent.sqlite3, relativo a la raíz real.
+$env:SQLITE_PATH = 'D:\ruta-autorizada\agent.sqlite3'
+$env:SQLITE_BUSY_TIMEOUT_MS = '5000'
+.\.venv\Scripts\python.exe -m alembic -c backend/alembic.ini upgrade head
+.\.venv\Scripts\python.exe -m alembic -c backend/alembic.ini current --check-heads
+.\.venv\Scripts\python.exe -m alembic -c backend/alembic.ini check
+```
+
+No copiar literalmente la ruta de ejemplo sin elegir una ubicación autorizada.
+Desde backend también funciona `..\.venv\Scripts\python.exe -m alembic upgrade head`.
+No hay migraciones automáticas durante imports/arranque HTTP ni carga de .env personal.
+DatabaseSettings es independiente de las cuatro variables APP_* del servicio HTTP.
+Importar app.db no crea la base; abrir una conexión explícita puede crear el archivo.
+Alembic opera online; generación SQL offline no implementada.
+
+Para pruebas en bases desechables dentro de D:, desde la raíz:
+
+```powershell
+$testRoot008 = Join-Path (Get-Location) ('.cache\pytest-008-' + [guid]::NewGuid().ToString('N'))
+.\.venv\Scripts\python.exe -m pytest backend/tests --basetemp $testRoot008
+```
+
+Usar una ruta nueva: pytest administra su basetemp; no señalar carpetas personales ni
+una base de ejecución. Las pruebas hacen downgrade/upgrade únicamente sobre su propia
+base temporal. No ejecutar downgrade en la base de ejecución. No se borraron cachés ni
+archivos personales para esta entrega. Primeras ejecuciones usaron temporales de pytest
+en C:; las verificaciones finales inyectan basetemp en D: explícitamente.
+
+El engine activa FK y synchronous=FULL en todas las conexiones. BEGIN IMMEDIATE
+serializa transacciones, también lecturas: mantenerlas breves y fuera de llamadas externas.
+busy_timeout acota la espera de bloqueo por operación. Se conserva DELETE en bases nuevas,
+sin activar WAL. No copiar únicamente un archivo SQLite activo para respaldarlo; WAL/SHM,
+si una base externa los usa, son auxiliares. La política de respaldo operativa queda pendiente.
+[Diseño y límites](database-design.md). Los apartados siguientes conservan antecedentes.
+
 Entorno reportado por la auditoría anterior: Windows y PowerShell; Python 3.12.10 disponible mediante intérprete absoluto configurable, aunque `py` puede no detectarlo. No usar inicialmente Python global 3.14. Node.js 24.22.1 y npm 11.6.2 reportados; usar `npm.cmd` si `npm.ps1` está bloqueado. No cambiar la política de ejecución ni instalar globalmente. Node.js 24.22.1 y npm.cmd 11.6.2 se verificaron al implementar Prompt 005; Python no se utilizó en Prompt 005; en Prompt 006 se creó y verificó `.venv` con Python 3.12.10.
 
 Equipo reportado: Intel Core i7-11370H, 4 núcleos/8 hilos, 15.77 GiB RAM, Intel Iris Xe; sin NVIDIA detectada. Diseñar para inferencia CPU, evitar CUDA innecesario y no afirmar rendimiento ni aceleración sin pruebas. Evaluar posteriormente candidatos LLM cuantizados de aproximadamente 3B–7B; modelo definitivo pendiente.

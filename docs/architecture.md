@@ -1,5 +1,24 @@
 # Arquitectura objetivo
 
+## Persistencia implementada — Prompt 008
+
+`app/db/{base,models,types,session,repositories,finalization}.py` separa ORM,
+conversiones exactas, conexiones, cuatro repositorios y finalización transaccional.
+Diez tablas, incluyendo sessions; migración Alembic explícita en backend/migrations.
+El estado live es un singleton opcional; sesiones replay mantienen carteras independientes.
+No hay inicialización de cartera/estado, endpoints nuevos ni migración automática.
+SQLite garantiza claves y exclusión de ciclos; repositorios validan coherencia cruzada.
+La finalización persiste contratos ya construidos sin calcular cantidades ni patrimonio.
+[Diseño completo](database-design.md), aprobado para la infraestructura de persistencia
+en Prompt 008.2 tras revisión externa de 008/008.1. Diez entidades ORM y migración inicial
+e958db89272a consolidadas, con 335 pruebas verificadas. SQLAlchemy síncrono, dinero exacto
+en TEXT y transacciones explícitas BEGIN IMMEDIATE; índices únicos parciales aseguran
+idempotencia. Decisiones, órdenes, cartera y ciclos se confirman atómicamente; decisiones
+fallidas, correlación de eventos y recuperación de evidencia también están verificadas.
+Las invariantes cruzadas de repositorios pueden eludirse mediante SQL directo.
+Integración MEXC es la siguiente etapa, pendiente de autorización; no se inicia aquí.
+Los apartados objetivo y antecedentes siguientes conservan el contexto de etapas previas.
+
 Arquitectura objetivo con base React/TypeScript y FastAPI implementadas. Salud y configuración están disponibles; los contratos Pydantic y enumeraciones de Prompts 007/007.1 están aprobados y consolidados en Prompt 007.2, con 188 pruebas verificadas, sin servicios financieros. Ollama será un servicio local separado. El diagrama representa componentes objetivo, no integración existente.
 
 ```mermaid

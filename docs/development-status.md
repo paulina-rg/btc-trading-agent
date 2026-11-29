@@ -1,5 +1,10 @@
 # Estado de desarrollo
 
+Estado vigente: infraestructura SQLite de Prompts 008/008.1 aprobada externamente y
+consolidada mediante Prompt 008.2, con diez entidades ORM y 335 pruebas verificadas.
+[Diseño](database-design.md). No hay servicios financieros operativos ni avance
+al Prompt 009; las aprobaciones anteriores y mediciones históricas se conservan.
+
 - Revisión documental del contexto aportado completada; PDF académico no inspeccionado directamente.
 - Prompt 001 completado según estado comunicado.
 - Prompt 002 completado satisfactoriamente con el mínimo actualizado de 5 GiB en C:, autorizado expresamente por la responsable; sustituye la observación basada en 10 GiB.
@@ -15,7 +20,7 @@
 3. Inicialización frontend — completada y aprobada en Prompt 005.1.
 4. Inicialización backend — implementada en Prompt 006; arquitectura e implementación aprobadas técnicamente según confirmación de la responsable en Prompt 006.1.
 5. Contratos de API y modelos de datos — aprobados y consolidados en Prompt 007.2.
-6. Persistencia SQLite.
+6. Persistencia SQLite — aprobada y consolidada en Prompt 008.2.
 7. Integración MEXC.
 8. Integración LSTM.
 9. Ollama local.
@@ -269,3 +274,342 @@ sanitización de errores/texto libre; advertencia HTTPX; alineación de @types/n
 recuperación y verificación de artefactos originales del LSTM. Sin implementarlos.
 No se aprueban parámetros financieros ni se instalan/actualizan dependencias.
 Siguiente etapa: persistencia SQLite; no se inicia Prompt 008 en esta consolidación.
+
+
+## Prompt 008 — Persistencia SQLite (2026-11-28)
+
+Autorizado por el prompt adjunto. Inicio en D:\GitHub\btc-trading-agent, main,
+HEAD 94db91b91e6cbd7bf3d070829600cc116a062ba7, working tree limpio. Sin rebase activo.
+Python 3.12.10: intérprete y site-packages dentro de .venv en D:. pip check inicial
+correcto y prueba inicial: 188 passed, 1 warning (0.47 s). El tab de rebase abierto en
+el IDE no correspondía a un rebase activo; no se modificó historia ni metadata Git.
+
+### Implementación y árbol real del cambio
+
+Diez entidades: sessions, portfolios, agent_state, market_candles, predictions,
+agent_runs, decisions, paper_orders, equity_snapshots y error_events. Relaciones,
+campos, claves, restricciones, índices, representación de tipos, semántica temporal,
+garantías SQLite/repositorio y limitaciones en [diseño](database-design.md).
+ADR-009 registra diseño implementado sujeto a revisión externa, sin autoaprobarlo.
+
+```text
+.env.example                                      modificado
+README.md                                         modificado
+backend/
+  requirements.txt                                modificado
+  alembic.ini                                     nuevo
+  app/db/
+    __init__.py                                   nuevo
+    base.py                                       nuevo
+    types.py                                      nuevo
+    session.py                                    nuevo
+    models.py                                     nuevo (10 entidades)
+    repositories.py                               nuevo (4 repositorios)
+    finalization.py                               nuevo
+  migrations/
+    README                                        nuevo
+    env.py                                        nuevo
+    script.py.mako                                nuevo
+    versions/e958db89272a_initial_persistence_schema.py  nuevo
+  tests/integration/test_persistence.py            nuevo (75 casos)
+docs/
+  database-design.md                              nuevo
+  architecture.md                                 modificado
+  decisions.md                                    modificado
+  development-status.md                           modificado
+  local-development.md                            modificado
+  traceability.md                                 modificado
+```
+
+El resto de archivos versionables se conserva, incluyendo frontend, contratos,
+configuración HTTP, salud y las 188 pruebas originales. requirements-dev.txt incluye
+requirements.txt y no requiere duplicar las nuevas versiones. No hay directorios vacíos
+ni servicios financieros nuevos. ORM y Pydantic permanecen separados.
+
+### Dependencias y migraciones
+
+SQLAlchemy 2.0.58 (rama 2.0), Alembic 1.20.1, SQLite 3.49.1 de la biblioteca estándar.
+Transitivas nuevas: greenlet 3.5.6, Mako 1.4.3, MarkupSafe 3.0.4. Versiones exactas
+fijadas, dependencias anteriores preservadas y pip sin actualizar. Descarga inicial
+bloqueada por WinError 10013 en sandbox; con permisos ampliados hubo un timeout de
+lectura; el reintento completó la instalación. No hubo rechazo de revisión automática.
+Se asignaron PIP_CACHE_DIR=D:\pip_cache, TEMP/TMP=D:\AI-Dev\temp en cada proceso pip.
+No se eliminaron cachés ni archivos personales. pip check posterior correcto.
+
+Migración e958db89272a generada y revisada: tablas/índices/restricciones explícitos,
+tipos físicos congelados TEXT/FLOAT y sin create_all. Se eliminaron referencias a
+TypeDecorator del código de la revisión para no depender de cambios futuros.
+En bases temporales: upgrade head desde vacío, segundo upgrade sin cambios,
+current --check-heads al head, check sin operaciones nuevas, downgrade base y nuevo
+upgrade/check correctos. También se probaron PRAGMA integrity_check='ok' y
+foreign_key_check sin filas. Las conexiones de migración activan foreign_keys=ON.
+No se creó data/runtime/agent.sqlite3 ni se pobló una base de ejecución.
+
+### Idempotencia, atomicidad y recuperación
+
+índice parcial conjunto IN_PROGRESS/COMPLETED para sesión/cartera/símbolo/vela conocida,
+y otro de un activo por cartera, incluso sin vela. Dos reservas concurrentes producen
+una reserva y un DuplicateCycle; dos finalizaciones concurrentes producen una confirmación
+y un conflicto, con una sola orden. FAILED/CANCELLED se conservan y permiten reintentar.
+Se comprueba aislamiento por cartera/sesión/modo, vela idéntica idempotente y contradictoria
+explícita, y bloqueo de completados tras reapertura. Otros IntegrityError no se disfrazan
+de duplicados; lock timeout se distingue y se prueba con otro engine.
+
+finalize delimita decisión, orden opcional, cartera, snapshot y COMPLETED en una
+transacción. finalize_in_session ofrece composición con Session externa y savepoint;
+los repositorios no hacen commit. Los fallos inducidos en paper_orders, portfolios,
+equity_snapshots y agent_runs revierten todo, sin saldos ni evidencia parcial. Se prueba
+rollback exterior después de liberar savepoint y rollback DDL con BEGIN explícito.
+Se rechazan cantidades, acciones y referencias contextuales incompatibles; EXECUTED
+exige orden, HOLD/rechazo no la permiten. Completar dos veces no duplica efectos.
+
+Cierre/dispose y reapertura recuperan sesión, cartera, estado, vela, predicción con semillas,
+decisiones/propuestas/riesgo, órdenes, snapshots y eventos. IN_PROGRESS permanece
+pendiente de reconciliación, consultable y sin reejecución o cambio silencioso de estado.
+Los importadores no crean archivos. Dinero exacto, precisión extensa, cero/opcionales,
+UUID y UTC de precisión fija se verifican en pruebas sintéticas.
+
+### Verificación final real
+
+| Comprobación | Resultado |
+|---|---|
+| Pytest normal | 263 passed, 0 failed, 1 warning; 5.32 s |
+| APP_ENV=invalid inicial | 263 passed, 0 failed, 1 warning; 5.77 s |
+| APP_API_PREFIX=invalid inicial | 263 passed, 0 failed, 1 warning; 6.05 s |
+| Casos nuevos / originales | 75 / 188, todos conservados |
+| pip check | No broken requirements found. |
+| Ruff check | All checks passed! |
+| Ruff format --check | 32 files already formatted |
+| Alembic current / check | e958db89272a (head); sin operaciones nuevas |
+| Integridad y FK | integrity_check ok; foreign_key_check vacío |
+| Frontend, schemas, salud, configuración HTTP y pruebas originales | Sin diferencias frente a HEAD |
+
+Las variables inválidas se suministraron a procesos hijos con copias del entorno,
+sin cambiar configuración global. Advertencia HTTPX/Starlette visible en las tres
+pruebas, sin filtros ni HTTPX2. Los fallos intermedios de desarrollo se corrigieron:
+la primera prueba de PRAGMA mantenía simultáneamente dos transacciones BEGIN IMMEDIATE;
+se cierran secuencialmente, manteniendo conexiones independientes. Otras correcciones
+fueron de fixtures (vela inexistente/fecha conocida e imports), sin cambiar contratos.
+Las pruebas finales inyectan bases en .cache dentro de D:; algunas primeras ejecuciones
+usaron el temporal predeterminado de pytest en C:, conservado sin borrar.
+
+### Almacenamiento, Git y entrega
+
+DriveInfo proporcionó mediciones válidas tras acceso CIM denegado. Inicial:
+C: 6,040,576,000 bytes; D: 310,136,934,400 bytes. Después de instalar:
+C: 6,049,083,392 bytes; D: 310,107,815,936 bytes. Medición final antes del empaquetado:
+C: 6,015,287,296 bytes; D: 310,035,693,568 bytes. C: permanece sobre 4 GiB.
+No se limpiaron archivos ni cachés para liberar espacio. Las mediciones varían por
+actividad del sistema y se conservan como observaciones, no consumo atribuible exacto.
+
+Rama main y HEAD de referencia conservados. Cambios sin staging; sin git add, commit,
+push, cambios de credenciales/autoría/historia/remotos ni modificación de la rama
+backup/before-author-correction. git diff --check sin errores de whitespace; Git puede
+mostrar avisos informativos de normalización CRLF/LF. Archivos SQLite/WAL/SHM, entornos,
+cachés y temporales están excluidos de los archivos versionables y de la entrega.
+
+ZIP solicitado: D:\GitHub\btc-trading-agent-review-008.zip. Incluye archivos versionables
+actualizados (backend, frontend aprobado, configuración y documentación). La autorización
+del prompt incluye esa salida fuera del repositorio. Se verifica CRC y coincidencia byte
+por byte con los originales al empaquetar; el resultado final se informa en la entrega.
+
+### Límites y desviaciones técnicas
+
+Diez entidades agrupadas en models.py y cuatro repositorios cohesionados en un módulo,
+sin directorios/capas innecesarios. DatabaseSettings separado de Settings HTTP mantiene
+SQLITE_PATH; migraciones online exclusivamente. Estado persistente singleton live opcional,
+sin elegir estado inicial. WAL evaluado y no activado; BEGIN IMMEDIATE también serializa
+lecturas y exige transacciones breves sin llamadas externas. Snapshot añade recorded_at
+como desempate interno antes de UUID; no implementa la paginación de API futura.
+
+No se implementaron servicios financieros operativos, cálculo de cantidades/saldos/equity,
+MEXC, LSTM, Ollama, autenticación, scheduler, motor de riesgo o controles pause/stop.
+La coherencia autorizada/ejecutada se comprueba por igualdad; precisión y redondeo pertenecen
+al futuro simulador. Escribir SQL directo puede eludir invariantes cruzadas del repositorio.
+Sanitización externa y política de recuperación/respaldos siguen pendientes. RF-13/14/16
+y CP-07/08 solo reciben evidencia parcial de infraestructura; sin 20 ciclos, evaluación,
+TE, resultados financieros ni aprobación académica. ADR-004/005 siguen pendientes.
+No se avanzó al Prompt 009. La implementación queda sujeta a revisión externa.
+
+## Prompt 008.1 — Integridad transaccional y trazabilidad (2026-11-28)
+
+La responsable comunicó revisión externa satisfactoria de la arquitectura del ZIP 008:
+71 archivos íntegros, diez entidades y 263 pruebas también en entorno independiente.
+Cinco pruebas adicionales externas detectaron inconsistencias; su resultado se atribuye
+a esa revisión. El árbol inicial de esta corrección coincidía byte por byte con los 71
+archivos del ZIP 008. main en 94db91b91e6cbd7bf3d070829600cc116a062ba7, sin rebase activo;
+los cambios sin consolidar de Prompt 008 se conservaron, sin staging ni modificaciones Git.
+
+### Cambios respecto al ZIP 008
+
+- backend/app/db/finalization.py: cartera obligatoria en EXECUTED, dirección BUY/SELL,
+  protección de posición/efectivo/precio de entrada sin ejecución, snapshot final coherente,
+  correspondencia de resultados y persistencia de estados terminales bajo savepoint.
+- backend/app/db/repositories.py: finish_attempt acepta decisión opcional y la guarda
+  atómicamente mediante la frontera común; save_event contrasta referencias y ancestros.
+- backend/tests/integration/test_persistence.py: 72 casos de regresión adicionales;
+  fixtures originales corregidos para aportar carteras actualizadas en ejecuciones.
+- docs/database-design.md, docs/decisions.md, docs/traceability.md y este documento:
+  invariantes, trazabilidad, resultados, limitaciones y ADR-009 sujeto a revisión externa.
+
+Se conservan los 263 casos anteriores, sus funciones y sus parametrizaciones. Los fixtures
+BUY/SELL contienen importes sintéticos explícitos, sin implementar cálculos financieros.
+No hay archivos versionables nuevos respecto al ZIP 008, ni cambios de esquema, entidades,
+conexiones, índices, migraciones, dependencias, modelos Pydantic, frontend o API de salud.
+Se contrasta esa conservación contra el ZIP, además de las comprobaciones frente a HEAD.
+
+### Invariantes y evidencia
+
+EXECUTED exige orden y cartera actualizada con campos inmutables conservados. BUY aumenta
+BTC y SELL lo reduce; ninguno acepta cantidad sin cambio o dirección contraria. Sin
+ejecución se conservan cash, quantity_btc y average_entry_price. Se admiten cambios de
+valoración sin calcular equity. Snapshot final compara posición/efectivo con la cartera
+efectiva y, si valued_at=updated_at, también precio de valoración y equity. No se igualan
+valoraciones de instantes distintos; el repositorio conserva snapshots independientes.
+
+COMPLETED admite exclusivamente EXECUTED/NO_ORDER/REJECTED. FAILED y CANCELLED admiten
+una decisión de igual resultado o ausencia. IN_PROGRESS no recibe decisión final.
+Un decision_id sin el objeto coherente es rechazado, sin descartarlo. finish_attempt
+persiste decisión y ciclo conjuntamente con relaciones inversas existentes, sin FK
+circulares. Decisiones fallidas se recuperan después de dispose y reapertura; reintentos
+legítimos conservan la evidencia anterior y los índices siguen excluyendo duplicados.
+
+Eventos globales, parciales y completos se conservan sin inventar referencias. Se
+rechazan las diez combinaciones de pares de identificadores de contextos distintos y
+ciclos/decisiones diferentes de una misma cartera. Se validan también ancestros
+orden/decisión/ciclo/cartera/sesión, aunque no se suministren todas esas referencias.
+
+Se mantiene transaction(), BEGIN IMMEDIATE y savepoints sin commits ocultos. Fallos
+inducidos en decisión terminal o actualización de ciclo revierten ambos, incluso cuando
+el llamante captura la excepción y confirma la transacción exterior. Las regresiones de
+008 siguen verificando fallos intermedios de ejecución, rollback completo, concurrencia
+y recuperación. Se prueba además rechazo por campos inmutables después de escrituras
+intermedias sin dejar decisión, orden o cartera parcialmente actualizadas.
+
+### Verificaciones y límites
+
+La suite incluye 335 pruebas: 263 anteriores y 72 nuevas, exclusivamente sintéticas.
+Resultados finales, con la advertencia conocida de HTTPX/Starlette visible:
+
+| Verificación | Resultado |
+|---|---|
+| Pytest normal | 335 passed, 0 failed, 1 warning; 24.94 s |
+| APP_ENV=invalid inicial | 335 passed, 0 failed, 1 warning; 22.07 s |
+| APP_API_PREFIX=invalid inicial | 335 passed, 0 failed, 1 warning; 25.68 s |
+| pip check | No broken requirements found. |
+| Ruff check | All checks passed! |
+| Ruff format --check | 32 files already formatted |
+| git diff --check | Sin errores; avisos de normalización CRLF/LF visibles |
+
+Las variables se
+inyectan en procesos hijos mediante copias del entorno; basetemp explícito en D:.
+No se instalaron ni actualizaron dependencias.
+
+Alembic check no detecta operaciones nuevas; current --check-heads confirma
+e958db89272a (head). integrity_check devuelve ok, foreign_keys=1 y foreign_key_check
+sin violaciones sobre SQLite temporal. No se tocó la migración inicial. Contratos,
+frontend, API, requirements y demás archivos fuera del alcance conservan los bytes del
+ZIP 008. Revisión de secretos y enlaces y comprobación CRC/contenido del ZIP se realizan
+al empaquetar. No hay bases generadas, WAL/SHM, secretos, entornos, cachés o temporales en
+la entrega versionable. Los auxiliares de validación viven en .cache, excluida.
+
+La primera ejecución de desarrollo detectó un fixture de HOLD de replay que recibía
+por error una cartera de BUY al adaptar las pruebas: se corrigió para conservarla. No
+se alteró el contrato ni se eliminó cobertura. Las regresiones nuevas pasaron tras
+completar los fixtures de dirección y valoración. Las mediciones históricas se conservan;
+esta corrección no requirió descargas ni limpieza de almacenamiento.
+
+Las validaciones son estructurales: no concilian matemáticamente efectivo/posición con
+importe, precio, costos o cantidad de orden, ni calculan patrimonio o riesgo. Tampoco
+implementan pause/stop, scheduler, sanitización externa completa o evaluación. No se
+definen ciclos académicos válidos ni se aprueban parámetros pendientes. RF-13/14/16 y
+CP-07/08 conservan únicamente evidencia parcial de infraestructura. SQL directo puede
+eludir estas invariantes de repositorio. Sin otras desviaciones de alcance.
+
+Entrega solicitada: D:\GitHub\btc-trading-agent-review-008.1.zip, archivos versionables
+actualizados con exclusiones y comparación byte por byte. Se conserva el ZIP 008 anterior.
+main y HEAD inicial intactos; sin git add, commit o push, cambios de credenciales, historia,
+ramas/remotos ni modificación de backup/before-author-correction. No se avanzó a Prompt 009.
+
+## Prompt 008.2 — Aprobación y consolidación de persistencia (2026-11-28)
+
+La responsable confirmó revisión técnica externa satisfactoria de 008/008.1 y autorizó
+un único commit local de persistencia, sin push. Resultados independientes comunicados:
+71 archivos con CRC correcto; exactamente siete cambios frente al ZIP 008 y otros 64
+archivos idénticos. Diez entidades ORM y migración inicial e958db89272a aprobadas; las
+cinco inconsistencias de la revisión de 008 quedaron corregidas.
+
+| Evidencia externa comunicada | Resultado |
+|---|---|
+| Entorno independiente | Python 3.13.5, SQLAlchemy 2.0.50, Alembic 1.18.4, Pydantic 2.13.5 |
+| Pytest normal | 335 passed, 0 failed; 12.21 s |
+| APP_ENV inicialmente inválido | 335 passed, 0 failed; 11.89 s |
+| APP_API_PREFIX inicialmente inválido | 335 passed, 0 failed; 13.19 s |
+
+Estos resultados son de la revisión externa comunicada, no ejecuciones locales ni motivo
+para cambiar requirements. El entorno oficial Windows/Python 3.12.10 permanece intacto.
+Al iniciar 008.2, los 71 archivos versionables coincidían byte por byte con el ZIP 008.1
+aprobado; rama main, HEAD 94db91b91e6cbd7bf3d070829600cc116a062ba7, índice sin cambios
+preparados y sin rebase activo. No había modificaciones ajenas a 008/008.1.
+
+Solo se actualizaron README.md y docs/{architecture,database-design,decisions,
+development-status,local-development,traceability}.md. Se registra aprobación de dinero
+exacto TEXT, SQLAlchemy síncrono, BEGIN IMMEDIATE, índices únicos parciales, idempotencia,
+atomicidad de decisiones/órdenes/cartera/ciclos, decisiones fallidas, correlación de eventos
+y recuperación de evidencia. ADR-009 queda aprobado para la infraestructura; 008.1 se
+conserva como actualización del mismo ADR. Los registros históricos sujetos a revisión
+se conservan, diferenciados de esta aprobación vigente. Sin cambios al código o pruebas.
+
+### Pendientes conservados
+
+- Reconciliación matemática de órdenes, efectivo, cantidades, costos y patrimonio.
+- Precisión y tamaño mínimo del exchange; controles operativos de pausa/stop y scheduler.
+- Reconciliación de ciclos interrumpidos y política operativa de recuperación.
+- Sanitización de mensajes externos y detección de claves JSON duplicadas del futuro gateway.
+- Clasificación definitiva de ciclos válidos y periodo independiente de evaluación.
+- Advertencia conocida de HTTPX y alineación futura de @types/node.
+- Recuperación y verificación de artefactos originales del LSTM.
+- Parámetros financieros pendientes, incluyendo ADR-004/005; sin aprobación adicional.
+
+Las invariantes de repositorios pueden eludirse mediante escrituras SQL directas.
+RF-13, RF-14, RF-16 y CP-07/08 conservan evidencia parcial: no se declaran completos por
+pruebas de infraestructura. No se implementó ninguno de estos pendientes ni servicios
+financieros. Integración MEXC es la siguiente etapa, pendiente de nueva autorización;
+no se inicia Prompt 009 en esta consolidación.
+
+### Consolidación autorizada
+
+Verificación local oficial de esta consolidación: Python 3.12.10, SQLAlchemy 2.0.58,
+Alembic 1.20.1, Pydantic 2.14.4 y SQLite 3.49.1, sin instalar ni actualizar paquetes.
+
+| Comprobación local | Resultado |
+|---|---|
+| Pytest completo | 335 passed, 0 failed, 1 warning; 10.78 s |
+| pip check | No broken requirements found. |
+| Ruff check | All checks passed! |
+| Ruff format --check | 32 files already formatted |
+| Alembic check / current | Sin operaciones nuevas; e958db89272a (head) |
+| Integridad SQLite temporal | integrity_check=ok; foreign_keys=1; foreign_key_check vacío |
+| Frontend frente a HEAD | Sin diferencias |
+
+Advertencia HTTPX/Starlette visible, sin filtros. Las tres ejecuciones con variables
+inválidas corresponden a 008.1 y a la revisión externa indicada arriba; no se presentan
+como ejecuciones nuevas de 008.2. Las pruebas y la comprobación Alembic de esta etapa
+usaron bases temporales en D:, sin base operativa poblada.
+
+Enlaces locales y sus anclas comprobados; revisión de patrones de secretos sin hallazgos.
+git diff --check correcto. Comparación final con ZIP 008.1: exactamente los siete
+documentos autorizados difieren; los otros 64 archivos permanecen idénticos byte por byte.
+
+Se prepara explícitamente la implementación 008/008.1 ya aprobada: configuración SQLite,
+requirements autorizados de 008, siete módulos db, Alembic y migración inicial, pruebas,
+README y seis documentos. Se excluyen bases SQLite/WAL/SHM, .venv, cachés, temporales,
+.env personales, secretos y archivos ajenos. Código, pruebas, frontend, contratos, salud,
+requirements, modelos ORM y migraciones conservan los bytes del ZIP 008.1.
+
+Antes del commit se inspeccionan git diff --cached --check, --stat, --name-only y el
+contenido preparado. Mensaje autorizado:
+`feat(backend): implement transactional SQLite persistence`.
+El hash y estado final se informan tras crear el commit, sin autorreferencia dentro de él.
+No se realiza push; la responsable publicará. No se modifican credenciales, autoría,
+historia previa, remotos ni la rama backup/before-author-correction.

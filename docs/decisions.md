@@ -1,5 +1,67 @@
 # Decisiones
 
+## ADR-009 — Persistencia SQLite (Prompt 008)
+
+**Estado: aprobado para la infraestructura de persistencia (Prompt 008.2).**
+Implementación autorizada en Prompt 008; fortalecimiento 008.1 aprobado mediante revisión
+externa satisfactoria confirmada por la responsable. Se consolidan diez entidades ORM,
+migración inicial e958db89272a y 335 pruebas verificadas, sin cambios al código aprobado.
+Decisión: SQLAlchemy 2 síncrono y Alembic, diez entidades separadas de Pydantic,
+Decimal canónico TEXT, UUID textual y timestamps UTC de precisión fija. DatabaseSettings
+lee SQLITE_PATH sin .env, con ruta relativa a la raíz del repositorio. Conexiones con
+foreign_keys=ON, synchronous=FULL y bloqueo acotado configurable (5000 ms por defecto).
+Se conserva journal DELETE en bases nuevas; WAL evaluado, sin adopción en esta etapa.
+
+Justificación: preservar exactitud, trazabilidad y exclusión persistente sin servicios
+distribuidos. BEGIN IMMEDIATE explícito resuelve las limitaciones legacy de sqlite3 en
+Python 3.12 y serializa comprobaciones contextuales. Dos índices únicos parciales cubren
+IN_PROGRESS/COMPLETED por vela conocida y un único activo por cartera, incluso sin fecha.
+Repositorios con Session inyectada, sin commits ocultos; finalización con transacción y
+savepoint, recuperación explícita de pendientes sin reejecución automática.
+
+Consecuencias: transacciones breves, también lecturas serializadas, sin llamadas externas.
+SQL directo puede eludir invariantes cruzadas que se validan en repositorios.
+Igualdad exacta entre cantidad autorizada/ejecutada como mínimo técnico sin llenados
+parciales; precisión y redondeo deberán validarse en el futuro simulador. No hay cálculos
+financieros, control operativo pause/stop ni inicialización de capital/estado. ADR-004/005
+siguen pendientes. [Esquema, garantías y límites](database-design.md).
+
+### Fortalecimiento 008.1 del ADR-009
+
+**Estado: actualización aprobada para la infraestructura en Prompt 008.2.**
+Antecedente de 008.1: la responsable comunicó
+aceptación externa de la arquitectura 008 y 263 pruebas independientes, con cinco
+regresiones adicionales que motivan esta corrección. Sin cambios SQL, migraciones,
+contratos públicos ni dependencias. La revisión externa posterior de 008.1 confirmó
+las correcciones y 335 pruebas; la aprobación se registra exclusivamente para esta etapa.
+
+EXECUTED requiere cartera actualizada y dirección de posición coherente; sin ejecución
+se conservan efectivo, cantidad y precio de entrada, permitiendo valoración independiente.
+Snapshot final se contrasta con la cartera efectiva, diferenciando instantes de valoración.
+COMPLETED solo admite EXECUTED/NO_ORDER/REJECTED; FAILED y CANCELLED admiten decisión
+del mismo resultado o ausencia. finish_attempt acepta un objeto de decisión opcional,
+persistido con el ciclo bajo el savepoint común; decision_id sin objeto se rechaza.
+Eventos comparan contexto directo y ancestros sin completar referencias ausentes.
+
+Justificación: impedir confirmación parcial y pérdida silenciosa de evidencia manteniendo
+relaciones inversas. Consecuencias: los llamantes anteriores que ejecutaban sin cartera
+deben aportarla; la comprobación es estructural, no reconciliación matemática. Riesgo,
+simulador, sanitización externa, pausa/stop y evaluación permanecen pendientes.
+
+### Consolidación 008.2 del ADR-009
+
+La revisión independiente comunicada verificó 71 archivos con CRC correcto: siete
+modificados respecto al ZIP 008 y los otros 64 idénticos. Las cinco inconsistencias
+detectadas quedaron corregidas. Las ejecuciones de 335 pruebas, cero fallos, usaron
+Python 3.13.5, SQLAlchemy 2.0.50, Alembic 1.18.4 y Pydantic 2.13.5: evidencia externa,
+distinta del entorno oficial Windows/Python 3.12.10. No justifica cambiar requirements.
+
+Se aprueban dinero exacto TEXT, SQLAlchemy síncrono, BEGIN IMMEDIATE, índices únicos
+parciales, idempotencia, atomicidad, decisiones fallidas, correlación de eventos y
+recuperación de evidencia. Esto no completa RF-13/14/16 o CP-07/08: son garantías de
+infraestructura, no demostraciones del agente. SQL directo puede eludir invariantes
+cruzadas. Integración MEXC es la siguiente etapa y requiere nueva autorización.
+
 Cada ADR distingue contexto, decisión, justificación, consecuencias y estado. Fuentes: instrucciones de la responsable, Prompt 003 y autorizaciones posteriores identificadas en cada decisión; no se atribuyen aprobaciones adicionales.
 
 ## ADR-001 — Arquitectura y alcance

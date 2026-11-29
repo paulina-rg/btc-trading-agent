@@ -1,5 +1,49 @@
 # Trazabilidad documental
 
+## Infraestructura aprobada — Prompt 008.2
+
+La responsable confirmó revisión externa satisfactoria de 008/008.1: 71 archivos íntegros,
+siete cambios frente a 008, 64 archivos idénticos y 335 pruebas aprobadas en los tres
+modos de entorno. Se consolidan diez entidades ORM, migración e958db89272a, dinero exacto
+TEXT, SQLAlchemy síncrono, BEGIN IMMEDIATE, índices parciales, idempotencia y atomicidad
+de decisiones/órdenes/cartera/ciclos, decisiones fallidas, eventos correlacionados y
+recuperación SQLite. ADR-009 queda aprobado para la infraestructura; 008.1 es su actualización.
+
+RF-13, RF-14, RF-16, CP-07 y CP-08 mantienen evidencia parcial: las pruebas de repositorios
+no completan escenarios del agente. SQL directo puede eludir invariantes cruzadas.
+MEXC es la siguiente etapa pendiente de autorización. Los estados «sujeto a revisión» de
+los apartados siguientes se conservan como registro histórico anterior a esta aprobación.
+
+## Corrección de infraestructura — Prompt 008.1
+
+RF-13: decisiones FAILED/CANCELLED persistidas y recuperables; correlación directa e
+indirecta de eventos. RF-14/CP-07: índices conservados, reintentos tras fallos sin borrar
+evidencia. RF-16/CP-08: recuperación de decisiones terminales tras reabrir SQLite.
+Las ejecuciones requieren cartera actualizada; sin ejecución no cambia efectivo/posición;
+snapshots finales se contrastan con la cartera efectiva. Pruebas de rollback con excepción
+capturada en una Session externa. [Diseño](database-design.md#fortalecimiento-transaccional--prompt-0081).
+
+Evidencia parcial de infraestructura, sin completar RF-12 ni escenarios operativos del
+agente. No se calcula reconciliación financiera ni se define ciclo académico válido.
+ADR-009 continúa sujeto a revisión externa; parámetros financieros pendientes intactos.
+
+## Evidencia parcial de persistencia — Prompt 008
+
+Diseño implementado sujeto a revisión externa; evidencia exclusivamente sintética de
+repositorios y bases temporales, sin afirmar los escenarios operativos completos.
+
+| Requisito / escenario | Evidencia de infraestructura | Pendiente operativo |
+|---|---|---|
+| RF-13 | Decisiones/órdenes/eventos exactos, reconstrucción Pydantic, historial determinista y rollback conjunto | Servicios, sanitización externa y bitácora del agente real |
+| RF-14 / CP-07 | Índices parciales, reservas y finalizaciones concurrentes, un activo por cartera y bloqueo tras reapertura | Orquestador, política de reintentos, respuesta útil y evento operativo |
+| RF-16 / CP-08 | Reapertura tras dispose, recuperación de cartera/estado/evidencia, consulta de IN_PROGRESS sin reejecutar | Reinicio real del agente, reconciliación y política de reanudación |
+
+Pruebas: backend/tests/integration/test_persistence.py. [Diseño](database-design.md)
+y [resultados](development-status.md#prompt-008--persistencia-sqlite-2026-11-28).
+RF-12 no se considera implementado: persistir importes construidos no calcula saldos.
+CP-09 y controles pause/stop siguen pendientes; tampoco se aprueba ADR-004/005.
+La matriz inicial y sus estados históricos se conservan a continuación.
+
 Fuente: `Protocolo_DL_Finanzas_Con_Agente_IA.pdf`, título formal: *Práctica de Deep Learning para Finanzas — Protocolo y guía del alumno*. Referencias confirmadas por la revisión externa comunicada en Prompt 004: sección 14, página 13 (Proyecto final como agente de IA financiero); sección 15, página 14 (Comportamiento, riesgo y manejo de errores del agente); sección 16, página 15 (Verificación y rúbrica del proyecto final). Codex no inspeccionó directamente el PDF. Documentar no equivale a implementar ni aprobar académicamente.
 
 Todas las implementaciones, pruebas y evidencias permanecen pendientes. Las pruebas siguientes son previstas: no se implementaron ni ejecutaron. Las pruebas automatizadas con dependencias simuladas verifican respuestas controladas; las demostraciones finales deben usar servicios reales y evidencia del proceso, particularmente Ollama detenido y reinicio del backend. Una simulación no sustituye estas demostraciones.
