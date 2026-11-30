@@ -1,0 +1,45 @@
+{
+    "maximum_sampled_ollama_working_set_bytes":  31207424,
+    "network_note":  "Observed established TCP sockets only; not packet capture or proof of Internet isolation. Prior model-download sockets may remain idle.",
+    "network_sample_count":  31,
+    "memory_note":  "Server plus direct Ollama runner process memory; not exact weight memory. Samples about every 1-3 seconds.",
+    "sample_count":  31,
+    "cloud_api_key_configured_by_task":  false,
+    "memory_kib_after":  2163316,
+    "observed_ollama_pids":  [
+                                 12724
+                             ],
+    "memory_kib_before":  4279536,
+    "kind":  "real_local_observation",
+    "loaded_models_after":  {
+                                "models":  [
+                                               {
+                                                   "name":  "qwen2.5:3b-instruct-q4_K_M",
+                                                   "model":  "qwen2.5:3b-instruct-q4_K_M",
+                                                   "size":  2168371280,
+                                                   "digest":  "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+                                                   "details":  {
+                                                                   "parent_model":  "",
+                                                                   "format":  "gguf",
+                                                                   "family":  "qwen2",
+                                                                   "families":  [
+                                                                                    "qwen2"
+                                                                                ],
+                                                                   "parameter_size":  "3.1B",
+                                                                   "quantization_level":  "Q4_K_M"
+                                                               },
+                                                   "expires_at":  "2026-11-29T17:56:26.0303429-06:00",
+                                                   "size_vram":  0,
+                                                   "context_length":  4096,
+                                                   "runner":  "llamacpp"
+                                               }
+                                           ]
+                            },
+    "cloud_disabled":  true,
+    "minimum_sampled_available_memory_kib":  1818004,
+    "samples_with_nonloopback_established_connections":  0,
+    "diagnostic_exit_code":  null,
+    "maximum_sampled_ollama_private_memory_bytes":  59645952,
+    "server_pid":  12724,
+    "external_connectivity_disabled":  false
+}

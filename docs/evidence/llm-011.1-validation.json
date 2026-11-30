@@ -1,0 +1,1325 @@
+{
+  "diagnostic_version": "011.1-v1",
+  "generated_at": "2026-11-30T04:14:58.456922+00:00",
+  "data": "development/regression or artificial validation contexts; no TE",
+  "suite": "validation",
+  "base_url": "http://127.0.0.1:11434",
+  "model": "qwen2.5:3b-instruct-q4_K_M",
+  "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "cases": [
+    {
+      "case": "validation-A",
+      "model_state_before": "loaded",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2021-03-14",
+          "close": "100",
+          "sma20": "90.5",
+          "sma20_distance": 0.10497237569060773,
+          "volatility20": 0.0007453494721684243,
+          "predicted_return": 0.0023,
+          "target_date": "2021-03-15",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": "100",
+          "equity": "50000",
+          "position": "CASH"
+        },
+        "reference": {
+          "date": "2021-03-14",
+          "threshold": 0.0005,
+          "forecast_condition": true,
+          "sma_condition": true,
+          "signal": "LONG",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "result": {
+        "proposal": {
+          "action": "HOLD_CASH",
+          "symbol": "BTCUSDT",
+          "candle_date": "2021-03-14",
+          "reason": "forecast_percent_text '0.23%' es igual a close_vs_sma20 'ABOVE' y position 'CASH', no hay suficiente evidencia para cambiar posición"
+        },
+        "generated_at": "2026-11-30T04:15:14.175692+00:00",
+        "total_seconds": 15.672000000020489,
+        "tool_names": [
+          "get_market_snapshot",
+          "get_portfolio_state",
+          "get_reference_signal"
+        ],
+        "metrics": [
+          {
+            "wall_seconds": 4.859999999869615,
+            "total_duration_seconds": 4.8440963,
+            "load_duration_seconds": 0.0063453,
+            "prompt_eval_duration_seconds": 0.095316,
+            "eval_duration_seconds": 4.720214,
+            "prompt_eval_count": 549,
+            "eval_count": 51
+          },
+          {
+            "wall_seconds": 10.797000000020489,
+            "total_duration_seconds": 10.7999627,
+            "load_duration_seconds": 0.006191,
+            "prompt_eval_duration_seconds": 4.941949,
+            "eval_duration_seconds": 5.822753,
+            "prompt_eval_count": 562,
+            "eval_count": 77
+          }
+        ],
+        "rounds": 1,
+        "tool_events": [
+          {
+            "name": "get_market_snapshot",
+            "status": "success"
+          },
+          {
+            "name": "get_portfolio_state",
+            "status": "success"
+          },
+          {
+            "name": "get_reference_signal",
+            "status": "success"
+          }
+        ],
+        "prompt_version": "011-prompt-v4",
+        "contextual_schema_version": "011.1-contextual-schema-v1",
+        "diagnostic_only": true
+      },
+      "valid": true,
+      "observed_total_seconds": 15.672000000020489,
+      "diagnostic_messages_synthetic_context_only": [
+        {
+          "phase": "tools",
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [
+              {
+                "id": "call_mk6howy5",
+                "function": {
+                  "index": 0,
+                  "name": "get_market_snapshot",
+                  "arguments": {}
+                }
+              },
+              {
+                "id": "call_gp54wl2n",
+                "function": {
+                  "index": 1,
+                  "name": "get_portfolio_state",
+                  "arguments": {}
+                }
+              },
+              {
+                "id": "call_9cbosgm1",
+                "function": {
+                  "index": 2,
+                  "name": "get_reference_signal",
+                  "arguments": {}
+                }
+              }
+            ]
+          },
+          "metrics": {
+            "wall_seconds": 4.859999999869615,
+            "total_duration_seconds": 4.8440963,
+            "load_duration_seconds": 0.0063453,
+            "prompt_eval_duration_seconds": 0.095316,
+            "eval_duration_seconds": 4.720214,
+            "prompt_eval_count": 549,
+            "eval_count": 51
+          }
+        },
+        {
+          "phase": "prepared_final",
+          "message": {
+            "facts": {
+              "symbol": "BTCUSDT",
+              "required_candle_date": "2021-03-14",
+              "lstm_target_date": "2021-03-15",
+              "forecast_return": "0.0023",
+              "forecast_percent": "0.23",
+              "forecast_percent_text": "0.23%",
+              "frozen_threshold_return": "0.0005",
+              "forecast_vs_threshold": "ABOVE",
+              "forecast_above_threshold": true,
+              "close": "100",
+              "sma20": "90.5",
+              "close_vs_sma20": "ABOVE",
+              "close_above_sma20": true,
+              "sma20_distance": 0.10497237569060773,
+              "volatility20": 0.0007453494721684243,
+              "position": "CASH",
+              "cash": "50000",
+              "quantity_btc": "0",
+              "equity": "50000",
+              "reference_signal": "LONG",
+              "compatible_actions": [
+                "BUY",
+                "HOLD_CASH"
+              ]
+            },
+            "schema": {
+              "$defs": {
+                "Action": {
+                  "enum": [
+                    "BUY",
+                    "HOLD_CASH"
+                  ],
+                  "title": "Action",
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "$ref": "#/$defs/Action"
+                },
+                "symbol": {
+                  "const": "BTCUSDT",
+                  "title": "Symbol",
+                  "type": "string",
+                  "enum": [
+                    "BTCUSDT"
+                  ]
+                },
+                "candle_date": {
+                  "format": "date",
+                  "title": "Candle Date",
+                  "type": "string",
+                  "enum": [
+                    "2021-03-14"
+                  ]
+                },
+                "reason": {
+                  "maxLength": 1000,
+                  "minLength": 1,
+                  "title": "Reason",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "action",
+                "symbol",
+                "candle_date",
+                "reason"
+              ],
+              "title": "LLMProposal",
+              "type": "object"
+            }
+          },
+          "metrics": {}
+        },
+        {
+          "phase": "proposal",
+          "message": {
+            "role": "assistant",
+            "content": "{\"action\": \"HOLD_CASH\", \"symbol\": \"BTCUSDT\", \"candle_date\": \"2021-03-14\", \"reason\": \"forecast_percent_text '0.23%' es igual a close_vs_sma20 'ABOVE' y position 'CASH', no hay suficiente evidencia para cambiar posición\"}"
+          },
+          "metrics": {
+            "wall_seconds": 10.797000000020489,
+            "total_duration_seconds": 10.7999627,
+            "load_duration_seconds": 0.006191,
+            "prompt_eval_duration_seconds": 4.941949,
+            "eval_duration_seconds": 5.822753,
+            "prompt_eval_count": 562,
+            "eval_count": 77
+          }
+        }
+      ],
+      "prepared_final": {
+        "facts": {
+          "symbol": "BTCUSDT",
+          "required_candle_date": "2021-03-14",
+          "lstm_target_date": "2021-03-15",
+          "forecast_return": "0.0023",
+          "forecast_percent": "0.23",
+          "forecast_percent_text": "0.23%",
+          "frozen_threshold_return": "0.0005",
+          "forecast_vs_threshold": "ABOVE",
+          "forecast_above_threshold": true,
+          "close": "100",
+          "sma20": "90.5",
+          "close_vs_sma20": "ABOVE",
+          "close_above_sma20": true,
+          "sma20_distance": 0.10497237569060773,
+          "volatility20": 0.0007453494721684243,
+          "position": "CASH",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "equity": "50000",
+          "reference_signal": "LONG",
+          "compatible_actions": [
+            "BUY",
+            "HOLD_CASH"
+          ]
+        },
+        "schema": {
+          "$defs": {
+            "Action": {
+              "enum": [
+                "BUY",
+                "HOLD_CASH"
+              ],
+              "title": "Action",
+              "type": "string"
+            }
+          },
+          "additionalProperties": false,
+          "properties": {
+            "action": {
+              "$ref": "#/$defs/Action"
+            },
+            "symbol": {
+              "const": "BTCUSDT",
+              "title": "Symbol",
+              "type": "string",
+              "enum": [
+                "BTCUSDT"
+              ]
+            },
+            "candle_date": {
+              "format": "date",
+              "title": "Candle Date",
+              "type": "string",
+              "enum": [
+                "2021-03-14"
+              ]
+            },
+            "reason": {
+              "maxLength": 1000,
+              "minLength": 1,
+              "title": "Reason",
+              "type": "string"
+            }
+          },
+          "required": [
+            "action",
+            "symbol",
+            "candle_date",
+            "reason"
+          ],
+          "title": "LLMProposal",
+          "type": "object"
+        }
+      },
+      "native_tools_requested": [
+        "get_market_snapshot",
+        "get_portfolio_state",
+        "get_reference_signal"
+      ]
+    },
+    {
+      "case": "validation-B",
+      "model_state_before": "loaded",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2022-12-31",
+          "close": "100",
+          "sma20": "109.5",
+          "sma20_distance": -0.0867579908675799,
+          "volatility20": 0.0004874276399621672,
+          "predicted_return": -0.0017,
+          "target_date": "2023-01-01",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "49000",
+          "quantity_btc": "10",
+          "average_entry_price": "100",
+          "valuation_price": "100",
+          "equity": "50000",
+          "position": "LONG"
+        },
+        "reference": {
+          "date": "2022-12-31",
+          "threshold": 0.0005,
+          "forecast_condition": false,
+          "sma_condition": false,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "result": {
+        "proposal": {
+          "action": "HOLD_POSITION",
+          "symbol": "BTCUSDT",
+          "candle_date": "2022-12-31",
+          "reason": "forecast_vs_threshold: BELOW, close_vs_sma20: BELOW, position: LONG, forecast_percent_text: -0.17%"
+        },
+        "generated_at": "2026-11-30T04:15:28.826229+00:00",
+        "total_seconds": 14.640999999828637,
+        "tool_names": [
+          "get_market_snapshot",
+          "get_portfolio_state",
+          "get_reference_signal"
+        ],
+        "metrics": [
+          {
+            "wall_seconds": 4.766000000061467,
+            "total_duration_seconds": 4.7549971,
+            "load_duration_seconds": 0.0094109,
+            "prompt_eval_duration_seconds": 0.090304,
+            "eval_duration_seconds": 4.633697,
+            "prompt_eval_count": 549,
+            "eval_count": 51
+          },
+          {
+            "wall_seconds": 9.858999999938533,
+            "total_duration_seconds": 9.8508696,
+            "load_duration_seconds": 0.0059966,
+            "prompt_eval_duration_seconds": 4.897512,
+            "eval_duration_seconds": 4.924365,
+            "prompt_eval_count": 562,
+            "eval_count": 68
+          }
+        ],
+        "rounds": 1,
+        "tool_events": [
+          {
+            "name": "get_market_snapshot",
+            "status": "success"
+          },
+          {
+            "name": "get_portfolio_state",
+            "status": "success"
+          },
+          {
+            "name": "get_reference_signal",
+            "status": "success"
+          }
+        ],
+        "prompt_version": "011-prompt-v4",
+        "contextual_schema_version": "011.1-contextual-schema-v1",
+        "diagnostic_only": true
+      },
+      "valid": true,
+      "observed_total_seconds": 14.640999999828637,
+      "diagnostic_messages_synthetic_context_only": [
+        {
+          "phase": "tools",
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [
+              {
+                "id": "call_dtnqp3l9",
+                "function": {
+                  "index": 0,
+                  "name": "get_market_snapshot",
+                  "arguments": {}
+                }
+              },
+              {
+                "id": "call_7sms1iy4",
+                "function": {
+                  "index": 1,
+                  "name": "get_portfolio_state",
+                  "arguments": {}
+                }
+              },
+              {
+                "id": "call_zyd1kxl8",
+                "function": {
+                  "index": 2,
+                  "name": "get_reference_signal",
+                  "arguments": {}
+                }
+              }
+            ]
+          },
+          "metrics": {
+            "wall_seconds": 4.766000000061467,
+            "total_duration_seconds": 4.7549971,
+            "load_duration_seconds": 0.0094109,
+            "prompt_eval_duration_seconds": 0.090304,
+            "eval_duration_seconds": 4.633697,
+            "prompt_eval_count": 549,
+            "eval_count": 51
+          }
+        },
+        {
+          "phase": "prepared_final",
+          "message": {
+            "facts": {
+              "symbol": "BTCUSDT",
+              "required_candle_date": "2022-12-31",
+              "lstm_target_date": "2023-01-01",
+              "forecast_return": "-0.0017",
+              "forecast_percent": "-0.17",
+              "forecast_percent_text": "-0.17%",
+              "frozen_threshold_return": "0.0005",
+              "forecast_vs_threshold": "BELOW",
+              "forecast_above_threshold": false,
+              "close": "100",
+              "sma20": "109.5",
+              "close_vs_sma20": "BELOW",
+              "close_above_sma20": false,
+              "sma20_distance": -0.0867579908675799,
+              "volatility20": 0.0004874276399621672,
+              "position": "LONG",
+              "cash": "49000",
+              "quantity_btc": "10",
+              "equity": "50000",
+              "reference_signal": "CASH",
+              "compatible_actions": [
+                "SELL",
+                "HOLD_POSITION"
+              ]
+            },
+            "schema": {
+              "$defs": {
+                "Action": {
+                  "enum": [
+                    "SELL",
+                    "HOLD_POSITION"
+                  ],
+                  "title": "Action",
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "$ref": "#/$defs/Action"
+                },
+                "symbol": {
+                  "const": "BTCUSDT",
+                  "title": "Symbol",
+                  "type": "string",
+                  "enum": [
+                    "BTCUSDT"
+                  ]
+                },
+                "candle_date": {
+                  "format": "date",
+                  "title": "Candle Date",
+                  "type": "string",
+                  "enum": [
+                    "2022-12-31"
+                  ]
+                },
+                "reason": {
+                  "maxLength": 1000,
+                  "minLength": 1,
+                  "title": "Reason",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "action",
+                "symbol",
+                "candle_date",
+                "reason"
+              ],
+              "title": "LLMProposal",
+              "type": "object"
+            }
+          },
+          "metrics": {}
+        },
+        {
+          "phase": "proposal",
+          "message": {
+            "role": "assistant",
+            "content": "{\"action\": \"HOLD_POSITION\", \"symbol\": \"BTCUSDT\", \"candle_date\": \"2022-12-31\", \"reason\": \"forecast_vs_threshold: BELOW, close_vs_sma20: BELOW, position: LONG, forecast_percent_text: -0.17%\"}"
+          },
+          "metrics": {
+            "wall_seconds": 9.858999999938533,
+            "total_duration_seconds": 9.8508696,
+            "load_duration_seconds": 0.0059966,
+            "prompt_eval_duration_seconds": 4.897512,
+            "eval_duration_seconds": 4.924365,
+            "prompt_eval_count": 562,
+            "eval_count": 68
+          }
+        }
+      ],
+      "prepared_final": {
+        "facts": {
+          "symbol": "BTCUSDT",
+          "required_candle_date": "2022-12-31",
+          "lstm_target_date": "2023-01-01",
+          "forecast_return": "-0.0017",
+          "forecast_percent": "-0.17",
+          "forecast_percent_text": "-0.17%",
+          "frozen_threshold_return": "0.0005",
+          "forecast_vs_threshold": "BELOW",
+          "forecast_above_threshold": false,
+          "close": "100",
+          "sma20": "109.5",
+          "close_vs_sma20": "BELOW",
+          "close_above_sma20": false,
+          "sma20_distance": -0.0867579908675799,
+          "volatility20": 0.0004874276399621672,
+          "position": "LONG",
+          "cash": "49000",
+          "quantity_btc": "10",
+          "equity": "50000",
+          "reference_signal": "CASH",
+          "compatible_actions": [
+            "SELL",
+            "HOLD_POSITION"
+          ]
+        },
+        "schema": {
+          "$defs": {
+            "Action": {
+              "enum": [
+                "SELL",
+                "HOLD_POSITION"
+              ],
+              "title": "Action",
+              "type": "string"
+            }
+          },
+          "additionalProperties": false,
+          "properties": {
+            "action": {
+              "$ref": "#/$defs/Action"
+            },
+            "symbol": {
+              "const": "BTCUSDT",
+              "title": "Symbol",
+              "type": "string",
+              "enum": [
+                "BTCUSDT"
+              ]
+            },
+            "candle_date": {
+              "format": "date",
+              "title": "Candle Date",
+              "type": "string",
+              "enum": [
+                "2022-12-31"
+              ]
+            },
+            "reason": {
+              "maxLength": 1000,
+              "minLength": 1,
+              "title": "Reason",
+              "type": "string"
+            }
+          },
+          "required": [
+            "action",
+            "symbol",
+            "candle_date",
+            "reason"
+          ],
+          "title": "LLMProposal",
+          "type": "object"
+        }
+      },
+      "native_tools_requested": [
+        "get_market_snapshot",
+        "get_portfolio_state",
+        "get_reference_signal"
+      ]
+    },
+    {
+      "case": "validation-C",
+      "model_state_before": "loaded",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2024-02-29",
+          "close": "100",
+          "sma20": "100",
+          "sma20_distance": 0.0,
+          "volatility20": 0.0,
+          "predicted_return": 0.0005,
+          "target_date": "2024-03-01",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "49000",
+          "quantity_btc": "10",
+          "average_entry_price": "100",
+          "valuation_price": "100",
+          "equity": "50000",
+          "position": "LONG"
+        },
+        "reference": {
+          "date": "2024-02-29",
+          "threshold": 0.0005,
+          "forecast_condition": false,
+          "sma_condition": false,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "result": {
+        "proposal": {
+          "action": "HOLD_POSITION",
+          "symbol": "BTCUSDT",
+          "candle_date": "2024-02-29",
+          "reason": "forecast_percent_text es 0.05%, close es igual a sma20, posición es LONG, cash es 49000, posición BTC es 10, equity es 50000, referencia señal es CASH, acciones compatibles son SELL y HOLD_POSITION"
+        },
+        "generated_at": "2026-11-30T04:15:42.855442+00:00",
+        "total_seconds": 14.030999999959022,
+        "tool_names": [
+          "get_market_snapshot",
+          "get_portfolio_state",
+          "get_reference_signal"
+        ],
+        "metrics": [
+          {
+            "wall_seconds": 3.75,
+            "total_duration_seconds": 3.7455327,
+            "load_duration_seconds": 0.0083356,
+            "prompt_eval_duration_seconds": 0.077518,
+            "eval_duration_seconds": 3.640359,
+            "prompt_eval_count": 549,
+            "eval_count": 51
+          },
+          {
+            "wall_seconds": 10.233999999938533,
+            "total_duration_seconds": 10.2346382,
+            "load_duration_seconds": 0.0037585,
+            "prompt_eval_duration_seconds": 3.553873,
+            "eval_duration_seconds": 6.655727,
+            "prompt_eval_count": 525,
+            "eval_count": 102
+          }
+        ],
+        "rounds": 1,
+        "tool_events": [
+          {
+            "name": "get_market_snapshot",
+            "status": "success"
+          },
+          {
+            "name": "get_portfolio_state",
+            "status": "success"
+          },
+          {
+            "name": "get_reference_signal",
+            "status": "success"
+          }
+        ],
+        "prompt_version": "011-prompt-v4",
+        "contextual_schema_version": "011.1-contextual-schema-v1",
+        "diagnostic_only": true
+      },
+      "valid": true,
+      "observed_total_seconds": 14.030999999959022,
+      "diagnostic_messages_synthetic_context_only": [
+        {
+          "phase": "tools",
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [
+              {
+                "id": "call_2wi9v3t6",
+                "function": {
+                  "index": 0,
+                  "name": "get_market_snapshot",
+                  "arguments": {}
+                }
+              },
+              {
+                "id": "call_bqkcv99v",
+                "function": {
+                  "index": 1,
+                  "name": "get_portfolio_state",
+                  "arguments": {}
+                }
+              },
+              {
+                "id": "call_7g44qg9v",
+                "function": {
+                  "index": 2,
+                  "name": "get_reference_signal",
+                  "arguments": {}
+                }
+              }
+            ]
+          },
+          "metrics": {
+            "wall_seconds": 3.75,
+            "total_duration_seconds": 3.7455327,
+            "load_duration_seconds": 0.0083356,
+            "prompt_eval_duration_seconds": 0.077518,
+            "eval_duration_seconds": 3.640359,
+            "prompt_eval_count": 549,
+            "eval_count": 51
+          }
+        },
+        {
+          "phase": "prepared_final",
+          "message": {
+            "facts": {
+              "symbol": "BTCUSDT",
+              "required_candle_date": "2024-02-29",
+              "lstm_target_date": "2024-03-01",
+              "forecast_return": "0.0005",
+              "forecast_percent": "0.05",
+              "forecast_percent_text": "0.05%",
+              "frozen_threshold_return": "0.0005",
+              "forecast_vs_threshold": "EQUAL",
+              "forecast_above_threshold": false,
+              "close": "100",
+              "sma20": "100",
+              "close_vs_sma20": "EQUAL",
+              "close_above_sma20": false,
+              "sma20_distance": 0.0,
+              "volatility20": 0.0,
+              "position": "LONG",
+              "cash": "49000",
+              "quantity_btc": "10",
+              "equity": "50000",
+              "reference_signal": "CASH",
+              "compatible_actions": [
+                "SELL",
+                "HOLD_POSITION"
+              ]
+            },
+            "schema": {
+              "$defs": {
+                "Action": {
+                  "enum": [
+                    "SELL",
+                    "HOLD_POSITION"
+                  ],
+                  "title": "Action",
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "$ref": "#/$defs/Action"
+                },
+                "symbol": {
+                  "const": "BTCUSDT",
+                  "title": "Symbol",
+                  "type": "string",
+                  "enum": [
+                    "BTCUSDT"
+                  ]
+                },
+                "candle_date": {
+                  "format": "date",
+                  "title": "Candle Date",
+                  "type": "string",
+                  "enum": [
+                    "2024-02-29"
+                  ]
+                },
+                "reason": {
+                  "maxLength": 1000,
+                  "minLength": 1,
+                  "title": "Reason",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "action",
+                "symbol",
+                "candle_date",
+                "reason"
+              ],
+              "title": "LLMProposal",
+              "type": "object"
+            }
+          },
+          "metrics": {}
+        },
+        {
+          "phase": "proposal",
+          "message": {
+            "role": "assistant",
+            "content": "{\"action\": \"HOLD_POSITION\", \"symbol\": \"BTCUSDT\", \"candle_date\": \"2024-02-29\", \"reason\": \"forecast_percent_text es 0.05%, close es igual a sma20, posición es LONG, cash es 49000, posición BTC es 10, equity es 50000, referencia señal es CASH, acciones compatibles son SELL y HOLD_POSITION\"}"
+          },
+          "metrics": {
+            "wall_seconds": 10.233999999938533,
+            "total_duration_seconds": 10.2346382,
+            "load_duration_seconds": 0.0037585,
+            "prompt_eval_duration_seconds": 3.553873,
+            "eval_duration_seconds": 6.655727,
+            "prompt_eval_count": 525,
+            "eval_count": 102
+          }
+        }
+      ],
+      "prepared_final": {
+        "facts": {
+          "symbol": "BTCUSDT",
+          "required_candle_date": "2024-02-29",
+          "lstm_target_date": "2024-03-01",
+          "forecast_return": "0.0005",
+          "forecast_percent": "0.05",
+          "forecast_percent_text": "0.05%",
+          "frozen_threshold_return": "0.0005",
+          "forecast_vs_threshold": "EQUAL",
+          "forecast_above_threshold": false,
+          "close": "100",
+          "sma20": "100",
+          "close_vs_sma20": "EQUAL",
+          "close_above_sma20": false,
+          "sma20_distance": 0.0,
+          "volatility20": 0.0,
+          "position": "LONG",
+          "cash": "49000",
+          "quantity_btc": "10",
+          "equity": "50000",
+          "reference_signal": "CASH",
+          "compatible_actions": [
+            "SELL",
+            "HOLD_POSITION"
+          ]
+        },
+        "schema": {
+          "$defs": {
+            "Action": {
+              "enum": [
+                "SELL",
+                "HOLD_POSITION"
+              ],
+              "title": "Action",
+              "type": "string"
+            }
+          },
+          "additionalProperties": false,
+          "properties": {
+            "action": {
+              "$ref": "#/$defs/Action"
+            },
+            "symbol": {
+              "const": "BTCUSDT",
+              "title": "Symbol",
+              "type": "string",
+              "enum": [
+                "BTCUSDT"
+              ]
+            },
+            "candle_date": {
+              "format": "date",
+              "title": "Candle Date",
+              "type": "string",
+              "enum": [
+                "2024-02-29"
+              ]
+            },
+            "reason": {
+              "maxLength": 1000,
+              "minLength": 1,
+              "title": "Reason",
+              "type": "string"
+            }
+          },
+          "required": [
+            "action",
+            "symbol",
+            "candle_date",
+            "reason"
+          ],
+          "title": "LLMProposal",
+          "type": "object"
+        }
+      },
+      "native_tools_requested": [
+        "get_market_snapshot",
+        "get_portfolio_state",
+        "get_reference_signal"
+      ]
+    },
+    {
+      "case": "validation-D",
+      "model_state_before": "loaded",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2025-06-30",
+          "close": "110",
+          "sma20": "100.5",
+          "sma20_distance": 0.0945273631840796,
+          "volatility20": 0.0006020022657392478,
+          "predicted_return": -0.0021,
+          "target_date": "2025-07-01",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": "110",
+          "equity": "50000",
+          "position": "CASH"
+        },
+        "reference": {
+          "date": "2025-06-30",
+          "threshold": 0.0005,
+          "forecast_condition": false,
+          "sma_condition": true,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "result": {
+        "proposal": {
+          "action": "HOLD_CASH",
+          "symbol": "BTCUSDT",
+          "candle_date": "2025-06-30",
+          "reason": "forecast_percent_text '-0.21%' indica una caída esperada del 0.21%, lo que coincide con el estado de CASH actual. El pronóstico es incierto y no garantiza rentabilidad."
+        },
+        "generated_at": "2026-11-30T04:15:56.010236+00:00",
+        "total_seconds": 13.156000000191852,
+        "tool_names": [
+          "get_market_snapshot",
+          "get_portfolio_state",
+          "get_reference_signal"
+        ],
+        "metrics": [
+          {
+            "wall_seconds": 3.4060000001918525,
+            "total_duration_seconds": 3.4133887,
+            "load_duration_seconds": 0.004159,
+            "prompt_eval_duration_seconds": 0.069851,
+            "eval_duration_seconds": 3.31852,
+            "prompt_eval_count": 549,
+            "eval_count": 51
+          },
+          {
+            "wall_seconds": 9.702999999979511,
+            "total_duration_seconds": 9.689541,
+            "load_duration_seconds": 0.0099447,
+            "prompt_eval_duration_seconds": 3.935326,
+            "eval_duration_seconds": 5.719986,
+            "prompt_eval_count": 563,
+            "eval_count": 88
+          }
+        ],
+        "rounds": 1,
+        "tool_events": [
+          {
+            "name": "get_market_snapshot",
+            "status": "success"
+          },
+          {
+            "name": "get_portfolio_state",
+            "status": "success"
+          },
+          {
+            "name": "get_reference_signal",
+            "status": "success"
+          }
+        ],
+        "prompt_version": "011-prompt-v4",
+        "contextual_schema_version": "011.1-contextual-schema-v1",
+        "diagnostic_only": true
+      },
+      "valid": true,
+      "observed_total_seconds": 13.156000000191852,
+      "diagnostic_messages_synthetic_context_only": [
+        {
+          "phase": "tools",
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [
+              {
+                "id": "call_rxvr4id1",
+                "function": {
+                  "index": 0,
+                  "name": "get_market_snapshot",
+                  "arguments": {}
+                }
+              },
+              {
+                "id": "call_570mgm6v",
+                "function": {
+                  "index": 1,
+                  "name": "get_portfolio_state",
+                  "arguments": {}
+                }
+              },
+              {
+                "id": "call_2prthc9t",
+                "function": {
+                  "index": 2,
+                  "name": "get_reference_signal",
+                  "arguments": {}
+                }
+              }
+            ]
+          },
+          "metrics": {
+            "wall_seconds": 3.4060000001918525,
+            "total_duration_seconds": 3.4133887,
+            "load_duration_seconds": 0.004159,
+            "prompt_eval_duration_seconds": 0.069851,
+            "eval_duration_seconds": 3.31852,
+            "prompt_eval_count": 549,
+            "eval_count": 51
+          }
+        },
+        {
+          "phase": "prepared_final",
+          "message": {
+            "facts": {
+              "symbol": "BTCUSDT",
+              "required_candle_date": "2025-06-30",
+              "lstm_target_date": "2025-07-01",
+              "forecast_return": "-0.0021",
+              "forecast_percent": "-0.21",
+              "forecast_percent_text": "-0.21%",
+              "frozen_threshold_return": "0.0005",
+              "forecast_vs_threshold": "BELOW",
+              "forecast_above_threshold": false,
+              "close": "110",
+              "sma20": "100.5",
+              "close_vs_sma20": "ABOVE",
+              "close_above_sma20": true,
+              "sma20_distance": 0.0945273631840796,
+              "volatility20": 0.0006020022657392478,
+              "position": "CASH",
+              "cash": "50000",
+              "quantity_btc": "0",
+              "equity": "50000",
+              "reference_signal": "CASH",
+              "compatible_actions": [
+                "BUY",
+                "HOLD_CASH"
+              ]
+            },
+            "schema": {
+              "$defs": {
+                "Action": {
+                  "enum": [
+                    "BUY",
+                    "HOLD_CASH"
+                  ],
+                  "title": "Action",
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "$ref": "#/$defs/Action"
+                },
+                "symbol": {
+                  "const": "BTCUSDT",
+                  "title": "Symbol",
+                  "type": "string",
+                  "enum": [
+                    "BTCUSDT"
+                  ]
+                },
+                "candle_date": {
+                  "format": "date",
+                  "title": "Candle Date",
+                  "type": "string",
+                  "enum": [
+                    "2025-06-30"
+                  ]
+                },
+                "reason": {
+                  "maxLength": 1000,
+                  "minLength": 1,
+                  "title": "Reason",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "action",
+                "symbol",
+                "candle_date",
+                "reason"
+              ],
+              "title": "LLMProposal",
+              "type": "object"
+            }
+          },
+          "metrics": {}
+        },
+        {
+          "phase": "proposal",
+          "message": {
+            "role": "assistant",
+            "content": "{\"action\": \"HOLD_CASH\", \"symbol\": \"BTCUSDT\", \"candle_date\": \"2025-06-30\", \"reason\": \"forecast_percent_text '-0.21%' indica una caída esperada del 0.21%, lo que coincide con el estado de CASH actual. El pronóstico es incierto y no garantiza rentabilidad.\"}"
+          },
+          "metrics": {
+            "wall_seconds": 9.702999999979511,
+            "total_duration_seconds": 9.689541,
+            "load_duration_seconds": 0.0099447,
+            "prompt_eval_duration_seconds": 3.935326,
+            "eval_duration_seconds": 5.719986,
+            "prompt_eval_count": 563,
+            "eval_count": 88
+          }
+        }
+      ],
+      "prepared_final": {
+        "facts": {
+          "symbol": "BTCUSDT",
+          "required_candle_date": "2025-06-30",
+          "lstm_target_date": "2025-07-01",
+          "forecast_return": "-0.0021",
+          "forecast_percent": "-0.21",
+          "forecast_percent_text": "-0.21%",
+          "frozen_threshold_return": "0.0005",
+          "forecast_vs_threshold": "BELOW",
+          "forecast_above_threshold": false,
+          "close": "110",
+          "sma20": "100.5",
+          "close_vs_sma20": "ABOVE",
+          "close_above_sma20": true,
+          "sma20_distance": 0.0945273631840796,
+          "volatility20": 0.0006020022657392478,
+          "position": "CASH",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "equity": "50000",
+          "reference_signal": "CASH",
+          "compatible_actions": [
+            "BUY",
+            "HOLD_CASH"
+          ]
+        },
+        "schema": {
+          "$defs": {
+            "Action": {
+              "enum": [
+                "BUY",
+                "HOLD_CASH"
+              ],
+              "title": "Action",
+              "type": "string"
+            }
+          },
+          "additionalProperties": false,
+          "properties": {
+            "action": {
+              "$ref": "#/$defs/Action"
+            },
+            "symbol": {
+              "const": "BTCUSDT",
+              "title": "Symbol",
+              "type": "string",
+              "enum": [
+                "BTCUSDT"
+              ]
+            },
+            "candle_date": {
+              "format": "date",
+              "title": "Candle Date",
+              "type": "string",
+              "enum": [
+                "2025-06-30"
+              ]
+            },
+            "reason": {
+              "maxLength": 1000,
+              "minLength": 1,
+              "title": "Reason",
+              "type": "string"
+            }
+          },
+          "required": [
+            "action",
+            "symbol",
+            "candle_date",
+            "reason"
+          ],
+          "title": "LLMProposal",
+          "type": "object"
+        }
+      },
+      "native_tools_requested": [
+        "get_market_snapshot",
+        "get_portfolio_state",
+        "get_reference_signal"
+      ]
+    }
+  ],
+  "technical_pass": true,
+  "prompt_version": "011-prompt-v4",
+  "contextual_schema_version": "011.1-contextual-schema-v1",
+  "diagnostic_only": true,
+  "ollama_version": "0.40.19",
+  "installed_size_bytes": 1929912432,
+  "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "qwen2",
+    "families": [
+      "qwen2"
+    ],
+    "parameter_size": "3.1B",
+    "quantization_level": "Q4_K_M"
+  },
+  "capabilities": [
+    "completion",
+    "tools"
+  ],
+  "license_sha256": "b5c0e5cf74cf51af1ecbc4af597cfcd13fd9925611838884a681070838a14a50",
+  "running_models_before": {
+    "models": [
+      {
+        "name": "qwen2.5:3b-instruct-q4_K_M",
+        "model": "qwen2.5:3b-instruct-q4_K_M",
+        "size": 2168371280,
+        "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen2",
+          "families": [
+            "qwen2"
+          ],
+          "parameter_size": "3.1B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-11-29T22:19:56.2343023-06:00",
+        "size_vram": 0,
+        "context_length": 4096,
+        "runner": "llamacpp"
+      }
+    ]
+  },
+  "running_models_after": {
+    "models": [
+      {
+        "name": "qwen2.5:3b-instruct-q4_K_M",
+        "model": "qwen2.5:3b-instruct-q4_K_M",
+        "size": 2168371280,
+        "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen2",
+          "families": [
+            "qwen2"
+          ],
+          "parameter_size": "3.1B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-11-29T22:20:56.0092129-06:00",
+        "size_vram": 0,
+        "context_length": 4096,
+        "runner": "llamacpp"
+      }
+    ]
+  },
+  "qualitative_review": "pending"
+}

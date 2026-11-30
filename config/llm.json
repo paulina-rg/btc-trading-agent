@@ -1,0 +1,62 @@
+{
+  "tag": "qwen2.5:3b-instruct-q4_K_M",
+  "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "ollama_version": "0.40.19",
+  "family": "qwen2",
+  "quantization": "Q4_K_M",
+  "size_bytes": 1929912432,
+  "license": "Qwen Research License Agreement",
+  "license_sha256": "b5c0e5cf74cf51af1ecbc4af597cfcd13fd9925611838884a681070838a14a50",
+  "generation": {
+    "temperature": 0,
+    "num_ctx": 4096,
+    "num_predict": 512,
+    "num_gpu": 0,
+    "keep_alive": "5m"
+  },
+  "prompt_version": "011-prompt-v4",
+  "tools_version": "011-tools-v1",
+  "output_schema_version": "LLMProposal-007.1",
+  "selection_date": null,
+  "status": "not_selected_v4_qualitative_failures_pending_external_review",
+  "technical_criteria": "Six known regression and four fixed validation cases; exact symbol/date and two compatible actions; three native sources; 180 seconds per case; separate qualitative rubric required.",
+  "limitations": [
+    "Selection subject to external review",
+    "No financial evaluation or operational policy approval",
+    "Prompt v1 failed six of six cases: model supplied additional tool arguments; v2 explicitly requires empty arguments; all v1 evidence retained",
+    "Prompt v2 also failed six of six cases: it copied the initial context summary into tool arguments. v3 requests scoped empty-argument tools before presenting the summary.",
+    "Prompt v3: five of six valid proposals, wrong observed date and arithmetic contradiction in case 3; HOLD_CASH with existing BTC in case 4",
+    "No provisional or definitive model selection; external review pending",
+    "Numerical return-scale interpretation was not demonstrated by the reasons",
+    "7B not downloaded because available physical memory after unloading 3B was insufficient for its published weights plus runtime overhead",
+    "V4: all ten structurally/contextually valid, qualitative requirements fail; memory margin became very low. No further prompt versions without external review.",
+    "011.1 explicitly forbids alternate models and new prompt versions without external review; 7B not downloaded."
+  ],
+  "evaluation_date": "2026-11-29",
+  "previous_011_v3_results": {
+    "required_valid_proposals": 6,
+    "observed_valid_proposals": 5,
+    "native_sources_obtained_each_case": 3,
+    "wrong_observed_date_case": "synthetic-long-favorable",
+    "obvious_arithmetic_contradiction": "110 stated not above 100.5",
+    "position_action_inconsistency": "HOLD_CASH with existing BTC in synthetic-long-unfavorable"
+  },
+  "contextual_generation_schema_version": "011.1-contextual-schema-v1",
+  "operational_use_authorized": false,
+  "v4_evaluation": {
+    "regression": {
+      "technical": "6/6",
+      "qualitative_internal": "3/6"
+    },
+    "validation": {
+      "technical": "4/4",
+      "qualitative_internal": "0/4"
+    },
+    "memory_margin": "not certified: minimum available physical memory 289844 KiB",
+    "prompt_adjustments_after_validation": 0
+  },
+  "previous_011_alternative_7b": {
+    "downloaded": false,
+    "reason": "After unloading 3B, 4056400 KiB physical memory available; published 7B weights about 4.7 GB exceed that free memory before runtime/context overhead."
+  }
+}

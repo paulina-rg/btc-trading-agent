@@ -1,0 +1,65 @@
+{
+  "stage": "011.7",
+  "source_sha256": "7de8258093b94a2ccadd2c0f7ad41d29425b6a89244cc49efe19633bbb9e6e78",
+  "pass": true,
+  "allocated_context": 2048,
+  "input_tokens": [
+    597,
+    683
+  ],
+  "output_tokens": [
+    51,
+    105
+  ],
+  "cached_input_tokens": [
+    0,
+    3
+  ],
+  "uncached_input_tokens": [
+    597,
+    680
+  ],
+  "runner_truncation_flags": [
+    0,
+    0
+  ],
+  "full_final_facts_schema_and_messages_preserved": true,
+  "native_tools_requested_per_case": [
+    [
+      "get_market_snapshot",
+      "get_portfolio_state",
+      "get_reference_signal"
+    ]
+  ],
+  "thinking_field_present": [
+    false,
+    false
+  ],
+  "done_reasons": [
+    "stop",
+    "stop"
+  ],
+  "server_log_sha256": "de034ec76528c828fc8f76869c8dbd708e7b10e051aa99723c4d935f0715b581",
+  "server_log_excerpt": [
+    "srv    load_model: initializing, n_slots = 1, n_ctx_slot = 2048, kv_unified = 'false'",
+    "slot   load_model: id  0 | task -1 | new slot, n_ctx = 2048",
+    "time=2026-11-30T16:12:50.792-06:00 level=INFO source=sched.go:779 msg=\"loaded runners\" count=1",
+    "slot   operator(): id  0 | task 0 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 597",
+    "slot   operator(): id  0 | task 0 | cached n_tokens = 0, memory_seq_rm [0, end)",
+    "slot   operator(): id  0 | task 0 | cached n_tokens = 512, memory_seq_rm [512, end)",
+    "slot print_timing: id  0 | task 0 | prompt eval time =    9584.65 ms /   597 tokens (   16.05 ms per token,    62.29 tokens per second)",
+    "slot print_timing: id  0 | task 0 |        eval time =    4610.31 ms /    51 tokens (   92.21 ms per token,    10.85 tokens per second)",
+    "slot      release: id  0 | task 0 | stop processing: n_tokens = 647, truncated = 0",
+    "slot   operator(): id  0 | task 53 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 683",
+    "slot   operator(): id  0 | task 53 | cached n_tokens = 3, memory_seq_rm [3, end)",
+    "slot   operator(): id  0 | task 53 | cached n_tokens = 515, memory_seq_rm [515, end)",
+    "slot print_timing: id  0 | task 53 | prompt eval time =   11304.40 ms /   680 tokens (   16.62 ms per token,    60.15 tokens per second)",
+    "slot print_timing: id  0 | task 53 |        eval time =    9920.06 ms /   105 tokens (   95.39 ms per token,    10.48 tokens per second)",
+    "slot      release: id  0 | task 53 | stop processing: n_tokens = 787, truncated = 0"
+  ],
+  "limitations": [
+    "Context sufficient only for these observed requests; no guarantee for unexecuted cases.",
+    "Full prompt token counts include cache; no subtraction when checking allocated capacity.",
+    "Syntactically complete JSON does not imply coherent or stylistically complete reasons."
+  ]
+}

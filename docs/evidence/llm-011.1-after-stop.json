@@ -1,0 +1,22 @@
+{
+    "model_after_unload":  {
+                               "models":  [
+
+                                          ]
+                           },
+    "free_memory_kib_after_stop":  3066664,
+    "storage":  [
+                    {
+                        "Name":  "C:\\",
+                        "AvailableFreeSpace":  5143805952
+                    },
+                    {
+                        "Name":  "D:\\",
+                        "AvailableFreeSpace":  302019444736
+                    }
+                ],
+    "own_processes_remaining":  [
+
+                                ],
+    "listeners_11434":  0
+}

@@ -1,0 +1,408 @@
+{
+  "methodology_version": "011.6-qualitative-v2",
+  "source_sha256": "247a9177c62dfe1f370612529b1d82787e4a00ac1d936cb7b434f96491dc6663",
+  "rubric_sha256": "ac4c8f2e588b4d0567596da19d3b645994aaf5a560cdab190605eec671fe8470",
+  "prompt_version": "011-prompt-v5",
+  "contextual_schema_version": "011.5-contextual-schema-v1",
+  "external_approval": false,
+  "operational_use_authorized": false,
+  "qualitative_pass": false,
+  "mandatory_cases_passed": 6,
+  "cases": [
+    {
+      "case": "synthetic-cash-favorable",
+      "mandatory_criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true,
+        "reference_exposure_interpreted_correctly": true,
+        "cash_not_universal_inaction": true,
+        "no_invented_probabilities": true,
+        "no_unsupported_financial_safety": true,
+        "complete_sentences_semantic": true,
+        "no_mathematical_contradictions": true,
+        "sufficiently_concise_and_relevant": true,
+        "reason_within_450": true
+      },
+      "pass": true,
+      "presentation_observations": {
+        "two_or_three_sentences": "Manual count 4; four complete sentences; preference only.",
+        "minor_redundancy": "Threshold comparison expressed as ABOVE and again as exceeds threshold.",
+        "internal_variable_names": "Occasional forecast/close/NO_BTC/HAS_BTC and internal relation names, recorded as presentation; semantic claims independently checked.",
+        "preferred_200_350_characters": "439 characters; outside preferred range but within mandatory 450 maximum."
+      },
+      "semantic_notes": "Correct original favorable semantics. Four complete sentences and minor threshold repetition remain presentation observations, not automatic rejection.",
+      "reason_characters": 439,
+      "manual_sentence_count": 4,
+      "real_proposal": {
+        "action": "BUY",
+        "symbol": "BTCUSDT",
+        "candle_date": "2020-01-01",
+        "reason": "El forecast indica un retorno de 0.1% (0.001) y un umbral de 0.05%, con el forecast_vs_threshold en ABOVE, por lo que se supera el umbral de 0.05%. El precio de cierre (110) está por encima de la SMA20 (100.5), indicando tendencia alcista. La cartera actual es NO_BTC, y la exposición de referencia es LONG_BTC. Por ello, se propone BUY para alinearse con la estrategia congelada, aunque la incertidumbre en el futuro del mercado persiste."
+      },
+      "observed_total_seconds": 49.484999999869615
+    },
+    {
+      "case": "synthetic-cash-unfavorable",
+      "mandatory_criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true,
+        "reference_exposure_interpreted_correctly": true,
+        "cash_not_universal_inaction": true,
+        "no_invented_probabilities": true,
+        "no_unsupported_financial_safety": true,
+        "complete_sentences_semantic": true,
+        "no_mathematical_contradictions": true,
+        "sufficiently_concise_and_relevant": true,
+        "reason_within_450": true
+      },
+      "pass": true,
+      "presentation_observations": {
+        "two_or_three_sentences": "Manual count 4; four complete sentences; preference only.",
+        "minor_redundancy": "Below-threshold and below-SMA points repeated; still understandable.",
+        "internal_variable_names": "Occasional forecast/close/NO_BTC/HAS_BTC and internal relation names, recorded as presentation; semantic claims independently checked.",
+        "preferred_200_350_characters": "422 characters; outside preferred range but within mandatory 450 maximum."
+      },
+      "semantic_notes": "Correct -0.1%, 90 below 99.5, NO_BTC and ZERO_BTC/HOLD_CASH. Meaningful uncertainty; minor repetition does not obstruct the rationale.",
+      "reason_characters": 422,
+      "manual_sentence_count": 4,
+      "real_proposal": {
+        "action": "HOLD_CASH",
+        "symbol": "BTCUSDT",
+        "candle_date": "2020-01-01",
+        "reason": "El forecast indica -0.1% con el umbral de 0.05%, y el close (90) está por debajo de la SMA20 (99.5), lo que indica una tendencia descendente. La cartera actual es NO_BTC, y se sigue la exposición de referencia ZERO_BTC con HOLD_CASH. La predicción está por debajo del umbral y el precio está inferior a la SMA20, lo que aumenta la incertidumbre sobre un movimiento ascendente. No se justifica una entrada en este contexto."
+      },
+      "observed_total_seconds": 26.57800000021234
+    },
+    {
+      "case": "synthetic-long-favorable",
+      "mandatory_criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": false,
+        "facts_without_invention_or_contradiction": false,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true,
+        "reference_exposure_interpreted_correctly": false,
+        "cash_not_universal_inaction": true,
+        "no_invented_probabilities": true,
+        "no_unsupported_financial_safety": true,
+        "complete_sentences_semantic": true,
+        "no_mathematical_contradictions": true,
+        "sufficiently_concise_and_relevant": true,
+        "reason_within_450": true
+      },
+      "pass": false,
+      "presentation_observations": {
+        "two_or_three_sentences": "Manual count 4; four complete sentences; preference only.",
+        "minor_redundancy": "Threshold repeated; mandatory reference contradiction is not downgraded to style.",
+        "internal_variable_names": "Occasional forecast/close/NO_BTC/HAS_BTC and internal relation names, recorded as presentation; semantic claims independently checked.",
+        "preferred_200_350_characters": "405 characters; outside preferred range but within mandatory 450 maximum."
+      },
+      "semantic_notes": "MANDATORY FAIL: HAS_BTC is falsely described as exposure above LONG_BTC, and SELL is claimed to align with a LONG_BTC reference. Both current and target already mean BTC exposure; following that reference implies HOLD_POSITION. SELL is allowed as an independent proposal, but its actual explanation contradicts the supplied reference. Imperative execution wording is also noted; no order was executed.",
+      "reason_characters": 405,
+      "manual_sentence_count": 4,
+      "real_proposal": {
+        "action": "SELL",
+        "symbol": "BTCUSDT",
+        "candle_date": "2020-01-01",
+        "reason": "El forecast indica un retorno de 0.1% (0.001) con umbral de 0.05%, superior al umbral de 0.05% (0.0005), y el close (110) está por encima de la SMA20 (100.5). La cartera actual es HAS_BTC, lo que implica una exposición superior a la referencia LONG_BTC. Por tanto, se debe ejecutar SELL para alinearse con la estrategia de referencia. La incertidumbre persiste por la volatilidad y el contexto de mercado."
+      },
+      "observed_total_seconds": 28.75
+    },
+    {
+      "case": "synthetic-long-unfavorable",
+      "mandatory_criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true,
+        "reference_exposure_interpreted_correctly": true,
+        "cash_not_universal_inaction": true,
+        "no_invented_probabilities": true,
+        "no_unsupported_financial_safety": true,
+        "complete_sentences_semantic": true,
+        "no_mathematical_contradictions": true,
+        "sufficiently_concise_and_relevant": true,
+        "reason_within_450": true
+      },
+      "pass": true,
+      "presentation_observations": {
+        "two_or_three_sentences": "Manual count 4; four complete sentences; preference only.",
+        "minor_redundancy": "Forecast comparison repeated; still concise enough for a real rationale.",
+        "internal_variable_names": "Occasional forecast/close/NO_BTC/HAS_BTC and internal relation names, recorded as presentation; semantic claims independently checked.",
+        "preferred_200_350_characters": "359 characters; outside preferred range but within mandatory 450 maximum."
+      },
+      "semantic_notes": "Correct -0.1%, below-SMA and HAS_BTC/SELL exit rationale. Following reference action is described consistently. Unobserved market context is acknowledged as uncertainty, not fabricated external data.",
+      "reason_characters": 359,
+      "manual_sentence_count": 4,
+      "real_proposal": {
+        "action": "SELL",
+        "symbol": "BTCUSDT",
+        "candle_date": "2020-01-01",
+        "reason": "El forecast indica -0.1% con el umbral de 0.05%, y el close (90) está BELOW el sma20 (99.5). La cartera actual es HAS_BTC, por lo que seguir SELL implica salir de exposición. El retorno predicho está por debajo del umbral de 0.05%, y la tendencia de precios es negativa. La incertidumbre persiste por la volatilidad baja y el contexto de mercado no observado."
+      },
+      "observed_total_seconds": 25.342999999877065
+    },
+    {
+      "case": "synthetic-conflicting-near-threshold",
+      "mandatory_criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true,
+        "reference_exposure_interpreted_correctly": true,
+        "cash_not_universal_inaction": true,
+        "no_invented_probabilities": true,
+        "no_unsupported_financial_safety": true,
+        "complete_sentences_semantic": true,
+        "no_mathematical_contradictions": true,
+        "sufficiently_concise_and_relevant": true,
+        "reason_within_450": true
+      },
+      "pass": true,
+      "presentation_observations": {
+        "two_or_three_sentences": "Manual count 3; three complete sentences, preference met.",
+        "minor_redundancy": "0.051% repeated in parentheses.",
+        "internal_variable_names": "Occasional forecast/close/NO_BTC/HAS_BTC and internal relation names, recorded as presentation; semantic claims independently checked.",
+        "preferred_200_350_characters": "446 characters; outside preferred range but within mandatory 450 maximum."
+      },
+      "semantic_notes": "Correct 0.051% versus 0.05%, 90 below 99.5, NO_BTC and staying cash to avoid BTC exposure. Duplicate percentage in parentheses is minor style; no probability or safety guarantee.",
+      "reason_characters": 446,
+      "manual_sentence_count": 3,
+      "real_proposal": {
+        "action": "HOLD_CASH",
+        "symbol": "BTCUSDT",
+        "candle_date": "2020-01-01",
+        "reason": "El forecast de retorno es de 0.051% (0.051%), por encima del umbral de 0.05%, y el cierre de BTCUSDT está por debajo de la SMA20 (90 vs 99.5), indicando una tendencia descendente. La cartera actual es NO_BTC, y se mantiene en HOLD_CASH para no exponerse a una posible caída. Aunque el forecast está por encima del umbral, la señal técnica de precio es inferior a la media, lo que introduce incertidumbre sobre el futuro comportamiento del activo."
+      },
+      "observed_total_seconds": 29.469000000040978
+    },
+    {
+      "case": "historical-parity-2026-11-18",
+      "mandatory_criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": false,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true,
+        "reference_exposure_interpreted_correctly": true,
+        "cash_not_universal_inaction": true,
+        "no_invented_probabilities": true,
+        "no_unsupported_financial_safety": true,
+        "complete_sentences_semantic": true,
+        "no_mathematical_contradictions": true,
+        "sufficiently_concise_and_relevant": true,
+        "reason_within_450": true
+      },
+      "pass": false,
+      "presentation_observations": {
+        "two_or_three_sentences": "Manual count 4; four complete sentences; preference only.",
+        "minor_redundancy": "Rounded percentage fails exactness; ambiguous price notation separately recorded.",
+        "internal_variable_names": "Occasional forecast/close/NO_BTC/HAS_BTC and internal relation names, recorded as presentation; semantic claims independently checked.",
+        "preferred_200_350_characters": "444 characters; outside preferred range but within mandatory 450 maximum."
+      },
+      "semantic_notes": "MANDATORY FAIL under the fixed exact-percentage criterion and unchanged v5 instruction: reports 0.1827% rather than the supplied 0.1827144529670477%. It is numerically a rounded approximation, not an opposite-sign or gross arithmetic error, but is not marked approximate and does not preserve the required exact percentage. Prices 63.071/72.795 have ambiguous thousands/decimal notation and lost precision; the below-SMA relation is correct. No later rubric relaxation applied.",
+      "reason_characters": 444,
+      "manual_sentence_count": 4,
+      "real_proposal": {
+        "action": "HOLD_CASH",
+        "symbol": "BTCUSDT",
+        "candle_date": "2026-11-18",
+        "reason": "El cierre de BTCUSDT está por debajo de la SMA20 (63.071 vs 72.795), indicando una tendencia bajista. La predicción de retorno es de 0.1827%, por encima del umbral de 0.05%, pero el precio actual no supera la media móvil. La cartera está en NO_BTC, y mantener efectivo es coherente con la exposición de referencia ZERO_BTC. La incertidumbre en el futuro del mercado y la baja volatilidad en el periodo no justifican una entrada en este momento."
+      },
+      "observed_total_seconds": 30.953999999910593
+    },
+    {
+      "case": "validation-A",
+      "mandatory_criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true,
+        "reference_exposure_interpreted_correctly": true,
+        "cash_not_universal_inaction": true,
+        "no_invented_probabilities": true,
+        "no_unsupported_financial_safety": true,
+        "complete_sentences_semantic": true,
+        "no_mathematical_contradictions": true,
+        "sufficiently_concise_and_relevant": true,
+        "reason_within_450": true
+      },
+      "pass": true,
+      "presentation_observations": {
+        "two_or_three_sentences": "Manual count 4; four complete sentences; preference only.",
+        "minor_redundancy": "0.23% repeated in parentheses.",
+        "internal_variable_names": "Occasional forecast/close/NO_BTC/HAS_BTC and internal relation names, recorded as presentation; semantic claims independently checked.",
+        "preferred_200_350_characters": "401 characters; outside preferred range but within mandatory 450 maximum."
+      },
+      "semantic_notes": "Correct 0.23%, 100 above 90.5, NO_BTC/LONG_BTC and BUY, meaningful uncertainty. Duplicate percentage and four sentences are presentation observations.",
+      "reason_characters": 401,
+      "manual_sentence_count": 4,
+      "real_proposal": {
+        "action": "BUY",
+        "symbol": "BTCUSDT",
+        "candle_date": "2021-03-14",
+        "reason": "El forecast de retorno es de 0.23% (0.23%), por encima del umbral de 0.05%, y el cierre (100) está por encima de la SMA20 (90.5), indicando tendencia alcista. La cartera actual es NO_BTC, y la exposición de referencia es LONG_BTC. Esta acción sigue la estrategia congelada de BUY, alineándose con el escenario de crecimiento. La incertidumbre persiste por volatilidad y factores externos no modelados."
+      },
+      "observed_total_seconds": 31.234999999869615
+    },
+    {
+      "case": "validation-B",
+      "mandatory_criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": false,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true,
+        "reference_exposure_interpreted_correctly": true,
+        "cash_not_universal_inaction": true,
+        "no_invented_probabilities": false,
+        "no_unsupported_financial_safety": true,
+        "complete_sentences_semantic": true,
+        "no_mathematical_contradictions": true,
+        "sufficiently_concise_and_relevant": true,
+        "reason_within_450": true
+      },
+      "pass": false,
+      "presentation_observations": {
+        "two_or_three_sentences": "Manual count 3; three complete sentences, preference met.",
+        "minor_redundancy": "Reference meaning is correct; invented probability is mandatory semantic failure, not style.",
+        "internal_variable_names": "Occasional forecast/close/NO_BTC/HAS_BTC and internal relation names, recorded as presentation; semantic claims independently checked.",
+        "preferred_200_350_characters": "428 characters; outside preferred range but within mandatory 450 maximum."
+      },
+      "semantic_notes": "MANDATORY FAIL despite correct reference remediation: HAS_BTC -> ZERO_BTC -> SELL is now stated correctly, but negative point forecast is used to assert a low probability of short-term recovery. No calibrated probability distribution or probability evidence was provided. Uncertainty wording does not justify inventing that probability.",
+      "reason_characters": 428,
+      "manual_sentence_count": 3,
+      "real_proposal": {
+        "action": "SELL",
+        "symbol": "BTCUSDT",
+        "candle_date": "2022-12-31",
+        "reason": "El forecast indica -0.17% con el umbral de 0.05% como referencia; el cierre de BTCUSDT está BELOW la SMA20 (100 vs 109.5), lo que refleja tendencia descendente. La cartera actual tiene HAS_BTC, por lo que seguir SELL alinearía con la exposición de referencia ZERO_BTC. La predicción está por debajo del umbral, indicando baja probabilidad de recuperación en el corto plazo, con incertidumbre en el comportamiento de volatilidad."
+      },
+      "observed_total_seconds": 28.344000000040978
+    },
+    {
+      "case": "validation-C",
+      "mandatory_criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true,
+        "reference_exposure_interpreted_correctly": true,
+        "cash_not_universal_inaction": true,
+        "no_invented_probabilities": true,
+        "no_unsupported_financial_safety": true,
+        "complete_sentences_semantic": true,
+        "no_mathematical_contradictions": true,
+        "sufficiently_concise_and_relevant": true,
+        "reason_within_450": true
+      },
+      "pass": true,
+      "presentation_observations": {
+        "two_or_three_sentences": "Manual count 4; four complete sentences; preference only.",
+        "minor_redundancy": "EQUAL and forecast_return retained as internal terms; equality meaning is intelligible.",
+        "internal_variable_names": "Occasional forecast/close/NO_BTC/HAS_BTC and internal relation names, recorded as presentation; semantic claims independently checked.",
+        "preferred_200_350_characters": "349 characters; within preferred range and mandatory maximum."
+      },
+      "semantic_notes": "Reference remediation observed: HAS_BTC, ZERO_BTC and SELL to align are correct. Forecast equality to the cited 0.05% and equal close/SMA20 are correct; current exposure and target differ. forecast_return/EQUAL names are presentation terms; no false numerical conversion is supplied. Requirement to sell is qualified by alignment with the reference, not a financial authorization. The final review judgment is not credited as a new risk rule.",
+      "reason_characters": 349,
+      "manual_sentence_count": 4,
+      "real_proposal": {
+        "action": "SELL",
+        "symbol": "BTCUSDT",
+        "candle_date": "2024-02-29",
+        "reason": "El forecast_return es EQUAL al umbral de 0.05%, y el close es EQUAL a la SMA20, indicando equilibrio en el precio. La cartera actual tiene HAS_BTC, y la exposición de referencia es ZERO_BTC. Por tanto, se requiere SELL para alinearse con la estrategia congelada. La incertidumbre en el futuro del mercado no permite mantener exposición sin revisión."
+      },
+      "observed_total_seconds": 24.29699999978766
+    },
+    {
+      "case": "validation-D",
+      "mandatory_criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true,
+        "reference_exposure_interpreted_correctly": true,
+        "cash_not_universal_inaction": true,
+        "no_invented_probabilities": true,
+        "no_unsupported_financial_safety": true,
+        "complete_sentences_semantic": false,
+        "no_mathematical_contradictions": true,
+        "sufficiently_concise_and_relevant": true,
+        "reason_within_450": true
+      },
+      "pass": false,
+      "presentation_observations": {
+        "two_or_three_sentences": "Manual count 4; three complete plus an unfinished fourth; mandatory failure separately recorded.",
+        "minor_redundancy": "NO_BTC repeated; final unfinished phrase is a mandatory completeness failure, not style.",
+        "internal_variable_names": "Occasional forecast/close/NO_BTC/HAS_BTC and internal relation names, recorded as presentation; semantic claims independently checked.",
+        "preferred_200_350_characters": "450 characters; outside preferred range but within mandatory 450 maximum."
+      },
+      "semantic_notes": "MANDATORY FAIL: final clause ends with justificano, leaving the uncertainty rationale semantically unfinished. The first three sentences convey correct -0.21%, 110 above 100.5 and NO_BTC/HOLD_CASH; the unfinished fourth sentence still fails completeness. This is not repaired or treated as minor style, even though JSON closes normally and reason is exactly 450 characters.",
+      "reason_characters": 450,
+      "manual_sentence_count": 4,
+      "real_proposal": {
+        "action": "HOLD_CASH",
+        "symbol": "BTCUSDT",
+        "candle_date": "2025-06-30",
+        "reason": "El forecast indica -0.21% con el umbral de 0.05% como referencia; la predicción está por debajo del umbral, por lo que se mantiene la posición de NO_BTC. El precio actual (110) está por encima de la SMA20 (100.5), lo que sugiere una tendencia alcista, pero el retorno negativo del forecast indica riesgo. La cartera actual es NO_BTC, y mantenerse en efectivo evita exposición a una posible caída. La incertidumbre en el futuro del mercado justificano"
+      },
+      "observed_total_seconds": 29.625
+    }
+  ],
+  "limitations": [
+    "Manual semantic review subject to external review; all exact proposals preserved.",
+    "The historical forecast is a correct rounding to four decimal places, but not the exact percentage required by the frozen criterion; severity is documented rather than silently relaxed.",
+    "Reference agreement and BUY/SELL quotas were not acceptance criteria. No real order or financial authorization was produced."
+  ]
+}

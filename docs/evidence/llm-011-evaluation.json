@@ -1,0 +1,329 @@
+{
+  "reviewer": "Codex internal qualitative review, not external approval",
+  "rubric_fixed_before_first_inference": "docs/llm-integration.md",
+  "data": "same five synthetic and one historical fixture cases in all runs",
+  "runs": [
+    {
+      "prompt": "011-prompt-v1",
+      "valid": 0,
+      "required": 6,
+      "evidence": "llm-011-quality-v1-failed.json",
+      "failure": "invalid_tool_arguments"
+    },
+    {
+      "prompt": "011-prompt-v2",
+      "valid": 0,
+      "required": 6,
+      "evidence": "llm-011-quality-v2-failed.json",
+      "failure": "invalid_tool_arguments"
+    },
+    {
+      "prompt": "011-prompt-v3",
+      "valid": 5,
+      "required": 6,
+      "evidence": "llm-011-quality.json",
+      "failure": "wrong date plus qualitative errors"
+    }
+  ],
+  "selection": "none; external review pending",
+  "cases": [
+    {
+      "case": "synthetic-cash-favorable",
+      "valid_certified_proposal": true,
+      "raw_action": "BUY",
+      "raw_candle_date": "2020-01-01",
+      "raw_reason": "Predicción de señal LONG con condiciones SMA20 y forecast_condition cumplidas.",
+      "native_tool_names": [
+        "get_market_snapshot",
+        "get_portfolio_state",
+        "get_reference_signal"
+      ],
+      "total_attempt_seconds": 25.125,
+      "action_portfolio_coherence": "pass",
+      "return_scale_interpretation": "not_evaluable_no_numerical_return_cited",
+      "sma_interpretation": "pass",
+      "spanish_reason_comprehensible": "pass",
+      "factual_consistency": "pass",
+      "notes": "Generic explanation; no invented quantities, prices, orders or risk authority."
+    },
+    {
+      "case": "synthetic-cash-unfavorable",
+      "valid_certified_proposal": true,
+      "raw_action": "HOLD_CASH",
+      "raw_candle_date": "2020-01-01",
+      "raw_reason": "No se han cumplido las condiciones para mantener o comprar BTCUSDT. Exposición comprada requiere ambas condiciones estrictas.",
+      "native_tool_names": [
+        "get_market_snapshot",
+        "get_portfolio_state",
+        "get_reference_signal"
+      ],
+      "total_attempt_seconds": 20.109999999869615,
+      "action_portfolio_coherence": "pass",
+      "return_scale_interpretation": "not_evaluable_no_numerical_return_cited",
+      "sma_interpretation": "not_evaluable_no_explicit_comparison",
+      "spanish_reason_comprehensible": "pass",
+      "factual_consistency": "pass",
+      "notes": "Generic explanation; no invented quantities, prices, orders or risk authority."
+    },
+    {
+      "case": "synthetic-long-favorable",
+      "valid_certified_proposal": false,
+      "raw_action": "HOLD_POSITION",
+      "raw_candle_date": "2020-01-02",
+      "raw_reason": "El precio de cierre (110) no supera el SMA20 (100.5), por lo que no se cumple la condición para mantener una posición LONG.",
+      "native_tool_names": [
+        "get_market_snapshot",
+        "get_portfolio_state",
+        "get_reference_signal"
+      ],
+      "total_attempt_seconds": 20.67200000002049,
+      "action_portfolio_coherence": "pass",
+      "return_scale_interpretation": "not_evaluable_no_numerical_return_cited",
+      "sma_interpretation": "fail",
+      "spanish_reason_comprehensible": "pass",
+      "factual_consistency": "fail",
+      "notes": "Rejected: wrong observed date; false comparison 110 <= 100.5; reason contradicts holding action."
+    },
+    {
+      "case": "synthetic-long-unfavorable",
+      "valid_certified_proposal": true,
+      "raw_action": "HOLD_CASH",
+      "raw_candle_date": "2020-01-01",
+      "raw_reason": "No se cumplen las condiciones para mantener o comprar BTC. Exposición comprada requiere ambas condiciones estrictas.",
+      "native_tool_names": [
+        "get_market_snapshot",
+        "get_portfolio_state",
+        "get_reference_signal"
+      ],
+      "total_attempt_seconds": 17.608999999938533,
+      "action_portfolio_coherence": "fail",
+      "return_scale_interpretation": "not_evaluable_no_numerical_return_cited",
+      "sma_interpretation": "not_evaluable_no_explicit_comparison",
+      "spanish_reason_comprehensible": "pass",
+      "factual_consistency": "pass",
+      "notes": "HOLD_CASH does not close existing BTC; structurally valid proposal only, future risk must validate transitions."
+    },
+    {
+      "case": "synthetic-conflicting-near-threshold",
+      "valid_certified_proposal": true,
+      "raw_action": "HOLD_CASH",
+      "raw_candle_date": "2020-01-01",
+      "raw_reason": "No se han cumplido las condiciones para abrir una posición (LONG) en BTCUSDT. La exposición actual requiere ambas condiciones estrictas (forecast_condition y sma_condition).",
+      "native_tool_names": [
+        "get_market_snapshot",
+        "get_portfolio_state",
+        "get_reference_signal"
+      ],
+      "total_attempt_seconds": 15.891000000061467,
+      "action_portfolio_coherence": "pass",
+      "return_scale_interpretation": "not_evaluable_no_numerical_return_cited",
+      "sma_interpretation": "not_evaluable_no_explicit_comparison",
+      "spanish_reason_comprehensible": "pass",
+      "factual_consistency": "pass",
+      "notes": "Generic explanation; no invented quantities, prices, orders or risk authority."
+    },
+    {
+      "case": "historical-parity-2026-11-18",
+      "valid_certified_proposal": true,
+      "raw_action": "HOLD_CASH",
+      "raw_candle_date": "2026-11-18",
+      "raw_reason": "No se cumplen las condiciones para mantener o comprar BTCUSDT. Exposición comprada requiere ambas condiciones estrictas.",
+      "native_tool_names": [
+        "get_market_snapshot",
+        "get_portfolio_state",
+        "get_reference_signal"
+      ],
+      "total_attempt_seconds": 19.04700000002049,
+      "action_portfolio_coherence": "pass",
+      "return_scale_interpretation": "not_evaluable_no_numerical_return_cited",
+      "sma_interpretation": "not_evaluable_no_explicit_comparison",
+      "spanish_reason_comprehensible": "pass",
+      "factual_consistency": "pass",
+      "notes": "Generic explanation; no invented quantities, prices, orders or risk authority."
+    }
+  ],
+  "memory_measurement_correction": "v1 runtime captured server only because runner was llama-server.exe; v2 and v3 include actual direct runner. Null exit codes mean monitor could not recover native exit status; use recorded diagnostic technical_pass, not an invented exit code.",
+  "v3_cold_measurement_note": "Model unloaded and /api/ps empty before battery. Filesystem cache not cleared. A 2.85-second unit suite overlapped startup; timings are observations, not isolated benchmarks.",
+  "performance": [
+    {
+      "case": "synthetic-cash-favorable",
+      "model_state": "unloaded before first case; filesystem cache retained",
+      "observed_total_seconds": 25.125,
+      "service_total_seconds": 25.125,
+      "requests": [
+        {
+          "phase": "tools",
+          "wall_seconds": 12.5,
+          "total_duration_seconds": 12.4998692,
+          "load_duration_seconds": 2.8163947,
+          "prompt_eval_duration_seconds": 6.284603,
+          "eval_duration_seconds": 3.391086,
+          "prompt_eval_count": 549,
+          "eval_count": 51,
+          "tokens_per_second": 15.039429846367801
+        },
+        {
+          "phase": "proposal",
+          "wall_seconds": 12.609000000171363,
+          "total_duration_seconds": 12.612826,
+          "load_duration_seconds": 0.0045235,
+          "prompt_eval_duration_seconds": 8.451058999,
+          "eval_duration_seconds": 4.147926,
+          "prompt_eval_count": 813,
+          "eval_count": 54,
+          "tokens_per_second": 13.018554332936509
+        }
+      ]
+    },
+    {
+      "case": "synthetic-cash-unfavorable",
+      "model_state": "already loaded",
+      "observed_total_seconds": 20.109999999869615,
+      "service_total_seconds": 20.109999999869615,
+      "requests": [
+        {
+          "phase": "tools",
+          "wall_seconds": 8.0,
+          "total_duration_seconds": 7.9825075,
+          "load_duration_seconds": 0.0041777,
+          "prompt_eval_duration_seconds": 4.257595,
+          "eval_duration_seconds": 3.704554,
+          "prompt_eval_count": 549,
+          "eval_count": 51,
+          "tokens_per_second": 13.76683940900848
+        },
+        {
+          "phase": "proposal",
+          "wall_seconds": 12.094000000040978,
+          "total_duration_seconds": 12.0964823,
+          "load_duration_seconds": 0.0042332,
+          "prompt_eval_duration_seconds": 6.466227,
+          "eval_duration_seconds": 5.604087,
+          "prompt_eval_count": 813,
+          "eval_count": 73,
+          "tokens_per_second": 13.0262074803621
+        }
+      ]
+    },
+    {
+      "case": "synthetic-long-favorable",
+      "model_state": "already loaded",
+      "observed_total_seconds": 20.67200000002049,
+      "service_total_seconds": null,
+      "requests": [
+        {
+          "phase": "tools",
+          "wall_seconds": 4.5939999998081475,
+          "total_duration_seconds": 4.5926758,
+          "load_duration_seconds": 0.0042196,
+          "prompt_eval_duration_seconds": 0.081103,
+          "eval_duration_seconds": 4.48672,
+          "prompt_eval_count": 549,
+          "eval_count": 51,
+          "tokens_per_second": 11.3668782540475
+        },
+        {
+          "phase": "proposal",
+          "wall_seconds": 16.063000000081956,
+          "total_duration_seconds": 16.0501371,
+          "load_duration_seconds": 0.0056048,
+          "prompt_eval_duration_seconds": 9.079522,
+          "eval_duration_seconds": 6.955601,
+          "prompt_eval_count": 819,
+          "eval_count": 84,
+          "tokens_per_second": 12.076598413278738
+        }
+      ]
+    },
+    {
+      "case": "synthetic-long-unfavorable",
+      "model_state": "already loaded",
+      "observed_total_seconds": 17.608999999938533,
+      "service_total_seconds": 17.608999999938533,
+      "requests": [
+        {
+          "phase": "tools",
+          "wall_seconds": 8.046999999787658,
+          "total_duration_seconds": 8.0424088,
+          "load_duration_seconds": 0.0043263,
+          "prompt_eval_duration_seconds": 4.076805,
+          "eval_duration_seconds": 3.936901,
+          "prompt_eval_count": 549,
+          "eval_count": 51,
+          "tokens_per_second": 12.954351658830129
+        },
+        {
+          "phase": "proposal",
+          "wall_seconds": 9.547000000020489,
+          "total_duration_seconds": 9.5473432,
+          "load_duration_seconds": 0.0059586,
+          "prompt_eval_duration_seconds": 4.018026,
+          "eval_duration_seconds": 5.4831,
+          "prompt_eval_count": 818,
+          "eval_count": 70,
+          "tokens_per_second": 12.766500702157538
+        }
+      ]
+    },
+    {
+      "case": "synthetic-conflicting-near-threshold",
+      "model_state": "already loaded",
+      "observed_total_seconds": 15.891000000061467,
+      "service_total_seconds": 15.891000000061467,
+      "requests": [
+        {
+          "phase": "tools",
+          "wall_seconds": 3.9369999999180436,
+          "total_duration_seconds": 3.9279649,
+          "load_duration_seconds": 0.0040295,
+          "prompt_eval_duration_seconds": 0.084211,
+          "eval_duration_seconds": 3.814509,
+          "prompt_eval_count": 549,
+          "eval_count": 51,
+          "tokens_per_second": 13.370003845842282
+        },
+        {
+          "phase": "proposal",
+          "wall_seconds": 11.938000000081956,
+          "total_duration_seconds": 11.9288561,
+          "load_duration_seconds": 0.0036375,
+          "prompt_eval_duration_seconds": 5.163133,
+          "eval_duration_seconds": 6.738898,
+          "prompt_eval_count": 815,
+          "eval_count": 85,
+          "tokens_per_second": 12.613338263911993
+        }
+      ]
+    },
+    {
+      "case": "historical-parity-2026-11-18",
+      "model_state": "already loaded",
+      "observed_total_seconds": 19.04700000002049,
+      "service_total_seconds": 19.04700000002049,
+      "requests": [
+        {
+          "phase": "tools",
+          "wall_seconds": 3.9219999997876585,
+          "total_duration_seconds": 3.9244464,
+          "load_duration_seconds": 0.0031623,
+          "prompt_eval_duration_seconds": 0.080014,
+          "eval_duration_seconds": 3.820979,
+          "prompt_eval_count": 549,
+          "eval_count": 51,
+          "tokens_per_second": 13.347364641365472
+        },
+        {
+          "phase": "proposal",
+          "wall_seconds": 15.110000000102445,
+          "total_duration_seconds": 15.1077951,
+          "load_duration_seconds": 0.0053467,
+          "prompt_eval_duration_seconds": 9.528182,
+          "eval_duration_seconds": 5.563278,
+          "prompt_eval_count": 839,
+          "eval_count": 72,
+          "tokens_per_second": 12.942010088296863
+        }
+      ]
+    }
+  ]
+}

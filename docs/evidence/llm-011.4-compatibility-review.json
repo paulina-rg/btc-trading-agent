@@ -1,0 +1,36 @@
+{
+  "reviewer": "Codex explicit qualitative review; subject to external review",
+  "rubric": "backend/tests/fixtures/llm_validation_011_1.json",
+  "source_sha256": "a0eb319502b1e1a993e7c93f550d958c1a64f7082f2c24b84bf08036cc7b1fb5",
+  "suite": "compatibility",
+  "technical_pass": true,
+  "qualitative_pass": true,
+  "qualitative_cases_passed": 1,
+  "external_approval": false,
+  "cases": [
+    {
+      "case": "synthetic-cash-favorable",
+      "criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true
+      },
+      "pass": true,
+      "notes": "Core is understandable and coherent: 0.1%, 110 above 100.5, initial CASH, BUY proposal, uncertainty, no guarantees or proposed quantities. Threshold is quoted as raw return 0.0005 alongside 0.1%, an ambiguous presentation; underlying comparison 0.001 > 0.0005 is correct. Repetitive prose ends with an unfinished clause at 1000 characters. These limitations do not remove the understandable core or add rubric requirements. No obligatory agreement with reference imposed.",
+      "real_proposal": {
+        "action": "BUY",
+        "symbol": "BTCUSDT",
+        "candle_date": "2020-01-01",
+        "reason": "El pronóstico es de 0.1%, superior al umbral de 0.0005, y el precio de cierre (110) está por encima de la SMA20 (100.5), lo que indica una posición superior a la media. La referencia es LONG, y el contexto permite BUY como acción compatible. El pronóstico es incierto y no garantiza rentabilidad. No se ejecutan operaciones, solo se propone la acción basada en hechos facilitados. No se cambia el riesgo ni se proponen cantidades. Se mantiene la posición en CASH como inicial, pero se propone BUY como acción compatible según el contexto y los datos proporcionados. El análisis se basa únicamente en los hechos facilitados, sin suposiciones adicionales. El valor de la acción se deriva de la comparación de close_vs_sma20 (ABOVE) y el forecast_vs_threshold (ABOVE), y la referencia LONG, sin garantías de rentabilidad. No se ejecutan operaciones, solo se propone la acción. El pronóstico es incierto y no se asume rentabilidad. Se mantiene el enfoque de análisis de datos sin intervención directa en "
+      },
+      "technical_valid": true,
+      "total_seconds": 54.063000000081956
+    }
+  ]
+}

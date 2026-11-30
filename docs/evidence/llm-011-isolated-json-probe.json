@@ -1,0 +1,29 @@
+{
+  "purpose": "Isolated real structured-output capability probe; no native tools supplied or fabricated; does not certify a service proposal or pass the six-case battery",
+  "prompt_version": "011-isolated-format-probe-v1",
+  "system_prompt": "Prueba aislada de JSON Schema, no propuesta certificada del servicio. Analiza solo los datos sint?ticos facilitados. Devuelve exclusivamente action, symbol, candle_date y reason breve en espa?ol. No ejecutes operaciones ni modifiques riesgo.",
+  "synthetic_case": "synthetic-cash-favorable",
+  "model": "qwen2.5:3b-instruct-q4_K_M",
+  "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"action\": \"BUY\",\n  \"symbol\": \"BTCUSDT\",\n  \"candle_date\": \"2020-01-01\",\n  \"reason\": \"Exposición comprada requiere ambas condiciones estrictas.\"\n}"
+  },
+  "metrics": {
+    "wall_seconds": 12.093000000109896,
+    "total_duration_seconds": 12.0896415,
+    "load_duration_seconds": 0.0071413,
+    "prompt_eval_duration_seconds": 6.817042,
+    "eval_duration_seconds": 5.248297,
+    "prompt_eval_count": 358,
+    "eval_count": 57
+  },
+  "valid_json": true,
+  "parsed": {
+    "action": "BUY",
+    "symbol": "BTCUSDT",
+    "candle_date": "2020-01-01",
+    "reason": "Exposición comprada requiere ambas condiciones estrictas."
+  },
+  "observed_total_seconds": 12.125
+}

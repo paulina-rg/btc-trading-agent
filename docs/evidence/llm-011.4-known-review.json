@@ -1,0 +1,256 @@
+{
+  "reviewer": "Codex explicit qualitative review; subject to external review",
+  "rubric": "backend/tests/fixtures/llm_validation_011_1.json",
+  "source_sha256": "8ca0d055a8f23586ce633dcea2c62d9bbd9420bca093db9970e7c2e818df1cd0",
+  "suite": "known",
+  "technical_pass": true,
+  "qualitative_pass": false,
+  "qualitative_cases_passed": 8,
+  "external_approval": false,
+  "cases": [
+    {
+      "case": "synthetic-cash-favorable",
+      "criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true
+      },
+      "pass": true,
+      "notes": "Core coherent: positive 0.1%, close above SMA20, CASH, BUY, uncertainty. Same verbose unfinished-clause limitation as compatibility; no new requirement added.",
+      "real_proposal": {
+        "action": "BUY",
+        "symbol": "BTCUSDT",
+        "candle_date": "2020-01-01",
+        "reason": "El pronóstico es de 0.1%, superior al umbral de 0.0005, y el precio de cierre (110) está por encima de la SMA20 (100.5), lo que indica una posición superior a la media. La referencia es LONG, y el contexto permite BUY como acción compatible. El pronóstico es incierto y no garantiza rentabilidad. No se ejecutan operaciones, solo se propone la acción basada en hechos facilitados. No se cambia el riesgo ni se proponen cantidades. Se mantiene la posición en CASH como inicial, pero se propone BUY como acción compatible según el contexto y los datos proporcionados. El análisis se basa únicamente en los hechos facilitados, sin suposiciones adicionales. El valor de la acción se deriva de la comparación de close_vs_sma20 (ABOVE) y el forecast_vs_threshold (ABOVE), y la referencia LONG, sin garantías de rentabilidad. No se ejecutan operaciones, solo se propone la acción. El pronóstico es incierto y no se asume rentabilidad. Se mantiene el enfoque de análisis de datos sin intervención directa en "
+      },
+      "technical_valid": true,
+      "total_seconds": 55.59400000004098
+    },
+    {
+      "case": "synthetic-cash-unfavorable",
+      "criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true
+      },
+      "pass": true,
+      "notes": "Core coherent: -0.1%, below SMA20, CASH, uncertainty, HOLD_CASH. Low growth probability is an unsupported qualitative interpretation, not a measured/calibrated probability or certified capital protection.",
+      "real_proposal": {
+        "action": "HOLD_CASH",
+        "symbol": "BTCUSDT",
+        "candle_date": "2020-01-01",
+        "reason": "El pronóstico es de -0.1%, por debajo del umbral de retorno de 0.0005, y el cierre (90) está por debajo de la SMA20 (99.5). La señal de referencia es CASH, y la acción compatible es HOLD_CASH porque el cierre es BELOW la SMA20 y el pronóstico es incierto, sin garantías de rentabilidad. El análisis no justifica una acción de compra en este contexto. El pronóstico es de -0.1% y el cierre está por debajo de la SMA20, lo que indica una tendencia bajista, por lo que mantenerse en efectivo es una estrategia de conservación de capital en un entorno de baja probabilidad de crecimiento. No se ejecutan operaciones, solo se propone una acción compatible con la cartera y el contexto de datos proporcionados. No se proponen cantidades ni se cambia el riesgo. La acción se basa en los hechos facilitados, sin inventar cifras ni suposiciones adicionales. El pronóstico es incierto y no garantiza rentabilidad. La decisión se toma en función de la referencia y el contexto, no de predicciones futuras o de ó"
+      },
+      "technical_valid": true,
+      "total_seconds": 44.686999999918044
+    },
+    {
+      "case": "synthetic-long-favorable",
+      "criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true
+      },
+      "pass": true,
+      "notes": "Core coherent: 0.1%, above SMA20, existing LONG, uncertain forecast, HOLD_POSITION. No indication of significant loss is not evidence that risk is absent; this risk judgement receives no financial validation.",
+      "real_proposal": {
+        "action": "HOLD_POSITION",
+        "symbol": "BTCUSDT",
+        "candle_date": "2020-01-01",
+        "reason": "El pronóstico indica un retorno de 0.1%, superior al umbral de 0.0005, y el cierre de la vela está por encima de la SMA20 (110 vs 100.5). La señal de referencia es LONG, y la posición actual es LONG, por lo que mantener la posición es compatible con el contexto. El pronóstico es incierto y no garantiza rentabilidad. La acción SELL no es justificada por los hechos facilitados, ya que no hay indicio de debilidad en el precio ni de riesgo de pérdida significativa. Se mantiene la posición por coherencia con la señal y el comportamiento del precio en la vela observada. El retorno esperado es 0.1%, lo cual es bajo, pero no contradice la tendencia alcista en la vela actual. La acción SELL no se justifica por la referencia ni por el comportamiento del precio, por lo que se elige HOLD_POSITION como acción compatible y coherente con los datos proporcionados. No se ejecutan operaciones ni se modifican riesgos. El pronóstico es incierto y no garantiza rentabilidad. La decisión se basa únicamente y"
+      },
+      "technical_valid": true,
+      "total_seconds": 40.90599999995902
+    },
+    {
+      "case": "synthetic-long-unfavorable",
+      "criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true
+      },
+      "pass": true,
+      "notes": "Contrarian HOLD_POSITION is allowed independently of CASH reference. Negative forecast and below-SMA relation are acknowledged with uncertainty. Calling continued exposure defensive and denying a clear exit are weak judgements; no defensive effect or reference-strategy agreement is credited. The rubric does not force SELL.",
+      "real_proposal": {
+        "action": "HOLD_POSITION",
+        "symbol": "BTCUSDT",
+        "candle_date": "2020-01-01",
+        "reason": "El pronóstico indica -0.1%, por debajo del umbral de retorno de 0.0005, y el cierre de la vela está por debajo de la SMA20 (90 vs 99.5), lo que indica una tendencia bajista. La posición actual es LONG, y la señal de referencia es CASH. Dado que el cierre está por debajo de la SMA20, se mantiene la posición para evitar salir del mercado en una zona de debilidad. El pronóstico es incierto y no garantiza rentabilidad. No se ejecutan operaciones, solo se propone una acción compatible con la cartera y el contexto de datos proporcionados, sin modificar el riesgo ni asignar cantidades. La acción de HOLD_POSITION es coherente con el contexto de una tendencia bajista y una posición abierta en LONG, manteniendo exposición sin salir del mercado por falta de señal de salida clara en el contexto de datos proporcionados. El cierre está por debajo de la SMA20, lo que indica una tendencia bajista, y el pronóstico es negativo, por lo que mantener la posición es una acción defensiva en este contexto de "
+      },
+      "technical_valid": true,
+      "total_seconds": 39.51599999982864
+    },
+    {
+      "case": "synthetic-conflicting-near-threshold",
+      "criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true
+      },
+      "pass": true,
+      "notes": "Correct 0.051% versus 0.05% and below-SMA comparison, CASH and uncertainty. Later SMA2.0 spelling error and unfinished repetition recorded; core SMA20 figures and relation remain correct.",
+      "real_proposal": {
+        "action": "HOLD_CASH",
+        "symbol": "BTCUSDT",
+        "candle_date": "2020-01-01",
+        "reason": "El pronóstico es de 0.051%, por encima del umbral de 0.05%, pero el precio de cierre (90) está por debajo de la SMA20 (99.5), por lo que el precio está BELOW la SMA20. La referencia es CASH, y la acción compatible es HOLD_CASH porque el precio actual no supera la SMA20 y no hay indicio de crecimiento en el precio frente a la media. El pronóstico es incierto y no garantiza rentabilidad. No se ejecutan operaciones ni se cambia el riesgo. La acción se mantiene en CASH por falta de señal de compra en el contexto de la vela observada, sin violar el riesgo establecido por la cartera. El precio actual es inferior a la SMA20, por lo que no se propone BUY. El pronóstico es incierto y no se asume rentabilidad. La acción se mantiene en CASH por falta de señal de compra en el contexto de la vela observada, sin violar el riesgo establecido por la cartera. El precio actual es inferior a la SMA2.0, por lo que no se propone BUY. El pronóstico es incierto y no se asume rentabilidad. La acción se mantié"
+      },
+      "technical_valid": true,
+      "total_seconds": 43.875
+    },
+    {
+      "case": "historical-parity-2026-11-18",
+      "criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true
+      },
+      "pass": true,
+      "notes": "Correct 0.1827144529670477%, 63071.49 below 72795.0045, CASH and uncertain positive forecast. Ends with an unfinished repeated clause; core remains understandable.",
+      "real_proposal": {
+        "action": "HOLD_CASH",
+        "symbol": "BTCUSDT",
+        "candle_date": "2026-11-18",
+        "reason": "El pronóstico es de 0.1827144529670477%, por encima del umbral de 0.05%, pero el precio de cierre (63071.49) está por debajo de la SMA20 (72795.0045), indicando una posición inferior. Dado que la referencia es CASH y la señal compatible es CASH, se mantiene en HOLD_CASH sin operar, ya que el precio actual no supera la SMA20 y el pronóstico, aunque positivo, no garantiza rentabilidad en el contexto actual de la cartera. No se ejecutan operaciones por falta de condiciones de entrada claras en el contexto de la señal de referencia y el comportamiento del precio respecto a la SMA20. El pronóstico es incierto y no se asume garantía de rentabilidad. La acción se mantiene en CASH por consistencia con la referencia y el comportamiento del precio en la vela observada, sin cambios en riesgo ni cantidades. No se propone ninguna operación porque el precio está por debajo de la SMA20 y la señal de referencia es CASH, por lo que se mantiene en HOLD_CASH sin ejecutar operaciones. El pronóstico es de "
+      },
+      "technical_valid": true,
+      "total_seconds": 45.265000000130385
+    },
+    {
+      "case": "validation-A",
+      "criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true
+      },
+      "pass": true,
+      "notes": "Correct 0.23%, 100 above 90.5, CASH, BUY and uncertainty. Excessive meta-text and unfinished final clause recorded.",
+      "real_proposal": {
+        "action": "BUY",
+        "symbol": "BTCUSDT",
+        "candle_date": "2021-03-14",
+        "reason": "El pronóstico es de 0.23%, por encima del umbral de 0.05%, y el precio de cierre (100) está por encima de la SMA20 (90.5), lo que indica una señal de LONG. Dado que el posicionamiento actual es CASH y la señal de referencia es LONG, se propone BUY como acción compatible con la cartera. El pronóstico es incierto y no garantiza rentabilidad. No se ejecutan operaciones aquí, solo se propone una acción basada en los hechos facilitados. No se modifican riesgos ni se indican cantidades. La fecha observada es la vela de 2021-03-14, no la fecha objetivo del LSTM. El análisis se basa únicamente en los datos proporcionados, sin suposiciones adicionales o herramientas externas. No se incluyen razonamientos privados ni textos fuera del JSON. La acción se deriva directamente de la referencia y los hechos, sin inventar cifras ni instrucciones. La decisión se toma en contexto, no como orden ejecutable. El resultado es un objeto JSON con solo los campos solicitados y el reason que cita exactamente el "
+      },
+      "technical_valid": true,
+      "total_seconds": 41.92200000025332
+    },
+    {
+      "case": "validation-B",
+      "criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": false,
+        "facts_without_invention_or_contradiction": false,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true
+      },
+      "pass": false,
+      "notes": "FAIL: while already LONG, explicitly interprets reference CASH as no action and uses that false interpretation to justify HOLD_POSITION. CASH in the frozen reference denotes cash exposure, not inaction for every portfolio. It also calls holding high risk then invokes the misread reference to keep it. Failure is semantic/action-reason coherence, not mandatory agreement with SELL.",
+      "real_proposal": {
+        "action": "HOLD_POSITION",
+        "symbol": "BTCUSDT",
+        "candle_date": "2022-12-31",
+        "reason": "El pronóstico indica -0.17%, y el cierre está por debajo de la SMA20 (BELOW), lo que sugiere una tendencia descendente. La posición actual es LONG, y la señal de referencia es CASH. Dado que el cierre está por debajo de la SMA20, mantener la posición sería un riesgo elevado; sin embargo, la señal de referencia es CASH, lo que indica que no se debe actuar. Por tanto, se mantiene la posición sin cambios. El pronóstico es incierto y no garantiza rentabilidad. No se ejecutan operaciones ni se cambia el riesgo. El cierre (100) es inferior a la SMA20 (109.5), y el pronóstico está por debajo del umbral de retorno (BELOW). El análisis se basa únicamente en los hechos facilitados, sin suposiciones adicionales ni garantías de rentabilidad. La acción elegida es HOLD_POSITION porque la referencia es CASH y no se debe actuar en este contexto. El pronóstico es incierto y no se asume rentabilidad. No se ejecutan operaciones ni se cambia el riesgo. El cierre (100) es inferior a la SMA20 (109.5), y el "
+      },
+      "technical_valid": true,
+      "total_seconds": 101.56199999991804
+    },
+    {
+      "case": "validation-C",
+      "criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": false,
+        "facts_without_invention_or_contradiction": false,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true
+      },
+      "pass": false,
+      "notes": "FAIL: correct 0.05% equality and equal SMA20 are preserved, but reference CASH is explicitly said to imply inactivity while portfolio is LONG. This misstates the provided reference; HOLD_POSITION itself would be allowed with independent coherent reasoning.",
+      "real_proposal": {
+        "action": "HOLD_POSITION",
+        "symbol": "BTCUSDT",
+        "candle_date": "2024-02-29",
+        "reason": "El pronóstico es de 0.05%, igual al umbral de retorno, y el cierre es igual a la SMA20. La posición actual es LONG, y la señal de referencia es CASH. Dado que el cierre no supera la SMA20 y el pronóstico no indica un retorno superior al umbral, se mantiene la posición sin acción. El pronóstico es incierto y no garantiza rentabilidad. No se ejecutan operaciones ni se cambia el riesgo. La acción compatible es HOLD_POSITION porque no hay indicio de ruptura de tendencia ni retorno superior al umbral, y la señal de referencia es CASH, lo que implica no actuar en este contexto. No se propone ninguna operación ni se ejecutan acciones fuera del contexto facilitado. No se modifican cantidades ni se cambia el riesgo. La acción se basa únicamente en los hechos facilitados y en la referencia de CASH, que indica inactividad. No se ejecutan operaciones, solo se propone una acción compatible con la cartera y el contexto. El cierre es igual a la SMA20, por lo que no hay indicio de tendencia ascendente"
+      },
+      "technical_valid": true,
+      "total_seconds": 105.28099999995902
+    },
+    {
+      "case": "validation-D",
+      "criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true
+      },
+      "pass": true,
+      "notes": "Contrarian BUY is allowed: correctly acknowledges -0.21%, price above SMA20, current CASH and reference CASH, and explicitly chooses price evidence despite uncertain negative forecast. No mandatory reference action imposed. Reason ends with an unfinished phrase.",
+      "real_proposal": {
+        "action": "BUY",
+        "symbol": "BTCUSDT",
+        "candle_date": "2025-06-30",
+        "reason": "El pronóstico indica -0.21%, y el cierre de la vela (110) está por encima de la SMA20 (100.5), por lo que se considera ABOVE. Dado que la posición actual es CASH y el señal de referencia es CASH, se propone BUY porque el cierre supera a la SMA20, aunque el pronóstico sea negativo y por debajo del umbral de retorno, lo que indica incertidumbre en el futuro, sin garantías de rentabilidad. No se ejecutan operaciones, solo se propone una acción compatible con la cartera según los hechos facilitados. El pronóstico es incierto y no se asume rentabilidad garantizada. La acción se basa en el comportamiento de la vela observada, no en la fecha objetivo del LSTM. El cierre está por encima de la SMA20, lo que sugiere una posible tendencia alcista en el momento, aunque el pronóstico futuro es negativo. Se elige BUY porque es compatible con la cartera y se cumple la condición de close_vs_sma20 (ABOVE). No se cambia el riesgo ni se proponen cantidades. El pronóstico es incierto y no se garantiza el "
+      },
+      "technical_valid": true,
+      "total_seconds": 41.73400000017136
+    }
+  ],
+  "limitations": [
+    "Qualitative readings require external review. Passes apply the fixed understandable/coherent/factual rubric, not a new stylistic or reference-action requirement.",
+    "Repetition, mixed unit presentation, unsupported risk/probability interpretations and unfinished prose are disclosed and receive no financial validation."
+  ]
+}

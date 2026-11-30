@@ -1,0 +1,21 @@
+{
+    "preflight_samples":  [
+                              {
+                                  "available_kib":  5866852,
+                                  "utc":  "2026-11-30T20:01:10.6017790Z"
+                              },
+                              {
+                                  "available_kib":  5912052,
+                                  "utc":  "2026-11-30T20:01:11.8264799Z"
+                              },
+                              {
+                                  "available_kib":  5921392,
+                                  "utc":  "2026-11-30T20:01:12.8956910Z"
+                              }
+                          ],
+    "incident":  "precondition_identity_or_execution_failure",
+    "download_performed":  false,
+    "inference_started":  false,
+    "memory_after_cleanup_kib":  5925640,
+    "suite":  "compatibility"
+}

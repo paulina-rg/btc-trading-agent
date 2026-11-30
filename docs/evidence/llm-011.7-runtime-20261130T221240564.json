@@ -1,0 +1,946 @@
+{
+    "native_exit_code":  2,
+    "suite":  "compatibility",
+    "preflight_samples":  [
+                              {
+                                  "available_kib":  6282132,
+                                  "utc":  "2026-11-30T22:12:40.5706978Z"
+                              },
+                              {
+                                  "available_kib":  6282400,
+                                  "utc":  "2026-11-30T22:12:41.8011210Z"
+                              },
+                              {
+                                  "available_kib":  6276584,
+                                  "utc":  "2026-11-30T22:12:42.8945675Z"
+                              }
+                          ],
+    "diagnostic_process_started":  true,
+    "memory_after_cleanup_kib":  6365324,
+    "effective_options":  {
+                              "temperature":  0,
+                              "num_ctx":  2048,
+                              "num_predict":  512,
+                              "num_gpu":  0,
+                              "keep_alive":  "5m"
+                          },
+    "server_pid":  30108,
+    "storage_after":  [
+                          {
+                              "available_bytes":  5089710080,
+                              "drive":  "C:\\"
+                          },
+                          {
+                              "available_bytes":  298643546112,
+                              "drive":  "D:\\"
+                          }
+                      ],
+    "unload_exit_code":  0,
+    "incident":  null,
+    "server_record":  {
+                          "stdout":  "D:\\AI-Dev\\ollama\\logs\\serve-20261130T221243587.out.log",
+                          "pid":  30108,
+                          "stderr":  "D:\\AI-Dev\\ollama\\logs\\serve-20261130T221243587.err.log",
+                          "started_utc":  "2026-11-30T22:12:43.5920174Z",
+                          "executable":  "D:\\AI-Dev\\ollama\\app\\ollama.exe"
+                      },
+    "inference_started":  null,
+    "watch_samples":  [
+                          {
+                              "running_models":  {
+                                                     "models":  [
+
+                                                                ]
+                                                 },
+                              "available_kib":  6179936,
+                              "utc":  "2026-11-30T22:12:45.6878835Z",
+                              "working_set_bytes":  20156416,
+                              "private_bytes":  54468608
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+
+                                                                ]
+                                                 },
+                              "available_kib":  6160088,
+                              "utc":  "2026-11-30T22:12:46.9702328Z",
+                              "working_set_bytes":  20430848,
+                              "private_bytes":  54509568
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+
+                                                                ]
+                                                 },
+                              "available_kib":  6153820,
+                              "utc":  "2026-11-30T22:12:48.2096305Z",
+                              "working_set_bytes":  24104960,
+                              "private_bytes":  57278464
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+
+                                                                ]
+                                                 },
+                              "available_kib":  5233080,
+                              "utc":  "2026-11-30T22:12:49.4744250Z",
+                              "working_set_bytes":  1164480512,
+                              "private_bytes":  2624167936
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+
+                                                                ]
+                                                 },
+                              "available_kib":  3400888,
+                              "utc":  "2026-11-30T22:12:50.7420679Z",
+                              "working_set_bytes":  2883084288,
+                              "private_bytes":  3068612608
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+                                                                    {
+                                                                        "name":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "model":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "size":  2882021620,
+                                                                        "digest":  "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+                                                                        "details":  {
+                                                                                        "parent_model":  "",
+                                                                                        "format":  "gguf",
+                                                                                        "family":  "qwen3",
+                                                                                        "families":  [
+                                                                                                         "qwen3"
+                                                                                                     ],
+                                                                                        "parameter_size":  "4.0B",
+                                                                                        "quantization_level":  "Q4_K_M"
+                                                                                    },
+                                                                        "expires_at":  "2026-11-30T16:17:52.0076875-06:00",
+                                                                        "size_vram":  0,
+                                                                        "context_length":  2048,
+                                                                        "runner":  "llamacpp"
+                                                                    }
+                                                                ]
+                                                 },
+                              "available_kib":  3360180,
+                              "utc":  "2026-11-30T22:12:52.0131075Z",
+                              "working_set_bytes":  2967044096,
+                              "private_bytes":  3074957312
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+                                                                    {
+                                                                        "name":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "model":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "size":  2882021620,
+                                                                        "digest":  "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+                                                                        "details":  {
+                                                                                        "parent_model":  "",
+                                                                                        "format":  "gguf",
+                                                                                        "family":  "qwen3",
+                                                                                        "families":  [
+                                                                                                         "qwen3"
+                                                                                                     ],
+                                                                                        "parameter_size":  "4.0B",
+                                                                                        "quantization_level":  "Q4_K_M"
+                                                                                    },
+                                                                        "expires_at":  "2026-11-30T16:17:53.2731134-06:00",
+                                                                        "size_vram":  0,
+                                                                        "context_length":  2048,
+                                                                        "runner":  "llamacpp"
+                                                                    }
+                                                                ]
+                                                 },
+                              "available_kib":  3354224,
+                              "utc":  "2026-11-30T22:12:53.2783135Z",
+                              "working_set_bytes":  2967052288,
+                              "private_bytes":  3074957312
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+                                                                    {
+                                                                        "name":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "model":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "size":  2882021620,
+                                                                        "digest":  "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+                                                                        "details":  {
+                                                                                        "parent_model":  "",
+                                                                                        "format":  "gguf",
+                                                                                        "family":  "qwen3",
+                                                                                        "families":  [
+                                                                                                         "qwen3"
+                                                                                                     ],
+                                                                                        "parameter_size":  "4.0B",
+                                                                                        "quantization_level":  "Q4_K_M"
+                                                                                    },
+                                                                        "expires_at":  "2026-11-30T16:17:54.5393665-06:00",
+                                                                        "size_vram":  0,
+                                                                        "context_length":  2048,
+                                                                        "runner":  "llamacpp"
+                                                                    }
+                                                                ]
+                                                 },
+                              "available_kib":  3356112,
+                              "utc":  "2026-11-30T22:12:54.5399287Z",
+                              "working_set_bytes":  2967052288,
+                              "private_bytes":  3074957312
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+                                                                    {
+                                                                        "name":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "model":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "size":  2882021620,
+                                                                        "digest":  "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+                                                                        "details":  {
+                                                                                        "parent_model":  "",
+                                                                                        "format":  "gguf",
+                                                                                        "family":  "qwen3",
+                                                                                        "families":  [
+                                                                                                         "qwen3"
+                                                                                                     ],
+                                                                                        "parameter_size":  "4.0B",
+                                                                                        "quantization_level":  "Q4_K_M"
+                                                                                    },
+                                                                        "expires_at":  "2026-11-30T16:17:55.7870607-06:00",
+                                                                        "size_vram":  0,
+                                                                        "context_length":  2048,
+                                                                        "runner":  "llamacpp"
+                                                                    }
+                                                                ]
+                                                 },
+                              "available_kib":  3356468,
+                              "utc":  "2026-11-30T22:12:55.7916810Z",
+                              "working_set_bytes":  2967052288,
+                              "private_bytes":  3074957312
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+                                                                    {
+                                                                        "name":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "model":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "size":  2882021620,
+                                                                        "digest":  "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+                                                                        "details":  {
+                                                                                        "parent_model":  "",
+                                                                                        "format":  "gguf",
+                                                                                        "family":  "qwen3",
+                                                                                        "families":  [
+                                                                                                         "qwen3"
+                                                                                                     ],
+                                                                                        "parameter_size":  "4.0B",
+                                                                                        "quantization_level":  "Q4_K_M"
+                                                                                    },
+                                                                        "expires_at":  "2026-11-30T16:17:57.0388761-06:00",
+                                                                        "size_vram":  0,
+                                                                        "context_length":  2048,
+                                                                        "runner":  "llamacpp"
+                                                                    }
+                                                                ]
+                                                 },
+                              "available_kib":  3354820,
+                              "utc":  "2026-11-30T22:12:57.0446994Z",
+                              "working_set_bytes":  2967052288,
+                              "private_bytes":  3074957312
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+                                                                    {
+                                                                        "name":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "model":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "size":  2882021620,
+                                                                        "digest":  "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+                                                                        "details":  {
+                                                                                        "parent_model":  "",
+                                                                                        "format":  "gguf",
+                                                                                        "family":  "qwen3",
+                                                                                        "families":  [
+                                                                                                         "qwen3"
+                                                                                                     ],
+                                                                                        "parameter_size":  "4.0B",
+                                                                                        "quantization_level":  "Q4_K_M"
+                                                                                    },
+                                                                        "expires_at":  "2026-11-30T16:17:58.2951002-06:00",
+                                                                        "size_vram":  0,
+                                                                        "context_length":  2048,
+                                                                        "runner":  "llamacpp"
+                                                                    }
+                                                                ]
+                                                 },
+                              "available_kib":  3355552,
+                              "utc":  "2026-11-30T22:12:58.2956053Z",
+                              "working_set_bytes":  2967052288,
+                              "private_bytes":  3074957312
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+                                                                    {
+                                                                        "name":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "model":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "size":  2882021620,
+                                                                        "digest":  "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+                                                                        "details":  {
+                                                                                        "parent_model":  "",
+                                                                                        "format":  "gguf",
+                                                                                        "family":  "qwen3",
+                                                                                        "families":  [
+                                                                                                         "qwen3"
+                                                                                                     ],
+                                                                                        "parameter_size":  "4.0B",
+                                                                                        "quantization_level":  "Q4_K_M"
+                                                                                    },
+                                                                        "expires_at":  "2026-11-30T16:17:59.5447019-06:00",
+                                                                        "size_vram":  0,
+                                                                        "context_length":  2048,
+                                                                        "runner":  "llamacpp"
+                                                                    }
+                                                                ]
+                                                 },
+                              "available_kib":  3356932,
+                              "utc":  "2026-11-30T22:12:59.5452082Z",
+                              "working_set_bytes":  2967068672,
+                              "private_bytes":  3074957312
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+                                                                    {
+                                                                        "name":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "model":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "size":  2882021620,
+                                                                        "digest":  "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+                                                                        "details":  {
+                                                                                        "parent_model":  "",
+                                                                                        "format":  "gguf",
+                                                                                        "family":  "qwen3",
+                                                                                        "families":  [
+                                                                                                         "qwen3"
+                                                                                                     ],
+                                                                                        "parameter_size":  "4.0B",
+                                                                                        "quantization_level":  "Q4_K_M"
+                                                                                    },
+                                                                        "expires_at":  "2026-11-30T16:18:00.8225699-06:00",
+                                                                        "size_vram":  0,
+                                                                        "context_length":  2048,
+                                                                        "runner":  "llamacpp"
+                                                                    }
+                                                                ]
+                                                 },
+                              "available_kib":  3348352,
+                              "utc":  "2026-11-30T22:13:00.8280054Z",
+                              "working_set_bytes":  2969051136,
+                              "private_bytes":  3076784128
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+                                                                    {
+                                                                        "name":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "model":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "size":  2882021620,
+                                                                        "digest":  "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+                                                                        "details":  {
+                                                                                        "parent_model":  "",
+                                                                                        "format":  "gguf",
+                                                                                        "family":  "qwen3",
+                                                                                        "families":  [
+                                                                                                         "qwen3"
+                                                                                                     ],
+                                                                                        "parameter_size":  "4.0B",
+                                                                                        "quantization_level":  "Q4_K_M"
+                                                                                    },
+                                                                        "expires_at":  "2026-11-30T16:18:02.1060731-06:00",
+                                                                        "size_vram":  0,
+                                                                        "context_length":  2048,
+                                                                        "runner":  "llamacpp"
+                                                                    }
+                                                                ]
+                                                 },
+                              "available_kib":  3394524,
+                              "utc":  "2026-11-30T22:13:02.1114126Z",
+                              "working_set_bytes":  2969202688,
+                              "private_bytes":  3077001216
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+                                                                    {
+                                                                        "name":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "model":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "size":  2882021620,
+                                                                        "digest":  "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+                                                                        "details":  {
+                                                                                        "parent_model":  "",
+                                                                                        "format":  "gguf",
+                                                                                        "family":  "qwen3",
+                                                                                        "families":  [
+                                                                                                         "qwen3"
+                                                                                                     ],
+                                                                                        "parameter_size":  "4.0B",
+                                                                                        "quantization_level":  "Q4_K_M"
+                                                                                    },
+                                                                        "expires_at":  "2026-11-30T16:18:03.3888114-06:00",
+                                                                        "size_vram":  0,
+                                                                        "context_length":  2048,
+                                                                        "runner":  "llamacpp"
+                                                                    }
+                                                                ]
+                                                 },
+                              "available_kib":  3391208,
+                              "utc":  "2026-11-30T22:13:03.3942299Z",
+                              "working_set_bytes":  2969264128,
+                              "private_bytes":  3077009408
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+                                                                    {
+                                                                        "name":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "model":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "size":  2882021620,
+                                                                        "digest":  "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+                                                                        "details":  {
+                                                                                        "parent_model":  "",
+                                                                                        "format":  "gguf",
+                                                                                        "family":  "qwen3",
+                                                                                        "families":  [
+                                                                                                         "qwen3"
+                                                                                                     ],
+                                                                                        "parameter_size":  "4.0B",
+                                                                                        "quantization_level":  "Q4_K_M"
+                                                                                    },
+                                                                        "expires_at":  "2026-11-30T16:18:04.6607335-06:00",
+                                                                        "size_vram":  0,
+                                                                        "context_length":  2048,
+                                                                        "runner":  "llamacpp"
+                                                                    }
+                                                                ]
+                                                 },
+                              "available_kib":  3389480,
+                              "utc":  "2026-11-30T22:13:04.6666659Z",
+                              "working_set_bytes":  2969264128,
+                              "private_bytes":  3077009408
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+                                                                    {
+                                                                        "name":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "model":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "size":  2882021620,
+                                                                        "digest":  "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+                                                                        "details":  {
+                                                                                        "parent_model":  "",
+                                                                                        "format":  "gguf",
+                                                                                        "family":  "qwen3",
+                                                                                        "families":  [
+                                                                                                         "qwen3"
+                                                                                                     ],
+                                                                                        "parameter_size":  "4.0B",
+                                                                                        "quantization_level":  "Q4_K_M"
+                                                                                    },
+                                                                        "expires_at":  "2026-11-30T16:18:05.0067738-06:00",
+                                                                        "size_vram":  0,
+                                                                        "context_length":  2048,
+                                                                        "runner":  "llamacpp"
+                                                                    }
+                                                                ]
+                                                 },
+                              "available_kib":  3314284,
+                              "utc":  "2026-11-30T22:13:05.8975189Z",
+                              "working_set_bytes":  3063459840,
+                              "private_bytes":  3170988032
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+                                                                    {
+                                                                        "name":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "model":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "size":  2882021620,
+                                                                        "digest":  "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+                                                                        "details":  {
+                                                                                        "parent_model":  "",
+                                                                                        "format":  "gguf",
+                                                                                        "family":  "qwen3",
+                                                                                        "families":  [
+                                                                                                         "qwen3"
+                                                                                                     ],
+                                                                                        "parameter_size":  "4.0B",
+                                                                                        "quantization_level":  "Q4_K_M"
+                                                                                    },
+                                                                        "expires_at":  "2026-11-30T16:18:05.0067738-06:00",
+                                                                        "size_vram":  0,
+                                                                        "context_length":  2048,
+                                                                        "runner":  "llamacpp"
+                                                                    }
+                                                                ]
+                                                 },
+                              "available_kib":  3307192,
+                              "utc":  "2026-11-30T22:13:07.1432030Z",
+                              "working_set_bytes":  3063463936,
+                              "private_bytes":  3170988032
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+                                                                    {
+                                                                        "name":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "model":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "size":  2882021620,
+                                                                        "digest":  "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+                                                                        "details":  {
+                                                                                        "parent_model":  "",
+                                                                                        "format":  "gguf",
+                                                                                        "family":  "qwen3",
+                                                                                        "families":  [
+                                                                                                         "qwen3"
+                                                                                                     ],
+                                                                                        "parameter_size":  "4.0B",
+                                                                                        "quantization_level":  "Q4_K_M"
+                                                                                    },
+                                                                        "expires_at":  "2026-11-30T16:18:05.0067738-06:00",
+                                                                        "size_vram":  0,
+                                                                        "context_length":  2048,
+                                                                        "runner":  "llamacpp"
+                                                                    }
+                                                                ]
+                                                 },
+                              "available_kib":  3312640,
+                              "utc":  "2026-11-30T22:13:08.3837179Z",
+                              "working_set_bytes":  3063463936,
+                              "private_bytes":  3170988032
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+                                                                    {
+                                                                        "name":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "model":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "size":  2882021620,
+                                                                        "digest":  "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+                                                                        "details":  {
+                                                                                        "parent_model":  "",
+                                                                                        "format":  "gguf",
+                                                                                        "family":  "qwen3",
+                                                                                        "families":  [
+                                                                                                         "qwen3"
+                                                                                                     ],
+                                                                                        "parameter_size":  "4.0B",
+                                                                                        "quantization_level":  "Q4_K_M"
+                                                                                    },
+                                                                        "expires_at":  "2026-11-30T16:18:05.0067738-06:00",
+                                                                        "size_vram":  0,
+                                                                        "context_length":  2048,
+                                                                        "runner":  "llamacpp"
+                                                                    }
+                                                                ]
+                                                 },
+                              "available_kib":  3310808,
+                              "utc":  "2026-11-30T22:13:09.6297574Z",
+                              "working_set_bytes":  3063463936,
+                              "private_bytes":  3170988032
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+                                                                    {
+                                                                        "name":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "model":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "size":  2882021620,
+                                                                        "digest":  "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+                                                                        "details":  {
+                                                                                        "parent_model":  "",
+                                                                                        "format":  "gguf",
+                                                                                        "family":  "qwen3",
+                                                                                        "families":  [
+                                                                                                         "qwen3"
+                                                                                                     ],
+                                                                                        "parameter_size":  "4.0B",
+                                                                                        "quantization_level":  "Q4_K_M"
+                                                                                    },
+                                                                        "expires_at":  "2026-11-30T16:18:05.0067738-06:00",
+                                                                        "size_vram":  0,
+                                                                        "context_length":  2048,
+                                                                        "runner":  "llamacpp"
+                                                                    }
+                                                                ]
+                                                 },
+                              "available_kib":  3310792,
+                              "utc":  "2026-11-30T22:13:10.8727575Z",
+                              "working_set_bytes":  3063463936,
+                              "private_bytes":  3170988032
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+                                                                    {
+                                                                        "name":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "model":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "size":  2882021620,
+                                                                        "digest":  "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+                                                                        "details":  {
+                                                                                        "parent_model":  "",
+                                                                                        "format":  "gguf",
+                                                                                        "family":  "qwen3",
+                                                                                        "families":  [
+                                                                                                         "qwen3"
+                                                                                                     ],
+                                                                                        "parameter_size":  "4.0B",
+                                                                                        "quantization_level":  "Q4_K_M"
+                                                                                    },
+                                                                        "expires_at":  "2026-11-30T16:18:05.0067738-06:00",
+                                                                        "size_vram":  0,
+                                                                        "context_length":  2048,
+                                                                        "runner":  "llamacpp"
+                                                                    }
+                                                                ]
+                                                 },
+                              "available_kib":  3317476,
+                              "utc":  "2026-11-30T22:13:12.1278628Z",
+                              "working_set_bytes":  3063463936,
+                              "private_bytes":  3170988032
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+                                                                    {
+                                                                        "name":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "model":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "size":  2882021620,
+                                                                        "digest":  "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+                                                                        "details":  {
+                                                                                        "parent_model":  "",
+                                                                                        "format":  "gguf",
+                                                                                        "family":  "qwen3",
+                                                                                        "families":  [
+                                                                                                         "qwen3"
+                                                                                                     ],
+                                                                                        "parameter_size":  "4.0B",
+                                                                                        "quantization_level":  "Q4_K_M"
+                                                                                    },
+                                                                        "expires_at":  "2026-11-30T16:18:05.0067738-06:00",
+                                                                        "size_vram":  0,
+                                                                        "context_length":  2048,
+                                                                        "runner":  "llamacpp"
+                                                                    }
+                                                                ]
+                                                 },
+                              "available_kib":  3301108,
+                              "utc":  "2026-11-30T22:13:13.3879830Z",
+                              "working_set_bytes":  3063517184,
+                              "private_bytes":  3171037184
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+                                                                    {
+                                                                        "name":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "model":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "size":  2882021620,
+                                                                        "digest":  "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+                                                                        "details":  {
+                                                                                        "parent_model":  "",
+                                                                                        "format":  "gguf",
+                                                                                        "family":  "qwen3",
+                                                                                        "families":  [
+                                                                                                         "qwen3"
+                                                                                                     ],
+                                                                                        "parameter_size":  "4.0B",
+                                                                                        "quantization_level":  "Q4_K_M"
+                                                                                    },
+                                                                        "expires_at":  "2026-11-30T16:18:05.0067738-06:00",
+                                                                        "size_vram":  0,
+                                                                        "context_length":  2048,
+                                                                        "runner":  "llamacpp"
+                                                                    }
+                                                                ]
+                                                 },
+                              "available_kib":  3313032,
+                              "utc":  "2026-11-30T22:13:14.7387473Z",
+                              "working_set_bytes":  3063517184,
+                              "private_bytes":  3171037184
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+                                                                    {
+                                                                        "name":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "model":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "size":  2882021620,
+                                                                        "digest":  "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+                                                                        "details":  {
+                                                                                        "parent_model":  "",
+                                                                                        "format":  "gguf",
+                                                                                        "family":  "qwen3",
+                                                                                        "families":  [
+                                                                                                         "qwen3"
+                                                                                                     ],
+                                                                                        "parameter_size":  "4.0B",
+                                                                                        "quantization_level":  "Q4_K_M"
+                                                                                    },
+                                                                        "expires_at":  "2026-11-30T16:18:05.0067738-06:00",
+                                                                        "size_vram":  0,
+                                                                        "context_length":  2048,
+                                                                        "runner":  "llamacpp"
+                                                                    }
+                                                                ]
+                                                 },
+                              "available_kib":  3304548,
+                              "utc":  "2026-11-30T22:13:15.9940542Z",
+                              "working_set_bytes":  3063525376,
+                              "private_bytes":  3171045376
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+                                                                    {
+                                                                        "name":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "model":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "size":  2882021620,
+                                                                        "digest":  "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+                                                                        "details":  {
+                                                                                        "parent_model":  "",
+                                                                                        "format":  "gguf",
+                                                                                        "family":  "qwen3",
+                                                                                        "families":  [
+                                                                                                         "qwen3"
+                                                                                                     ],
+                                                                                        "parameter_size":  "4.0B",
+                                                                                        "quantization_level":  "Q4_K_M"
+                                                                                    },
+                                                                        "expires_at":  "2026-11-30T16:18:05.0067738-06:00",
+                                                                        "size_vram":  0,
+                                                                        "context_length":  2048,
+                                                                        "runner":  "llamacpp"
+                                                                    }
+                                                                ]
+                                                 },
+                              "available_kib":  3307068,
+                              "utc":  "2026-11-30T22:13:17.2675336Z",
+                              "working_set_bytes":  3066269696,
+                              "private_bytes":  3174637568
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+                                                                    {
+                                                                        "name":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "model":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "size":  2882021620,
+                                                                        "digest":  "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+                                                                        "details":  {
+                                                                                        "parent_model":  "",
+                                                                                        "format":  "gguf",
+                                                                                        "family":  "qwen3",
+                                                                                        "families":  [
+                                                                                                         "qwen3"
+                                                                                                     ],
+                                                                                        "parameter_size":  "4.0B",
+                                                                                        "quantization_level":  "Q4_K_M"
+                                                                                    },
+                                                                        "expires_at":  "2026-11-30T16:18:05.0067738-06:00",
+                                                                        "size_vram":  0,
+                                                                        "context_length":  2048,
+                                                                        "runner":  "llamacpp"
+                                                                    }
+                                                                ]
+                                                 },
+                              "available_kib":  3298716,
+                              "utc":  "2026-11-30T22:13:18.5384319Z",
+                              "working_set_bytes":  3066286080,
+                              "private_bytes":  3174653952
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+                                                                    {
+                                                                        "name":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "model":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "size":  2882021620,
+                                                                        "digest":  "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+                                                                        "details":  {
+                                                                                        "parent_model":  "",
+                                                                                        "format":  "gguf",
+                                                                                        "family":  "qwen3",
+                                                                                        "families":  [
+                                                                                                         "qwen3"
+                                                                                                     ],
+                                                                                        "parameter_size":  "4.0B",
+                                                                                        "quantization_level":  "Q4_K_M"
+                                                                                    },
+                                                                        "expires_at":  "2026-11-30T16:18:05.0067738-06:00",
+                                                                        "size_vram":  0,
+                                                                        "context_length":  2048,
+                                                                        "runner":  "llamacpp"
+                                                                    }
+                                                                ]
+                                                 },
+                              "available_kib":  3296472,
+                              "utc":  "2026-11-30T22:13:19.8246626Z",
+                              "working_set_bytes":  3066286080,
+                              "private_bytes":  3174653952
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+                                                                    {
+                                                                        "name":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "model":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "size":  2882021620,
+                                                                        "digest":  "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+                                                                        "details":  {
+                                                                                        "parent_model":  "",
+                                                                                        "format":  "gguf",
+                                                                                        "family":  "qwen3",
+                                                                                        "families":  [
+                                                                                                         "qwen3"
+                                                                                                     ],
+                                                                                        "parameter_size":  "4.0B",
+                                                                                        "quantization_level":  "Q4_K_M"
+                                                                                    },
+                                                                        "expires_at":  "2026-11-30T16:18:05.0067738-06:00",
+                                                                        "size_vram":  0,
+                                                                        "context_length":  2048,
+                                                                        "runner":  "llamacpp"
+                                                                    }
+                                                                ]
+                                                 },
+                              "available_kib":  3301432,
+                              "utc":  "2026-11-30T22:13:21.1180996Z",
+                              "working_set_bytes":  3066294272,
+                              "private_bytes":  3174653952
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+                                                                    {
+                                                                        "name":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "model":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "size":  2882021620,
+                                                                        "digest":  "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+                                                                        "details":  {
+                                                                                        "parent_model":  "",
+                                                                                        "format":  "gguf",
+                                                                                        "family":  "qwen3",
+                                                                                        "families":  [
+                                                                                                         "qwen3"
+                                                                                                     ],
+                                                                                        "parameter_size":  "4.0B",
+                                                                                        "quantization_level":  "Q4_K_M"
+                                                                                    },
+                                                                        "expires_at":  "2026-11-30T16:18:05.0067738-06:00",
+                                                                        "size_vram":  0,
+                                                                        "context_length":  2048,
+                                                                        "runner":  "llamacpp"
+                                                                    }
+                                                                ]
+                                                 },
+                              "available_kib":  3303372,
+                              "utc":  "2026-11-30T22:13:22.3842800Z",
+                              "working_set_bytes":  3066302464,
+                              "private_bytes":  3174662144
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+                                                                    {
+                                                                        "name":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "model":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "size":  2882021620,
+                                                                        "digest":  "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+                                                                        "details":  {
+                                                                                        "parent_model":  "",
+                                                                                        "format":  "gguf",
+                                                                                        "family":  "qwen3",
+                                                                                        "families":  [
+                                                                                                         "qwen3"
+                                                                                                     ],
+                                                                                        "parameter_size":  "4.0B",
+                                                                                        "quantization_level":  "Q4_K_M"
+                                                                                    },
+                                                                        "expires_at":  "2026-11-30T16:18:05.0067738-06:00",
+                                                                        "size_vram":  0,
+                                                                        "context_length":  2048,
+                                                                        "runner":  "llamacpp"
+                                                                    }
+                                                                ]
+                                                 },
+                              "available_kib":  3303064,
+                              "utc":  "2026-11-30T22:13:23.6653271Z",
+                              "working_set_bytes":  3066302464,
+                              "private_bytes":  3174662144
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+                                                                    {
+                                                                        "name":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "model":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "size":  2882021620,
+                                                                        "digest":  "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+                                                                        "details":  {
+                                                                                        "parent_model":  "",
+                                                                                        "format":  "gguf",
+                                                                                        "family":  "qwen3",
+                                                                                        "families":  [
+                                                                                                         "qwen3"
+                                                                                                     ],
+                                                                                        "parameter_size":  "4.0B",
+                                                                                        "quantization_level":  "Q4_K_M"
+                                                                                    },
+                                                                        "expires_at":  "2026-11-30T16:18:05.0067738-06:00",
+                                                                        "size_vram":  0,
+                                                                        "context_length":  2048,
+                                                                        "runner":  "llamacpp"
+                                                                    }
+                                                                ]
+                                                 },
+                              "available_kib":  3307752,
+                              "utc":  "2026-11-30T22:13:24.9377388Z",
+                              "working_set_bytes":  3066302464,
+                              "private_bytes":  3174662144
+                          },
+                          {
+                              "running_models":  {
+                                                     "models":  [
+                                                                    {
+                                                                        "name":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "model":  "qwen3:4b-instruct-2507-q4_K_M",
+                                                                        "size":  2882021620,
+                                                                        "digest":  "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+                                                                        "details":  {
+                                                                                        "parent_model":  "",
+                                                                                        "format":  "gguf",
+                                                                                        "family":  "qwen3",
+                                                                                        "families":  [
+                                                                                                         "qwen3"
+                                                                                                     ],
+                                                                                        "parameter_size":  "4.0B",
+                                                                                        "quantization_level":  "Q4_K_M"
+                                                                                    },
+                                                                        "expires_at":  "2026-11-30T16:18:05.0067738-06:00",
+                                                                        "size_vram":  0,
+                                                                        "context_length":  2048,
+                                                                        "runner":  "llamacpp"
+                                                                    }
+                                                                ]
+                                                 },
+                              "available_kib":  3306228,
+                              "utc":  "2026-11-30T22:13:26.2237484Z",
+                              "working_set_bytes":  3066003456,
+                              "private_bytes":  3173695488
+                          }
+                      ],
+    "download_performed":  false
+}

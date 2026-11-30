@@ -1,5 +1,49 @@
 # Arquitectura objetivo
 
+## Consolidación 011.8 — componente LLM aprobado, sin operación
+
+ADR-012 aprobado externamente por la responsable solo para selección fundamentada
+011.7, Qwen3 2048 grounded-v1. El backend ofrece ambas acciones y construye los
+textos; el LLM selecciona acción/texto; el validador exige pareja exacta. Python
+no selecciona la acción ni ejecuta referencia u órdenes. El perfil/evidencia
+experimental permanecen intactos, incluidos sus indicadores false y fecha null.
+
+No se aprueban las versiones libres. Son pendientes el gateway autenticado,
+riesgo, Paper, ciclo/scheduler, persistencia operativa de contexto/herramientas/
+opciones/propuesta, reconstrucción integral y dashboard. La futura integración
+requerirá configuración operativa expresamente autorizada. [Informe](llm-011.8-review.md).
+[Rúbrica y roadmap](academic-rubric.md); no se implementa 012 en esta consolidación.
+
+## Prompt 011.7 - selección fundamentada independiente
+
+Resultados reales: compatibilidad 1/1, conocidos 10/10 y E-H 4/4 válidos y
+fundamentados; todas las selecciones coincidieron con la referencia. Cero reparaciones,
+truncamiento o aborto; RAM mínima 3.053 GiB. 933 pruebas por cada modo, sin fallos.
+Propuesta solo para revisión externa de selección restringida, sin aprobación operativa.
+
+Nueva arquitectura: herramientas reales -> hechos verificados -> dos textos
+construidos por backend -> selección de acción y texto completo por Qwen3 ->
+validación independiente de pertenencia y correspondencia. Sin fallback o reparación.
+Ambas acciones compatibles siempre disponibles, orden alfabético independiente
+de referencia. El texto no es redacción libre ni evidencia de razonamiento privado.
+Perfil grounded-v1 separado; v4/v5 y evidencia histórica intactos. Límites 2048,
+512, 180 s, 4.75/1.5 GiB y CPU conservados. Sin autorización financiera.
+[Informe 011.7](llm-011.7-review.md). ADR-012 pendiente de revisión externa.
+
+
+## Servicio LLM interno — Prompt 011, bajo revisión
+
+`app/llm/{config,client,errors,context,prompts,tools,validation,service,diagnostics}.py`
+separa transporte local restringido, identidad fijada, contexto preparado protegido,
+tool calling nativo y generación JSON con contrato aprobado. Herramientas sin E/S,
+conversaciones aisladas, límites de tiempo/tamaño y errores explícitos sin fallback.
+No se conecta a FastAPI, SQLite, MEXC, cartera operativa ni ejecución. No hay endpoint
+LLM ni autenticación del gateway todavía. [Diseño y límites](llm-integration.md).
+Flujo real observado con v3: 5/6 propuestas válidas; 3B sin seleccionar por fallos de
+fecha/calidad. La validación estructural no aplica transiciones financieras: un
+HOLD_CASH con BTC puede pasar el esquema y deberá rechazarse por el futuro riesgo.
+Los apartados siguientes conservan el estado histórico de las etapas anteriores.
+
 ## Inferencia aprobada — Prompts 010/010.1, consolidación 010.2
 
 ADR-011 aprobado tras revisión externa satisfactoria comunicada por la responsable.

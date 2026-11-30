@@ -1,0 +1,55 @@
+{
+  "compatibility": {
+    "runtime_source": "llm-011.7-runtime-20261130T221240564.json",
+    "report_source": "llm-011.7-compatibility.json",
+    "server_load_start": "2026-11-30T16:12:48.273000-06:00",
+    "server_load_complete": "2026-11-30T16:12:50.792000-06:00",
+    "min_during_load_sampled_kib": 3400888,
+    "load_sample_count": 2,
+    "min_after_load_sampled_kib": 3296472,
+    "min_entire_python_guard_bytes": 3374469120,
+    "min_entire_controller_kib": 3296472,
+    "entry_samples_kib": [
+      6282132,
+      6282400,
+      6276584
+    ],
+    "before_model_load_bytes": [
+      6303498240
+    ],
+    "working_set_combined_peak_bytes": 3066302464,
+    "private_combined_peak_bytes": 3174662144,
+    "memory_after_cleanup_kib": 6365324,
+    "case_seconds": {
+      "synthetic-cash-favorable": 38.04699999978766
+    },
+    "ollama_memory": {
+      "models": [
+        {
+          "name": "qwen3:4b-instruct-2507-q4_K_M",
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "size": 2882021620,
+          "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen3",
+            "families": [
+              "qwen3"
+            ],
+            "parameter_size": "4.0B",
+            "quantization_level": "Q4_K_M"
+          },
+          "expires_at": "2026-11-30T16:18:26.2704501-06:00",
+          "size_vram": 0,
+          "context_length": 2048,
+          "runner": "llamacpp"
+        }
+      ]
+    },
+    "native_child_exit": 2,
+    "incident": null,
+    "unload_exit": 0,
+    "sampling_limitations": "CIM roughly every 1.2 seconds; load/inference partition from timestamped server startup. Discrete minima are sampled, not continuous guarantees; working/private are combined peaks, not exclusive model footprint."
+  }
+}

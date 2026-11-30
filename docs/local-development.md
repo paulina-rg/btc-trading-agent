@@ -1,5 +1,33 @@
 # Desarrollo local
 
+## Consolidación 011.8 — reproducción offline desde Git
+
+Componente seleccionado arquitectónicamente: Qwen3 2048 grounded-v1; únicamente
+diagnóstico, sin autorización operativa. El perfil 011.7 congelado no cambia sus
+indicadores históricos. Esta consolidación **no arranca Ollama ni repite inferencias**.
+
+Las evidencias y fuentes vinculadas por SHA conservan bytes con reglas exactas
+`/ruta -text !eol` en .gitattributes, sin desactivar normalización global ni tocar
+reglas LSTM. No ejecutar renormalización indiscriminada. La utilidad aislada
+`scripts/verify-llm-git-reproducibility.py` recupera el índice en un directorio
+nuevo bajo D: y ejecuta los tres evaluadores con el intérprete .venv existente,
+sin copiar el entorno o instalar dependencias. Véase [certificación](llm-011.8-review.md).
+Los comandos de inferencia antiguos siguientes son antecedentes reproducibles,
+no una instrucción de arrancar servidor durante 011.8.
+
+## Ollama explícito — Prompt 011
+
+CLI independiente oficial en D:, sin PATH global ni servicio automático. Iniciar
+desde raíz con `& .\scripts\start-ollama.ps1`; comprobar PID, loopback y log cloud.
+Parar exclusivamente el proceso propio con `& .\scripts\stop-ollama.ps1` después de
+liberar el modelo mediante CLI local. No se requiere SDK ni nuevas dependencias.
+Identidad fija en `config/llm.json`; no se actualiza automáticamente el digest.
+Desde backend: `..\.venv\Scripts\python.exe -m app.llm.diagnostics --output ../docs/evidence/llm-011-quality.json`
+solo por invocación voluntaria y con servidor preparado. No sobrescribir evidencias
+históricas al repetir: elegir otro nombre. Suite Pytest offline, sin servidor requerido.
+[Rutas, variables de proceso, alternativa manual y límites](llm-integration.md).
+No cambiar política PowerShell, firewall, credenciales ni configuración global.
+
 ## Consolidación 010.2
 
 Integración 010/010.1 y ADR-011 aprobados externamente. Entorno oficial conservado:

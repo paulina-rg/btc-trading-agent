@@ -1,0 +1,19 @@
+﻿{
+    "free_physical_memory_kib_after_unload":  4056400,
+    "candidate_7b":  "not downloaded or loaded; published weights about 4.7 GB exceed current free physical memory before context/runtime overhead",
+    "unloaded_models":  {
+                            "models":  [
+
+                                       ]
+                        },
+    "storage":  [
+                    {
+                        "Name":  "C:\\",
+                        "AvailableFreeSpace":  5158060032
+                    },
+                    {
+                        "Name":  "D:\\",
+                        "AvailableFreeSpace":  302140297216
+                    }
+                ]
+}

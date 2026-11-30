@@ -1,0 +1,46 @@
+{
+  "stage": "011.4",
+  "profile": "qwen3-4b-2048",
+  "inference_started": true,
+  "model_loaded": true,
+  "download_performed": false,
+  "compatibility": {
+    "completed": 1,
+    "technical_pass": true,
+    "qualitative_pass": true,
+    "context_pass": true,
+    "memory_pass": true,
+    "assessor_exit_code": 0
+  },
+  "known": {
+    "completed": 10,
+    "technical_cases_passed": 10,
+    "technical_pass": true,
+    "qualitative_cases_passed": 8,
+    "qualitative_pass": false,
+    "qualitative_failures": [
+      "validation-B",
+      "validation-C"
+    ],
+    "context_pass": true,
+    "memory_pass": true,
+    "assessor_exit_code": 1
+  },
+  "new_E_H": {
+    "executed": false,
+    "reason": "Known qualitative gate failed; no inference attempted.",
+    "production_gate_verified_blocked_without_inference": true
+  },
+  "total_completed_proposals": 11,
+  "distinct_known_contexts": 10,
+  "operational_use_authorized": false,
+  "model_selected": false,
+  "adr_012": "pending_external_review",
+  "selection": "pending_external_review",
+  "limitations": [
+    "Qualitative rubric applied explicitly, subject to external review.",
+    "Repetitive unfinished prose and unsupported risk/probability interpretations disclosed in per-case reviews.",
+    "Model and context differ from archived 3B evaluation; no isolated model comparison.",
+    "Actual initial RAM exceeded 6 GiB; successful execution does not establish hardware safety at the 4.75 GiB boundary."
+  ]
+}

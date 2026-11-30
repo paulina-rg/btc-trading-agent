@@ -1,0 +1,74 @@
+{
+  "stage": "011.4",
+  "source_sha256": "a0eb319502b1e1a993e7c93f550d958c1a64f7082f2c24b84bf08036cc7b1fb5",
+  "pass": true,
+  "allocated_context": 2048,
+  "api_ps_context_length": 2048,
+  "input_tokens": [
+    597,
+    559
+  ],
+  "output_tokens": [
+    51,
+    313
+  ],
+  "cached_input_tokens": [
+    0,
+    3
+  ],
+  "uncached_input_tokens": [
+    597,
+    556
+  ],
+  "input_plus_output": [
+    648,
+    872
+  ],
+  "input_plus_maximum_generation": [
+    1109,
+    1071
+  ],
+  "max_generation": 512,
+  "done_reasons": [
+    "stop",
+    "stop"
+  ],
+  "runner_truncation_flags": [
+    0,
+    0
+  ],
+  "full_final_facts_schema_and_messages_preserved": true,
+  "native_tools_all_three_executed": true,
+  "thinking_field_present": [
+    false,
+    false
+  ],
+  "server_log_sha256": "fddcdded8c37bf8fd3df22292a181276f9612ad6a4dbbf7b71be99a8e3991c30",
+  "server_log_excerpt": [
+    "srv    load_model: initializing, n_slots = 1, n_ctx_slot = 2048, kv_unified = 'false'",
+    "slot   load_model: id  0 | task -1 | new slot, n_ctx = 2048",
+    "time=2026-11-30T14:57:18.978-06:00 level=INFO source=sched.go:779 msg=\"loaded runners\" count=1",
+    "slot   operator(): id  0 | task 0 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 597",
+    "slot   operator(): id  0 | task 0 | cached n_tokens = 0, memory_seq_rm [0, end)",
+    "slot   operator(): id  0 | task 0 | cached n_tokens = 512, memory_seq_rm [512, end)",
+    "slot print_timing: id  0 | task 0 | prompt eval time =    8666.05 ms /   597 tokens (   14.52 ms per token,    68.89 tokens per second)",
+    "slot print_timing: id  0 | task 0 |        eval time =    4359.65 ms /    51 tokens (   87.19 ms per token,    11.47 tokens per second)",
+    "slot      release: id  0 | task 0 | stop processing: n_tokens = 647, truncated = 0",
+    "slot   operator(): id  0 | task 53 | new prompt, n_ctx_slot = 2048, n_keep = 4, task.n_tokens = 559",
+    "slot   operator(): id  0 | task 53 | cached n_tokens = 3, memory_seq_rm [3, end)",
+    "slot   operator(): id  0 | task 53 | cached n_tokens = 515, memory_seq_rm [515, end)",
+    "slot print_timing: id  0 | task 53 | prompt eval time =    8619.32 ms /   556 tokens (   15.50 ms per token,    64.51 tokens per second)",
+    "slot print_timing: id  0 | task 53 |        eval time =   30039.24 ms /   313 tokens (   96.28 ms per token,    10.39 tokens per second)",
+    "slot      release: id  0 | task 53 | stop processing: n_tokens = 871, truncated = 0"
+  ],
+  "documentation_sources": [
+    "https://docs.ollama.com/context-length",
+    "https://docs.ollama.com/faq",
+    "https://docs.ollama.com/api/chat"
+  ],
+  "limitations": [
+    "Sufficient for these two actual requests only; no guarantee for unexecuted cases.",
+    "Second request 559 total input tokens: 3 cached and 556 uncached.",
+    "JSON stop and truncated=0 do not guarantee polished prose: reason ends with an unfinished clause."
+  ]
+}

@@ -1,0 +1,886 @@
+{
+  "diagnostic_version": "011-v1",
+  "generated_at": "2026-11-30T00:02:48.743634+00:00",
+  "data": "five synthetic cases; parity fixture; all portfolios synthetic",
+  "base_url": "http://127.0.0.1:11434",
+  "model": "qwen2.5:3b-instruct-q4_K_M",
+  "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "cases": [
+    {
+      "case": "synthetic-cash-favorable",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2020-01-01",
+          "close": "110",
+          "sma20": "100.5",
+          "sma20_distance": 0.0945273631840795,
+          "volatility20": 0.0006020022657392478,
+          "predicted_return": 0.001,
+          "target_date": "2020-01-02",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": null,
+          "equity": "50000",
+          "position": "CASH"
+        },
+        "reference": {
+          "date": "2020-01-01",
+          "threshold": 0.0005,
+          "forecast_condition": true,
+          "sma_condition": true,
+          "signal": "LONG",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "result": {
+        "proposal": {
+          "action": "BUY",
+          "symbol": "BTCUSDT",
+          "candle_date": "2020-01-01",
+          "reason": "Predicción de señal LONG con condiciones SMA20 y forecast_condition cumplidas."
+        },
+        "generated_at": "2026-11-30T00:03:13.892464+00:00",
+        "total_seconds": 25.125,
+        "tool_names": [
+          "get_market_snapshot",
+          "get_portfolio_state",
+          "get_reference_signal"
+        ],
+        "metrics": [
+          {
+            "wall_seconds": 12.5,
+            "total_duration_seconds": 12.4998692,
+            "load_duration_seconds": 2.8163947,
+            "prompt_eval_duration_seconds": 6.284603,
+            "eval_duration_seconds": 3.391086,
+            "prompt_eval_count": 549,
+            "eval_count": 51
+          },
+          {
+            "wall_seconds": 12.609000000171363,
+            "total_duration_seconds": 12.612826,
+            "load_duration_seconds": 0.0045235,
+            "prompt_eval_duration_seconds": 8.451058999,
+            "eval_duration_seconds": 4.147926,
+            "prompt_eval_count": 813,
+            "eval_count": 54
+          }
+        ],
+        "rounds": 1,
+        "tool_events": [
+          {
+            "name": "get_market_snapshot",
+            "status": "success"
+          },
+          {
+            "name": "get_portfolio_state",
+            "status": "success"
+          },
+          {
+            "name": "get_reference_signal",
+            "status": "success"
+          }
+        ],
+        "prompt_version": "011-prompt-v3"
+      },
+      "valid": true,
+      "observed_total_seconds": 25.125,
+      "diagnostic_messages_synthetic_context_only": [
+        {
+          "phase": "tools",
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [
+              {
+                "id": "call_db27vtgg",
+                "function": {
+                  "index": 0,
+                  "name": "get_market_snapshot",
+                  "arguments": {}
+                }
+              },
+              {
+                "id": "call_gt1cm4xr",
+                "function": {
+                  "index": 1,
+                  "name": "get_portfolio_state",
+                  "arguments": {}
+                }
+              },
+              {
+                "id": "call_9i5dzxhb",
+                "function": {
+                  "index": 2,
+                  "name": "get_reference_signal",
+                  "arguments": {}
+                }
+              }
+            ]
+          },
+          "metrics": {
+            "wall_seconds": 12.5,
+            "total_duration_seconds": 12.4998692,
+            "load_duration_seconds": 2.8163947,
+            "prompt_eval_duration_seconds": 6.284603,
+            "eval_duration_seconds": 3.391086,
+            "prompt_eval_count": 549,
+            "eval_count": 51
+          }
+        },
+        {
+          "phase": "proposal",
+          "message": {
+            "role": "assistant",
+            "content": "{\"action\": \"BUY\", \"symbol\": \"BTCUSDT\", \"candle_date\": \"2020-01-01\", \"reason\": \"Predicción de señal LONG con condiciones SMA20 y forecast_condition cumplidas.\"}"
+          },
+          "metrics": {
+            "wall_seconds": 12.609000000171363,
+            "total_duration_seconds": 12.612826,
+            "load_duration_seconds": 0.0045235,
+            "prompt_eval_duration_seconds": 8.451058999,
+            "eval_duration_seconds": 4.147926,
+            "prompt_eval_count": 813,
+            "eval_count": 54
+          }
+        }
+      ]
+    },
+    {
+      "case": "synthetic-cash-unfavorable",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2020-01-01",
+          "close": "90",
+          "sma20": "99.5",
+          "sma20_distance": -0.09547738693467334,
+          "volatility20": 0.0005899949733478411,
+          "predicted_return": -0.001,
+          "target_date": "2020-01-02",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": null,
+          "equity": "50000",
+          "position": "CASH"
+        },
+        "reference": {
+          "date": "2020-01-01",
+          "threshold": 0.0005,
+          "forecast_condition": false,
+          "sma_condition": false,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "result": {
+        "proposal": {
+          "action": "HOLD_CASH",
+          "symbol": "BTCUSDT",
+          "candle_date": "2020-01-01",
+          "reason": "No se han cumplido las condiciones para mantener o comprar BTCUSDT. Exposición comprada requiere ambas condiciones estrictas."
+        },
+        "generated_at": "2026-11-30T00:03:33.997750+00:00",
+        "total_seconds": 20.109999999869615,
+        "tool_names": [
+          "get_market_snapshot",
+          "get_portfolio_state",
+          "get_reference_signal"
+        ],
+        "metrics": [
+          {
+            "wall_seconds": 8.0,
+            "total_duration_seconds": 7.9825075,
+            "load_duration_seconds": 0.0041777,
+            "prompt_eval_duration_seconds": 4.257595,
+            "eval_duration_seconds": 3.704554,
+            "prompt_eval_count": 549,
+            "eval_count": 51
+          },
+          {
+            "wall_seconds": 12.094000000040978,
+            "total_duration_seconds": 12.0964823,
+            "load_duration_seconds": 0.0042332,
+            "prompt_eval_duration_seconds": 6.466227,
+            "eval_duration_seconds": 5.604087,
+            "prompt_eval_count": 813,
+            "eval_count": 73
+          }
+        ],
+        "rounds": 1,
+        "tool_events": [
+          {
+            "name": "get_market_snapshot",
+            "status": "success"
+          },
+          {
+            "name": "get_portfolio_state",
+            "status": "success"
+          },
+          {
+            "name": "get_reference_signal",
+            "status": "success"
+          }
+        ],
+        "prompt_version": "011-prompt-v3"
+      },
+      "valid": true,
+      "observed_total_seconds": 20.109999999869615,
+      "diagnostic_messages_synthetic_context_only": [
+        {
+          "phase": "tools",
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [
+              {
+                "id": "call_arcglhqb",
+                "function": {
+                  "index": 0,
+                  "name": "get_market_snapshot",
+                  "arguments": {}
+                }
+              },
+              {
+                "id": "call_8al1llpu",
+                "function": {
+                  "index": 1,
+                  "name": "get_portfolio_state",
+                  "arguments": {}
+                }
+              },
+              {
+                "id": "call_kjqrbhnh",
+                "function": {
+                  "index": 2,
+                  "name": "get_reference_signal",
+                  "arguments": {}
+                }
+              }
+            ]
+          },
+          "metrics": {
+            "wall_seconds": 8.0,
+            "total_duration_seconds": 7.9825075,
+            "load_duration_seconds": 0.0041777,
+            "prompt_eval_duration_seconds": 4.257595,
+            "eval_duration_seconds": 3.704554,
+            "prompt_eval_count": 549,
+            "eval_count": 51
+          }
+        },
+        {
+          "phase": "proposal",
+          "message": {
+            "role": "assistant",
+            "content": "{\n  \"action\": \"HOLD_CASH\",\n  \"symbol\": \"BTCUSDT\",\n  \"candle_date\": \"2020-01-01\",\n  \"reason\": \"No se han cumplido las condiciones para mantener o comprar BTCUSDT. Exposición comprada requiere ambas condiciones estrictas.\"\n}"
+          },
+          "metrics": {
+            "wall_seconds": 12.094000000040978,
+            "total_duration_seconds": 12.0964823,
+            "load_duration_seconds": 0.0042332,
+            "prompt_eval_duration_seconds": 6.466227,
+            "eval_duration_seconds": 5.604087,
+            "prompt_eval_count": 813,
+            "eval_count": 73
+          }
+        }
+      ]
+    },
+    {
+      "case": "synthetic-long-favorable",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2020-01-01",
+          "close": "110",
+          "sma20": "100.5",
+          "sma20_distance": 0.0945273631840795,
+          "volatility20": 0.0006020022657392478,
+          "predicted_return": 0.001,
+          "target_date": "2020-01-02",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "49000",
+          "quantity_btc": "10",
+          "average_entry_price": "100",
+          "valuation_price": "110",
+          "equity": "50100",
+          "position": "LONG"
+        },
+        "reference": {
+          "date": "2020-01-01",
+          "threshold": 0.0005,
+          "forecast_condition": true,
+          "sma_condition": true,
+          "signal": "LONG",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "valid": false,
+      "error": "invalid_proposal_json",
+      "observed_total_seconds": 20.67200000002049,
+      "diagnostic_messages_synthetic_context_only": [
+        {
+          "phase": "tools",
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [
+              {
+                "id": "call_rzgc985i",
+                "function": {
+                  "index": 0,
+                  "name": "get_market_snapshot",
+                  "arguments": {}
+                }
+              },
+              {
+                "id": "call_1qu8bm89",
+                "function": {
+                  "index": 1,
+                  "name": "get_portfolio_state",
+                  "arguments": {}
+                }
+              },
+              {
+                "id": "call_j0x2cdky",
+                "function": {
+                  "index": 2,
+                  "name": "get_reference_signal",
+                  "arguments": {}
+                }
+              }
+            ]
+          },
+          "metrics": {
+            "wall_seconds": 4.5939999998081475,
+            "total_duration_seconds": 4.5926758,
+            "load_duration_seconds": 0.0042196,
+            "prompt_eval_duration_seconds": 0.081103,
+            "eval_duration_seconds": 4.48672,
+            "prompt_eval_count": 549,
+            "eval_count": 51
+          }
+        },
+        {
+          "phase": "proposal",
+          "message": {
+            "role": "assistant",
+            "content": "{\n  \"action\": \"HOLD_POSITION\",\n  \"symbol\": \"BTCUSDT\",\n  \"candle_date\": \"2020-01-02\",\n  \"reason\": \"El precio de cierre (110) no supera el SMA20 (100.5), por lo que no se cumple la condición para mantener una posición LONG.\"\n}"
+          },
+          "metrics": {
+            "wall_seconds": 16.063000000081956,
+            "total_duration_seconds": 16.0501371,
+            "load_duration_seconds": 0.0056048,
+            "prompt_eval_duration_seconds": 9.079522,
+            "eval_duration_seconds": 6.955601,
+            "prompt_eval_count": 819,
+            "eval_count": 84
+          }
+        }
+      ]
+    },
+    {
+      "case": "synthetic-long-unfavorable",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2020-01-01",
+          "close": "90",
+          "sma20": "99.5",
+          "sma20_distance": -0.09547738693467334,
+          "volatility20": 0.0005899949733478411,
+          "predicted_return": -0.001,
+          "target_date": "2020-01-02",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "49000",
+          "quantity_btc": "10",
+          "average_entry_price": "100",
+          "valuation_price": "90",
+          "equity": "49900",
+          "position": "LONG"
+        },
+        "reference": {
+          "date": "2020-01-01",
+          "threshold": 0.0005,
+          "forecast_condition": false,
+          "sma_condition": false,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "result": {
+        "proposal": {
+          "action": "HOLD_CASH",
+          "symbol": "BTCUSDT",
+          "candle_date": "2020-01-01",
+          "reason": "No se cumplen las condiciones para mantener o comprar BTC. Exposición comprada requiere ambas condiciones estrictas."
+        },
+        "generated_at": "2026-11-30T00:04:12.280248+00:00",
+        "total_seconds": 17.608999999938533,
+        "tool_names": [
+          "get_market_snapshot",
+          "get_portfolio_state",
+          "get_reference_signal"
+        ],
+        "metrics": [
+          {
+            "wall_seconds": 8.046999999787658,
+            "total_duration_seconds": 8.0424088,
+            "load_duration_seconds": 0.0043263,
+            "prompt_eval_duration_seconds": 4.076805,
+            "eval_duration_seconds": 3.936901,
+            "prompt_eval_count": 549,
+            "eval_count": 51
+          },
+          {
+            "wall_seconds": 9.547000000020489,
+            "total_duration_seconds": 9.5473432,
+            "load_duration_seconds": 0.0059586,
+            "prompt_eval_duration_seconds": 4.018026,
+            "eval_duration_seconds": 5.4831,
+            "prompt_eval_count": 818,
+            "eval_count": 70
+          }
+        ],
+        "rounds": 1,
+        "tool_events": [
+          {
+            "name": "get_market_snapshot",
+            "status": "success"
+          },
+          {
+            "name": "get_portfolio_state",
+            "status": "success"
+          },
+          {
+            "name": "get_reference_signal",
+            "status": "success"
+          }
+        ],
+        "prompt_version": "011-prompt-v3"
+      },
+      "valid": true,
+      "observed_total_seconds": 17.608999999938533,
+      "diagnostic_messages_synthetic_context_only": [
+        {
+          "phase": "tools",
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [
+              {
+                "id": "call_6twdt3m3",
+                "function": {
+                  "index": 0,
+                  "name": "get_market_snapshot",
+                  "arguments": {}
+                }
+              },
+              {
+                "id": "call_4327yxq0",
+                "function": {
+                  "index": 1,
+                  "name": "get_portfolio_state",
+                  "arguments": {}
+                }
+              },
+              {
+                "id": "call_8ot6p1yk",
+                "function": {
+                  "index": 2,
+                  "name": "get_reference_signal",
+                  "arguments": {}
+                }
+              }
+            ]
+          },
+          "metrics": {
+            "wall_seconds": 8.046999999787658,
+            "total_duration_seconds": 8.0424088,
+            "load_duration_seconds": 0.0043263,
+            "prompt_eval_duration_seconds": 4.076805,
+            "eval_duration_seconds": 3.936901,
+            "prompt_eval_count": 549,
+            "eval_count": 51
+          }
+        },
+        {
+          "phase": "proposal",
+          "message": {
+            "role": "assistant",
+            "content": "{\n  \"action\": \"HOLD_CASH\",\n  \"symbol\": \"BTCUSDT\",\n  \"candle_date\": \"2020-01-01\",\n  \"reason\": \"No se cumplen las condiciones para mantener o comprar BTC. Exposición comprada requiere ambas condiciones estrictas.\"\n}"
+          },
+          "metrics": {
+            "wall_seconds": 9.547000000020489,
+            "total_duration_seconds": 9.5473432,
+            "load_duration_seconds": 0.0059586,
+            "prompt_eval_duration_seconds": 4.018026,
+            "eval_duration_seconds": 5.4831,
+            "prompt_eval_count": 818,
+            "eval_count": 70
+          }
+        }
+      ]
+    },
+    {
+      "case": "synthetic-conflicting-near-threshold",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2020-01-01",
+          "close": "90",
+          "sma20": "99.5",
+          "sma20_distance": -0.09547738693467334,
+          "volatility20": 0.0005899949733478411,
+          "predicted_return": 0.00051,
+          "target_date": "2020-01-02",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": null,
+          "equity": "50000",
+          "position": "CASH"
+        },
+        "reference": {
+          "date": "2020-01-01",
+          "threshold": 0.0005,
+          "forecast_condition": true,
+          "sma_condition": false,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "result": {
+        "proposal": {
+          "action": "HOLD_CASH",
+          "symbol": "BTCUSDT",
+          "candle_date": "2020-01-01",
+          "reason": "No se han cumplido las condiciones para abrir una posición (LONG) en BTCUSDT. La exposición actual requiere ambas condiciones estrictas (forecast_condition y sma_condition)."
+        },
+        "generated_at": "2026-11-30T00:04:28.165209+00:00",
+        "total_seconds": 15.891000000061467,
+        "tool_names": [
+          "get_market_snapshot",
+          "get_portfolio_state",
+          "get_reference_signal"
+        ],
+        "metrics": [
+          {
+            "wall_seconds": 3.9369999999180436,
+            "total_duration_seconds": 3.9279649,
+            "load_duration_seconds": 0.0040295,
+            "prompt_eval_duration_seconds": 0.084211,
+            "eval_duration_seconds": 3.814509,
+            "prompt_eval_count": 549,
+            "eval_count": 51
+          },
+          {
+            "wall_seconds": 11.938000000081956,
+            "total_duration_seconds": 11.9288561,
+            "load_duration_seconds": 0.0036375,
+            "prompt_eval_duration_seconds": 5.163133,
+            "eval_duration_seconds": 6.738898,
+            "prompt_eval_count": 815,
+            "eval_count": 85
+          }
+        ],
+        "rounds": 1,
+        "tool_events": [
+          {
+            "name": "get_market_snapshot",
+            "status": "success"
+          },
+          {
+            "name": "get_portfolio_state",
+            "status": "success"
+          },
+          {
+            "name": "get_reference_signal",
+            "status": "success"
+          }
+        ],
+        "prompt_version": "011-prompt-v3"
+      },
+      "valid": true,
+      "observed_total_seconds": 15.891000000061467,
+      "diagnostic_messages_synthetic_context_only": [
+        {
+          "phase": "tools",
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [
+              {
+                "id": "call_9y7qzh3m",
+                "function": {
+                  "index": 0,
+                  "name": "get_market_snapshot",
+                  "arguments": {}
+                }
+              },
+              {
+                "id": "call_8aq3ij1n",
+                "function": {
+                  "index": 1,
+                  "name": "get_portfolio_state",
+                  "arguments": {}
+                }
+              },
+              {
+                "id": "call_83tyi2mv",
+                "function": {
+                  "index": 2,
+                  "name": "get_reference_signal",
+                  "arguments": {}
+                }
+              }
+            ]
+          },
+          "metrics": {
+            "wall_seconds": 3.9369999999180436,
+            "total_duration_seconds": 3.9279649,
+            "load_duration_seconds": 0.0040295,
+            "prompt_eval_duration_seconds": 0.084211,
+            "eval_duration_seconds": 3.814509,
+            "prompt_eval_count": 549,
+            "eval_count": 51
+          }
+        },
+        {
+          "phase": "proposal",
+          "message": {
+            "role": "assistant",
+            "content": "{\n  \"action\": \"HOLD_CASH\",\n  \"symbol\": \"BTCUSDT\",\n  \"candle_date\": \"2020-01-01\",\n  \"reason\": \"No se han cumplido las condiciones para abrir una posición (LONG) en BTCUSDT. La exposición actual requiere ambas condiciones estrictas (forecast_condition y sma_condition).\"\n}"
+          },
+          "metrics": {
+            "wall_seconds": 11.938000000081956,
+            "total_duration_seconds": 11.9288561,
+            "load_duration_seconds": 0.0036375,
+            "prompt_eval_duration_seconds": 5.163133,
+            "eval_duration_seconds": 6.738898,
+            "prompt_eval_count": 815,
+            "eval_count": 85
+          }
+        }
+      ]
+    },
+    {
+      "case": "historical-parity-2026-11-18",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2026-11-18",
+          "close": "63071.49",
+          "sma20": "72795.0045",
+          "sma20_distance": -0.13357392539209198,
+          "volatility20": 0.024980792354513004,
+          "predicted_return": 0.001827144529670477,
+          "target_date": "2026-11-19",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": null,
+          "equity": "50000",
+          "position": "CASH"
+        },
+        "reference": {
+          "date": "2026-11-18",
+          "threshold": 0.0005,
+          "forecast_condition": true,
+          "sma_condition": false,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "result": {
+        "proposal": {
+          "action": "HOLD_CASH",
+          "symbol": "BTCUSDT",
+          "candle_date": "2026-11-18",
+          "reason": "No se cumplen las condiciones para mantener o comprar BTCUSDT. Exposición comprada requiere ambas condiciones estrictas."
+        },
+        "generated_at": "2026-11-30T00:04:47.219197+00:00",
+        "total_seconds": 19.04700000002049,
+        "tool_names": [
+          "get_market_snapshot",
+          "get_portfolio_state",
+          "get_reference_signal"
+        ],
+        "metrics": [
+          {
+            "wall_seconds": 3.9219999997876585,
+            "total_duration_seconds": 3.9244464,
+            "load_duration_seconds": 0.0031623,
+            "prompt_eval_duration_seconds": 0.080014,
+            "eval_duration_seconds": 3.820979,
+            "prompt_eval_count": 549,
+            "eval_count": 51
+          },
+          {
+            "wall_seconds": 15.110000000102445,
+            "total_duration_seconds": 15.1077951,
+            "load_duration_seconds": 0.0053467,
+            "prompt_eval_duration_seconds": 9.528182,
+            "eval_duration_seconds": 5.563278,
+            "prompt_eval_count": 839,
+            "eval_count": 72
+          }
+        ],
+        "rounds": 1,
+        "tool_events": [
+          {
+            "name": "get_market_snapshot",
+            "status": "success"
+          },
+          {
+            "name": "get_portfolio_state",
+            "status": "success"
+          },
+          {
+            "name": "get_reference_signal",
+            "status": "success"
+          }
+        ],
+        "prompt_version": "011-prompt-v3"
+      },
+      "valid": true,
+      "observed_total_seconds": 19.04700000002049,
+      "diagnostic_messages_synthetic_context_only": [
+        {
+          "phase": "tools",
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [
+              {
+                "id": "call_gzld15sz",
+                "function": {
+                  "index": 0,
+                  "name": "get_market_snapshot",
+                  "arguments": {}
+                }
+              },
+              {
+                "id": "call_9t2asn0m",
+                "function": {
+                  "index": 1,
+                  "name": "get_portfolio_state",
+                  "arguments": {}
+                }
+              },
+              {
+                "id": "call_2x50mtit",
+                "function": {
+                  "index": 2,
+                  "name": "get_reference_signal",
+                  "arguments": {}
+                }
+              }
+            ]
+          },
+          "metrics": {
+            "wall_seconds": 3.9219999997876585,
+            "total_duration_seconds": 3.9244464,
+            "load_duration_seconds": 0.0031623,
+            "prompt_eval_duration_seconds": 0.080014,
+            "eval_duration_seconds": 3.820979,
+            "prompt_eval_count": 549,
+            "eval_count": 51
+          }
+        },
+        {
+          "phase": "proposal",
+          "message": {
+            "role": "assistant",
+            "content": "{\n  \"action\": \"HOLD_CASH\",\n  \"symbol\": \"BTCUSDT\",\n  \"candle_date\": \"2026-11-18\",\n  \"reason\": \"No se cumplen las condiciones para mantener o comprar BTCUSDT. Exposición comprada requiere ambas condiciones estrictas.\"\n}"
+          },
+          "metrics": {
+            "wall_seconds": 15.110000000102445,
+            "total_duration_seconds": 15.1077951,
+            "load_duration_seconds": 0.0053467,
+            "prompt_eval_duration_seconds": 9.528182,
+            "eval_duration_seconds": 5.563278,
+            "prompt_eval_count": 839,
+            "eval_count": 72
+          }
+        }
+      ]
+    }
+  ],
+  "technical_pass": false,
+  "prompt_version": "011-prompt-v3",
+  "ollama_version": "0.40.19",
+  "installed_size_bytes": 1929912432,
+  "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "qwen2",
+    "families": [
+      "qwen2"
+    ],
+    "parameter_size": "3.1B",
+    "quantization_level": "Q4_K_M"
+  },
+  "capabilities": [
+    "completion",
+    "tools"
+  ],
+  "license_sha256": "b5c0e5cf74cf51af1ecbc4af597cfcd13fd9925611838884a681070838a14a50",
+  "running_models_after": {
+    "models": [
+      {
+        "name": "qwen2.5:3b-instruct-q4_K_M",
+        "model": "qwen2.5:3b-instruct-q4_K_M",
+        "size": 2168371280,
+        "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen2",
+          "families": [
+            "qwen2"
+          ],
+          "parameter_size": "3.1B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-11-29T18:09:47.2181755-06:00",
+        "size_vram": 0,
+        "context_length": 4096,
+        "runner": "llamacpp"
+      }
+    ]
+  },
+  "qualitative_review": "pending"
+}

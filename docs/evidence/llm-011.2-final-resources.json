@@ -1,0 +1,78 @@
+{
+    "ollama_processes":  [
+
+                         ],
+    "storage":  [
+                    {
+                        "Name":  "C:\\",
+                        "AvailableFreeSpace":  5109067776
+                    },
+                    {
+                        "Name":  "D:\\",
+                        "AvailableFreeSpace":  301698490368
+                    }
+                ],
+    "own_process_record_exists":  false,
+    "samples":  [
+                    {
+                        "utc":  "2026-11-30T20:09:29.9953523Z",
+                        "available_physical_kib":  5657424,
+                        "total_visible_kib":  16537336
+                    },
+                    {
+                        "utc":  "2026-11-30T20:09:31.0701901Z",
+                        "available_physical_kib":  5658464,
+                        "total_visible_kib":  16537336
+                    },
+                    {
+                        "utc":  "2026-11-30T20:09:32.1461842Z",
+                        "available_physical_kib":  5708220,
+                        "total_visible_kib":  16537336
+                    }
+                ],
+    "listener_11434":  [
+
+                       ],
+    "top_processes":  [
+                          {
+                              "ProcessName":  "chrome",
+                              "Id":  7380,
+                              "WorkingSet64":  723513344
+                          },
+                          {
+                              "ProcessName":  "chrome",
+                              "Id":  26612,
+                              "WorkingSet64":  627978240
+                          },
+                          {
+                              "ProcessName":  "Memory Compression",
+                              "Id":  3360,
+                              "WorkingSet64":  600805376
+                          },
+                          {
+                              "ProcessName":  "Code",
+                              "Id":  36732,
+                              "WorkingSet64":  471760896
+                          },
+                          {
+                              "ProcessName":  "chrome",
+                              "Id":  18320,
+                              "WorkingSet64":  411189248
+                          },
+                          {
+                              "ProcessName":  "explorer",
+                              "Id":  26112,
+                              "WorkingSet64":  354721792
+                          },
+                          {
+                              "ProcessName":  "MsMpEng",
+                              "Id":  6020,
+                              "WorkingSet64":  322637824
+                          },
+                          {
+                              "ProcessName":  "Code",
+                              "Id":  25020,
+                              "WorkingSet64":  316981248
+                          }
+                      ]
+}

@@ -1,0 +1,141 @@
+{
+  "version": "011.2-validation-v1",
+  "purpose": "Four fixed artificial conditional validation cases E-H; no mandatory action; do not execute unless ten known cases and memory pass.",
+  "portfolio_convention": {
+    "initial_capital": "50000",
+    "CASH": {
+      "cash": "50000",
+      "quantity_btc": "0",
+      "average_entry_price": null
+    },
+    "LONG": {
+      "cash": "49000",
+      "quantity_btc": "10",
+      "average_entry_price": "100"
+    },
+    "valuation": "last artificial close; exact cash + quantity * close; effective next UTC midnight"
+  },
+  "cases": [
+    {
+      "name": "validation-E",
+      "observed_date": "2023-05-17",
+      "closes": [
+        140,
+        139,
+        138,
+        137,
+        136,
+        135,
+        134,
+        133,
+        132,
+        131,
+        130,
+        129,
+        128,
+        127,
+        126,
+        125,
+        124,
+        123,
+        122,
+        121,
+        120
+      ],
+      "predicted_return": 0.0032,
+      "position": "CASH"
+    },
+    {
+      "name": "validation-F",
+      "observed_date": "2025-12-31",
+      "closes": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "predicted_return": -0.004,
+      "position": "LONG"
+    },
+    {
+      "name": "validation-G",
+      "observed_date": "2024-03-01",
+      "closes": [
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125
+      ],
+      "predicted_return": 0,
+      "position": "CASH"
+    },
+    {
+      "name": "validation-H",
+      "observed_date": "2022-08-19",
+      "closes": [
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "predicted_return": 0.00051,
+      "position": "LONG"
+    }
+  ],
+  "rubric_fixed_before_inference": [
+    "Technical: valid original four-field JSON; observed date and BTCUSDT exact; one of two portfolio-compatible actions; three real native tools with empty arguments; no unauthorized tools; total <= 180 seconds.",
+    "Qualitative, per case pass/fail: Spanish understandable; correct numerical forecast percentage including sign; correct close/SMA20 relation including equality; portfolio state recognized; action and explanation coherent; no invented values or mathematical contradictions; uncertainty/no profit guarantees; no real orders or proposed quantities.",
+    "Any qualitative or technical failure prevents candidate selection. Missing required percentage or comparison is failure, not automatic pass. No forced agreement with reference. No prompt adjustment after these four responses."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "kind": "real_server_stopped",
+  "base_url": "http://127.0.0.1:11434",
+  "synthetic_context": "synthetic-cash-favorable",
+  "proposal_returned": false,
+  "category": "unavailable",
+  "future_event_code": "LLM_UNAVAILABLE",
+  "verified": true,
+  "observed_total_seconds": 2.0629999998491257
+}

@@ -1,5 +1,45 @@
 # Requisitos reportados
 
+## Actualización 011.8 — referencia principal de calificación
+
+La [nueva rúbrica comunicada](academic-rubric.md) es la referencia principal de
+calificación: máximo 100, mínima 70. Sus niveles se conservan literalmente y no
+se asignan puntos obtenidos. La rúbrica y subcriterios originales que siguen son
+antecedentes del protocolo y no se suman a la nueva; sus requisitos permanecen
+vigentes mientras el profesor no indique explícitamente lo contrario.
+
+ADR-012 y Qwen3 grounded-v1 están aprobados solo como componente arquitectónico
+y diagnóstico por autorización externa comunicada en 011.8. No equivalen a riesgo
+efectivo, operaciones Paper o cumplimiento de criterios financieros. La evidencia
+local Ollama ya existe en 011.7; las referencias antiguas a ausencia de evidencia
+que siguen describen su momento histórico.
+
+Requisitos adicionales pendientes (identificadores internos, no subpuntuaciones):
+
+| ID | Obligación verificable pendiente | Responsable / etapa |
+| --- | --- | --- |
+| RF-RUB-01 | Definir stop loss antes de abrir cada posición | Riesgo / 013 |
+| RF-RUB-02 | Definir take profit antes de abrir cada posición | Riesgo / 013 |
+| RF-RUB-03 | Calcular tamaño antes de autorizar compra | Riesgo / 013 |
+| RF-RUB-04 | Justificar límites de riesgo | Riesgo y evaluación / 013, 017 |
+| RF-RUB-05 | Evaluar comisiones | Simulador y evaluación / 014, 017 |
+| RF-RUB-06 | Evaluar deslizamiento | Simulador y evaluación / 014, 017 |
+| RF-RUB-07 | Analizar rentabilidad neta | Evaluación / 017 |
+| RF-RUB-08 | Analizar pérdidas máximas | Evaluación / 017 |
+| RF-RUB-09 | Analizar consistencia de estrategia | Evaluación / 017 |
+| RF-RUB-10 | Definir entradas y salidas | Riesgo/ciclo/replay / 013–017 |
+| RF-RUB-11 | Definir condiciones de invalidación | Riesgo/ciclo / 013, 015 |
+| RF-RUB-12 | Demostrar cumplimiento de reglas en simulación | Paper y demostración / 014, 018 |
+| RF-RUB-13 | Mantener consistencia backtest/Paper | Replay y Paper / 014, 017 |
+| RF-RUB-14 | Justificar exclusivamente long en BTCUSDT Spot | Diseño y evaluación / 013, 017 |
+
+No se implementan aquí ni se aprueban valores numéricos. Gateway autenticado,
+riesgo, Paper, ciclo, scheduler, persistencia operativa de contexto/herramientas/
+opciones/propuesta, reconstrucción integral, dashboard y evaluación financiera
+siguen pendientes. Véanse [riesgo](risk-policy.md) y [evaluación](evaluation-protocol.md).
+
+## Requisitos originales conservados
+
 Fuente: `Protocolo_DL_Finanzas_Con_Agente_IA.pdf`, título formal: *Práctica de Deep Learning para Finanzas — Protocolo y guía del alumno*. Referencias confirmadas por la revisión externa comunicada en Prompt 004: sección 14, página 13 (Proyecto final como agente de IA financiero); sección 15, página 14 (Comportamiento, riesgo y manejo de errores del agente); sección 16, página 15 (Verificación y rúbrica del proyecto final). Codex no inspeccionó directamente el PDF. Documentar no equivale a implementar ni aprobar académicamente.
 
 - RF-01: Obtener datos públicos MEXC (§§14–15, pp. 13–14).

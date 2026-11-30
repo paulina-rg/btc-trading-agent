@@ -6,6 +6,33 @@ Proyecto académico de Deep Learning para Finanzas: construir un agente que obse
 
 ## Estado del proyecto
 
+**Consolidación 011.8:** ADR-012 aprobado externamente para Qwen3 4B Instruct
+2048 grounded-v1, exclusivamente como componente arquitectónico y diagnóstico.
+El LLM selecciona acción/texto entre dos opciones; el backend redacta las
+justificaciones fundamentadas. 15 propuestas y 45 llamadas reales verificadas;
+sin reparaciones, fallback o truncamientos. Todas coincidieron con la referencia;
+no hay valor financiero incremental demostrado ni autorización operativa.
+El [perfil congelado](config/llm-qwen3-4b-2048-grounded-v1.json) no se modifica ni
+se activa automáticamente. [Consolidación](docs/llm-011.8-review.md).
+
+La [rúbrica académica nueva](docs/academic-rubric.md) es la referencia principal
+de calificación comunicada (100 puntos, mínima 70), sin nota obtenida asignada.
+Roadmap autorizado: 012 seguridad, 013 riesgo, 014 Paper, 015 ciclo, 016 dashboard,
+017 evaluación, 018 integración/demostración, 019 entrega; no se implementan aquí.
+Gateway autenticado, riesgo efectivo, Paper y ciclo siguen pendientes.
+
+### Antecedentes históricos conservados
+
+**Prompt 011, bajo revisión externa:** servicio interno Ollama local implementado con
+HTTPX, tres herramientas de lectura, contexto protegido y propuesta JSON estricta.
+Sin endpoint LLM hasta implementar autenticación del gateway. Instalación, evaluación
+real, pruebas y limitaciones se documentan en [integración LLM](docs/llm-integration.md)
+y [entrega 011](docs/llm-011-review.md). No hay ciclo, riesgo operativo ni Paper Trading.
+El 3B logró 5/6 propuestas válidas y mostró errores de fecha/interpretación: **no se
+selecciona ningún LLM**. El 7B no se descargó por falta de RAM física disponible para
+sus pesos y sobrecarga. Se conservan todas las evaluaciones fallidas.
+Los apartados siguientes conservan antecedentes de las etapas aprobadas.
+
 **Aprobación Prompt 010.2:** integración 010/010.1 aprobada externamente; ADR-011 aprobado.
 Ensemble LSTM congelado integrado en CPU con carga
 explícita, cinco originales verificados, paridad histórica y persistencia Prediction.
@@ -38,7 +65,7 @@ La aprobación técnica no implica aprobación académica.
 |---|---|---|
 | UI | React + TypeScript + Vite | Base implementada; dashboard e integración pendientes |
 | Backend | Python 3.12 + FastAPI, PyTorch, Pandas, NumPy, Scikit-learn, SQLite | Base FastAPI implementada; componentes financieros pendientes |
-| Local LLM | Ollama y modelo local por seleccionar | Pendiente |
+| Local LLM | Ollama 0.40.19 local; candidato 3B evaluado | Servicio interno implementado; modelo/gateway pendientes |
 
 ## Arquitectura objetivo
 
@@ -125,7 +152,7 @@ npm.cmd run typecheck
 npm.cmd run build
 ```
 
-`npm ci` reproduce las versiones de `package-lock.json`; `npm install` se utilizó únicamente para la instalación inicial. `dist/` contiene el build y no se versiona, al igual que `node_modules/`. El backend se ejecuta por separado; frontend sin integrar. MEXC se consulta únicamente mediante invocación explícita del módulo market; Ollama permanece pendiente. Antes de instalar, consultar [desarrollo local](docs/local-development.md) para medir espacio y configurar cachés y temporales en D: en este equipo.
+`npm ci` reproduce las versiones de `package-lock.json`; `npm install` se utilizó únicamente para la instalación inicial. `dist/` contiene el build y no se versiona, al igual que `node_modules/`. El backend se ejecuta por separado; frontend sin integrar. MEXC se consulta únicamente mediante invocación explícita del módulo market; Ollama dispone de servicio interno bajo revisión, sin modelo seleccionado. Antes de instalar, consultar [desarrollo local](docs/local-development.md) para medir espacio y configurar cachés y temporales en D: en este equipo.
 
 ## Backend inicial
 
@@ -154,7 +181,7 @@ Las tres estrategias —LSTM sin LLM, agente con LLM y Buy & Hold— serán eval
 6. Persistencia SQLite — aprobada y consolidada en Prompt 008.2.
 7. Integración MEXC — aprobada y consolidada en Prompt 009.2.
 8. Integración del ensemble LSTM congelado — aprobada y consolidada en Prompt 010.2.
-9. Ollama local.
+9. Ollama local — servicio interno implementado bajo revisión; modelo sin seleccionar.
 10. Autenticación.
 11. Ciclo del agente.
 12. Riesgo y Paper Trading.

@@ -1,0 +1,30 @@
+{
+  "diagnostic_version": "011.2-preflight-v1",
+  "requested_tag": "qwen3:4b-instruct-2507-q4_K_M",
+  "profile": "qwen3-4b",
+  "error": "insufficient_physical_memory",
+  "physical_memory_samples": [
+    {
+      "stage": "preflight",
+      "monotonic_seconds": 2149362.531,
+      "available_physical_bytes": 6012379136
+    },
+    {
+      "stage": "preflight",
+      "monotonic_seconds": 2149363.531,
+      "available_physical_bytes": 6009147392
+    },
+    {
+      "stage": "preflight",
+      "monotonic_seconds": 2149364.531,
+      "available_physical_bytes": 5995622400
+    }
+  ],
+  "cases": [],
+  "technical_pass": false,
+  "identity_verified": false,
+  "inference_started": false,
+  "download_by_this_invocation": false,
+  "qualitative_review": "not_run",
+  "operational_use_authorized": false
+}

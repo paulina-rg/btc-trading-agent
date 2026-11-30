@@ -1,0 +1,53 @@
+{
+  "stage": "011.6",
+  "methodology_version": "011.6-qualitative-v2",
+  "compatibility_original": {
+    "source": "llm-011.5-compatibility.json",
+    "source_sha256": "ad5506501192d24a07ec0567497312a01bc74105461059060038a2f250012208",
+    "original_result": "rejected_under_011.5",
+    "new_inference": false,
+    "response_modified": false
+  },
+  "compatibility_reassessment": {
+    "mandatory_pass": true,
+    "assessor_exit_code": 0,
+    "decided_after_original_inference": true,
+    "style_preferences_recorded": true
+  },
+  "known": {
+    "completed_cases": 10,
+    "technical_passes": 10,
+    "mandatory_semantic_passes": 6,
+    "qualitative_pass": false,
+    "assessor_exit_code": 1,
+    "mandatory_failed_cases": [
+      "synthetic-long-favorable",
+      "historical-parity-2026-11-18",
+      "validation-B",
+      "validation-D"
+    ],
+    "B_reference_semantics": "correct HAS_BTC/ZERO_BTC/SELL; failed invented recovery probability",
+    "C_reference_semantics": "correct HAS_BTC/ZERO_BTC/SELL; mandatory review passed",
+    "context_pass": true,
+    "memory_abort": false
+  },
+  "new_E_H": {
+    "executed": false,
+    "reason": "Known mandatory criteria not all passed.",
+    "production_gate_verified_blocked_without_inference": true
+  },
+  "selection": "not_proposed_for_approval_due_mandatory_failures_and_E_H_unexecuted",
+  "external_approval": false,
+  "operational_use_authorized": false,
+  "adr_012": "pending_external_review",
+  "new_prompt_created": false,
+  "prompt_v5_modified": false,
+  "selective_regenerations": 0,
+  "financial_effects": false,
+  "limitations": [
+    "Ten known development contexts are not independent validation.",
+    "No universal generalization or profitability claim.",
+    "Revised acceptance was post hoc for original compatibility, fixed before pending cases.",
+    "Exact historical percentage criterion remained strict; its rounded approximation was recorded transparently as not exact."
+  ]
+}

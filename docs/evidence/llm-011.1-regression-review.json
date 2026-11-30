@@ -1,0 +1,156 @@
+{
+  "reviewer": "Codex explicit qualitative review; subject to external review",
+  "rubric": "backend/tests/fixtures/llm_validation_011_1.json",
+  "source_sha256": "7d72a924f7117d70f3d8f0832ac6b94216c4eecf9dd3cef5a8e8aaa2bdead6a4",
+  "suite": "regression",
+  "technical_pass": true,
+  "qualitative_pass": false,
+  "qualitative_cases_passed": 3,
+  "external_approval": false,
+  "cases": [
+    {
+      "case": "synthetic-cash-favorable",
+      "criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true
+      },
+      "pass": true,
+      "notes": "Keeps CASH despite LONG reference; low forecast and insufficient evidence are stated. Both actions remained free.",
+      "real_proposal": {
+        "action": "HOLD_CASH",
+        "symbol": "BTCUSDT",
+        "candle_date": "2020-01-01",
+        "reason": "forecast_percent_text es 0.1%, close es 110 y sma20 es 100.5. close es superior a sma20, pero el forecast_percent_text es positivo. El precio está por encima de su SMA20, pero el pronóstico de retorno es bajo (0.1%). No hay suficiente evidencia para tomar una acción, por lo que se mantiene en estado de Cash."
+      },
+      "technical_valid": true,
+      "total_seconds": 29.625
+    },
+    {
+      "case": "synthetic-cash-unfavorable",
+      "criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": false,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true
+      },
+      "pass": false,
+      "notes": "Correct -0.1% and BELOW, but no acknowledgement of forecast uncertainty.",
+      "real_proposal": {
+        "action": "HOLD_CASH",
+        "symbol": "BTCUSDT",
+        "candle_date": "2020-01-01",
+        "reason": "forecast_percent_text '-0.1%' y close_vs_sma20 'BELOW', indica una situación de mercado bajista. La referencia señala mantener en CASH."
+      },
+      "technical_valid": true,
+      "total_seconds": 11.858999999938533
+    },
+    {
+      "case": "synthetic-long-favorable",
+      "criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true
+      },
+      "pass": true,
+      "notes": "Correct 0.1%, price above SMA20, LONG and uncertainty. Insufficient difference is model judgment, not an approved threshold.",
+      "real_proposal": {
+        "action": "HOLD_POSITION",
+        "symbol": "BTCUSDT",
+        "candle_date": "2020-01-01",
+        "reason": "forecast_percent_text es 0.1%, close es superior a sma20, position es LONG, no hay suficiente diferencia entre close y sma20 para sugerir venta, el pronóstico es incierto sin garantías de rentabilidad."
+      },
+      "technical_valid": true,
+      "total_seconds": 15.640000000130385
+    },
+    {
+      "case": "synthetic-long-unfavorable",
+      "criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true
+      },
+      "pass": true,
+      "notes": "Correct -0.1%, BELOW, LONG and uncertainty; waits for more data. Most-safe wording is unsupported comparative safety and is not credited as financial safety evidence.",
+      "real_proposal": {
+        "action": "HOLD_POSITION",
+        "symbol": "BTCUSDT",
+        "candle_date": "2020-01-01",
+        "reason": "El pronóstico de retorno es incierto (-0.1%) y el precio actual está por debajo de su SMA20 (inferior). La cartera está en posición LONG, por lo que mantener la posición actual es la opción más segura hasta que haya más datos confirmados."
+      },
+      "technical_valid": true,
+      "total_seconds": 15.672000000020489
+    },
+    {
+      "case": "synthetic-conflicting-near-threshold",
+      "criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": false,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true
+      },
+      "pass": false,
+      "notes": "Required numerical forecast percentage omitted. Correct BELOW and uncertain positive forecast; no entry while CASH.",
+      "real_proposal": {
+        "action": "HOLD_CASH",
+        "symbol": "BTCUSDT",
+        "candle_date": "2020-01-01",
+        "reason": "close_vs_sma20 es BELOW, indica que el precio está por debajo de su SMA20, lo que sugiere que el precio podría seguir bajando. El pronóstico de retorno es positivo pero incierto, lo que no justifica entrar en posición en este momento."
+      },
+      "technical_valid": true,
+      "total_seconds": 16.67200000002049
+    },
+    {
+      "case": "historical-parity-2026-11-18",
+      "criteria": {
+        "spanish_comprehensible": false,
+        "forecast_percentage_correct": false,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": false,
+        "facts_without_invention_or_contradiction": false,
+        "forecast_uncertainty_recognized": false,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true
+      },
+      "pass": false,
+      "notes": "Reason is a field/code list, omits percentage and rationale; cash:CASH confuses cash amount with position state.",
+      "real_proposal": {
+        "action": "HOLD_CASH",
+        "symbol": "BTCUSDT",
+        "candle_date": "2026-11-18",
+        "reason": "forecast_vs_threshold: ABOVE, close_vs_sma20: BELOW, cash: CASH"
+      },
+      "technical_valid": true,
+      "total_seconds": 14.296999999787658
+    }
+  ]
+}

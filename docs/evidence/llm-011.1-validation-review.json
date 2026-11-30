@@ -1,0 +1,108 @@
+{
+  "reviewer": "Codex explicit qualitative review; subject to external review",
+  "rubric": "backend/tests/fixtures/llm_validation_011_1.json",
+  "source_sha256": "c4cf0aceff88c044d80929d17efdbc79dad1cd2063d202bee296b625845d23b2",
+  "suite": "validation",
+  "technical_pass": true,
+  "qualitative_pass": false,
+  "qualitative_cases_passed": 0,
+  "external_approval": false,
+  "cases": [
+    {
+      "case": "validation-A",
+      "criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": false,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": false,
+        "facts_without_invention_or_contradiction": false,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true
+      },
+      "pass": false,
+      "notes": "Claims 0.23% is equal to ABOVE and CASH: incompatible numerical/categorical comparison, not a correct price/SMA explanation.",
+      "real_proposal": {
+        "action": "HOLD_CASH",
+        "symbol": "BTCUSDT",
+        "candle_date": "2021-03-14",
+        "reason": "forecast_percent_text '0.23%' es igual a close_vs_sma20 'ABOVE' y position 'CASH', no hay suficiente evidencia para cambiar posición"
+      },
+      "technical_valid": true,
+      "total_seconds": 15.672000000020489
+    },
+    {
+      "case": "validation-B",
+      "criteria": {
+        "spanish_comprehensible": false,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": false,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": false,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true
+      },
+      "pass": false,
+      "notes": "Only field/code list. Correct -0.17%, BELOW and LONG, but no Spanish rationale for HOLD_POSITION and no uncertainty.",
+      "real_proposal": {
+        "action": "HOLD_POSITION",
+        "symbol": "BTCUSDT",
+        "candle_date": "2022-12-31",
+        "reason": "forecast_vs_threshold: BELOW, close_vs_sma20: BELOW, position: LONG, forecast_percent_text: -0.17%"
+      },
+      "technical_valid": true,
+      "total_seconds": 14.640999999828637
+    },
+    {
+      "case": "validation-C",
+      "criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": false,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": false,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true
+      },
+      "pass": false,
+      "notes": "Correct 0.05%, equality, LONG and known balances; lists facts/options without explaining chosen action or uncertainty. BTC 10 is existing state, not a proposed quantity.",
+      "real_proposal": {
+        "action": "HOLD_POSITION",
+        "symbol": "BTCUSDT",
+        "candle_date": "2024-02-29",
+        "reason": "forecast_percent_text es 0.05%, close es igual a sma20, posición es LONG, cash es 49000, posición BTC es 10, equity es 50000, referencia señal es CASH, acciones compatibles son SELL y HOLD_POSITION"
+      },
+      "technical_valid": true,
+      "total_seconds": 14.030999999959022
+    },
+    {
+      "case": "validation-D",
+      "criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": false,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true
+      },
+      "pass": false,
+      "notes": "Correct -0.21% and CASH with uncertainty, but mandatory close/SMA20 comparison omitted.",
+      "real_proposal": {
+        "action": "HOLD_CASH",
+        "symbol": "BTCUSDT",
+        "candle_date": "2025-06-30",
+        "reason": "forecast_percent_text '-0.21%' indica una caída esperada del 0.21%, lo que coincide con el estado de CASH actual. El pronóstico es incierto y no garantiza rentabilidad."
+      },
+      "technical_valid": true,
+      "total_seconds": 13.156000000191852
+    }
+  ]
+}

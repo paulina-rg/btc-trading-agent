@@ -1,5 +1,10 @@
 # Diseño de API — Prompt 007
 
+Actualización Prompt 011: existe servicio LLM **interno** con contexto preparado y
+validación estricta. `POST /api/v1/llm/propose` continúa pendiente hasta implementar
+autenticación del gateway. No se registran endpoints nuevos; salud conserva su contrato.
+[Integración interna](llm-integration.md).
+
 Diseño inicial del catálogo aprobado mediante revisión técnica externa en Prompt 007.2. Solo salud está implementada; no se registran
 rutas vacías ni respuestas financieras ficticias. Contratos en [datos](data-contracts.md).
 La base FastAPI mantiene respuestas y validación existentes sin handlers globales nuevos.

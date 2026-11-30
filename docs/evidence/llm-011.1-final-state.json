@@ -1,0 +1,18 @@
+{
+    "process_record_exists":  false,
+    "free_memory_kib":  2944704,
+    "listener_count":  0,
+    "storage":  [
+                    {
+                        "Name":  "C:\\",
+                        "AvailableFreeSpace":  5140860928
+                    },
+                    {
+                        "Name":  "D:\\",
+                        "AvailableFreeSpace":  301923110912
+                    }
+                ],
+    "own_processes":  [
+
+                      ]
+}

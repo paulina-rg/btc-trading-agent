@@ -1,0 +1,49 @@
+{
+  "stage": "011.5",
+  "prompt_version": "011-prompt-v5",
+  "contextual_schema_version": "011.5-contextual-schema-v1",
+  "compatibility": {
+    "executed": 1,
+    "technical_pass": true,
+    "structural_validity": true,
+    "contextual_coherence": true,
+    "context_sufficiency_pass": true,
+    "memory_pass": true,
+    "qualitative_pass": false,
+    "reason_characters": 439,
+    "manual_sentence_count": 4,
+    "semantic_completeness": true,
+    "failed_criteria": [
+      "two_or_three_sentences",
+      "concise_without_major_repetition"
+    ],
+    "latency_seconds": 48.031,
+    "assessor_exit_code": 1
+  },
+  "known_10": {
+    "executed": false,
+    "completed_cases": 0,
+    "reason": "Compatibility expanded qualitative rubric failed.",
+    "gate_verified_blocked_without_inference": true
+  },
+  "new_E_H": {
+    "executed": false,
+    "completed_cases": 0,
+    "reason": "Compatibility and known gates not passed; frozen E-H inputs unused in inference."
+  },
+  "original_B_C_v5_inference": "not_executed; no claim of semantic remediation proven on these cases",
+  "frozen_v5_files_unchanged_after_response": true,
+  "retries": 0,
+  "v6_created": false,
+  "financial_authorization_implemented": false,
+  "operational_use_authorized": false,
+  "external_approval": false,
+  "model_selected": false,
+  "adr_012": "pending_external_review",
+  "selection": "pending_external_review",
+  "limitations": [
+    "One known favorable context does not certify generalization or validate B/C remediation.",
+    "Memory preflight exceeded 6 GiB; no real safety certification at exactly 4.75 GiB.",
+    "No response repair, selective retry, omitted failure or new download."
+  ]
+}

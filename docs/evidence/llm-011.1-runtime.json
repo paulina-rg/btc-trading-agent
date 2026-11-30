@@ -1,0 +1,71 @@
+{
+    "note":  "Sampled server and direct llama-server child memory, not exact weight memory. TCP sampling is not proof of Internet isolation. Exit 2 means technical pass with qualitative review pending.",
+    "server_pid":  33312,
+    "listeners":  [
+                      {
+                          "LocalAddress":  "127.0.0.1",
+                          "LocalPort":  11434,
+                          "OwningProcess":  33312
+                      }
+                  ],
+    "suites":  [
+                   {
+                       "handle_materialized_before_exit":  true,
+                       "native_exit_code":  2,
+                       "max_ollama_and_runner_private_bytes":  2394968064,
+                       "max_ollama_and_runner_working_set_bytes":  2283196416,
+                       "memory_after_kib":  606560,
+                       "memory_before_kib":  3255968,
+                       "minimum_available_memory_kib":  289844,
+                       "samples_with_nonloopback_established_connections":  0,
+                       "sample_count":  68,
+                       "suite":  "regression",
+                       "sampled_ollama_pids":  [
+                                                   5276,
+                                                   33312
+                                               ]
+                   },
+                   {
+                       "handle_materialized_before_exit":  true,
+                       "native_exit_code":  2,
+                       "max_ollama_and_runner_private_bytes":  2394959872,
+                       "max_ollama_and_runner_working_set_bytes":  2277699584,
+                       "memory_after_kib":  886476,
+                       "memory_before_kib":  592500,
+                       "minimum_available_memory_kib":  290592,
+                       "samples_with_nonloopback_established_connections":  0,
+                       "sample_count":  38,
+                       "suite":  "validation",
+                       "sampled_ollama_pids":  [
+                                                   5276,
+                                                   33312
+                                               ]
+                   }
+               ],
+    "model_ps_after":  {
+                           "models":  [
+                                          {
+                                              "name":  "qwen2.5:3b-instruct-q4_K_M",
+                                              "model":  "qwen2.5:3b-instruct-q4_K_M",
+                                              "size":  2168371280,
+                                              "digest":  "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+                                              "details":  {
+                                                              "parent_model":  "",
+                                                              "format":  "gguf",
+                                                              "family":  "qwen2",
+                                                              "families":  [
+                                                                               "qwen2"
+                                                                           ],
+                                                              "parameter_size":  "3.1B",
+                                                              "quantization_level":  "Q4_K_M"
+                                                          },
+                                              "expires_at":  "2026-11-29T22:20:56.0092129-06:00",
+                                              "size_vram":  0,
+                                              "context_length":  4096,
+                                              "runner":  "llamacpp"
+                                          }
+                                      ]
+                       },
+    "kind":  "real local v4 measurement",
+    "cloud_disabled":  true
+}

@@ -1,0 +1,64 @@
+{
+  "known": {
+    "runtime_source": "llm-011.6-runtime-20261130T214551448.json",
+    "report_source": "llm-011.6-known.json",
+    "server_load_start": "2026-11-30T15:45:59.220000-06:00",
+    "server_load_complete": "2026-11-30T15:46:01.994000-06:00",
+    "min_during_load_sampled_kib": 3867628,
+    "load_sample_count": 2,
+    "min_after_load_sampled_kib": 3400092,
+    "min_entire_python_guard_bytes": 3475976192,
+    "min_entire_controller_kib": 3400092,
+    "entry_samples_kib": [
+      6486620,
+      6490556,
+      6487264
+    ],
+    "before_model_load_bytes": [
+      6503604224
+    ],
+    "working_set_combined_peak_bytes": 3128561664,
+    "private_combined_peak_bytes": 3236429824,
+    "memory_after_cleanup_kib": 6685552,
+    "case_seconds": {
+      "synthetic-cash-favorable": 49.484999999869615,
+      "synthetic-cash-unfavorable": 26.57800000021234,
+      "synthetic-long-favorable": 28.75,
+      "synthetic-long-unfavorable": 25.342999999877065,
+      "synthetic-conflicting-near-threshold": 29.469000000040978,
+      "historical-parity-2026-11-18": 30.953999999910593,
+      "validation-A": 31.234999999869615,
+      "validation-B": 28.344000000040978,
+      "validation-C": 24.29699999978766,
+      "validation-D": 29.625
+    },
+    "ollama_memory": {
+      "models": [
+        {
+          "name": "qwen3:4b-instruct-2507-q4_K_M",
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "size": 2882021620,
+          "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen3",
+            "families": [
+              "qwen3"
+            ],
+            "parameter_size": "4.0B",
+            "quantization_level": "Q4_K_M"
+          },
+          "expires_at": "2026-11-30T15:56:03.3064351-06:00",
+          "size_vram": 0,
+          "context_length": 2048,
+          "runner": "llamacpp"
+        }
+      ]
+    },
+    "native_child_exit": 2,
+    "incident": null,
+    "unload_exit": 0,
+    "sampling_limitations": "CIM roughly every 1.2 seconds; load/inference partition from timestamped server startup. Discrete minima are sampled, not continuous guarantees; working/private are combined peaks, not exclusive model footprint."
+  }
+}

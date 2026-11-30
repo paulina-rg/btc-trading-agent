@@ -1,0 +1,52 @@
+{
+  "git_head": "bb29629d5ff1447e6a216781a85681a9ac8b082f",
+  "branch": "main",
+  "tests": {
+    "normal": {
+      "passed": 711,
+      "failed": 0,
+      "warnings": 2,
+      "seconds": 49.07
+    },
+    "env": {
+      "passed": 711,
+      "failed": 0,
+      "warnings": 2,
+      "seconds": 49.91
+    },
+    "prefix": {
+      "passed": 711,
+      "failed": 0,
+      "warnings": 2,
+      "seconds": 51.79
+    }
+  },
+  "protected_git_diff_empty": true,
+  "historical_evidence_git_blobs_unchanged": true,
+  "historical_evidence_count": 6,
+  "historical_line_endings_note": "Working tree CRLF and Git LF may differ; no historical evidence writes by this task.",
+  "relative_markdown_links_broken": [],
+  "private_key_header_candidates": [],
+  "versionable_file_count_before_this_report": 145,
+  "integrity_check": [
+    [
+      "ok"
+    ]
+  ],
+  "foreign_key_check": [],
+  "artifact_sha256": {
+    "lstm1_seed_101.pt": "faefd4282417f88a6296d62b0986b9c78b7d75213ad1e559d465529661c33d5c",
+    "lstm1_seed_202.pt": "cfa71c008febf3523b21334f136059bbd0610861bccaf162a040875db1df1363",
+    "lstm1_seed_303.pt": "3afd98c1701b0965de2056c54809a6bd7af1a8e2c9daf0d55c3a41c7f52fd986",
+    "manifest.json": "4f3724e23b5e465753c7da0f87f65b9d7cd6cd87aabcaaa2abe9ff6c97d98eb0",
+    "scaler_X_TR.joblib": "776822c6ce005d25ea2d62c1e4931a80f3e6cfb542bfa642cd98ddc7e18f220d",
+    "scaler_y_TR.joblib": "864365c4e8083e1dbd8ed6fdf7a6bae982ddeed2abb1cd7292cee46f595bd5a7"
+  },
+  "pip_check": "No broken requirements found (command observed)",
+  "ruff_check": "passed (command observed)",
+  "ruff_format_check": "67 files already formatted (command observed)",
+  "alembic_check": "No new upgrade operations detected (temporary database)",
+  "model_selection": "none; technical and qualitative minimums failed",
+  "git_add_commit_push": false,
+  "stage_012_started": false
+}

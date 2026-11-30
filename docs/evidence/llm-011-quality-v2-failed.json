@@ -1,0 +1,612 @@
+{
+  "diagnostic_version": "011-v1",
+  "generated_at": "2026-11-29T23:53:44.278825+00:00",
+  "data": "five synthetic cases; parity fixture; all portfolios synthetic",
+  "base_url": "http://127.0.0.1:11434",
+  "model": "qwen2.5:3b-instruct-q4_K_M",
+  "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "cases": [
+    {
+      "case": "synthetic-cash-favorable",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2020-01-01",
+          "close": "110",
+          "sma20": "100.5",
+          "sma20_distance": 0.0945273631840795,
+          "volatility20": 0.0006020022657392478,
+          "predicted_return": 0.001,
+          "target_date": "2020-01-02",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": null,
+          "equity": "50000",
+          "position": "CASH"
+        },
+        "reference": {
+          "date": "2020-01-01",
+          "threshold": 0.0005,
+          "forecast_condition": true,
+          "sma_condition": true,
+          "signal": "LONG",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "valid": false,
+      "error": "invalid_tool_arguments",
+      "observed_total_seconds": 28.030999999959022,
+      "diagnostic_messages_synthetic_context_only": [
+        {
+          "phase": "tools",
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [
+              {
+                "id": "call_9e73rpmj",
+                "function": {
+                  "index": 0,
+                  "name": "get_market_snapshot",
+                  "arguments": {
+                    "candle_date": "2020-01-01",
+                    "effective_at": "2020-01-02T00:00:00+00:00",
+                    "symbol": "BTCUSDT"
+                  }
+                }
+              },
+              {
+                "id": "call_zqw9aseb",
+                "function": {
+                  "index": 1,
+                  "name": "get_portfolio_state",
+                  "arguments": {
+                    "symbol": "BTCUSDT",
+                    "candle_date": "2020-01-01",
+                    "effective_at": "2020-01-02T00:00:00+00:00"
+                  }
+                }
+              },
+              {
+                "id": "call_cjrh50h9",
+                "function": {
+                  "index": 2,
+                  "name": "get_reference_signal",
+                  "arguments": {
+                    "symbol": "BTCUSDT",
+                    "candle_date": "2020-01-01",
+                    "effective_at": "2020-01-02T00:00:00+00:00"
+                  }
+                }
+              }
+            ]
+          },
+          "metrics": {
+            "wall_seconds": 28.015999999828637,
+            "total_duration_seconds": 28.015985,
+            "load_duration_seconds": 3.066466,
+            "prompt_eval_duration_seconds": 7.04527,
+            "eval_duration_seconds": 17.891984,
+            "prompt_eval_count": 564,
+            "eval_count": 213
+          }
+        }
+      ]
+    },
+    {
+      "case": "synthetic-cash-unfavorable",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2020-01-01",
+          "close": "90",
+          "sma20": "99.5",
+          "sma20_distance": -0.09547738693467334,
+          "volatility20": 0.0005899949733478411,
+          "predicted_return": -0.001,
+          "target_date": "2020-01-02",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": null,
+          "equity": "50000",
+          "position": "CASH"
+        },
+        "reference": {
+          "date": "2020-01-01",
+          "threshold": 0.0005,
+          "forecast_condition": false,
+          "sma_condition": false,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "valid": false,
+      "error": "invalid_tool_arguments",
+      "observed_total_seconds": 21.780999999959022,
+      "diagnostic_messages_synthetic_context_only": [
+        {
+          "phase": "tools",
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [
+              {
+                "id": "call_jsrq2mze",
+                "function": {
+                  "index": 0,
+                  "name": "get_market_snapshot",
+                  "arguments": {
+                    "symbol": "BTCUSDT",
+                    "candle_date": "2020-01-01",
+                    "effective_at": "2020-01-02T00:00:00+00:00"
+                  }
+                }
+              },
+              {
+                "id": "call_fzzsv3vh",
+                "function": {
+                  "index": 1,
+                  "name": "get_portfolio_state",
+                  "arguments": {
+                    "symbol": "BTCUSDT",
+                    "candle_date": "2020-01-01",
+                    "effective_at": "2020-01-02T00:00:00+00:00"
+                  }
+                }
+              },
+              {
+                "id": "call_ok8hgelb",
+                "function": {
+                  "index": 2,
+                  "name": "get_reference_signal",
+                  "arguments": {
+                    "candle_date": "2020-01-01",
+                    "effective_at": "2020-01-02T00:00:00+00:00",
+                    "symbol": "BTCUSDT"
+                  }
+                }
+              }
+            ]
+          },
+          "metrics": {
+            "wall_seconds": 21.75,
+            "total_duration_seconds": 21.7468543,
+            "load_duration_seconds": 0.0071409,
+            "prompt_eval_duration_seconds": 0.087989,
+            "eval_duration_seconds": 21.642766,
+            "prompt_eval_count": 564,
+            "eval_count": 213
+          }
+        }
+      ]
+    },
+    {
+      "case": "synthetic-long-favorable",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2020-01-01",
+          "close": "110",
+          "sma20": "100.5",
+          "sma20_distance": 0.0945273631840795,
+          "volatility20": 0.0006020022657392478,
+          "predicted_return": 0.001,
+          "target_date": "2020-01-02",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "49000",
+          "quantity_btc": "10",
+          "average_entry_price": "100",
+          "valuation_price": "110",
+          "equity": "50100",
+          "position": "LONG"
+        },
+        "reference": {
+          "date": "2020-01-01",
+          "threshold": 0.0005,
+          "forecast_condition": true,
+          "sma_condition": true,
+          "signal": "LONG",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "valid": false,
+      "error": "invalid_tool_arguments",
+      "observed_total_seconds": 20.641000000061467,
+      "diagnostic_messages_synthetic_context_only": [
+        {
+          "phase": "tools",
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [
+              {
+                "id": "call_d9q7f20w",
+                "function": {
+                  "index": 0,
+                  "name": "get_market_snapshot",
+                  "arguments": {
+                    "symbol": "BTCUSDT",
+                    "candle_date": "2020-01-01",
+                    "effective_at": "2020-01-02T00:00:00+00:00"
+                  }
+                }
+              },
+              {
+                "id": "call_p2pik4xg",
+                "function": {
+                  "index": 1,
+                  "name": "get_portfolio_state",
+                  "arguments": {
+                    "symbol": "BTCUSDT",
+                    "candle_date": "2020-01-01",
+                    "effective_at": "2020-01-02T00:00:00+00:00"
+                  }
+                }
+              },
+              {
+                "id": "call_nsjmv2k8",
+                "function": {
+                  "index": 2,
+                  "name": "get_reference_signal",
+                  "arguments": {
+                    "symbol": "BTCUSDT",
+                    "candle_date": "2020-01-01",
+                    "effective_at": "2020-01-02T00:00:00+00:00"
+                  }
+                }
+              }
+            ]
+          },
+          "metrics": {
+            "wall_seconds": 20.609999999869615,
+            "total_duration_seconds": 20.617117,
+            "load_duration_seconds": 0.0069416,
+            "prompt_eval_duration_seconds": 0.098886,
+            "eval_duration_seconds": 20.500728,
+            "prompt_eval_count": 564,
+            "eval_count": 213
+          }
+        }
+      ]
+    },
+    {
+      "case": "synthetic-long-unfavorable",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2020-01-01",
+          "close": "90",
+          "sma20": "99.5",
+          "sma20_distance": -0.09547738693467334,
+          "volatility20": 0.0005899949733478411,
+          "predicted_return": -0.001,
+          "target_date": "2020-01-02",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "49000",
+          "quantity_btc": "10",
+          "average_entry_price": "100",
+          "valuation_price": "90",
+          "equity": "49900",
+          "position": "LONG"
+        },
+        "reference": {
+          "date": "2020-01-01",
+          "threshold": 0.0005,
+          "forecast_condition": false,
+          "sma_condition": false,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "valid": false,
+      "error": "invalid_tool_arguments",
+      "observed_total_seconds": 21.640000000130385,
+      "diagnostic_messages_synthetic_context_only": [
+        {
+          "phase": "tools",
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [
+              {
+                "id": "call_f72uxbe0",
+                "function": {
+                  "index": 0,
+                  "name": "get_market_snapshot",
+                  "arguments": {
+                    "symbol": "BTCUSDT",
+                    "candle_date": "2020-01-01",
+                    "effective_at": "2020-01-02T00:00:00+00:00"
+                  }
+                }
+              },
+              {
+                "id": "call_hvtqfrfx",
+                "function": {
+                  "index": 1,
+                  "name": "get_portfolio_state",
+                  "arguments": {
+                    "symbol": "BTCUSDT",
+                    "candle_date": "2020-01-01",
+                    "effective_at": "2020-01-02T00:00:00+00:00"
+                  }
+                }
+              },
+              {
+                "id": "call_v4deh8oe",
+                "function": {
+                  "index": 2,
+                  "name": "get_reference_signal",
+                  "arguments": {
+                    "symbol": "BTCUSDT",
+                    "candle_date": "2020-01-01",
+                    "effective_at": "2020-01-02T00:00:00+00:00"
+                  }
+                }
+              }
+            ]
+          },
+          "metrics": {
+            "wall_seconds": 21.609000000171363,
+            "total_duration_seconds": 21.6091208,
+            "load_duration_seconds": 0.0050288,
+            "prompt_eval_duration_seconds": 0.094106,
+            "eval_duration_seconds": 21.5012,
+            "prompt_eval_count": 564,
+            "eval_count": 213
+          }
+        }
+      ]
+    },
+    {
+      "case": "synthetic-conflicting-near-threshold",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2020-01-01",
+          "close": "90",
+          "sma20": "99.5",
+          "sma20_distance": -0.09547738693467334,
+          "volatility20": 0.0005899949733478411,
+          "predicted_return": 0.00051,
+          "target_date": "2020-01-02",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": null,
+          "equity": "50000",
+          "position": "CASH"
+        },
+        "reference": {
+          "date": "2020-01-01",
+          "threshold": 0.0005,
+          "forecast_condition": true,
+          "sma_condition": false,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "valid": false,
+      "error": "invalid_tool_arguments",
+      "observed_total_seconds": 21.812999999849126,
+      "diagnostic_messages_synthetic_context_only": [
+        {
+          "phase": "tools",
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [
+              {
+                "id": "call_0ihugznz",
+                "function": {
+                  "index": 0,
+                  "name": "get_market_snapshot",
+                  "arguments": {
+                    "candle_date": "2020-01-01",
+                    "effective_at": "2020-01-02T00:00:00+00:00",
+                    "symbol": "BTCUSDT"
+                  }
+                }
+              },
+              {
+                "id": "call_zvejudt1",
+                "function": {
+                  "index": 1,
+                  "name": "get_portfolio_state",
+                  "arguments": {
+                    "effective_at": "2020-01-02T00:00:00+00:00",
+                    "symbol": "BTCUSDT",
+                    "candle_date": "2020-01-01"
+                  }
+                }
+              },
+              {
+                "id": "call_7xfja4pb",
+                "function": {
+                  "index": 2,
+                  "name": "get_reference_signal",
+                  "arguments": {
+                    "candle_date": "2020-01-01",
+                    "effective_at": "2020-01-02T00:00:00+00:00",
+                    "symbol": "BTCUSDT"
+                  }
+                }
+              }
+            ]
+          },
+          "metrics": {
+            "wall_seconds": 21.780999999959022,
+            "total_duration_seconds": 21.7833275,
+            "load_duration_seconds": 0.0063582,
+            "prompt_eval_duration_seconds": 0.130839,
+            "eval_duration_seconds": 21.637363,
+            "prompt_eval_count": 564,
+            "eval_count": 213
+          }
+        }
+      ]
+    },
+    {
+      "case": "historical-parity-2026-11-18",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2026-11-18",
+          "close": "63071.49",
+          "sma20": "72795.0045",
+          "sma20_distance": -0.13357392539209198,
+          "volatility20": 0.024980792354513004,
+          "predicted_return": 0.001827144529670477,
+          "target_date": "2026-11-19",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": null,
+          "equity": "50000",
+          "position": "CASH"
+        },
+        "reference": {
+          "date": "2026-11-18",
+          "threshold": 0.0005,
+          "forecast_condition": true,
+          "sma_condition": false,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "valid": false,
+      "error": "invalid_tool_arguments",
+      "observed_total_seconds": 21.54700000002049,
+      "diagnostic_messages_synthetic_context_only": [
+        {
+          "phase": "tools",
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [
+              {
+                "id": "call_aqijp0pd",
+                "function": {
+                  "index": 0,
+                  "name": "get_market_snapshot",
+                  "arguments": {
+                    "symbol": "BTCUSDT",
+                    "candle_date": "2026-11-18",
+                    "effective_at": "2026-11-19T00:00:00+00:00"
+                  }
+                }
+              },
+              {
+                "id": "call_ppsr1vch",
+                "function": {
+                  "index": 1,
+                  "name": "get_portfolio_state",
+                  "arguments": {
+                    "symbol": "BTCUSDT",
+                    "candle_date": "2026-11-18",
+                    "effective_at": "2026-11-19T00:00:00+00:00"
+                  }
+                }
+              },
+              {
+                "id": "call_mchmc66s",
+                "function": {
+                  "index": 2,
+                  "name": "get_reference_signal",
+                  "arguments": {
+                    "effective_at": "2026-11-19T00:00:00+00:00",
+                    "symbol": "BTCUSDT",
+                    "candle_date": "2026-11-18"
+                  }
+                }
+              }
+            ]
+          },
+          "metrics": {
+            "wall_seconds": 21.516000000061467,
+            "total_duration_seconds": 21.5205874,
+            "load_duration_seconds": 0.0048122,
+            "prompt_eval_duration_seconds": 1.529871,
+            "eval_duration_seconds": 19.972587,
+            "prompt_eval_count": 564,
+            "eval_count": 213
+          }
+        }
+      ]
+    }
+  ],
+  "technical_pass": false,
+  "prompt_version": "011-prompt-v2",
+  "ollama_version": "0.40.19",
+  "installed_size_bytes": 1929912432,
+  "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "qwen2",
+    "families": [
+      "qwen2"
+    ],
+    "parameter_size": "3.1B",
+    "quantization_level": "Q4_K_M"
+  },
+  "capabilities": [
+    "completion",
+    "tools"
+  ],
+  "license_sha256": "b5c0e5cf74cf51af1ecbc4af597cfcd13fd9925611838884a681070838a14a50",
+  "running_models_after": {
+    "models": [
+      {
+        "name": "qwen2.5:3b-instruct-q4_K_M",
+        "model": "qwen2.5:3b-instruct-q4_K_M",
+        "size": 2168371280,
+        "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen2",
+          "families": [
+            "qwen2"
+          ],
+          "parameter_size": "3.1B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-11-29T18:00:59.7533204-06:00",
+        "size_vram": 0,
+        "context_length": 4096,
+        "runner": "llamacpp"
+      }
+    ]
+  },
+  "qualitative_review": "pending"
+}

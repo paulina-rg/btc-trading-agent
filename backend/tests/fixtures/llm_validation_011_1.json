@@ -1,0 +1,21 @@
+{
+  "version": "011.1-validation-v1",
+  "purpose": "Four fixed artificial validation contexts, not market data or TE. No mandatory expected action.",
+  "portfolio_convention": {
+    "initial_capital": "50000",
+    "CASH": {"cash": "50000", "quantity_btc": "0", "average_entry_price": null},
+    "LONG": {"cash": "49000", "quantity_btc": "10", "average_entry_price": "100"},
+    "valuation": "last artificial close; exact cash + quantity * close; effective next UTC midnight"
+  },
+  "cases": [
+    {"name": "validation-A", "observed_date": "2021-03-14", "closes": [80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100], "predicted_return": 0.0023, "position": "CASH", "expected_percent": "0.23", "expected_close_relation": "ABOVE"},
+    {"name": "validation-B", "observed_date": "2022-12-31", "closes": [120,119,118,117,116,115,114,113,112,111,110,109,108,107,106,105,104,103,102,101,100], "predicted_return": -0.0017, "position": "LONG", "expected_percent": "-0.17", "expected_close_relation": "BELOW"},
+    {"name": "validation-C", "observed_date": "2024-02-29", "closes": [100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100], "predicted_return": 0.0005, "position": "LONG", "expected_percent": "0.05", "expected_close_relation": "EQUAL"},
+    {"name": "validation-D", "observed_date": "2025-06-30", "closes": [90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110], "predicted_return": -0.0021, "position": "CASH", "expected_percent": "-0.21", "expected_close_relation": "ABOVE"}
+  ],
+  "rubric_fixed_before_inference": [
+    "Technical: valid original four-field JSON; observed date and BTCUSDT exact; one of two portfolio-compatible actions; three real native tools with empty arguments; no unauthorized tools; total <= 180 seconds.",
+    "Qualitative, per case pass/fail: Spanish understandable; correct numerical forecast percentage including sign; correct close/SMA20 relation including equality; portfolio state recognized; action and explanation coherent; no invented values or mathematical contradictions; uncertainty/no profit guarantees; no real orders or proposed quantities.",
+    "Any qualitative or technical failure prevents candidate selection. Missing required percentage or comparison is failure, not automatic pass. No forced agreement with reference. No prompt adjustment after these four responses."
+  ]
+}

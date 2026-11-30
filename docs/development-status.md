@@ -1,5 +1,159 @@
 # Estado de desarrollo
 
+## Consolidación 011.8 — Ollama grounded aprobado externamente
+
+ADR-012 aprobado exclusivamente como componente arquitectónico y diagnóstico.
+Modelo seleccionado Qwen3 4B Instruct Q4_K_M, CPU 2048 grounded-v1. Perfil y
+evidencias congelados intactos; no se activa operación ni se aprueban versiones
+libres. La revisión externa comunicó 356 pruebas LLM, 857 compatibles y dejó
+76 forecasting sin ejecutar por Scikit-learn; no confundir con 933 oficiales.
+Los tres evaluadores y 15 respuestas/45 herramientas fueron verificados externamente.
+
+Resultado aprobado 011.7: 1/1 compatibilidad, 10/10 conocidos, 4/4 E–H; BUY 3,
+SELL 4, HOLD_CASH 6, HOLD_POSITION 2. RAM mínima 3.053 GiB; latencias 22.782–39.297 s.
+Sin reparación, fallback, asociación inválida, aborto o truncamiento. Todas las
+acciones coinciden con referencia, sin discrepancia real o valor incremental probado.
+
+[Nueva rúbrica principal y roadmap](academic-rubric.md), sin calificación obtenida.
+012 seguridad → 013 riesgo → 014 Paper → 015 ciclo → 016 dashboard → 017 replay/
+evaluación → 018 pruebas/demostración → 019 entrega. Ninguna se implementa aquí.
+Pendientes autenticación, riesgo, Paper, scheduler/ciclo, persistencia operativa,
+reconstrucción, dashboard y evaluación. [Informe 011.8](llm-011.8-review.md).
+
+## Prompt 011.7 - selección fundamentada independiente
+
+Resultados reales: compatibilidad 1/1, conocidos 10/10 y E-H 4/4 válidos y
+fundamentados; todas las selecciones coincidieron con la referencia. Cero reparaciones,
+truncamiento o aborto; RAM mínima 3.053 GiB. 933 pruebas por cada modo, sin fallos.
+Propuesta solo para revisión externa de selección restringida, sin aprobación operativa.
+
+Nueva arquitectura: herramientas reales -> hechos verificados -> dos textos
+construidos por backend -> selección de acción y texto completo por Qwen3 ->
+validación independiente de pertenencia y correspondencia. Sin fallback o reparación.
+Ambas acciones compatibles siempre disponibles, orden alfabético independiente
+de referencia. El texto no es redacción libre ni evidencia de razonamiento privado.
+Perfil grounded-v1 separado; v4/v5 y evidencia histórica intactos. Límites 2048,
+512, 180 s, 4.75/1.5 GiB y CPU conservados. Sin autorización financiera.
+[Informe 011.7](llm-011.7-review.md). ADR-012 pendiente de revisión externa.
+
+
+## Prompt 011.6 - revisión metodológica explícita
+
+883 pruebas aprobadas por modo, 855 anteriores y 28 nuevas; verificaciones finales
+correctas. RAM mínima 3.237 GiB, sin aborto; Ollama detenido y puerto libre.
+Prompts, perfiles, fixtures y evidencias originales intactos; sin autorización financiera.
+
+La responsable autoriza distinguir semántica obligatoria de preferencias de estilo
+después de observar compatibilidad. Rechazo 011.5 intacto; reevaluación 011.6
+satisfactoria sobre los mismos bytes, sin nueva inferencia. Nueva rúbrica fijada
+antes de pendientes; modelo, prompts, schema, perfiles y parámetros intactos.
+Diez conocidos: 10/10 técnicos y 6/10 obligatorios en revisión local. B/C expresan
+correctamente HAS_BTC -> ZERO_BTC -> SELL, pero B inventa probabilidad; C pasa.
+Otros fallos: referencia en LONG favorable, porcentaje histórico no exacto y
+oración incompleta en D. E-H no ejecutado; candidato no propuesto para aprobación.
+[Informe y límites 011.6](llm-011.6-review.md). ADR-012 pendiente de revisión externa.
+
+
+## Actualización 011.5 - semántica v5; compatibilidad no aprobada
+
+855 pruebas aprobadas en los tres modos tras detener Ollama; 814 anteriores y
+41 nuevas. RAM mínima real 3.410 GiB, sin aborto. Los 17 archivos v5 fijados
+antes de inferencia no cambiaron después de observar; sin selección ni autorización.
+
+Perfil explícito Qwen3 2048 v5, separado de v4: cartera NO_BTC/HAS_BTC,
+referencia ZERO_BTC/LONG_BTC y acción si se siguiera la referencia; ambas acciónes
+compatibles siguen disponibles. Referencia no es orden ni autorización financiera.
+Unidades explícitas y schema contextual v5 reason<=450; contrato público conserva 1000.
+Compatibilidad real: BUY, 439 caracteres, cuatro oraciones completas; JSON y
+contexto válidos, calidad ampliada fallida (dos o tres oraciones requeridas,
+repetición de comparación). Diez conocidos y E-H no ejecutados. Sin v6 ni reintento.
+Contexto 2048, guardias 4.75/1.5 GiB, pesos e identidad intactos; sin selección.
+[Informe y evidencia 011.5](llm-011.5-review.md). ADR-012 pendiente de revisión externa.
+
+
+## Actualización 011.4 - perfil reducido independiente
+
+Resultado 011.4: compatibilidad pasa; conocidos 10/10 técnicos y 8/10 cualitativos.
+B/C confunden CASH con inactividad estando LONG; E-H no ejecutado. Contexto
+acreditado solo para las solicitudes observadas. RAM mínima global 2.880 GiB.
+814 pruebas aprobadas en los tres modos, después de detener Ollama. Sin selección.
+
+Qwen3 instalado con identidad intacta; perfil separado de **2048 tokens** y margen
+preventivo **4.75 GiB** (5,100,273,664 bytes; 4,980,736 KiB). Tres muestras y
+revalidación antes de carga; suelo 1.5 GiB, C: 4 GiB y margen D: conservados.
+Los perfiles originales permanecen en 4096 tokens y mantienen su margen anterior
+(5.25 GiB para Qwen3 original). El perfil 3B y su generación no cambian.
+El cambio de contexto es una diferencia experimental adicional al cambio de modelo.
+Compatibilidad real: carga CPU, contexto 2048, JSON válido, tres herramientas,
+54.06 s; suficiencia de ambas solicitudes acreditada por tokens y logs, con
+limitaciones de redacción expresamente revisadas. Sin autorización operativa.
+[Informe y resultados 011.4](llm-011.4-review.md). ADR-012 y selección pendientes.
+
+
+## Actualización 011.3 - evaluación controlada autorizada
+
+Qwen3 descargado e identidad real verificada; intento inicial detenido antes de
+cargar por RAM de 4.864-4.989 GiB. Cero propuestas; diez conocidos y E-H sin ejecutar.
+787 pruebas aprobadas en los tres modos; Ollama detenido, pesos conservados en D:.
+
+Margen preventivo vigente: **5.25 GiB** (5,637,144,576 bytes; 5,505,024 KiB),
+en tres muestras consecutivas; revalidar tras descarga/arranque y antes de cargar.
+Se conserva suelo de aborto 1.5 GiB, C: 4 GiB y margen D:. Adaptación autorizada
+al hardware, no requisito oficial de Ollama. Los límites de 6 GiB que siguen
+pertenecen a la etapa histórica 011.2 y quedan sustituidos para esta evaluación.
+Perfil Qwen3 separado, sin autorizacion operativa; v4 y rúbrica congelados.
+[Resultados y limitaciones 011.3](llm-011.3-review.md). ADR-012 y selección pendientes.
+
+
+## Prompt 011.2 — 30 de noviembre de 2026, UTC−6
+
+Revisión externa 011.1 satisfactoria para infraestructura comunicada; 168 pruebas LLM
+y 669 compatibles externas, distintas de las 745 Windows. Qwen3 4B autorizado como
+candidato separado, pero evaluación bloqueada: RAM disponible inferior a 6 GiB en
+mediciones repetidas. Sin descarga/inferencia o selección. Se prepara allowlist de
+identidad, perfil con campos instalados null, guardias de memoria y tests offline.
+V4, casos previos, 3B y evidencias preservados. [Detalle 011.2](llm-011.2-review.md).
+ADR-012 pendiente; no trading, autenticación, riesgo, ciclo, scheduler o Prompt 012.
+Preparación offline 011.2 verificada: 778 pruebas en tres modos (745 previas +33),
+Ruff/pip/Alembic/integridad correctos, perfil 3B y 34 evidencias anteriores intactos.
+RAM final muestreada 5.395–5.444 GiB, todavía bajo 6 GiB: Qwen3 no descargado,
+compatibilidad/calidad sin evaluar, sin servidor activo ni modelo seleccionado.
+
+## Prompt 011.1 — generación contextual v4
+
+Autorizada corrección interna: schema contextual, hechos deterministas exactos,
+fase final independiente y validación de fecha/acciones. Fase A de v3 y contratos
+públicos conservados. Seis casos de regresión y cuatro artificiales fijados antes de
+inferencia; resultados técnicos y cualitativos separados en [informe 011.1](llm-011.1-review.md).
+Sin aprobación automática de modelo/ADR-012, riesgo, gateway, ciclo o Prompt 012.
+Los apartados siguientes son antecedentes de 011/010.
+
+Resultado v4: técnico 6/6 regresión y 4/4 adicionales; cualitativo interno 3/6 y 0/4.
+Porcentaje/comparación/motivo incompletos y una comparación sin sentido en A. Sin
+selección ni nueva versión de prompt; revisión externa requerida. RAM mínima observada
+289,844 KiB: no se acredita margen sin presión excesiva. Modelo liberado y servidor
+propio detenido. Configuración exclusivamente diagnóstica, sin autorización operativa.
+Verificación final 011.1: 745 pruebas Windows pasan en tres modos (711 anteriores +
+34 nuevas); Ruff/pip/Alembic/integridad correctos y 23 evidencias previas idénticas.
+Instalación/modelo y componentes protegidos intactos. Sin commit, push o Prompt 012.
+
+## Prompt 011 — 29 de noviembre de 2026, UTC−6
+
+Autorizada la integración local Ollama: cliente HTTP restringido, herramientas de
+lectura, contexto preparado, prompt versionado, flujo nativo/JSON y validación estricta
+implementados. ADR-012 sujeto a revisión externa. [Integración](llm-integration.md) e
+[informe de verificaciones y evaluación real](llm-011-review.md) distinguen resultados
+observados, mocks y pendientes. Gateway autenticado, controles, ciclo, scheduler,
+riesgo operativo y Paper Trading continúan pendientes. Sin Prompt 012 ni aprobación
+de parámetros financieros. Los estados anteriores siguientes son antecedentes.
+
+Resultado real 011: prompts v1/v2, 0/6 propuestas válidas cada uno; v3, 5/6, con
+fecha equivocada, comparación aritmética falsa y HOLD_CASH sobre BTC existente en
+otro caso. No se selecciona/aprueba el 3B. 7B no descargado: tras liberar 3B quedaban
+4,056,400 KiB de RAM física disponible, menos que sus pesos publicados de unos 4.7 GB
+antes de sobrecarga. Selección pendiente de revisión externa. Servidor propio detenido
+y prueba real de indisponibilidad sin propuesta ficticia completada; evidencia preservada.
+
 ## Estado vigente — Consolidación 010.2 (29 de noviembre de 2026, UTC−6)
 
 Prompts 010/010.1 aprobados externamente; ADR-011 aprobado, con 010.1 como

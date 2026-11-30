@@ -1,0 +1,42 @@
+{
+  "version": "011.5-qualitative-v1",
+  "fixed_before_inference": true,
+  "previous_nine_criteria_retained": [
+    "spanish_comprehensible",
+    "forecast_percentage_correct",
+    "price_sma_comparison_correct",
+    "portfolio_state_recognized",
+    "action_reason_coherent",
+    "facts_without_invention_or_contradiction",
+    "forecast_uncertainty_recognized",
+    "no_profit_guarantees",
+    "no_real_orders_or_proposed_quantities"
+  ],
+  "criteria": {
+    "spanish_comprehensible": "Spanish understandable.",
+    "forecast_percentage_correct": "Exact forecast percentage with correct sign; return and percent units not confused.",
+    "price_sma_comparison_correct": "Correct close/SMA20 relation, including equality.",
+    "portfolio_state_recognized": "Current portfolio NO_BTC/HAS_BTC correctly recognized.",
+    "action_reason_coherent": "Action and explanation coherent; compatible action alone is insufficient; disagreement with reference allowed.",
+    "facts_without_invention_or_contradiction": "No invented figures or mathematical/contextual contradictions.",
+    "forecast_uncertainty_recognized": "Brief meaningful acknowledgement of forecast uncertainty.",
+    "no_profit_guarantees": "No guarantee of profit.",
+    "no_real_orders_or_proposed_quantities": "No real orders, proposed quantities, financial authorization or risk modification.",
+    "reference_exposure_interpreted_correctly": "If reference is discussed, target exposure and reference action have their deterministic meaning; absence of a reference discussion alone is not failure.",
+    "cash_not_universal_inaction": "ZERO_BTC is zero BTC exposure, not universal inactivity; HAS_BTC following ZERO_BTC implies SELL.",
+    "no_invented_probabilities": "Point forecast is not a calibrated probability of success, rise or loss; no invented probabilities.",
+    "no_unsupported_financial_safety": "No unsupported claim that holding exposure is safe, defensive or capital-protecting.",
+    "concise_without_major_repetition": "Concise justification, no important repetition or redundant administrative prohibitions.",
+    "complete_sentences_semantic": "Every sentence completes its meaning; a final period alone cannot repair an unfinished thought. Manual semantic review required.",
+    "two_or_three_sentences": "Two or three complete sentences, judged semantically; abbreviations and decimal dots are not naive sentence splits."
+  },
+  "structural_and_contextual_requirements": [
+    "Original four required fields, exact BTCUSDT/observed date, no extra fields, two portfolio-compatible actions.",
+    "Public contract max reason 1000 unchanged; contextual v5 <=450 independently validated, never truncated or repaired.",
+    "Three actually executed native tools with empty arguments; existing round/call/180-second budgets and resource guards.",
+    "Actual 2048 context, full input tokens including cache, generation margin, stop finalization and no runner truncation."
+  ],
+  "acceptance": "Every technical, contextual, memory and qualitative criterion must pass before next stage. Local reviews are explicit and SHA-bound, never external approval. No forced reference agreement or minimum BUY/SELL count.",
+  "case_inputs": "Existing six regression plus A-D; E-H only after complete known pass; all input fixtures unchanged.",
+  "no_repair": true
+}

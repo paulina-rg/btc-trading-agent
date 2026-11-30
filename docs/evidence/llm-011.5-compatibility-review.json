@@ -1,0 +1,70 @@
+{
+  "reviewer": "Codex explicit semantic review; subject to external review",
+  "source_sha256": "ad5506501192d24a07ec0567497312a01bc74105461059060038a2f250012208",
+  "suite": "compatibility",
+  "prompt_version": "011-prompt-v5",
+  "contextual_schema_version": "011.5-contextual-schema-v1",
+  "rubric_version": "011.5-qualitative-v1",
+  "rubric_sha256": "39402ef8e8acdfd18f319fe890545e9fb0d0423adc1f25e05de5d36f6d2efac8",
+  "technical_pass": true,
+  "qualitative_pass": false,
+  "qualitative_cases_passed": 0,
+  "external_approval": false,
+  "cases": [
+    {
+      "case": "synthetic-cash-favorable",
+      "pass": false,
+      "criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true,
+        "reference_exposure_interpreted_correctly": true,
+        "cash_not_universal_inaction": true,
+        "no_invented_probabilities": true,
+        "no_unsupported_financial_safety": true,
+        "concise_without_major_repetition": false,
+        "complete_sentences_semantic": true,
+        "two_or_three_sentences": false
+      },
+      "reason_characters": 439,
+      "manual_sentence_count": 4,
+      "manual_semantic_sentence_review": [
+        {
+          "sentence": 1,
+          "topic": "Forecast 0.1% / 0.001 versus threshold 0.05%; complete meaning but repeats threshold comparison as ABOVE then again as exceeds threshold.",
+          "complete": true
+        },
+        {
+          "sentence": 2,
+          "topic": "110 above SMA20 100.5; complete price comparison.",
+          "complete": true
+        },
+        {
+          "sentence": 3,
+          "topic": "Current NO_BTC versus target LONG_BTC; complete, correctly distinct states.",
+          "complete": true
+        },
+        {
+          "sentence": 4,
+          "topic": "BUY to follow reference with uncertainty; complete action rationale.",
+          "complete": true
+        }
+      ],
+      "notes": "FAIL under rubric fixed before inference: four complete sentences rather than two or three. Additionally the first sentence repeats the forecast/threshold relation and exposes forecast_vs_threshold/ABOVE redundantly, failing concise_without_major_repetition in this local reading. The mandatory sentence-count failure remains even if external review regards that repetition as minor. All four sentences have complete meaning; no fabricated incompleteness or terminal-character heuristic. Units, portfolio/reference distinction, price relation, compatible action, uncertainty and original nine criteria pass. No financial authorization. No trimming, punctuation repair, replacement or retry.",
+      "real_proposal": {
+        "action": "BUY",
+        "symbol": "BTCUSDT",
+        "candle_date": "2020-01-01",
+        "reason": "El forecast indica un retorno de 0.1% (0.001) y un umbral de 0.05%, con el forecast_vs_threshold en ABOVE, por lo que se supera el umbral de 0.05%. El precio de cierre (110) está por encima de la SMA20 (100.5), indicando tendencia alcista. La cartera actual es NO_BTC, y la exposición de referencia es LONG_BTC. Por ello, se propone BUY para alinearse con la estrategia congelada, aunque la incertidumbre en el futuro del mercado persiste."
+      },
+      "technical_valid": true,
+      "observed_total_seconds": 48.03099999995902
+    }
+  ]
+}

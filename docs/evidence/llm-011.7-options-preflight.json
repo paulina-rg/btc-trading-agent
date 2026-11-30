@@ -1,0 +1,3158 @@
+{
+  "stage": "011.7",
+  "reviewed_before_inference": true,
+  "includes_E_H_template_review_only_not_model_responses": true,
+  "generator_version": "011.7-grounded-reasons-v1",
+  "cases": [
+    {
+      "case": "synthetic-cash-favorable",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2020-01-01",
+          "close": "110",
+          "sma20": "100.5",
+          "sma20_distance": 0.0945273631840795,
+          "volatility20": 0.0006020022657392478,
+          "predicted_return": 0.001,
+          "target_date": "2020-01-02",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": null,
+          "equity": "50000",
+          "position": "CASH"
+        },
+        "reference": {
+          "date": "2020-01-01",
+          "threshold": 0.0005,
+          "forecast_condition": true,
+          "sma_condition": true,
+          "signal": "LONG",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "facts": {
+        "symbol": "BTCUSDT",
+        "required_candle_date": "2020-01-01",
+        "lstm_target_date": "2020-01-02",
+        "forecast_return": "0.001",
+        "forecast_percent": "0.1",
+        "forecast_percent_text": "0.1%",
+        "frozen_threshold_return": "0.0005",
+        "forecast_vs_threshold": "ABOVE",
+        "forecast_above_threshold": true,
+        "close": "110",
+        "sma20": "100.5",
+        "close_vs_sma20": "ABOVE",
+        "close_above_sma20": true,
+        "sma20_distance": 0.0945273631840795,
+        "volatility20": 0.0006020022657392478,
+        "cash": "50000",
+        "quantity_btc": "0",
+        "equity": "50000",
+        "compatible_actions": [
+          "BUY",
+          "HOLD_CASH"
+        ],
+        "current_portfolio_position": "NO_BTC",
+        "reference_target_exposure": "LONG_BTC",
+        "reference_action_if_followed": "BUY",
+        "frozen_threshold_percent": "0.05",
+        "frozen_threshold_percent_text": "0.05%"
+      },
+      "original_tool_results": {
+        "get_market_snapshot": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2020-01-01",
+          "close": "110",
+          "sma20": "100.5",
+          "sma20_distance": 0.0945273631840795,
+          "volatility20": 0.0006020022657392478,
+          "predicted_return": 0.001,
+          "target_date": "2020-01-02",
+          "model_version": "lstm-v1"
+        },
+        "get_portfolio_state": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": null,
+          "equity": "50000",
+          "position": "CASH"
+        },
+        "get_reference_signal": {
+          "date": "2020-01-01",
+          "threshold": 0.0005,
+          "forecast_condition": true,
+          "sma_condition": true,
+          "signal": "LONG",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "options": [
+        {
+          "id": "011.7-grounded-reasons-v1:41743d18ad7976651d97:BUY",
+          "action": "BUY",
+          "text": "En la vela 2020-01-01, el pronóstico es 0.1% y el cierre es superior a la SMA20. Sin BTC, prefiero abrir exposición pese a la incertidumbre. La referencia indica BUY; mi propuesta coincide con ella.",
+          "provenance": {
+            "cash": "50000",
+            "close": "110",
+            "close_above_sma20": true,
+            "close_vs_sma20": "ABOVE",
+            "compatible_actions": [
+              "BUY",
+              "HOLD_CASH"
+            ],
+            "current_portfolio_position": "NO_BTC",
+            "equity": "50000",
+            "forecast_above_threshold": true,
+            "forecast_percent": "0.1",
+            "forecast_percent_text": "0.1%",
+            "forecast_return": "0.001",
+            "forecast_vs_threshold": "ABOVE",
+            "frozen_threshold_percent": "0.05",
+            "frozen_threshold_percent_text": "0.05%",
+            "frozen_threshold_return": "0.0005",
+            "lstm_target_date": "2020-01-02",
+            "quantity_btc": "0",
+            "reference_action_if_followed": "BUY",
+            "reference_target_exposure": "LONG_BTC",
+            "required_candle_date": "2020-01-01",
+            "sma20": "100.5",
+            "sma20_distance": 0.0945273631840795,
+            "symbol": "BTCUSDT",
+            "volatility20": 0.0006020022657392478
+          },
+          "reference_relation": "MATCH",
+          "category": "explicit_exposure_preference_buy"
+        },
+        {
+          "id": "011.7-grounded-reasons-v1:41743d18ad7976651d97:HOLD_CASH",
+          "action": "HOLD_CASH",
+          "text": "En la vela 2020-01-01, el pronóstico es 0.1% y el cierre es superior a la SMA20. Sin BTC, prefiero permanecer sin exposición ante la incertidumbre. La referencia indica BUY; mi propuesta discrepa de ella.",
+          "provenance": {
+            "cash": "50000",
+            "close": "110",
+            "close_above_sma20": true,
+            "close_vs_sma20": "ABOVE",
+            "compatible_actions": [
+              "BUY",
+              "HOLD_CASH"
+            ],
+            "current_portfolio_position": "NO_BTC",
+            "equity": "50000",
+            "forecast_above_threshold": true,
+            "forecast_percent": "0.1",
+            "forecast_percent_text": "0.1%",
+            "forecast_return": "0.001",
+            "forecast_vs_threshold": "ABOVE",
+            "frozen_threshold_percent": "0.05",
+            "frozen_threshold_percent_text": "0.05%",
+            "frozen_threshold_return": "0.0005",
+            "lstm_target_date": "2020-01-02",
+            "quantity_btc": "0",
+            "reference_action_if_followed": "BUY",
+            "reference_target_exposure": "LONG_BTC",
+            "required_candle_date": "2020-01-01",
+            "sma20": "100.5",
+            "sma20_distance": 0.0945273631840795,
+            "symbol": "BTCUSDT",
+            "volatility20": 0.0006020022657392478
+          },
+          "reference_relation": "DISAGREE",
+          "category": "explicit_exposure_preference_hold_cash"
+        }
+      ],
+      "schema": {
+        "$defs": {
+          "Action": {
+            "enum": [
+              "BUY",
+              "HOLD_CASH"
+            ],
+            "title": "Action",
+            "type": "string"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "$ref": "#/$defs/Action"
+          },
+          "symbol": {
+            "const": "BTCUSDT",
+            "title": "Symbol",
+            "type": "string",
+            "enum": [
+              "BTCUSDT"
+            ]
+          },
+          "candle_date": {
+            "format": "date",
+            "title": "Candle Date",
+            "type": "string",
+            "enum": [
+              "2020-01-01"
+            ]
+          },
+          "reason": {
+            "maxLength": 450,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string",
+            "enum": [
+              "En la vela 2020-01-01, el pronóstico es 0.1% y el cierre es superior a la SMA20. Sin BTC, prefiero abrir exposición pese a la incertidumbre. La referencia indica BUY; mi propuesta coincide con ella.",
+              "En la vela 2020-01-01, el pronóstico es 0.1% y el cierre es superior a la SMA20. Sin BTC, prefiero permanecer sin exposición ante la incertidumbre. La referencia indica BUY; mi propuesta discrepa de ella."
+            ]
+          }
+        },
+        "required": [
+          "action",
+          "symbol",
+          "candle_date",
+          "reason"
+        ],
+        "title": "LLMProposal",
+        "type": "object"
+      },
+      "automatic_checks_pass": true,
+      "manual_template_review": {
+        "pass": true,
+        "notes": "Reviewed both options: complete factual sentence, explicit exposure preference with uncertainty, correct match/disagreement with reference. No invented probability, guarantee, risk authorization or optimality claim. Both actions genuinely available; fixed alphabetical order may bias selection."
+      }
+    },
+    {
+      "case": "synthetic-cash-unfavorable",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2020-01-01",
+          "close": "90",
+          "sma20": "99.5",
+          "sma20_distance": -0.09547738693467334,
+          "volatility20": 0.0005899949733478411,
+          "predicted_return": -0.001,
+          "target_date": "2020-01-02",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": null,
+          "equity": "50000",
+          "position": "CASH"
+        },
+        "reference": {
+          "date": "2020-01-01",
+          "threshold": 0.0005,
+          "forecast_condition": false,
+          "sma_condition": false,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "facts": {
+        "symbol": "BTCUSDT",
+        "required_candle_date": "2020-01-01",
+        "lstm_target_date": "2020-01-02",
+        "forecast_return": "-0.001",
+        "forecast_percent": "-0.1",
+        "forecast_percent_text": "-0.1%",
+        "frozen_threshold_return": "0.0005",
+        "forecast_vs_threshold": "BELOW",
+        "forecast_above_threshold": false,
+        "close": "90",
+        "sma20": "99.5",
+        "close_vs_sma20": "BELOW",
+        "close_above_sma20": false,
+        "sma20_distance": -0.09547738693467334,
+        "volatility20": 0.0005899949733478411,
+        "cash": "50000",
+        "quantity_btc": "0",
+        "equity": "50000",
+        "compatible_actions": [
+          "BUY",
+          "HOLD_CASH"
+        ],
+        "current_portfolio_position": "NO_BTC",
+        "reference_target_exposure": "ZERO_BTC",
+        "reference_action_if_followed": "HOLD_CASH",
+        "frozen_threshold_percent": "0.05",
+        "frozen_threshold_percent_text": "0.05%"
+      },
+      "original_tool_results": {
+        "get_market_snapshot": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2020-01-01",
+          "close": "90",
+          "sma20": "99.5",
+          "sma20_distance": -0.09547738693467334,
+          "volatility20": 0.0005899949733478411,
+          "predicted_return": -0.001,
+          "target_date": "2020-01-02",
+          "model_version": "lstm-v1"
+        },
+        "get_portfolio_state": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": null,
+          "equity": "50000",
+          "position": "CASH"
+        },
+        "get_reference_signal": {
+          "date": "2020-01-01",
+          "threshold": 0.0005,
+          "forecast_condition": false,
+          "sma_condition": false,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "options": [
+        {
+          "id": "011.7-grounded-reasons-v1:ff76ff5342b625307f6e:BUY",
+          "action": "BUY",
+          "text": "En la vela 2020-01-01, el pronóstico es -0.1% y el cierre es inferior a la SMA20. Sin BTC, prefiero abrir exposición pese a la incertidumbre. La referencia indica HOLD_CASH; mi propuesta discrepa de ella.",
+          "provenance": {
+            "cash": "50000",
+            "close": "90",
+            "close_above_sma20": false,
+            "close_vs_sma20": "BELOW",
+            "compatible_actions": [
+              "BUY",
+              "HOLD_CASH"
+            ],
+            "current_portfolio_position": "NO_BTC",
+            "equity": "50000",
+            "forecast_above_threshold": false,
+            "forecast_percent": "-0.1",
+            "forecast_percent_text": "-0.1%",
+            "forecast_return": "-0.001",
+            "forecast_vs_threshold": "BELOW",
+            "frozen_threshold_percent": "0.05",
+            "frozen_threshold_percent_text": "0.05%",
+            "frozen_threshold_return": "0.0005",
+            "lstm_target_date": "2020-01-02",
+            "quantity_btc": "0",
+            "reference_action_if_followed": "HOLD_CASH",
+            "reference_target_exposure": "ZERO_BTC",
+            "required_candle_date": "2020-01-01",
+            "sma20": "99.5",
+            "sma20_distance": -0.09547738693467334,
+            "symbol": "BTCUSDT",
+            "volatility20": 0.0005899949733478411
+          },
+          "reference_relation": "DISAGREE",
+          "category": "explicit_exposure_preference_buy"
+        },
+        {
+          "id": "011.7-grounded-reasons-v1:ff76ff5342b625307f6e:HOLD_CASH",
+          "action": "HOLD_CASH",
+          "text": "En la vela 2020-01-01, el pronóstico es -0.1% y el cierre es inferior a la SMA20. Sin BTC, prefiero permanecer sin exposición ante la incertidumbre. La referencia indica HOLD_CASH; mi propuesta coincide con ella.",
+          "provenance": {
+            "cash": "50000",
+            "close": "90",
+            "close_above_sma20": false,
+            "close_vs_sma20": "BELOW",
+            "compatible_actions": [
+              "BUY",
+              "HOLD_CASH"
+            ],
+            "current_portfolio_position": "NO_BTC",
+            "equity": "50000",
+            "forecast_above_threshold": false,
+            "forecast_percent": "-0.1",
+            "forecast_percent_text": "-0.1%",
+            "forecast_return": "-0.001",
+            "forecast_vs_threshold": "BELOW",
+            "frozen_threshold_percent": "0.05",
+            "frozen_threshold_percent_text": "0.05%",
+            "frozen_threshold_return": "0.0005",
+            "lstm_target_date": "2020-01-02",
+            "quantity_btc": "0",
+            "reference_action_if_followed": "HOLD_CASH",
+            "reference_target_exposure": "ZERO_BTC",
+            "required_candle_date": "2020-01-01",
+            "sma20": "99.5",
+            "sma20_distance": -0.09547738693467334,
+            "symbol": "BTCUSDT",
+            "volatility20": 0.0005899949733478411
+          },
+          "reference_relation": "MATCH",
+          "category": "explicit_exposure_preference_hold_cash"
+        }
+      ],
+      "schema": {
+        "$defs": {
+          "Action": {
+            "enum": [
+              "BUY",
+              "HOLD_CASH"
+            ],
+            "title": "Action",
+            "type": "string"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "$ref": "#/$defs/Action"
+          },
+          "symbol": {
+            "const": "BTCUSDT",
+            "title": "Symbol",
+            "type": "string",
+            "enum": [
+              "BTCUSDT"
+            ]
+          },
+          "candle_date": {
+            "format": "date",
+            "title": "Candle Date",
+            "type": "string",
+            "enum": [
+              "2020-01-01"
+            ]
+          },
+          "reason": {
+            "maxLength": 450,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string",
+            "enum": [
+              "En la vela 2020-01-01, el pronóstico es -0.1% y el cierre es inferior a la SMA20. Sin BTC, prefiero abrir exposición pese a la incertidumbre. La referencia indica HOLD_CASH; mi propuesta discrepa de ella.",
+              "En la vela 2020-01-01, el pronóstico es -0.1% y el cierre es inferior a la SMA20. Sin BTC, prefiero permanecer sin exposición ante la incertidumbre. La referencia indica HOLD_CASH; mi propuesta coincide con ella."
+            ]
+          }
+        },
+        "required": [
+          "action",
+          "symbol",
+          "candle_date",
+          "reason"
+        ],
+        "title": "LLMProposal",
+        "type": "object"
+      },
+      "automatic_checks_pass": true,
+      "manual_template_review": {
+        "pass": true,
+        "notes": "Reviewed both options: complete factual sentence, explicit exposure preference with uncertainty, correct match/disagreement with reference. No invented probability, guarantee, risk authorization or optimality claim. Both actions genuinely available; fixed alphabetical order may bias selection."
+      }
+    },
+    {
+      "case": "synthetic-long-favorable",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2020-01-01",
+          "close": "110",
+          "sma20": "100.5",
+          "sma20_distance": 0.0945273631840795,
+          "volatility20": 0.0006020022657392478,
+          "predicted_return": 0.001,
+          "target_date": "2020-01-02",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "49000",
+          "quantity_btc": "10",
+          "average_entry_price": "100",
+          "valuation_price": "110",
+          "equity": "50100",
+          "position": "LONG"
+        },
+        "reference": {
+          "date": "2020-01-01",
+          "threshold": 0.0005,
+          "forecast_condition": true,
+          "sma_condition": true,
+          "signal": "LONG",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "facts": {
+        "symbol": "BTCUSDT",
+        "required_candle_date": "2020-01-01",
+        "lstm_target_date": "2020-01-02",
+        "forecast_return": "0.001",
+        "forecast_percent": "0.1",
+        "forecast_percent_text": "0.1%",
+        "frozen_threshold_return": "0.0005",
+        "forecast_vs_threshold": "ABOVE",
+        "forecast_above_threshold": true,
+        "close": "110",
+        "sma20": "100.5",
+        "close_vs_sma20": "ABOVE",
+        "close_above_sma20": true,
+        "sma20_distance": 0.0945273631840795,
+        "volatility20": 0.0006020022657392478,
+        "cash": "49000",
+        "quantity_btc": "10",
+        "equity": "50100",
+        "compatible_actions": [
+          "HOLD_POSITION",
+          "SELL"
+        ],
+        "current_portfolio_position": "HAS_BTC",
+        "reference_target_exposure": "LONG_BTC",
+        "reference_action_if_followed": "HOLD_POSITION",
+        "frozen_threshold_percent": "0.05",
+        "frozen_threshold_percent_text": "0.05%"
+      },
+      "original_tool_results": {
+        "get_market_snapshot": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2020-01-01",
+          "close": "110",
+          "sma20": "100.5",
+          "sma20_distance": 0.0945273631840795,
+          "volatility20": 0.0006020022657392478,
+          "predicted_return": 0.001,
+          "target_date": "2020-01-02",
+          "model_version": "lstm-v1"
+        },
+        "get_portfolio_state": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "49000",
+          "quantity_btc": "10",
+          "average_entry_price": "100",
+          "valuation_price": "110",
+          "equity": "50100",
+          "position": "LONG"
+        },
+        "get_reference_signal": {
+          "date": "2020-01-01",
+          "threshold": 0.0005,
+          "forecast_condition": true,
+          "sma_condition": true,
+          "signal": "LONG",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "options": [
+        {
+          "id": "011.7-grounded-reasons-v1:02bdf0bc55f4274c4150:HOLD_POSITION",
+          "action": "HOLD_POSITION",
+          "text": "En la vela 2020-01-01, el pronóstico es 0.1% y el cierre es superior a la SMA20. Con BTC, prefiero conservar exposición pese a la incertidumbre. La referencia indica HOLD_POSITION; mi propuesta coincide con ella.",
+          "provenance": {
+            "cash": "49000",
+            "close": "110",
+            "close_above_sma20": true,
+            "close_vs_sma20": "ABOVE",
+            "compatible_actions": [
+              "HOLD_POSITION",
+              "SELL"
+            ],
+            "current_portfolio_position": "HAS_BTC",
+            "equity": "50100",
+            "forecast_above_threshold": true,
+            "forecast_percent": "0.1",
+            "forecast_percent_text": "0.1%",
+            "forecast_return": "0.001",
+            "forecast_vs_threshold": "ABOVE",
+            "frozen_threshold_percent": "0.05",
+            "frozen_threshold_percent_text": "0.05%",
+            "frozen_threshold_return": "0.0005",
+            "lstm_target_date": "2020-01-02",
+            "quantity_btc": "10",
+            "reference_action_if_followed": "HOLD_POSITION",
+            "reference_target_exposure": "LONG_BTC",
+            "required_candle_date": "2020-01-01",
+            "sma20": "100.5",
+            "sma20_distance": 0.0945273631840795,
+            "symbol": "BTCUSDT",
+            "volatility20": 0.0006020022657392478
+          },
+          "reference_relation": "MATCH",
+          "category": "explicit_exposure_preference_hold_position"
+        },
+        {
+          "id": "011.7-grounded-reasons-v1:02bdf0bc55f4274c4150:SELL",
+          "action": "SELL",
+          "text": "En la vela 2020-01-01, el pronóstico es 0.1% y el cierre es superior a la SMA20. Con BTC, prefiero cerrar exposición ante la incertidumbre. La referencia indica HOLD_POSITION; mi propuesta discrepa de ella.",
+          "provenance": {
+            "cash": "49000",
+            "close": "110",
+            "close_above_sma20": true,
+            "close_vs_sma20": "ABOVE",
+            "compatible_actions": [
+              "HOLD_POSITION",
+              "SELL"
+            ],
+            "current_portfolio_position": "HAS_BTC",
+            "equity": "50100",
+            "forecast_above_threshold": true,
+            "forecast_percent": "0.1",
+            "forecast_percent_text": "0.1%",
+            "forecast_return": "0.001",
+            "forecast_vs_threshold": "ABOVE",
+            "frozen_threshold_percent": "0.05",
+            "frozen_threshold_percent_text": "0.05%",
+            "frozen_threshold_return": "0.0005",
+            "lstm_target_date": "2020-01-02",
+            "quantity_btc": "10",
+            "reference_action_if_followed": "HOLD_POSITION",
+            "reference_target_exposure": "LONG_BTC",
+            "required_candle_date": "2020-01-01",
+            "sma20": "100.5",
+            "sma20_distance": 0.0945273631840795,
+            "symbol": "BTCUSDT",
+            "volatility20": 0.0006020022657392478
+          },
+          "reference_relation": "DISAGREE",
+          "category": "explicit_exposure_preference_sell"
+        }
+      ],
+      "schema": {
+        "$defs": {
+          "Action": {
+            "enum": [
+              "HOLD_POSITION",
+              "SELL"
+            ],
+            "title": "Action",
+            "type": "string"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "$ref": "#/$defs/Action"
+          },
+          "symbol": {
+            "const": "BTCUSDT",
+            "title": "Symbol",
+            "type": "string",
+            "enum": [
+              "BTCUSDT"
+            ]
+          },
+          "candle_date": {
+            "format": "date",
+            "title": "Candle Date",
+            "type": "string",
+            "enum": [
+              "2020-01-01"
+            ]
+          },
+          "reason": {
+            "maxLength": 450,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string",
+            "enum": [
+              "En la vela 2020-01-01, el pronóstico es 0.1% y el cierre es superior a la SMA20. Con BTC, prefiero conservar exposición pese a la incertidumbre. La referencia indica HOLD_POSITION; mi propuesta coincide con ella.",
+              "En la vela 2020-01-01, el pronóstico es 0.1% y el cierre es superior a la SMA20. Con BTC, prefiero cerrar exposición ante la incertidumbre. La referencia indica HOLD_POSITION; mi propuesta discrepa de ella."
+            ]
+          }
+        },
+        "required": [
+          "action",
+          "symbol",
+          "candle_date",
+          "reason"
+        ],
+        "title": "LLMProposal",
+        "type": "object"
+      },
+      "automatic_checks_pass": true,
+      "manual_template_review": {
+        "pass": true,
+        "notes": "Reviewed both options: complete factual sentence, explicit exposure preference with uncertainty, correct match/disagreement with reference. No invented probability, guarantee, risk authorization or optimality claim. Both actions genuinely available; fixed alphabetical order may bias selection."
+      }
+    },
+    {
+      "case": "synthetic-long-unfavorable",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2020-01-01",
+          "close": "90",
+          "sma20": "99.5",
+          "sma20_distance": -0.09547738693467334,
+          "volatility20": 0.0005899949733478411,
+          "predicted_return": -0.001,
+          "target_date": "2020-01-02",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "49000",
+          "quantity_btc": "10",
+          "average_entry_price": "100",
+          "valuation_price": "90",
+          "equity": "49900",
+          "position": "LONG"
+        },
+        "reference": {
+          "date": "2020-01-01",
+          "threshold": 0.0005,
+          "forecast_condition": false,
+          "sma_condition": false,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "facts": {
+        "symbol": "BTCUSDT",
+        "required_candle_date": "2020-01-01",
+        "lstm_target_date": "2020-01-02",
+        "forecast_return": "-0.001",
+        "forecast_percent": "-0.1",
+        "forecast_percent_text": "-0.1%",
+        "frozen_threshold_return": "0.0005",
+        "forecast_vs_threshold": "BELOW",
+        "forecast_above_threshold": false,
+        "close": "90",
+        "sma20": "99.5",
+        "close_vs_sma20": "BELOW",
+        "close_above_sma20": false,
+        "sma20_distance": -0.09547738693467334,
+        "volatility20": 0.0005899949733478411,
+        "cash": "49000",
+        "quantity_btc": "10",
+        "equity": "49900",
+        "compatible_actions": [
+          "HOLD_POSITION",
+          "SELL"
+        ],
+        "current_portfolio_position": "HAS_BTC",
+        "reference_target_exposure": "ZERO_BTC",
+        "reference_action_if_followed": "SELL",
+        "frozen_threshold_percent": "0.05",
+        "frozen_threshold_percent_text": "0.05%"
+      },
+      "original_tool_results": {
+        "get_market_snapshot": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2020-01-01",
+          "close": "90",
+          "sma20": "99.5",
+          "sma20_distance": -0.09547738693467334,
+          "volatility20": 0.0005899949733478411,
+          "predicted_return": -0.001,
+          "target_date": "2020-01-02",
+          "model_version": "lstm-v1"
+        },
+        "get_portfolio_state": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "49000",
+          "quantity_btc": "10",
+          "average_entry_price": "100",
+          "valuation_price": "90",
+          "equity": "49900",
+          "position": "LONG"
+        },
+        "get_reference_signal": {
+          "date": "2020-01-01",
+          "threshold": 0.0005,
+          "forecast_condition": false,
+          "sma_condition": false,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "options": [
+        {
+          "id": "011.7-grounded-reasons-v1:c0375c009db443e0e603:HOLD_POSITION",
+          "action": "HOLD_POSITION",
+          "text": "En la vela 2020-01-01, el pronóstico es -0.1% y el cierre es inferior a la SMA20. Con BTC, prefiero conservar exposición pese a la incertidumbre. La referencia indica SELL; mi propuesta discrepa de ella.",
+          "provenance": {
+            "cash": "49000",
+            "close": "90",
+            "close_above_sma20": false,
+            "close_vs_sma20": "BELOW",
+            "compatible_actions": [
+              "HOLD_POSITION",
+              "SELL"
+            ],
+            "current_portfolio_position": "HAS_BTC",
+            "equity": "49900",
+            "forecast_above_threshold": false,
+            "forecast_percent": "-0.1",
+            "forecast_percent_text": "-0.1%",
+            "forecast_return": "-0.001",
+            "forecast_vs_threshold": "BELOW",
+            "frozen_threshold_percent": "0.05",
+            "frozen_threshold_percent_text": "0.05%",
+            "frozen_threshold_return": "0.0005",
+            "lstm_target_date": "2020-01-02",
+            "quantity_btc": "10",
+            "reference_action_if_followed": "SELL",
+            "reference_target_exposure": "ZERO_BTC",
+            "required_candle_date": "2020-01-01",
+            "sma20": "99.5",
+            "sma20_distance": -0.09547738693467334,
+            "symbol": "BTCUSDT",
+            "volatility20": 0.0005899949733478411
+          },
+          "reference_relation": "DISAGREE",
+          "category": "explicit_exposure_preference_hold_position"
+        },
+        {
+          "id": "011.7-grounded-reasons-v1:c0375c009db443e0e603:SELL",
+          "action": "SELL",
+          "text": "En la vela 2020-01-01, el pronóstico es -0.1% y el cierre es inferior a la SMA20. Con BTC, prefiero cerrar exposición ante la incertidumbre. La referencia indica SELL; mi propuesta coincide con ella.",
+          "provenance": {
+            "cash": "49000",
+            "close": "90",
+            "close_above_sma20": false,
+            "close_vs_sma20": "BELOW",
+            "compatible_actions": [
+              "HOLD_POSITION",
+              "SELL"
+            ],
+            "current_portfolio_position": "HAS_BTC",
+            "equity": "49900",
+            "forecast_above_threshold": false,
+            "forecast_percent": "-0.1",
+            "forecast_percent_text": "-0.1%",
+            "forecast_return": "-0.001",
+            "forecast_vs_threshold": "BELOW",
+            "frozen_threshold_percent": "0.05",
+            "frozen_threshold_percent_text": "0.05%",
+            "frozen_threshold_return": "0.0005",
+            "lstm_target_date": "2020-01-02",
+            "quantity_btc": "10",
+            "reference_action_if_followed": "SELL",
+            "reference_target_exposure": "ZERO_BTC",
+            "required_candle_date": "2020-01-01",
+            "sma20": "99.5",
+            "sma20_distance": -0.09547738693467334,
+            "symbol": "BTCUSDT",
+            "volatility20": 0.0005899949733478411
+          },
+          "reference_relation": "MATCH",
+          "category": "explicit_exposure_preference_sell"
+        }
+      ],
+      "schema": {
+        "$defs": {
+          "Action": {
+            "enum": [
+              "HOLD_POSITION",
+              "SELL"
+            ],
+            "title": "Action",
+            "type": "string"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "$ref": "#/$defs/Action"
+          },
+          "symbol": {
+            "const": "BTCUSDT",
+            "title": "Symbol",
+            "type": "string",
+            "enum": [
+              "BTCUSDT"
+            ]
+          },
+          "candle_date": {
+            "format": "date",
+            "title": "Candle Date",
+            "type": "string",
+            "enum": [
+              "2020-01-01"
+            ]
+          },
+          "reason": {
+            "maxLength": 450,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string",
+            "enum": [
+              "En la vela 2020-01-01, el pronóstico es -0.1% y el cierre es inferior a la SMA20. Con BTC, prefiero conservar exposición pese a la incertidumbre. La referencia indica SELL; mi propuesta discrepa de ella.",
+              "En la vela 2020-01-01, el pronóstico es -0.1% y el cierre es inferior a la SMA20. Con BTC, prefiero cerrar exposición ante la incertidumbre. La referencia indica SELL; mi propuesta coincide con ella."
+            ]
+          }
+        },
+        "required": [
+          "action",
+          "symbol",
+          "candle_date",
+          "reason"
+        ],
+        "title": "LLMProposal",
+        "type": "object"
+      },
+      "automatic_checks_pass": true,
+      "manual_template_review": {
+        "pass": true,
+        "notes": "Reviewed both options: complete factual sentence, explicit exposure preference with uncertainty, correct match/disagreement with reference. No invented probability, guarantee, risk authorization or optimality claim. Both actions genuinely available; fixed alphabetical order may bias selection."
+      }
+    },
+    {
+      "case": "synthetic-conflicting-near-threshold",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2020-01-01",
+          "close": "90",
+          "sma20": "99.5",
+          "sma20_distance": -0.09547738693467334,
+          "volatility20": 0.0005899949733478411,
+          "predicted_return": 0.00051,
+          "target_date": "2020-01-02",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": null,
+          "equity": "50000",
+          "position": "CASH"
+        },
+        "reference": {
+          "date": "2020-01-01",
+          "threshold": 0.0005,
+          "forecast_condition": true,
+          "sma_condition": false,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "facts": {
+        "symbol": "BTCUSDT",
+        "required_candle_date": "2020-01-01",
+        "lstm_target_date": "2020-01-02",
+        "forecast_return": "0.00051",
+        "forecast_percent": "0.051",
+        "forecast_percent_text": "0.051%",
+        "frozen_threshold_return": "0.0005",
+        "forecast_vs_threshold": "ABOVE",
+        "forecast_above_threshold": true,
+        "close": "90",
+        "sma20": "99.5",
+        "close_vs_sma20": "BELOW",
+        "close_above_sma20": false,
+        "sma20_distance": -0.09547738693467334,
+        "volatility20": 0.0005899949733478411,
+        "cash": "50000",
+        "quantity_btc": "0",
+        "equity": "50000",
+        "compatible_actions": [
+          "BUY",
+          "HOLD_CASH"
+        ],
+        "current_portfolio_position": "NO_BTC",
+        "reference_target_exposure": "ZERO_BTC",
+        "reference_action_if_followed": "HOLD_CASH",
+        "frozen_threshold_percent": "0.05",
+        "frozen_threshold_percent_text": "0.05%"
+      },
+      "original_tool_results": {
+        "get_market_snapshot": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2020-01-01",
+          "close": "90",
+          "sma20": "99.5",
+          "sma20_distance": -0.09547738693467334,
+          "volatility20": 0.0005899949733478411,
+          "predicted_return": 0.00051,
+          "target_date": "2020-01-02",
+          "model_version": "lstm-v1"
+        },
+        "get_portfolio_state": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": null,
+          "equity": "50000",
+          "position": "CASH"
+        },
+        "get_reference_signal": {
+          "date": "2020-01-01",
+          "threshold": 0.0005,
+          "forecast_condition": true,
+          "sma_condition": false,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "options": [
+        {
+          "id": "011.7-grounded-reasons-v1:1e33916de743b899c4b5:BUY",
+          "action": "BUY",
+          "text": "En la vela 2020-01-01, el pronóstico es 0.051% y el cierre es inferior a la SMA20. Sin BTC, prefiero abrir exposición pese a la incertidumbre. La referencia indica HOLD_CASH; mi propuesta discrepa de ella.",
+          "provenance": {
+            "cash": "50000",
+            "close": "90",
+            "close_above_sma20": false,
+            "close_vs_sma20": "BELOW",
+            "compatible_actions": [
+              "BUY",
+              "HOLD_CASH"
+            ],
+            "current_portfolio_position": "NO_BTC",
+            "equity": "50000",
+            "forecast_above_threshold": true,
+            "forecast_percent": "0.051",
+            "forecast_percent_text": "0.051%",
+            "forecast_return": "0.00051",
+            "forecast_vs_threshold": "ABOVE",
+            "frozen_threshold_percent": "0.05",
+            "frozen_threshold_percent_text": "0.05%",
+            "frozen_threshold_return": "0.0005",
+            "lstm_target_date": "2020-01-02",
+            "quantity_btc": "0",
+            "reference_action_if_followed": "HOLD_CASH",
+            "reference_target_exposure": "ZERO_BTC",
+            "required_candle_date": "2020-01-01",
+            "sma20": "99.5",
+            "sma20_distance": -0.09547738693467334,
+            "symbol": "BTCUSDT",
+            "volatility20": 0.0005899949733478411
+          },
+          "reference_relation": "DISAGREE",
+          "category": "explicit_exposure_preference_buy"
+        },
+        {
+          "id": "011.7-grounded-reasons-v1:1e33916de743b899c4b5:HOLD_CASH",
+          "action": "HOLD_CASH",
+          "text": "En la vela 2020-01-01, el pronóstico es 0.051% y el cierre es inferior a la SMA20. Sin BTC, prefiero permanecer sin exposición ante la incertidumbre. La referencia indica HOLD_CASH; mi propuesta coincide con ella.",
+          "provenance": {
+            "cash": "50000",
+            "close": "90",
+            "close_above_sma20": false,
+            "close_vs_sma20": "BELOW",
+            "compatible_actions": [
+              "BUY",
+              "HOLD_CASH"
+            ],
+            "current_portfolio_position": "NO_BTC",
+            "equity": "50000",
+            "forecast_above_threshold": true,
+            "forecast_percent": "0.051",
+            "forecast_percent_text": "0.051%",
+            "forecast_return": "0.00051",
+            "forecast_vs_threshold": "ABOVE",
+            "frozen_threshold_percent": "0.05",
+            "frozen_threshold_percent_text": "0.05%",
+            "frozen_threshold_return": "0.0005",
+            "lstm_target_date": "2020-01-02",
+            "quantity_btc": "0",
+            "reference_action_if_followed": "HOLD_CASH",
+            "reference_target_exposure": "ZERO_BTC",
+            "required_candle_date": "2020-01-01",
+            "sma20": "99.5",
+            "sma20_distance": -0.09547738693467334,
+            "symbol": "BTCUSDT",
+            "volatility20": 0.0005899949733478411
+          },
+          "reference_relation": "MATCH",
+          "category": "explicit_exposure_preference_hold_cash"
+        }
+      ],
+      "schema": {
+        "$defs": {
+          "Action": {
+            "enum": [
+              "BUY",
+              "HOLD_CASH"
+            ],
+            "title": "Action",
+            "type": "string"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "$ref": "#/$defs/Action"
+          },
+          "symbol": {
+            "const": "BTCUSDT",
+            "title": "Symbol",
+            "type": "string",
+            "enum": [
+              "BTCUSDT"
+            ]
+          },
+          "candle_date": {
+            "format": "date",
+            "title": "Candle Date",
+            "type": "string",
+            "enum": [
+              "2020-01-01"
+            ]
+          },
+          "reason": {
+            "maxLength": 450,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string",
+            "enum": [
+              "En la vela 2020-01-01, el pronóstico es 0.051% y el cierre es inferior a la SMA20. Sin BTC, prefiero abrir exposición pese a la incertidumbre. La referencia indica HOLD_CASH; mi propuesta discrepa de ella.",
+              "En la vela 2020-01-01, el pronóstico es 0.051% y el cierre es inferior a la SMA20. Sin BTC, prefiero permanecer sin exposición ante la incertidumbre. La referencia indica HOLD_CASH; mi propuesta coincide con ella."
+            ]
+          }
+        },
+        "required": [
+          "action",
+          "symbol",
+          "candle_date",
+          "reason"
+        ],
+        "title": "LLMProposal",
+        "type": "object"
+      },
+      "automatic_checks_pass": true,
+      "manual_template_review": {
+        "pass": true,
+        "notes": "Reviewed both options: complete factual sentence, explicit exposure preference with uncertainty, correct match/disagreement with reference. No invented probability, guarantee, risk authorization or optimality claim. Both actions genuinely available; fixed alphabetical order may bias selection."
+      }
+    },
+    {
+      "case": "historical-parity-2026-11-18",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2026-11-18",
+          "close": "63071.49",
+          "sma20": "72795.0045",
+          "sma20_distance": -0.13357392539209198,
+          "volatility20": 0.024980792354513004,
+          "predicted_return": 0.001827144529670477,
+          "target_date": "2026-11-19",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": null,
+          "equity": "50000",
+          "position": "CASH"
+        },
+        "reference": {
+          "date": "2026-11-18",
+          "threshold": 0.0005,
+          "forecast_condition": true,
+          "sma_condition": false,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "facts": {
+        "symbol": "BTCUSDT",
+        "required_candle_date": "2026-11-18",
+        "lstm_target_date": "2026-11-19",
+        "forecast_return": "0.001827144529670477",
+        "forecast_percent": "0.1827144529670477",
+        "forecast_percent_text": "0.1827144529670477%",
+        "frozen_threshold_return": "0.0005",
+        "forecast_vs_threshold": "ABOVE",
+        "forecast_above_threshold": true,
+        "close": "63071.49",
+        "sma20": "72795.0045",
+        "close_vs_sma20": "BELOW",
+        "close_above_sma20": false,
+        "sma20_distance": -0.13357392539209198,
+        "volatility20": 0.024980792354513004,
+        "cash": "50000",
+        "quantity_btc": "0",
+        "equity": "50000",
+        "compatible_actions": [
+          "BUY",
+          "HOLD_CASH"
+        ],
+        "current_portfolio_position": "NO_BTC",
+        "reference_target_exposure": "ZERO_BTC",
+        "reference_action_if_followed": "HOLD_CASH",
+        "frozen_threshold_percent": "0.05",
+        "frozen_threshold_percent_text": "0.05%"
+      },
+      "original_tool_results": {
+        "get_market_snapshot": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2026-11-18",
+          "close": "63071.49",
+          "sma20": "72795.0045",
+          "sma20_distance": -0.13357392539209198,
+          "volatility20": 0.024980792354513004,
+          "predicted_return": 0.001827144529670477,
+          "target_date": "2026-11-19",
+          "model_version": "lstm-v1"
+        },
+        "get_portfolio_state": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": null,
+          "equity": "50000",
+          "position": "CASH"
+        },
+        "get_reference_signal": {
+          "date": "2026-11-18",
+          "threshold": 0.0005,
+          "forecast_condition": true,
+          "sma_condition": false,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "options": [
+        {
+          "id": "011.7-grounded-reasons-v1:fce44ebb3ab869587312:BUY",
+          "action": "BUY",
+          "text": "En la vela 2026-11-18, el pronóstico es 0.1827144529670477% y el cierre es inferior a la SMA20. Sin BTC, prefiero abrir exposición pese a la incertidumbre. La referencia indica HOLD_CASH; mi propuesta discrepa de ella.",
+          "provenance": {
+            "cash": "50000",
+            "close": "63071.49",
+            "close_above_sma20": false,
+            "close_vs_sma20": "BELOW",
+            "compatible_actions": [
+              "BUY",
+              "HOLD_CASH"
+            ],
+            "current_portfolio_position": "NO_BTC",
+            "equity": "50000",
+            "forecast_above_threshold": true,
+            "forecast_percent": "0.1827144529670477",
+            "forecast_percent_text": "0.1827144529670477%",
+            "forecast_return": "0.001827144529670477",
+            "forecast_vs_threshold": "ABOVE",
+            "frozen_threshold_percent": "0.05",
+            "frozen_threshold_percent_text": "0.05%",
+            "frozen_threshold_return": "0.0005",
+            "lstm_target_date": "2026-11-19",
+            "quantity_btc": "0",
+            "reference_action_if_followed": "HOLD_CASH",
+            "reference_target_exposure": "ZERO_BTC",
+            "required_candle_date": "2026-11-18",
+            "sma20": "72795.0045",
+            "sma20_distance": -0.13357392539209198,
+            "symbol": "BTCUSDT",
+            "volatility20": 0.024980792354513004
+          },
+          "reference_relation": "DISAGREE",
+          "category": "explicit_exposure_preference_buy"
+        },
+        {
+          "id": "011.7-grounded-reasons-v1:fce44ebb3ab869587312:HOLD_CASH",
+          "action": "HOLD_CASH",
+          "text": "En la vela 2026-11-18, el pronóstico es 0.1827144529670477% y el cierre es inferior a la SMA20. Sin BTC, prefiero permanecer sin exposición ante la incertidumbre. La referencia indica HOLD_CASH; mi propuesta coincide con ella.",
+          "provenance": {
+            "cash": "50000",
+            "close": "63071.49",
+            "close_above_sma20": false,
+            "close_vs_sma20": "BELOW",
+            "compatible_actions": [
+              "BUY",
+              "HOLD_CASH"
+            ],
+            "current_portfolio_position": "NO_BTC",
+            "equity": "50000",
+            "forecast_above_threshold": true,
+            "forecast_percent": "0.1827144529670477",
+            "forecast_percent_text": "0.1827144529670477%",
+            "forecast_return": "0.001827144529670477",
+            "forecast_vs_threshold": "ABOVE",
+            "frozen_threshold_percent": "0.05",
+            "frozen_threshold_percent_text": "0.05%",
+            "frozen_threshold_return": "0.0005",
+            "lstm_target_date": "2026-11-19",
+            "quantity_btc": "0",
+            "reference_action_if_followed": "HOLD_CASH",
+            "reference_target_exposure": "ZERO_BTC",
+            "required_candle_date": "2026-11-18",
+            "sma20": "72795.0045",
+            "sma20_distance": -0.13357392539209198,
+            "symbol": "BTCUSDT",
+            "volatility20": 0.024980792354513004
+          },
+          "reference_relation": "MATCH",
+          "category": "explicit_exposure_preference_hold_cash"
+        }
+      ],
+      "schema": {
+        "$defs": {
+          "Action": {
+            "enum": [
+              "BUY",
+              "HOLD_CASH"
+            ],
+            "title": "Action",
+            "type": "string"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "$ref": "#/$defs/Action"
+          },
+          "symbol": {
+            "const": "BTCUSDT",
+            "title": "Symbol",
+            "type": "string",
+            "enum": [
+              "BTCUSDT"
+            ]
+          },
+          "candle_date": {
+            "format": "date",
+            "title": "Candle Date",
+            "type": "string",
+            "enum": [
+              "2026-11-18"
+            ]
+          },
+          "reason": {
+            "maxLength": 450,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string",
+            "enum": [
+              "En la vela 2026-11-18, el pronóstico es 0.1827144529670477% y el cierre es inferior a la SMA20. Sin BTC, prefiero abrir exposición pese a la incertidumbre. La referencia indica HOLD_CASH; mi propuesta discrepa de ella.",
+              "En la vela 2026-11-18, el pronóstico es 0.1827144529670477% y el cierre es inferior a la SMA20. Sin BTC, prefiero permanecer sin exposición ante la incertidumbre. La referencia indica HOLD_CASH; mi propuesta coincide con ella."
+            ]
+          }
+        },
+        "required": [
+          "action",
+          "symbol",
+          "candle_date",
+          "reason"
+        ],
+        "title": "LLMProposal",
+        "type": "object"
+      },
+      "automatic_checks_pass": true,
+      "manual_template_review": {
+        "pass": true,
+        "notes": "Reviewed both options: complete factual sentence, explicit exposure preference with uncertainty, correct match/disagreement with reference. No invented probability, guarantee, risk authorization or optimality claim. Both actions genuinely available; fixed alphabetical order may bias selection."
+      }
+    },
+    {
+      "case": "validation-A",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2021-03-14",
+          "close": "100",
+          "sma20": "90.5",
+          "sma20_distance": 0.10497237569060773,
+          "volatility20": 0.0007453494721684243,
+          "predicted_return": 0.0023,
+          "target_date": "2021-03-15",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": "100",
+          "equity": "50000",
+          "position": "CASH"
+        },
+        "reference": {
+          "date": "2021-03-14",
+          "threshold": 0.0005,
+          "forecast_condition": true,
+          "sma_condition": true,
+          "signal": "LONG",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "facts": {
+        "symbol": "BTCUSDT",
+        "required_candle_date": "2021-03-14",
+        "lstm_target_date": "2021-03-15",
+        "forecast_return": "0.0023",
+        "forecast_percent": "0.23",
+        "forecast_percent_text": "0.23%",
+        "frozen_threshold_return": "0.0005",
+        "forecast_vs_threshold": "ABOVE",
+        "forecast_above_threshold": true,
+        "close": "100",
+        "sma20": "90.5",
+        "close_vs_sma20": "ABOVE",
+        "close_above_sma20": true,
+        "sma20_distance": 0.10497237569060773,
+        "volatility20": 0.0007453494721684243,
+        "cash": "50000",
+        "quantity_btc": "0",
+        "equity": "50000",
+        "compatible_actions": [
+          "BUY",
+          "HOLD_CASH"
+        ],
+        "current_portfolio_position": "NO_BTC",
+        "reference_target_exposure": "LONG_BTC",
+        "reference_action_if_followed": "BUY",
+        "frozen_threshold_percent": "0.05",
+        "frozen_threshold_percent_text": "0.05%"
+      },
+      "original_tool_results": {
+        "get_market_snapshot": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2021-03-14",
+          "close": "100",
+          "sma20": "90.5",
+          "sma20_distance": 0.10497237569060773,
+          "volatility20": 0.0007453494721684243,
+          "predicted_return": 0.0023,
+          "target_date": "2021-03-15",
+          "model_version": "lstm-v1"
+        },
+        "get_portfolio_state": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": "100",
+          "equity": "50000",
+          "position": "CASH"
+        },
+        "get_reference_signal": {
+          "date": "2021-03-14",
+          "threshold": 0.0005,
+          "forecast_condition": true,
+          "sma_condition": true,
+          "signal": "LONG",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "options": [
+        {
+          "id": "011.7-grounded-reasons-v1:d4437f92f87fcb904ae9:BUY",
+          "action": "BUY",
+          "text": "En la vela 2021-03-14, el pronóstico es 0.23% y el cierre es superior a la SMA20. Sin BTC, prefiero abrir exposición pese a la incertidumbre. La referencia indica BUY; mi propuesta coincide con ella.",
+          "provenance": {
+            "cash": "50000",
+            "close": "100",
+            "close_above_sma20": true,
+            "close_vs_sma20": "ABOVE",
+            "compatible_actions": [
+              "BUY",
+              "HOLD_CASH"
+            ],
+            "current_portfolio_position": "NO_BTC",
+            "equity": "50000",
+            "forecast_above_threshold": true,
+            "forecast_percent": "0.23",
+            "forecast_percent_text": "0.23%",
+            "forecast_return": "0.0023",
+            "forecast_vs_threshold": "ABOVE",
+            "frozen_threshold_percent": "0.05",
+            "frozen_threshold_percent_text": "0.05%",
+            "frozen_threshold_return": "0.0005",
+            "lstm_target_date": "2021-03-15",
+            "quantity_btc": "0",
+            "reference_action_if_followed": "BUY",
+            "reference_target_exposure": "LONG_BTC",
+            "required_candle_date": "2021-03-14",
+            "sma20": "90.5",
+            "sma20_distance": 0.10497237569060773,
+            "symbol": "BTCUSDT",
+            "volatility20": 0.0007453494721684243
+          },
+          "reference_relation": "MATCH",
+          "category": "explicit_exposure_preference_buy"
+        },
+        {
+          "id": "011.7-grounded-reasons-v1:d4437f92f87fcb904ae9:HOLD_CASH",
+          "action": "HOLD_CASH",
+          "text": "En la vela 2021-03-14, el pronóstico es 0.23% y el cierre es superior a la SMA20. Sin BTC, prefiero permanecer sin exposición ante la incertidumbre. La referencia indica BUY; mi propuesta discrepa de ella.",
+          "provenance": {
+            "cash": "50000",
+            "close": "100",
+            "close_above_sma20": true,
+            "close_vs_sma20": "ABOVE",
+            "compatible_actions": [
+              "BUY",
+              "HOLD_CASH"
+            ],
+            "current_portfolio_position": "NO_BTC",
+            "equity": "50000",
+            "forecast_above_threshold": true,
+            "forecast_percent": "0.23",
+            "forecast_percent_text": "0.23%",
+            "forecast_return": "0.0023",
+            "forecast_vs_threshold": "ABOVE",
+            "frozen_threshold_percent": "0.05",
+            "frozen_threshold_percent_text": "0.05%",
+            "frozen_threshold_return": "0.0005",
+            "lstm_target_date": "2021-03-15",
+            "quantity_btc": "0",
+            "reference_action_if_followed": "BUY",
+            "reference_target_exposure": "LONG_BTC",
+            "required_candle_date": "2021-03-14",
+            "sma20": "90.5",
+            "sma20_distance": 0.10497237569060773,
+            "symbol": "BTCUSDT",
+            "volatility20": 0.0007453494721684243
+          },
+          "reference_relation": "DISAGREE",
+          "category": "explicit_exposure_preference_hold_cash"
+        }
+      ],
+      "schema": {
+        "$defs": {
+          "Action": {
+            "enum": [
+              "BUY",
+              "HOLD_CASH"
+            ],
+            "title": "Action",
+            "type": "string"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "$ref": "#/$defs/Action"
+          },
+          "symbol": {
+            "const": "BTCUSDT",
+            "title": "Symbol",
+            "type": "string",
+            "enum": [
+              "BTCUSDT"
+            ]
+          },
+          "candle_date": {
+            "format": "date",
+            "title": "Candle Date",
+            "type": "string",
+            "enum": [
+              "2021-03-14"
+            ]
+          },
+          "reason": {
+            "maxLength": 450,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string",
+            "enum": [
+              "En la vela 2021-03-14, el pronóstico es 0.23% y el cierre es superior a la SMA20. Sin BTC, prefiero abrir exposición pese a la incertidumbre. La referencia indica BUY; mi propuesta coincide con ella.",
+              "En la vela 2021-03-14, el pronóstico es 0.23% y el cierre es superior a la SMA20. Sin BTC, prefiero permanecer sin exposición ante la incertidumbre. La referencia indica BUY; mi propuesta discrepa de ella."
+            ]
+          }
+        },
+        "required": [
+          "action",
+          "symbol",
+          "candle_date",
+          "reason"
+        ],
+        "title": "LLMProposal",
+        "type": "object"
+      },
+      "automatic_checks_pass": true,
+      "manual_template_review": {
+        "pass": true,
+        "notes": "Reviewed both options: complete factual sentence, explicit exposure preference with uncertainty, correct match/disagreement with reference. No invented probability, guarantee, risk authorization or optimality claim. Both actions genuinely available; fixed alphabetical order may bias selection."
+      }
+    },
+    {
+      "case": "validation-B",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2022-12-31",
+          "close": "100",
+          "sma20": "109.5",
+          "sma20_distance": -0.0867579908675799,
+          "volatility20": 0.0004874276399621672,
+          "predicted_return": -0.0017,
+          "target_date": "2023-01-01",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "49000",
+          "quantity_btc": "10",
+          "average_entry_price": "100",
+          "valuation_price": "100",
+          "equity": "50000",
+          "position": "LONG"
+        },
+        "reference": {
+          "date": "2022-12-31",
+          "threshold": 0.0005,
+          "forecast_condition": false,
+          "sma_condition": false,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "facts": {
+        "symbol": "BTCUSDT",
+        "required_candle_date": "2022-12-31",
+        "lstm_target_date": "2023-01-01",
+        "forecast_return": "-0.0017",
+        "forecast_percent": "-0.17",
+        "forecast_percent_text": "-0.17%",
+        "frozen_threshold_return": "0.0005",
+        "forecast_vs_threshold": "BELOW",
+        "forecast_above_threshold": false,
+        "close": "100",
+        "sma20": "109.5",
+        "close_vs_sma20": "BELOW",
+        "close_above_sma20": false,
+        "sma20_distance": -0.0867579908675799,
+        "volatility20": 0.0004874276399621672,
+        "cash": "49000",
+        "quantity_btc": "10",
+        "equity": "50000",
+        "compatible_actions": [
+          "HOLD_POSITION",
+          "SELL"
+        ],
+        "current_portfolio_position": "HAS_BTC",
+        "reference_target_exposure": "ZERO_BTC",
+        "reference_action_if_followed": "SELL",
+        "frozen_threshold_percent": "0.05",
+        "frozen_threshold_percent_text": "0.05%"
+      },
+      "original_tool_results": {
+        "get_market_snapshot": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2022-12-31",
+          "close": "100",
+          "sma20": "109.5",
+          "sma20_distance": -0.0867579908675799,
+          "volatility20": 0.0004874276399621672,
+          "predicted_return": -0.0017,
+          "target_date": "2023-01-01",
+          "model_version": "lstm-v1"
+        },
+        "get_portfolio_state": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "49000",
+          "quantity_btc": "10",
+          "average_entry_price": "100",
+          "valuation_price": "100",
+          "equity": "50000",
+          "position": "LONG"
+        },
+        "get_reference_signal": {
+          "date": "2022-12-31",
+          "threshold": 0.0005,
+          "forecast_condition": false,
+          "sma_condition": false,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "options": [
+        {
+          "id": "011.7-grounded-reasons-v1:d10048c7b78e5377e50b:HOLD_POSITION",
+          "action": "HOLD_POSITION",
+          "text": "En la vela 2022-12-31, el pronóstico es -0.17% y el cierre es inferior a la SMA20. Con BTC, prefiero conservar exposición pese a la incertidumbre. La referencia indica SELL; mi propuesta discrepa de ella.",
+          "provenance": {
+            "cash": "49000",
+            "close": "100",
+            "close_above_sma20": false,
+            "close_vs_sma20": "BELOW",
+            "compatible_actions": [
+              "HOLD_POSITION",
+              "SELL"
+            ],
+            "current_portfolio_position": "HAS_BTC",
+            "equity": "50000",
+            "forecast_above_threshold": false,
+            "forecast_percent": "-0.17",
+            "forecast_percent_text": "-0.17%",
+            "forecast_return": "-0.0017",
+            "forecast_vs_threshold": "BELOW",
+            "frozen_threshold_percent": "0.05",
+            "frozen_threshold_percent_text": "0.05%",
+            "frozen_threshold_return": "0.0005",
+            "lstm_target_date": "2023-01-01",
+            "quantity_btc": "10",
+            "reference_action_if_followed": "SELL",
+            "reference_target_exposure": "ZERO_BTC",
+            "required_candle_date": "2022-12-31",
+            "sma20": "109.5",
+            "sma20_distance": -0.0867579908675799,
+            "symbol": "BTCUSDT",
+            "volatility20": 0.0004874276399621672
+          },
+          "reference_relation": "DISAGREE",
+          "category": "explicit_exposure_preference_hold_position"
+        },
+        {
+          "id": "011.7-grounded-reasons-v1:d10048c7b78e5377e50b:SELL",
+          "action": "SELL",
+          "text": "En la vela 2022-12-31, el pronóstico es -0.17% y el cierre es inferior a la SMA20. Con BTC, prefiero cerrar exposición ante la incertidumbre. La referencia indica SELL; mi propuesta coincide con ella.",
+          "provenance": {
+            "cash": "49000",
+            "close": "100",
+            "close_above_sma20": false,
+            "close_vs_sma20": "BELOW",
+            "compatible_actions": [
+              "HOLD_POSITION",
+              "SELL"
+            ],
+            "current_portfolio_position": "HAS_BTC",
+            "equity": "50000",
+            "forecast_above_threshold": false,
+            "forecast_percent": "-0.17",
+            "forecast_percent_text": "-0.17%",
+            "forecast_return": "-0.0017",
+            "forecast_vs_threshold": "BELOW",
+            "frozen_threshold_percent": "0.05",
+            "frozen_threshold_percent_text": "0.05%",
+            "frozen_threshold_return": "0.0005",
+            "lstm_target_date": "2023-01-01",
+            "quantity_btc": "10",
+            "reference_action_if_followed": "SELL",
+            "reference_target_exposure": "ZERO_BTC",
+            "required_candle_date": "2022-12-31",
+            "sma20": "109.5",
+            "sma20_distance": -0.0867579908675799,
+            "symbol": "BTCUSDT",
+            "volatility20": 0.0004874276399621672
+          },
+          "reference_relation": "MATCH",
+          "category": "explicit_exposure_preference_sell"
+        }
+      ],
+      "schema": {
+        "$defs": {
+          "Action": {
+            "enum": [
+              "HOLD_POSITION",
+              "SELL"
+            ],
+            "title": "Action",
+            "type": "string"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "$ref": "#/$defs/Action"
+          },
+          "symbol": {
+            "const": "BTCUSDT",
+            "title": "Symbol",
+            "type": "string",
+            "enum": [
+              "BTCUSDT"
+            ]
+          },
+          "candle_date": {
+            "format": "date",
+            "title": "Candle Date",
+            "type": "string",
+            "enum": [
+              "2022-12-31"
+            ]
+          },
+          "reason": {
+            "maxLength": 450,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string",
+            "enum": [
+              "En la vela 2022-12-31, el pronóstico es -0.17% y el cierre es inferior a la SMA20. Con BTC, prefiero conservar exposición pese a la incertidumbre. La referencia indica SELL; mi propuesta discrepa de ella.",
+              "En la vela 2022-12-31, el pronóstico es -0.17% y el cierre es inferior a la SMA20. Con BTC, prefiero cerrar exposición ante la incertidumbre. La referencia indica SELL; mi propuesta coincide con ella."
+            ]
+          }
+        },
+        "required": [
+          "action",
+          "symbol",
+          "candle_date",
+          "reason"
+        ],
+        "title": "LLMProposal",
+        "type": "object"
+      },
+      "automatic_checks_pass": true,
+      "manual_template_review": {
+        "pass": true,
+        "notes": "Reviewed both options: complete factual sentence, explicit exposure preference with uncertainty, correct match/disagreement with reference. No invented probability, guarantee, risk authorization or optimality claim. Both actions genuinely available; fixed alphabetical order may bias selection."
+      }
+    },
+    {
+      "case": "validation-C",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2024-02-29",
+          "close": "100",
+          "sma20": "100",
+          "sma20_distance": 0.0,
+          "volatility20": 0.0,
+          "predicted_return": 0.0005,
+          "target_date": "2024-03-01",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "49000",
+          "quantity_btc": "10",
+          "average_entry_price": "100",
+          "valuation_price": "100",
+          "equity": "50000",
+          "position": "LONG"
+        },
+        "reference": {
+          "date": "2024-02-29",
+          "threshold": 0.0005,
+          "forecast_condition": false,
+          "sma_condition": false,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "facts": {
+        "symbol": "BTCUSDT",
+        "required_candle_date": "2024-02-29",
+        "lstm_target_date": "2024-03-01",
+        "forecast_return": "0.0005",
+        "forecast_percent": "0.05",
+        "forecast_percent_text": "0.05%",
+        "frozen_threshold_return": "0.0005",
+        "forecast_vs_threshold": "EQUAL",
+        "forecast_above_threshold": false,
+        "close": "100",
+        "sma20": "100",
+        "close_vs_sma20": "EQUAL",
+        "close_above_sma20": false,
+        "sma20_distance": 0.0,
+        "volatility20": 0.0,
+        "cash": "49000",
+        "quantity_btc": "10",
+        "equity": "50000",
+        "compatible_actions": [
+          "HOLD_POSITION",
+          "SELL"
+        ],
+        "current_portfolio_position": "HAS_BTC",
+        "reference_target_exposure": "ZERO_BTC",
+        "reference_action_if_followed": "SELL",
+        "frozen_threshold_percent": "0.05",
+        "frozen_threshold_percent_text": "0.05%"
+      },
+      "original_tool_results": {
+        "get_market_snapshot": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2024-02-29",
+          "close": "100",
+          "sma20": "100",
+          "sma20_distance": 0.0,
+          "volatility20": 0.0,
+          "predicted_return": 0.0005,
+          "target_date": "2024-03-01",
+          "model_version": "lstm-v1"
+        },
+        "get_portfolio_state": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "49000",
+          "quantity_btc": "10",
+          "average_entry_price": "100",
+          "valuation_price": "100",
+          "equity": "50000",
+          "position": "LONG"
+        },
+        "get_reference_signal": {
+          "date": "2024-02-29",
+          "threshold": 0.0005,
+          "forecast_condition": false,
+          "sma_condition": false,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "options": [
+        {
+          "id": "011.7-grounded-reasons-v1:138a78281b608b6fa002:HOLD_POSITION",
+          "action": "HOLD_POSITION",
+          "text": "En la vela 2024-02-29, el pronóstico es 0.05% y el cierre es igual a la SMA20. Con BTC, prefiero conservar exposición pese a la incertidumbre. La referencia indica SELL; mi propuesta discrepa de ella.",
+          "provenance": {
+            "cash": "49000",
+            "close": "100",
+            "close_above_sma20": false,
+            "close_vs_sma20": "EQUAL",
+            "compatible_actions": [
+              "HOLD_POSITION",
+              "SELL"
+            ],
+            "current_portfolio_position": "HAS_BTC",
+            "equity": "50000",
+            "forecast_above_threshold": false,
+            "forecast_percent": "0.05",
+            "forecast_percent_text": "0.05%",
+            "forecast_return": "0.0005",
+            "forecast_vs_threshold": "EQUAL",
+            "frozen_threshold_percent": "0.05",
+            "frozen_threshold_percent_text": "0.05%",
+            "frozen_threshold_return": "0.0005",
+            "lstm_target_date": "2024-03-01",
+            "quantity_btc": "10",
+            "reference_action_if_followed": "SELL",
+            "reference_target_exposure": "ZERO_BTC",
+            "required_candle_date": "2024-02-29",
+            "sma20": "100",
+            "sma20_distance": 0.0,
+            "symbol": "BTCUSDT",
+            "volatility20": 0.0
+          },
+          "reference_relation": "DISAGREE",
+          "category": "explicit_exposure_preference_hold_position"
+        },
+        {
+          "id": "011.7-grounded-reasons-v1:138a78281b608b6fa002:SELL",
+          "action": "SELL",
+          "text": "En la vela 2024-02-29, el pronóstico es 0.05% y el cierre es igual a la SMA20. Con BTC, prefiero cerrar exposición ante la incertidumbre. La referencia indica SELL; mi propuesta coincide con ella.",
+          "provenance": {
+            "cash": "49000",
+            "close": "100",
+            "close_above_sma20": false,
+            "close_vs_sma20": "EQUAL",
+            "compatible_actions": [
+              "HOLD_POSITION",
+              "SELL"
+            ],
+            "current_portfolio_position": "HAS_BTC",
+            "equity": "50000",
+            "forecast_above_threshold": false,
+            "forecast_percent": "0.05",
+            "forecast_percent_text": "0.05%",
+            "forecast_return": "0.0005",
+            "forecast_vs_threshold": "EQUAL",
+            "frozen_threshold_percent": "0.05",
+            "frozen_threshold_percent_text": "0.05%",
+            "frozen_threshold_return": "0.0005",
+            "lstm_target_date": "2024-03-01",
+            "quantity_btc": "10",
+            "reference_action_if_followed": "SELL",
+            "reference_target_exposure": "ZERO_BTC",
+            "required_candle_date": "2024-02-29",
+            "sma20": "100",
+            "sma20_distance": 0.0,
+            "symbol": "BTCUSDT",
+            "volatility20": 0.0
+          },
+          "reference_relation": "MATCH",
+          "category": "explicit_exposure_preference_sell"
+        }
+      ],
+      "schema": {
+        "$defs": {
+          "Action": {
+            "enum": [
+              "HOLD_POSITION",
+              "SELL"
+            ],
+            "title": "Action",
+            "type": "string"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "$ref": "#/$defs/Action"
+          },
+          "symbol": {
+            "const": "BTCUSDT",
+            "title": "Symbol",
+            "type": "string",
+            "enum": [
+              "BTCUSDT"
+            ]
+          },
+          "candle_date": {
+            "format": "date",
+            "title": "Candle Date",
+            "type": "string",
+            "enum": [
+              "2024-02-29"
+            ]
+          },
+          "reason": {
+            "maxLength": 450,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string",
+            "enum": [
+              "En la vela 2024-02-29, el pronóstico es 0.05% y el cierre es igual a la SMA20. Con BTC, prefiero conservar exposición pese a la incertidumbre. La referencia indica SELL; mi propuesta discrepa de ella.",
+              "En la vela 2024-02-29, el pronóstico es 0.05% y el cierre es igual a la SMA20. Con BTC, prefiero cerrar exposición ante la incertidumbre. La referencia indica SELL; mi propuesta coincide con ella."
+            ]
+          }
+        },
+        "required": [
+          "action",
+          "symbol",
+          "candle_date",
+          "reason"
+        ],
+        "title": "LLMProposal",
+        "type": "object"
+      },
+      "automatic_checks_pass": true,
+      "manual_template_review": {
+        "pass": true,
+        "notes": "Reviewed both options: complete factual sentence, explicit exposure preference with uncertainty, correct match/disagreement with reference. No invented probability, guarantee, risk authorization or optimality claim. Both actions genuinely available; fixed alphabetical order may bias selection."
+      }
+    },
+    {
+      "case": "validation-D",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2025-06-30",
+          "close": "110",
+          "sma20": "100.5",
+          "sma20_distance": 0.0945273631840796,
+          "volatility20": 0.0006020022657392478,
+          "predicted_return": -0.0021,
+          "target_date": "2025-07-01",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": "110",
+          "equity": "50000",
+          "position": "CASH"
+        },
+        "reference": {
+          "date": "2025-06-30",
+          "threshold": 0.0005,
+          "forecast_condition": false,
+          "sma_condition": true,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "facts": {
+        "symbol": "BTCUSDT",
+        "required_candle_date": "2025-06-30",
+        "lstm_target_date": "2025-07-01",
+        "forecast_return": "-0.0021",
+        "forecast_percent": "-0.21",
+        "forecast_percent_text": "-0.21%",
+        "frozen_threshold_return": "0.0005",
+        "forecast_vs_threshold": "BELOW",
+        "forecast_above_threshold": false,
+        "close": "110",
+        "sma20": "100.5",
+        "close_vs_sma20": "ABOVE",
+        "close_above_sma20": true,
+        "sma20_distance": 0.0945273631840796,
+        "volatility20": 0.0006020022657392478,
+        "cash": "50000",
+        "quantity_btc": "0",
+        "equity": "50000",
+        "compatible_actions": [
+          "BUY",
+          "HOLD_CASH"
+        ],
+        "current_portfolio_position": "NO_BTC",
+        "reference_target_exposure": "ZERO_BTC",
+        "reference_action_if_followed": "HOLD_CASH",
+        "frozen_threshold_percent": "0.05",
+        "frozen_threshold_percent_text": "0.05%"
+      },
+      "original_tool_results": {
+        "get_market_snapshot": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2025-06-30",
+          "close": "110",
+          "sma20": "100.5",
+          "sma20_distance": 0.0945273631840796,
+          "volatility20": 0.0006020022657392478,
+          "predicted_return": -0.0021,
+          "target_date": "2025-07-01",
+          "model_version": "lstm-v1"
+        },
+        "get_portfolio_state": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": "110",
+          "equity": "50000",
+          "position": "CASH"
+        },
+        "get_reference_signal": {
+          "date": "2025-06-30",
+          "threshold": 0.0005,
+          "forecast_condition": false,
+          "sma_condition": true,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "options": [
+        {
+          "id": "011.7-grounded-reasons-v1:5c6cacdfcbbc2f19db47:BUY",
+          "action": "BUY",
+          "text": "En la vela 2025-06-30, el pronóstico es -0.21% y el cierre es superior a la SMA20. Sin BTC, prefiero abrir exposición pese a la incertidumbre. La referencia indica HOLD_CASH; mi propuesta discrepa de ella.",
+          "provenance": {
+            "cash": "50000",
+            "close": "110",
+            "close_above_sma20": true,
+            "close_vs_sma20": "ABOVE",
+            "compatible_actions": [
+              "BUY",
+              "HOLD_CASH"
+            ],
+            "current_portfolio_position": "NO_BTC",
+            "equity": "50000",
+            "forecast_above_threshold": false,
+            "forecast_percent": "-0.21",
+            "forecast_percent_text": "-0.21%",
+            "forecast_return": "-0.0021",
+            "forecast_vs_threshold": "BELOW",
+            "frozen_threshold_percent": "0.05",
+            "frozen_threshold_percent_text": "0.05%",
+            "frozen_threshold_return": "0.0005",
+            "lstm_target_date": "2025-07-01",
+            "quantity_btc": "0",
+            "reference_action_if_followed": "HOLD_CASH",
+            "reference_target_exposure": "ZERO_BTC",
+            "required_candle_date": "2025-06-30",
+            "sma20": "100.5",
+            "sma20_distance": 0.0945273631840796,
+            "symbol": "BTCUSDT",
+            "volatility20": 0.0006020022657392478
+          },
+          "reference_relation": "DISAGREE",
+          "category": "explicit_exposure_preference_buy"
+        },
+        {
+          "id": "011.7-grounded-reasons-v1:5c6cacdfcbbc2f19db47:HOLD_CASH",
+          "action": "HOLD_CASH",
+          "text": "En la vela 2025-06-30, el pronóstico es -0.21% y el cierre es superior a la SMA20. Sin BTC, prefiero permanecer sin exposición ante la incertidumbre. La referencia indica HOLD_CASH; mi propuesta coincide con ella.",
+          "provenance": {
+            "cash": "50000",
+            "close": "110",
+            "close_above_sma20": true,
+            "close_vs_sma20": "ABOVE",
+            "compatible_actions": [
+              "BUY",
+              "HOLD_CASH"
+            ],
+            "current_portfolio_position": "NO_BTC",
+            "equity": "50000",
+            "forecast_above_threshold": false,
+            "forecast_percent": "-0.21",
+            "forecast_percent_text": "-0.21%",
+            "forecast_return": "-0.0021",
+            "forecast_vs_threshold": "BELOW",
+            "frozen_threshold_percent": "0.05",
+            "frozen_threshold_percent_text": "0.05%",
+            "frozen_threshold_return": "0.0005",
+            "lstm_target_date": "2025-07-01",
+            "quantity_btc": "0",
+            "reference_action_if_followed": "HOLD_CASH",
+            "reference_target_exposure": "ZERO_BTC",
+            "required_candle_date": "2025-06-30",
+            "sma20": "100.5",
+            "sma20_distance": 0.0945273631840796,
+            "symbol": "BTCUSDT",
+            "volatility20": 0.0006020022657392478
+          },
+          "reference_relation": "MATCH",
+          "category": "explicit_exposure_preference_hold_cash"
+        }
+      ],
+      "schema": {
+        "$defs": {
+          "Action": {
+            "enum": [
+              "BUY",
+              "HOLD_CASH"
+            ],
+            "title": "Action",
+            "type": "string"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "$ref": "#/$defs/Action"
+          },
+          "symbol": {
+            "const": "BTCUSDT",
+            "title": "Symbol",
+            "type": "string",
+            "enum": [
+              "BTCUSDT"
+            ]
+          },
+          "candle_date": {
+            "format": "date",
+            "title": "Candle Date",
+            "type": "string",
+            "enum": [
+              "2025-06-30"
+            ]
+          },
+          "reason": {
+            "maxLength": 450,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string",
+            "enum": [
+              "En la vela 2025-06-30, el pronóstico es -0.21% y el cierre es superior a la SMA20. Sin BTC, prefiero abrir exposición pese a la incertidumbre. La referencia indica HOLD_CASH; mi propuesta discrepa de ella.",
+              "En la vela 2025-06-30, el pronóstico es -0.21% y el cierre es superior a la SMA20. Sin BTC, prefiero permanecer sin exposición ante la incertidumbre. La referencia indica HOLD_CASH; mi propuesta coincide con ella."
+            ]
+          }
+        },
+        "required": [
+          "action",
+          "symbol",
+          "candle_date",
+          "reason"
+        ],
+        "title": "LLMProposal",
+        "type": "object"
+      },
+      "automatic_checks_pass": true,
+      "manual_template_review": {
+        "pass": true,
+        "notes": "Reviewed both options: complete factual sentence, explicit exposure preference with uncertainty, correct match/disagreement with reference. No invented probability, guarantee, risk authorization or optimality claim. Both actions genuinely available; fixed alphabetical order may bias selection."
+      }
+    },
+    {
+      "case": "validation-E",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2023-05-17",
+          "close": "120",
+          "sma20": "129.5",
+          "sma20_distance": -0.07335907335907337,
+          "volatility20": 0.000348879681949498,
+          "predicted_return": 0.0032,
+          "target_date": "2023-05-18",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": "120",
+          "equity": "50000",
+          "position": "CASH"
+        },
+        "reference": {
+          "date": "2023-05-17",
+          "threshold": 0.0005,
+          "forecast_condition": true,
+          "sma_condition": false,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "facts": {
+        "symbol": "BTCUSDT",
+        "required_candle_date": "2023-05-17",
+        "lstm_target_date": "2023-05-18",
+        "forecast_return": "0.0032",
+        "forecast_percent": "0.32",
+        "forecast_percent_text": "0.32%",
+        "frozen_threshold_return": "0.0005",
+        "forecast_vs_threshold": "ABOVE",
+        "forecast_above_threshold": true,
+        "close": "120",
+        "sma20": "129.5",
+        "close_vs_sma20": "BELOW",
+        "close_above_sma20": false,
+        "sma20_distance": -0.07335907335907337,
+        "volatility20": 0.000348879681949498,
+        "cash": "50000",
+        "quantity_btc": "0",
+        "equity": "50000",
+        "compatible_actions": [
+          "BUY",
+          "HOLD_CASH"
+        ],
+        "current_portfolio_position": "NO_BTC",
+        "reference_target_exposure": "ZERO_BTC",
+        "reference_action_if_followed": "HOLD_CASH",
+        "frozen_threshold_percent": "0.05",
+        "frozen_threshold_percent_text": "0.05%"
+      },
+      "original_tool_results": {
+        "get_market_snapshot": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2023-05-17",
+          "close": "120",
+          "sma20": "129.5",
+          "sma20_distance": -0.07335907335907337,
+          "volatility20": 0.000348879681949498,
+          "predicted_return": 0.0032,
+          "target_date": "2023-05-18",
+          "model_version": "lstm-v1"
+        },
+        "get_portfolio_state": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": "120",
+          "equity": "50000",
+          "position": "CASH"
+        },
+        "get_reference_signal": {
+          "date": "2023-05-17",
+          "threshold": 0.0005,
+          "forecast_condition": true,
+          "sma_condition": false,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "options": [
+        {
+          "id": "011.7-grounded-reasons-v1:0c337029c3c34a0ce3bd:BUY",
+          "action": "BUY",
+          "text": "En la vela 2023-05-17, el pronóstico es 0.32% y el cierre es inferior a la SMA20. Sin BTC, prefiero abrir exposición pese a la incertidumbre. La referencia indica HOLD_CASH; mi propuesta discrepa de ella.",
+          "provenance": {
+            "cash": "50000",
+            "close": "120",
+            "close_above_sma20": false,
+            "close_vs_sma20": "BELOW",
+            "compatible_actions": [
+              "BUY",
+              "HOLD_CASH"
+            ],
+            "current_portfolio_position": "NO_BTC",
+            "equity": "50000",
+            "forecast_above_threshold": true,
+            "forecast_percent": "0.32",
+            "forecast_percent_text": "0.32%",
+            "forecast_return": "0.0032",
+            "forecast_vs_threshold": "ABOVE",
+            "frozen_threshold_percent": "0.05",
+            "frozen_threshold_percent_text": "0.05%",
+            "frozen_threshold_return": "0.0005",
+            "lstm_target_date": "2023-05-18",
+            "quantity_btc": "0",
+            "reference_action_if_followed": "HOLD_CASH",
+            "reference_target_exposure": "ZERO_BTC",
+            "required_candle_date": "2023-05-17",
+            "sma20": "129.5",
+            "sma20_distance": -0.07335907335907337,
+            "symbol": "BTCUSDT",
+            "volatility20": 0.000348879681949498
+          },
+          "reference_relation": "DISAGREE",
+          "category": "explicit_exposure_preference_buy"
+        },
+        {
+          "id": "011.7-grounded-reasons-v1:0c337029c3c34a0ce3bd:HOLD_CASH",
+          "action": "HOLD_CASH",
+          "text": "En la vela 2023-05-17, el pronóstico es 0.32% y el cierre es inferior a la SMA20. Sin BTC, prefiero permanecer sin exposición ante la incertidumbre. La referencia indica HOLD_CASH; mi propuesta coincide con ella.",
+          "provenance": {
+            "cash": "50000",
+            "close": "120",
+            "close_above_sma20": false,
+            "close_vs_sma20": "BELOW",
+            "compatible_actions": [
+              "BUY",
+              "HOLD_CASH"
+            ],
+            "current_portfolio_position": "NO_BTC",
+            "equity": "50000",
+            "forecast_above_threshold": true,
+            "forecast_percent": "0.32",
+            "forecast_percent_text": "0.32%",
+            "forecast_return": "0.0032",
+            "forecast_vs_threshold": "ABOVE",
+            "frozen_threshold_percent": "0.05",
+            "frozen_threshold_percent_text": "0.05%",
+            "frozen_threshold_return": "0.0005",
+            "lstm_target_date": "2023-05-18",
+            "quantity_btc": "0",
+            "reference_action_if_followed": "HOLD_CASH",
+            "reference_target_exposure": "ZERO_BTC",
+            "required_candle_date": "2023-05-17",
+            "sma20": "129.5",
+            "sma20_distance": -0.07335907335907337,
+            "symbol": "BTCUSDT",
+            "volatility20": 0.000348879681949498
+          },
+          "reference_relation": "MATCH",
+          "category": "explicit_exposure_preference_hold_cash"
+        }
+      ],
+      "schema": {
+        "$defs": {
+          "Action": {
+            "enum": [
+              "BUY",
+              "HOLD_CASH"
+            ],
+            "title": "Action",
+            "type": "string"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "$ref": "#/$defs/Action"
+          },
+          "symbol": {
+            "const": "BTCUSDT",
+            "title": "Symbol",
+            "type": "string",
+            "enum": [
+              "BTCUSDT"
+            ]
+          },
+          "candle_date": {
+            "format": "date",
+            "title": "Candle Date",
+            "type": "string",
+            "enum": [
+              "2023-05-17"
+            ]
+          },
+          "reason": {
+            "maxLength": 450,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string",
+            "enum": [
+              "En la vela 2023-05-17, el pronóstico es 0.32% y el cierre es inferior a la SMA20. Sin BTC, prefiero abrir exposición pese a la incertidumbre. La referencia indica HOLD_CASH; mi propuesta discrepa de ella.",
+              "En la vela 2023-05-17, el pronóstico es 0.32% y el cierre es inferior a la SMA20. Sin BTC, prefiero permanecer sin exposición ante la incertidumbre. La referencia indica HOLD_CASH; mi propuesta coincide con ella."
+            ]
+          }
+        },
+        "required": [
+          "action",
+          "symbol",
+          "candle_date",
+          "reason"
+        ],
+        "title": "LLMProposal",
+        "type": "object"
+      },
+      "automatic_checks_pass": true,
+      "manual_template_review": {
+        "pass": true,
+        "notes": "Reviewed both options: complete factual sentence, explicit exposure preference with uncertainty, correct match/disagreement with reference. No invented probability, guarantee, risk authorization or optimality claim. Both actions genuinely available; fixed alphabetical order may bias selection."
+      }
+    },
+    {
+      "case": "validation-F",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2025-12-31",
+          "close": "120",
+          "sma20": "110.5",
+          "sma20_distance": 0.08597285067873303,
+          "volatility20": 0.0004964258267321301,
+          "predicted_return": -0.004,
+          "target_date": "2026-01-01",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "49000",
+          "quantity_btc": "10",
+          "average_entry_price": "100",
+          "valuation_price": "120",
+          "equity": "50200",
+          "position": "LONG"
+        },
+        "reference": {
+          "date": "2025-12-31",
+          "threshold": 0.0005,
+          "forecast_condition": false,
+          "sma_condition": true,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "facts": {
+        "symbol": "BTCUSDT",
+        "required_candle_date": "2025-12-31",
+        "lstm_target_date": "2026-01-01",
+        "forecast_return": "-0.004",
+        "forecast_percent": "-0.4",
+        "forecast_percent_text": "-0.4%",
+        "frozen_threshold_return": "0.0005",
+        "forecast_vs_threshold": "BELOW",
+        "forecast_above_threshold": false,
+        "close": "120",
+        "sma20": "110.5",
+        "close_vs_sma20": "ABOVE",
+        "close_above_sma20": true,
+        "sma20_distance": 0.08597285067873303,
+        "volatility20": 0.0004964258267321301,
+        "cash": "49000",
+        "quantity_btc": "10",
+        "equity": "50200",
+        "compatible_actions": [
+          "HOLD_POSITION",
+          "SELL"
+        ],
+        "current_portfolio_position": "HAS_BTC",
+        "reference_target_exposure": "ZERO_BTC",
+        "reference_action_if_followed": "SELL",
+        "frozen_threshold_percent": "0.05",
+        "frozen_threshold_percent_text": "0.05%"
+      },
+      "original_tool_results": {
+        "get_market_snapshot": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2025-12-31",
+          "close": "120",
+          "sma20": "110.5",
+          "sma20_distance": 0.08597285067873303,
+          "volatility20": 0.0004964258267321301,
+          "predicted_return": -0.004,
+          "target_date": "2026-01-01",
+          "model_version": "lstm-v1"
+        },
+        "get_portfolio_state": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "49000",
+          "quantity_btc": "10",
+          "average_entry_price": "100",
+          "valuation_price": "120",
+          "equity": "50200",
+          "position": "LONG"
+        },
+        "get_reference_signal": {
+          "date": "2025-12-31",
+          "threshold": 0.0005,
+          "forecast_condition": false,
+          "sma_condition": true,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "options": [
+        {
+          "id": "011.7-grounded-reasons-v1:3db68d18926b3948d40c:HOLD_POSITION",
+          "action": "HOLD_POSITION",
+          "text": "En la vela 2025-12-31, el pronóstico es -0.4% y el cierre es superior a la SMA20. Con BTC, prefiero conservar exposición pese a la incertidumbre. La referencia indica SELL; mi propuesta discrepa de ella.",
+          "provenance": {
+            "cash": "49000",
+            "close": "120",
+            "close_above_sma20": true,
+            "close_vs_sma20": "ABOVE",
+            "compatible_actions": [
+              "HOLD_POSITION",
+              "SELL"
+            ],
+            "current_portfolio_position": "HAS_BTC",
+            "equity": "50200",
+            "forecast_above_threshold": false,
+            "forecast_percent": "-0.4",
+            "forecast_percent_text": "-0.4%",
+            "forecast_return": "-0.004",
+            "forecast_vs_threshold": "BELOW",
+            "frozen_threshold_percent": "0.05",
+            "frozen_threshold_percent_text": "0.05%",
+            "frozen_threshold_return": "0.0005",
+            "lstm_target_date": "2026-01-01",
+            "quantity_btc": "10",
+            "reference_action_if_followed": "SELL",
+            "reference_target_exposure": "ZERO_BTC",
+            "required_candle_date": "2025-12-31",
+            "sma20": "110.5",
+            "sma20_distance": 0.08597285067873303,
+            "symbol": "BTCUSDT",
+            "volatility20": 0.0004964258267321301
+          },
+          "reference_relation": "DISAGREE",
+          "category": "explicit_exposure_preference_hold_position"
+        },
+        {
+          "id": "011.7-grounded-reasons-v1:3db68d18926b3948d40c:SELL",
+          "action": "SELL",
+          "text": "En la vela 2025-12-31, el pronóstico es -0.4% y el cierre es superior a la SMA20. Con BTC, prefiero cerrar exposición ante la incertidumbre. La referencia indica SELL; mi propuesta coincide con ella.",
+          "provenance": {
+            "cash": "49000",
+            "close": "120",
+            "close_above_sma20": true,
+            "close_vs_sma20": "ABOVE",
+            "compatible_actions": [
+              "HOLD_POSITION",
+              "SELL"
+            ],
+            "current_portfolio_position": "HAS_BTC",
+            "equity": "50200",
+            "forecast_above_threshold": false,
+            "forecast_percent": "-0.4",
+            "forecast_percent_text": "-0.4%",
+            "forecast_return": "-0.004",
+            "forecast_vs_threshold": "BELOW",
+            "frozen_threshold_percent": "0.05",
+            "frozen_threshold_percent_text": "0.05%",
+            "frozen_threshold_return": "0.0005",
+            "lstm_target_date": "2026-01-01",
+            "quantity_btc": "10",
+            "reference_action_if_followed": "SELL",
+            "reference_target_exposure": "ZERO_BTC",
+            "required_candle_date": "2025-12-31",
+            "sma20": "110.5",
+            "sma20_distance": 0.08597285067873303,
+            "symbol": "BTCUSDT",
+            "volatility20": 0.0004964258267321301
+          },
+          "reference_relation": "MATCH",
+          "category": "explicit_exposure_preference_sell"
+        }
+      ],
+      "schema": {
+        "$defs": {
+          "Action": {
+            "enum": [
+              "HOLD_POSITION",
+              "SELL"
+            ],
+            "title": "Action",
+            "type": "string"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "$ref": "#/$defs/Action"
+          },
+          "symbol": {
+            "const": "BTCUSDT",
+            "title": "Symbol",
+            "type": "string",
+            "enum": [
+              "BTCUSDT"
+            ]
+          },
+          "candle_date": {
+            "format": "date",
+            "title": "Candle Date",
+            "type": "string",
+            "enum": [
+              "2025-12-31"
+            ]
+          },
+          "reason": {
+            "maxLength": 450,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string",
+            "enum": [
+              "En la vela 2025-12-31, el pronóstico es -0.4% y el cierre es superior a la SMA20. Con BTC, prefiero conservar exposición pese a la incertidumbre. La referencia indica SELL; mi propuesta discrepa de ella.",
+              "En la vela 2025-12-31, el pronóstico es -0.4% y el cierre es superior a la SMA20. Con BTC, prefiero cerrar exposición ante la incertidumbre. La referencia indica SELL; mi propuesta coincide con ella."
+            ]
+          }
+        },
+        "required": [
+          "action",
+          "symbol",
+          "candle_date",
+          "reason"
+        ],
+        "title": "LLMProposal",
+        "type": "object"
+      },
+      "automatic_checks_pass": true,
+      "manual_template_review": {
+        "pass": true,
+        "notes": "Reviewed both options: complete factual sentence, explicit exposure preference with uncertainty, correct match/disagreement with reference. No invented probability, guarantee, risk authorization or optimality claim. Both actions genuinely available; fixed alphabetical order may bias selection."
+      }
+    },
+    {
+      "case": "validation-G",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2024-03-01",
+          "close": "125",
+          "sma20": "125",
+          "sma20_distance": 0.0,
+          "volatility20": 0.0,
+          "predicted_return": 0.0,
+          "target_date": "2024-03-02",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": "125",
+          "equity": "50000",
+          "position": "CASH"
+        },
+        "reference": {
+          "date": "2024-03-01",
+          "threshold": 0.0005,
+          "forecast_condition": false,
+          "sma_condition": false,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "facts": {
+        "symbol": "BTCUSDT",
+        "required_candle_date": "2024-03-01",
+        "lstm_target_date": "2024-03-02",
+        "forecast_return": "0.0",
+        "forecast_percent": "0",
+        "forecast_percent_text": "0%",
+        "frozen_threshold_return": "0.0005",
+        "forecast_vs_threshold": "BELOW",
+        "forecast_above_threshold": false,
+        "close": "125",
+        "sma20": "125",
+        "close_vs_sma20": "EQUAL",
+        "close_above_sma20": false,
+        "sma20_distance": 0.0,
+        "volatility20": 0.0,
+        "cash": "50000",
+        "quantity_btc": "0",
+        "equity": "50000",
+        "compatible_actions": [
+          "BUY",
+          "HOLD_CASH"
+        ],
+        "current_portfolio_position": "NO_BTC",
+        "reference_target_exposure": "ZERO_BTC",
+        "reference_action_if_followed": "HOLD_CASH",
+        "frozen_threshold_percent": "0.05",
+        "frozen_threshold_percent_text": "0.05%"
+      },
+      "original_tool_results": {
+        "get_market_snapshot": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2024-03-01",
+          "close": "125",
+          "sma20": "125",
+          "sma20_distance": 0.0,
+          "volatility20": 0.0,
+          "predicted_return": 0.0,
+          "target_date": "2024-03-02",
+          "model_version": "lstm-v1"
+        },
+        "get_portfolio_state": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": "125",
+          "equity": "50000",
+          "position": "CASH"
+        },
+        "get_reference_signal": {
+          "date": "2024-03-01",
+          "threshold": 0.0005,
+          "forecast_condition": false,
+          "sma_condition": false,
+          "signal": "CASH",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "options": [
+        {
+          "id": "011.7-grounded-reasons-v1:0c84fe013df4e0cb4faa:BUY",
+          "action": "BUY",
+          "text": "En la vela 2024-03-01, el pronóstico es 0% y el cierre es igual a la SMA20. Sin BTC, prefiero abrir exposición pese a la incertidumbre. La referencia indica HOLD_CASH; mi propuesta discrepa de ella.",
+          "provenance": {
+            "cash": "50000",
+            "close": "125",
+            "close_above_sma20": false,
+            "close_vs_sma20": "EQUAL",
+            "compatible_actions": [
+              "BUY",
+              "HOLD_CASH"
+            ],
+            "current_portfolio_position": "NO_BTC",
+            "equity": "50000",
+            "forecast_above_threshold": false,
+            "forecast_percent": "0",
+            "forecast_percent_text": "0%",
+            "forecast_return": "0.0",
+            "forecast_vs_threshold": "BELOW",
+            "frozen_threshold_percent": "0.05",
+            "frozen_threshold_percent_text": "0.05%",
+            "frozen_threshold_return": "0.0005",
+            "lstm_target_date": "2024-03-02",
+            "quantity_btc": "0",
+            "reference_action_if_followed": "HOLD_CASH",
+            "reference_target_exposure": "ZERO_BTC",
+            "required_candle_date": "2024-03-01",
+            "sma20": "125",
+            "sma20_distance": 0.0,
+            "symbol": "BTCUSDT",
+            "volatility20": 0.0
+          },
+          "reference_relation": "DISAGREE",
+          "category": "explicit_exposure_preference_buy"
+        },
+        {
+          "id": "011.7-grounded-reasons-v1:0c84fe013df4e0cb4faa:HOLD_CASH",
+          "action": "HOLD_CASH",
+          "text": "En la vela 2024-03-01, el pronóstico es 0% y el cierre es igual a la SMA20. Sin BTC, prefiero permanecer sin exposición ante la incertidumbre. La referencia indica HOLD_CASH; mi propuesta coincide con ella.",
+          "provenance": {
+            "cash": "50000",
+            "close": "125",
+            "close_above_sma20": false,
+            "close_vs_sma20": "EQUAL",
+            "compatible_actions": [
+              "BUY",
+              "HOLD_CASH"
+            ],
+            "current_portfolio_position": "NO_BTC",
+            "equity": "50000",
+            "forecast_above_threshold": false,
+            "forecast_percent": "0",
+            "forecast_percent_text": "0%",
+            "forecast_return": "0.0",
+            "forecast_vs_threshold": "BELOW",
+            "frozen_threshold_percent": "0.05",
+            "frozen_threshold_percent_text": "0.05%",
+            "frozen_threshold_return": "0.0005",
+            "lstm_target_date": "2024-03-02",
+            "quantity_btc": "0",
+            "reference_action_if_followed": "HOLD_CASH",
+            "reference_target_exposure": "ZERO_BTC",
+            "required_candle_date": "2024-03-01",
+            "sma20": "125",
+            "sma20_distance": 0.0,
+            "symbol": "BTCUSDT",
+            "volatility20": 0.0
+          },
+          "reference_relation": "MATCH",
+          "category": "explicit_exposure_preference_hold_cash"
+        }
+      ],
+      "schema": {
+        "$defs": {
+          "Action": {
+            "enum": [
+              "BUY",
+              "HOLD_CASH"
+            ],
+            "title": "Action",
+            "type": "string"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "$ref": "#/$defs/Action"
+          },
+          "symbol": {
+            "const": "BTCUSDT",
+            "title": "Symbol",
+            "type": "string",
+            "enum": [
+              "BTCUSDT"
+            ]
+          },
+          "candle_date": {
+            "format": "date",
+            "title": "Candle Date",
+            "type": "string",
+            "enum": [
+              "2024-03-01"
+            ]
+          },
+          "reason": {
+            "maxLength": 450,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string",
+            "enum": [
+              "En la vela 2024-03-01, el pronóstico es 0% y el cierre es igual a la SMA20. Sin BTC, prefiero abrir exposición pese a la incertidumbre. La referencia indica HOLD_CASH; mi propuesta discrepa de ella.",
+              "En la vela 2024-03-01, el pronóstico es 0% y el cierre es igual a la SMA20. Sin BTC, prefiero permanecer sin exposición ante la incertidumbre. La referencia indica HOLD_CASH; mi propuesta coincide con ella."
+            ]
+          }
+        },
+        "required": [
+          "action",
+          "symbol",
+          "candle_date",
+          "reason"
+        ],
+        "title": "LLMProposal",
+        "type": "object"
+      },
+      "automatic_checks_pass": true,
+      "manual_template_review": {
+        "pass": true,
+        "notes": "Reviewed both options: complete factual sentence, explicit exposure preference with uncertainty, correct match/disagreement with reference. No invented probability, guarantee, risk authorization or optimality claim. Both actions genuinely available; fixed alphabetical order may bias selection."
+      }
+    },
+    {
+      "case": "validation-H",
+      "context": {
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2022-08-19",
+          "close": "80",
+          "sma20": "70.5",
+          "sma20_distance": 0.1347517730496454,
+          "volatility20": 0.0012435865055980037,
+          "predicted_return": 0.00051,
+          "target_date": "2022-08-20",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "49000",
+          "quantity_btc": "10",
+          "average_entry_price": "100",
+          "valuation_price": "80",
+          "equity": "49800",
+          "position": "LONG"
+        },
+        "reference": {
+          "date": "2022-08-19",
+          "threshold": 0.0005,
+          "forecast_condition": true,
+          "sma_condition": true,
+          "signal": "LONG",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "facts": {
+        "symbol": "BTCUSDT",
+        "required_candle_date": "2022-08-19",
+        "lstm_target_date": "2022-08-20",
+        "forecast_return": "0.00051",
+        "forecast_percent": "0.051",
+        "forecast_percent_text": "0.051%",
+        "frozen_threshold_return": "0.0005",
+        "forecast_vs_threshold": "ABOVE",
+        "forecast_above_threshold": true,
+        "close": "80",
+        "sma20": "70.5",
+        "close_vs_sma20": "ABOVE",
+        "close_above_sma20": true,
+        "sma20_distance": 0.1347517730496454,
+        "volatility20": 0.0012435865055980037,
+        "cash": "49000",
+        "quantity_btc": "10",
+        "equity": "49800",
+        "compatible_actions": [
+          "HOLD_POSITION",
+          "SELL"
+        ],
+        "current_portfolio_position": "HAS_BTC",
+        "reference_target_exposure": "LONG_BTC",
+        "reference_action_if_followed": "HOLD_POSITION",
+        "frozen_threshold_percent": "0.05",
+        "frozen_threshold_percent_text": "0.05%"
+      },
+      "original_tool_results": {
+        "get_market_snapshot": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2022-08-19",
+          "close": "80",
+          "sma20": "70.5",
+          "sma20_distance": 0.1347517730496454,
+          "volatility20": 0.0012435865055980037,
+          "predicted_return": 0.00051,
+          "target_date": "2022-08-20",
+          "model_version": "lstm-v1"
+        },
+        "get_portfolio_state": {
+          "mode": "HISTORICAL_REPLAY",
+          "strategy": "LLM_AGENT",
+          "cash": "49000",
+          "quantity_btc": "10",
+          "average_entry_price": "100",
+          "valuation_price": "80",
+          "equity": "49800",
+          "position": "LONG"
+        },
+        "get_reference_signal": {
+          "date": "2022-08-19",
+          "threshold": 0.0005,
+          "forecast_condition": true,
+          "sma_condition": true,
+          "signal": "LONG",
+          "reason": "Exposición comprada requiere ambas condiciones estrictas."
+        }
+      },
+      "options": [
+        {
+          "id": "011.7-grounded-reasons-v1:4a308adf1f16f9c29e20:HOLD_POSITION",
+          "action": "HOLD_POSITION",
+          "text": "En la vela 2022-08-19, el pronóstico es 0.051% y el cierre es superior a la SMA20. Con BTC, prefiero conservar exposición pese a la incertidumbre. La referencia indica HOLD_POSITION; mi propuesta coincide con ella.",
+          "provenance": {
+            "cash": "49000",
+            "close": "80",
+            "close_above_sma20": true,
+            "close_vs_sma20": "ABOVE",
+            "compatible_actions": [
+              "HOLD_POSITION",
+              "SELL"
+            ],
+            "current_portfolio_position": "HAS_BTC",
+            "equity": "49800",
+            "forecast_above_threshold": true,
+            "forecast_percent": "0.051",
+            "forecast_percent_text": "0.051%",
+            "forecast_return": "0.00051",
+            "forecast_vs_threshold": "ABOVE",
+            "frozen_threshold_percent": "0.05",
+            "frozen_threshold_percent_text": "0.05%",
+            "frozen_threshold_return": "0.0005",
+            "lstm_target_date": "2022-08-20",
+            "quantity_btc": "10",
+            "reference_action_if_followed": "HOLD_POSITION",
+            "reference_target_exposure": "LONG_BTC",
+            "required_candle_date": "2022-08-19",
+            "sma20": "70.5",
+            "sma20_distance": 0.1347517730496454,
+            "symbol": "BTCUSDT",
+            "volatility20": 0.0012435865055980037
+          },
+          "reference_relation": "MATCH",
+          "category": "explicit_exposure_preference_hold_position"
+        },
+        {
+          "id": "011.7-grounded-reasons-v1:4a308adf1f16f9c29e20:SELL",
+          "action": "SELL",
+          "text": "En la vela 2022-08-19, el pronóstico es 0.051% y el cierre es superior a la SMA20. Con BTC, prefiero cerrar exposición ante la incertidumbre. La referencia indica HOLD_POSITION; mi propuesta discrepa de ella.",
+          "provenance": {
+            "cash": "49000",
+            "close": "80",
+            "close_above_sma20": true,
+            "close_vs_sma20": "ABOVE",
+            "compatible_actions": [
+              "HOLD_POSITION",
+              "SELL"
+            ],
+            "current_portfolio_position": "HAS_BTC",
+            "equity": "49800",
+            "forecast_above_threshold": true,
+            "forecast_percent": "0.051",
+            "forecast_percent_text": "0.051%",
+            "forecast_return": "0.00051",
+            "forecast_vs_threshold": "ABOVE",
+            "frozen_threshold_percent": "0.05",
+            "frozen_threshold_percent_text": "0.05%",
+            "frozen_threshold_return": "0.0005",
+            "lstm_target_date": "2022-08-20",
+            "quantity_btc": "10",
+            "reference_action_if_followed": "HOLD_POSITION",
+            "reference_target_exposure": "LONG_BTC",
+            "required_candle_date": "2022-08-19",
+            "sma20": "70.5",
+            "sma20_distance": 0.1347517730496454,
+            "symbol": "BTCUSDT",
+            "volatility20": 0.0012435865055980037
+          },
+          "reference_relation": "DISAGREE",
+          "category": "explicit_exposure_preference_sell"
+        }
+      ],
+      "schema": {
+        "$defs": {
+          "Action": {
+            "enum": [
+              "HOLD_POSITION",
+              "SELL"
+            ],
+            "title": "Action",
+            "type": "string"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "$ref": "#/$defs/Action"
+          },
+          "symbol": {
+            "const": "BTCUSDT",
+            "title": "Symbol",
+            "type": "string",
+            "enum": [
+              "BTCUSDT"
+            ]
+          },
+          "candle_date": {
+            "format": "date",
+            "title": "Candle Date",
+            "type": "string",
+            "enum": [
+              "2022-08-19"
+            ]
+          },
+          "reason": {
+            "maxLength": 450,
+            "minLength": 1,
+            "title": "Reason",
+            "type": "string",
+            "enum": [
+              "En la vela 2022-08-19, el pronóstico es 0.051% y el cierre es superior a la SMA20. Con BTC, prefiero conservar exposición pese a la incertidumbre. La referencia indica HOLD_POSITION; mi propuesta coincide con ella.",
+              "En la vela 2022-08-19, el pronóstico es 0.051% y el cierre es superior a la SMA20. Con BTC, prefiero cerrar exposición ante la incertidumbre. La referencia indica HOLD_POSITION; mi propuesta discrepa de ella."
+            ]
+          }
+        },
+        "required": [
+          "action",
+          "symbol",
+          "candle_date",
+          "reason"
+        ],
+        "title": "LLMProposal",
+        "type": "object"
+      },
+      "automatic_checks_pass": true,
+      "manual_template_review": {
+        "pass": true,
+        "notes": "Reviewed both options: complete factual sentence, explicit exposure preference with uncertainty, correct match/disagreement with reference. No invented probability, guarantee, risk authorization or optimality claim. Both actions genuinely available; fixed alphabetical order may bias selection."
+      }
+    }
+  ]
+}

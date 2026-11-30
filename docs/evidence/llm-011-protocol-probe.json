@@ -1,0 +1,29 @@
+{
+  "purpose": "Separate protocol compatibility probe after six invalid_tool_arguments failures; same prompt and first synthetic case; no final proposal",
+  "status": 200,
+  "model": "qwen2.5:3b-instruct-q4_K_M",
+  "done": true,
+  "done_reason": "stop",
+  "wall_seconds": 6.546000000089407,
+  "message_keys": [
+    "role",
+    "content",
+    "tool_calls"
+  ],
+  "tool_calls": [
+    {
+      "id": "call_1hyupc8z",
+      "function": {
+        "index": 0,
+        "name": "get_market_snapshot",
+        "arguments": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2020-01-01",
+          "effective_at": "2020-01-02T00:00:00+00:00"
+        }
+      }
+    }
+  ],
+  "content": "",
+  "thinking_saved": false
+}

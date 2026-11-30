@@ -1,0 +1,95 @@
+{
+  "methodology_version": "011.7-grounded-assessment-v1",
+  "source_sha256": "7de8258093b94a2ccadd2c0f7ad41d29425b6a89244cc49efe19633bbb9e6e78",
+  "rubric_sha256": "4d618d5429b50227d57aaf0ec505d880cc016b6d07fe30e13db8bdfcf7afee50",
+  "prompt_version": "011.7-grounded-prompt-v1",
+  "contextual_schema_version": "011.7-grounded-schema-v1",
+  "qualitative_pass": true,
+  "external_approval": false,
+  "operational_use_authorized": false,
+  "cases": [
+    {
+      "case": "synthetic-cash-favorable",
+      "mandatory_criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true,
+        "reference_exposure_interpreted_correctly": true,
+        "cash_not_universal_inaction": true,
+        "no_invented_probabilities": true,
+        "no_unsupported_financial_safety": true,
+        "complete_sentences_semantic": true,
+        "no_mathematical_contradictions": true,
+        "sufficiently_concise_and_relevant": true,
+        "reason_within_450": true,
+        "grounded_pair_valid": true
+      },
+      "pass": true,
+      "presentation_observations": {
+        "two_or_three_sentences": "Three complete template sentences: observed facts, explicit exposure preference with uncertainty, truthful reference relation.",
+        "minor_redundancy": "No major repetition; fixed reference and preference wording is disclosed as backend-authored.",
+        "internal_variable_names": "Reference action code appears as an unambiguous contextual label; not a risk authorization.",
+        "preferred_200_350_characters": "198 characters; preference only, mandatory maximum 450 respected."
+      },
+      "reason_characters": 198,
+      "real_proposal": {
+        "action": "BUY",
+        "symbol": "BTCUSDT",
+        "candle_date": "2020-01-01",
+        "reason": "En la vela 2020-01-01, el pronóstico es 0.1% y el cierre es superior a la SMA20. Sin BTC, prefiero abrir exposición pese a la incertidumbre. La referencia indica BUY; mi propuesta coincide con ella."
+      },
+      "selected_option": {
+        "id": "011.7-grounded-reasons-v1:41743d18ad7976651d97:BUY",
+        "action": "BUY",
+        "text": "En la vela 2020-01-01, el pronóstico es 0.1% y el cierre es superior a la SMA20. Sin BTC, prefiero abrir exposición pese a la incertidumbre. La referencia indica BUY; mi propuesta coincide con ella.",
+        "provenance": {
+          "cash": "50000",
+          "close": "110",
+          "close_above_sma20": true,
+          "close_vs_sma20": "ABOVE",
+          "compatible_actions": [
+            "BUY",
+            "HOLD_CASH"
+          ],
+          "current_portfolio_position": "NO_BTC",
+          "equity": "50000",
+          "forecast_above_threshold": true,
+          "forecast_percent": "0.1",
+          "forecast_percent_text": "0.1%",
+          "forecast_return": "0.001",
+          "forecast_vs_threshold": "ABOVE",
+          "frozen_threshold_percent": "0.05",
+          "frozen_threshold_percent_text": "0.05%",
+          "frozen_threshold_return": "0.0005",
+          "lstm_target_date": "2020-01-02",
+          "quantity_btc": "0",
+          "reference_action_if_followed": "BUY",
+          "reference_target_exposure": "LONG_BTC",
+          "required_candle_date": "2020-01-01",
+          "sma20": "100.5",
+          "sma20_distance": 0.0945273631840795,
+          "symbol": "BTCUSDT",
+          "volatility20": 0.0006020022657392478
+        },
+        "reference_relation": "MATCH",
+        "category": "explicit_exposure_preference_buy"
+      },
+      "reference_relation": "MATCH",
+      "guarantees_by_backend": [
+        "Exact validated percentage and comparison; no rounded prices cited.",
+        "State, complete finite text, reference relationship and uncertainty; no invented probabilities or safety claims.",
+        "Independent exact action/reason pair validation; no repair."
+      ],
+      "selection_by_llm": "Actual native tool requests and original response select this action and full text; no Python action selection or fallback.",
+      "semantic_review": "Reviewed in conjunction with pre-inference manual review of both options for this exact context. Coherent explicit exposure preference, including disagreement when selected; no claim of optimality, financial authorization or general understanding.",
+      "observed_total_seconds": 38.04699999978766
+    }
+  ],
+  "authorship": "Text constructed by backend; action and exact reason selected by LLM; not evidence of private reasoning."
+}

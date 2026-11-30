@@ -1,0 +1,17 @@
+{
+  "stage": "011.4",
+  "essential_checks_pass": true,
+  "full_pytest_not_run_before_diagnostic": true,
+  "original_profiles_and_prompt_tools_schema_service_unchanged": true,
+  "entry_bytes": 5100273664,
+  "original_entry_bytes": 5637144576,
+  "inference_floor_bytes": 1610612736,
+  "generation": {
+    "temperature": 0,
+    "num_ctx": 2048,
+    "num_predict": 512,
+    "num_gpu": 0
+  },
+  "canonical_manifest_sha256": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "operational_use_authorized": false
+}

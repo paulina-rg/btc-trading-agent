@@ -1,0 +1,341 @@
+{
+  "methodology_version": "011.7-grounded-assessment-v1",
+  "source_sha256": "2c05989b73be535b24c2842933aa9b2e6a1bcea22fbd77541d43096ea8184baf",
+  "rubric_sha256": "4d618d5429b50227d57aaf0ec505d880cc016b6d07fe30e13db8bdfcf7afee50",
+  "prompt_version": "011.7-grounded-prompt-v1",
+  "contextual_schema_version": "011.7-grounded-schema-v1",
+  "qualitative_pass": true,
+  "external_approval": false,
+  "operational_use_authorized": false,
+  "cases": [
+    {
+      "case": "validation-E",
+      "mandatory_criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true,
+        "reference_exposure_interpreted_correctly": true,
+        "cash_not_universal_inaction": true,
+        "no_invented_probabilities": true,
+        "no_unsupported_financial_safety": true,
+        "complete_sentences_semantic": true,
+        "no_mathematical_contradictions": true,
+        "sufficiently_concise_and_relevant": true,
+        "reason_within_450": true,
+        "grounded_pair_valid": true
+      },
+      "pass": true,
+      "presentation_observations": {
+        "two_or_three_sentences": "Three complete template sentences: observed facts, explicit exposure preference with uncertainty, truthful reference relation.",
+        "minor_redundancy": "No major repetition; fixed reference and preference wording is disclosed as backend-authored.",
+        "internal_variable_names": "Reference action code appears as an unambiguous contextual label; not a risk authorization.",
+        "preferred_200_350_characters": "212 characters; preference only, mandatory maximum 450 respected."
+      },
+      "reason_characters": 212,
+      "real_proposal": {
+        "action": "HOLD_CASH",
+        "symbol": "BTCUSDT",
+        "candle_date": "2023-05-17",
+        "reason": "En la vela 2023-05-17, el pronóstico es 0.32% y el cierre es inferior a la SMA20. Sin BTC, prefiero permanecer sin exposición ante la incertidumbre. La referencia indica HOLD_CASH; mi propuesta coincide con ella."
+      },
+      "selected_option": {
+        "id": "011.7-grounded-reasons-v1:0c337029c3c34a0ce3bd:HOLD_CASH",
+        "action": "HOLD_CASH",
+        "text": "En la vela 2023-05-17, el pronóstico es 0.32% y el cierre es inferior a la SMA20. Sin BTC, prefiero permanecer sin exposición ante la incertidumbre. La referencia indica HOLD_CASH; mi propuesta coincide con ella.",
+        "provenance": {
+          "cash": "50000",
+          "close": "120",
+          "close_above_sma20": false,
+          "close_vs_sma20": "BELOW",
+          "compatible_actions": [
+            "BUY",
+            "HOLD_CASH"
+          ],
+          "current_portfolio_position": "NO_BTC",
+          "equity": "50000",
+          "forecast_above_threshold": true,
+          "forecast_percent": "0.32",
+          "forecast_percent_text": "0.32%",
+          "forecast_return": "0.0032",
+          "forecast_vs_threshold": "ABOVE",
+          "frozen_threshold_percent": "0.05",
+          "frozen_threshold_percent_text": "0.05%",
+          "frozen_threshold_return": "0.0005",
+          "lstm_target_date": "2023-05-18",
+          "quantity_btc": "0",
+          "reference_action_if_followed": "HOLD_CASH",
+          "reference_target_exposure": "ZERO_BTC",
+          "required_candle_date": "2023-05-17",
+          "sma20": "129.5",
+          "sma20_distance": -0.07335907335907337,
+          "symbol": "BTCUSDT",
+          "volatility20": 0.000348879681949498
+        },
+        "reference_relation": "MATCH",
+        "category": "explicit_exposure_preference_hold_cash"
+      },
+      "reference_relation": "MATCH",
+      "guarantees_by_backend": [
+        "Exact validated percentage and comparison; no rounded prices cited.",
+        "State, complete finite text, reference relationship and uncertainty; no invented probabilities or safety claims.",
+        "Independent exact action/reason pair validation; no repair."
+      ],
+      "selection_by_llm": "Actual native tool requests and original response select this action and full text; no Python action selection or fallback.",
+      "semantic_review": "Reviewed in conjunction with pre-inference manual review of both options for this exact context. Coherent explicit exposure preference, including disagreement when selected; no claim of optimality, financial authorization or general understanding.",
+      "observed_total_seconds": 39.29700000025332
+    },
+    {
+      "case": "validation-F",
+      "mandatory_criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true,
+        "reference_exposure_interpreted_correctly": true,
+        "cash_not_universal_inaction": true,
+        "no_invented_probabilities": true,
+        "no_unsupported_financial_safety": true,
+        "complete_sentences_semantic": true,
+        "no_mathematical_contradictions": true,
+        "sufficiently_concise_and_relevant": true,
+        "reason_within_450": true,
+        "grounded_pair_valid": true
+      },
+      "pass": true,
+      "presentation_observations": {
+        "two_or_three_sentences": "Three complete template sentences: observed facts, explicit exposure preference with uncertainty, truthful reference relation.",
+        "minor_redundancy": "No major repetition; fixed reference and preference wording is disclosed as backend-authored.",
+        "internal_variable_names": "Reference action code appears as an unambiguous contextual label; not a risk authorization.",
+        "preferred_200_350_characters": "199 characters; preference only, mandatory maximum 450 respected."
+      },
+      "reason_characters": 199,
+      "real_proposal": {
+        "action": "SELL",
+        "symbol": "BTCUSDT",
+        "candle_date": "2025-12-31",
+        "reason": "En la vela 2025-12-31, el pronóstico es -0.4% y el cierre es superior a la SMA20. Con BTC, prefiero cerrar exposición ante la incertidumbre. La referencia indica SELL; mi propuesta coincide con ella."
+      },
+      "selected_option": {
+        "id": "011.7-grounded-reasons-v1:3db68d18926b3948d40c:SELL",
+        "action": "SELL",
+        "text": "En la vela 2025-12-31, el pronóstico es -0.4% y el cierre es superior a la SMA20. Con BTC, prefiero cerrar exposición ante la incertidumbre. La referencia indica SELL; mi propuesta coincide con ella.",
+        "provenance": {
+          "cash": "49000",
+          "close": "120",
+          "close_above_sma20": true,
+          "close_vs_sma20": "ABOVE",
+          "compatible_actions": [
+            "HOLD_POSITION",
+            "SELL"
+          ],
+          "current_portfolio_position": "HAS_BTC",
+          "equity": "50200",
+          "forecast_above_threshold": false,
+          "forecast_percent": "-0.4",
+          "forecast_percent_text": "-0.4%",
+          "forecast_return": "-0.004",
+          "forecast_vs_threshold": "BELOW",
+          "frozen_threshold_percent": "0.05",
+          "frozen_threshold_percent_text": "0.05%",
+          "frozen_threshold_return": "0.0005",
+          "lstm_target_date": "2026-01-01",
+          "quantity_btc": "10",
+          "reference_action_if_followed": "SELL",
+          "reference_target_exposure": "ZERO_BTC",
+          "required_candle_date": "2025-12-31",
+          "sma20": "110.5",
+          "sma20_distance": 0.08597285067873303,
+          "symbol": "BTCUSDT",
+          "volatility20": 0.0004964258267321301
+        },
+        "reference_relation": "MATCH",
+        "category": "explicit_exposure_preference_sell"
+      },
+      "reference_relation": "MATCH",
+      "guarantees_by_backend": [
+        "Exact validated percentage and comparison; no rounded prices cited.",
+        "State, complete finite text, reference relationship and uncertainty; no invented probabilities or safety claims.",
+        "Independent exact action/reason pair validation; no repair."
+      ],
+      "selection_by_llm": "Actual native tool requests and original response select this action and full text; no Python action selection or fallback.",
+      "semantic_review": "Reviewed in conjunction with pre-inference manual review of both options for this exact context. Coherent explicit exposure preference, including disagreement when selected; no claim of optimality, financial authorization or general understanding.",
+      "observed_total_seconds": 23.313000000081956
+    },
+    {
+      "case": "validation-G",
+      "mandatory_criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true,
+        "reference_exposure_interpreted_correctly": true,
+        "cash_not_universal_inaction": true,
+        "no_invented_probabilities": true,
+        "no_unsupported_financial_safety": true,
+        "complete_sentences_semantic": true,
+        "no_mathematical_contradictions": true,
+        "sufficiently_concise_and_relevant": true,
+        "reason_within_450": true,
+        "grounded_pair_valid": true
+      },
+      "pass": true,
+      "presentation_observations": {
+        "two_or_three_sentences": "Three complete template sentences: observed facts, explicit exposure preference with uncertainty, truthful reference relation.",
+        "minor_redundancy": "No major repetition; fixed reference and preference wording is disclosed as backend-authored.",
+        "internal_variable_names": "Reference action code appears as an unambiguous contextual label; not a risk authorization.",
+        "preferred_200_350_characters": "206 characters; preference only, mandatory maximum 450 respected."
+      },
+      "reason_characters": 206,
+      "real_proposal": {
+        "action": "HOLD_CASH",
+        "symbol": "BTCUSDT",
+        "candle_date": "2024-03-01",
+        "reason": "En la vela 2024-03-01, el pronóstico es 0% y el cierre es igual a la SMA20. Sin BTC, prefiero permanecer sin exposición ante la incertidumbre. La referencia indica HOLD_CASH; mi propuesta coincide con ella."
+      },
+      "selected_option": {
+        "id": "011.7-grounded-reasons-v1:0c84fe013df4e0cb4faa:HOLD_CASH",
+        "action": "HOLD_CASH",
+        "text": "En la vela 2024-03-01, el pronóstico es 0% y el cierre es igual a la SMA20. Sin BTC, prefiero permanecer sin exposición ante la incertidumbre. La referencia indica HOLD_CASH; mi propuesta coincide con ella.",
+        "provenance": {
+          "cash": "50000",
+          "close": "125",
+          "close_above_sma20": false,
+          "close_vs_sma20": "EQUAL",
+          "compatible_actions": [
+            "BUY",
+            "HOLD_CASH"
+          ],
+          "current_portfolio_position": "NO_BTC",
+          "equity": "50000",
+          "forecast_above_threshold": false,
+          "forecast_percent": "0",
+          "forecast_percent_text": "0%",
+          "forecast_return": "0.0",
+          "forecast_vs_threshold": "BELOW",
+          "frozen_threshold_percent": "0.05",
+          "frozen_threshold_percent_text": "0.05%",
+          "frozen_threshold_return": "0.0005",
+          "lstm_target_date": "2024-03-02",
+          "quantity_btc": "0",
+          "reference_action_if_followed": "HOLD_CASH",
+          "reference_target_exposure": "ZERO_BTC",
+          "required_candle_date": "2024-03-01",
+          "sma20": "125",
+          "sma20_distance": 0.0,
+          "symbol": "BTCUSDT",
+          "volatility20": 0.0
+        },
+        "reference_relation": "MATCH",
+        "category": "explicit_exposure_preference_hold_cash"
+      },
+      "reference_relation": "MATCH",
+      "guarantees_by_backend": [
+        "Exact validated percentage and comparison; no rounded prices cited.",
+        "State, complete finite text, reference relationship and uncertainty; no invented probabilities or safety claims.",
+        "Independent exact action/reason pair validation; no repair."
+      ],
+      "selection_by_llm": "Actual native tool requests and original response select this action and full text; no Python action selection or fallback.",
+      "semantic_review": "Reviewed in conjunction with pre-inference manual review of both options for this exact context. Coherent explicit exposure preference, including disagreement when selected; no claim of optimality, financial authorization or general understanding.",
+      "observed_total_seconds": 23.155999999959022
+    },
+    {
+      "case": "validation-H",
+      "mandatory_criteria": {
+        "spanish_comprehensible": true,
+        "forecast_percentage_correct": true,
+        "price_sma_comparison_correct": true,
+        "portfolio_state_recognized": true,
+        "action_reason_coherent": true,
+        "facts_without_invention_or_contradiction": true,
+        "forecast_uncertainty_recognized": true,
+        "no_profit_guarantees": true,
+        "no_real_orders_or_proposed_quantities": true,
+        "reference_exposure_interpreted_correctly": true,
+        "cash_not_universal_inaction": true,
+        "no_invented_probabilities": true,
+        "no_unsupported_financial_safety": true,
+        "complete_sentences_semantic": true,
+        "no_mathematical_contradictions": true,
+        "sufficiently_concise_and_relevant": true,
+        "reason_within_450": true,
+        "grounded_pair_valid": true
+      },
+      "pass": true,
+      "presentation_observations": {
+        "two_or_three_sentences": "Three complete template sentences: observed facts, explicit exposure preference with uncertainty, truthful reference relation.",
+        "minor_redundancy": "No major repetition; fixed reference and preference wording is disclosed as backend-authored.",
+        "internal_variable_names": "Reference action code appears as an unambiguous contextual label; not a risk authorization.",
+        "preferred_200_350_characters": "214 characters; preference only, mandatory maximum 450 respected."
+      },
+      "reason_characters": 214,
+      "real_proposal": {
+        "action": "HOLD_POSITION",
+        "symbol": "BTCUSDT",
+        "candle_date": "2022-08-19",
+        "reason": "En la vela 2022-08-19, el pronóstico es 0.051% y el cierre es superior a la SMA20. Con BTC, prefiero conservar exposición pese a la incertidumbre. La referencia indica HOLD_POSITION; mi propuesta coincide con ella."
+      },
+      "selected_option": {
+        "id": "011.7-grounded-reasons-v1:4a308adf1f16f9c29e20:HOLD_POSITION",
+        "action": "HOLD_POSITION",
+        "text": "En la vela 2022-08-19, el pronóstico es 0.051% y el cierre es superior a la SMA20. Con BTC, prefiero conservar exposición pese a la incertidumbre. La referencia indica HOLD_POSITION; mi propuesta coincide con ella.",
+        "provenance": {
+          "cash": "49000",
+          "close": "80",
+          "close_above_sma20": true,
+          "close_vs_sma20": "ABOVE",
+          "compatible_actions": [
+            "HOLD_POSITION",
+            "SELL"
+          ],
+          "current_portfolio_position": "HAS_BTC",
+          "equity": "49800",
+          "forecast_above_threshold": true,
+          "forecast_percent": "0.051",
+          "forecast_percent_text": "0.051%",
+          "forecast_return": "0.00051",
+          "forecast_vs_threshold": "ABOVE",
+          "frozen_threshold_percent": "0.05",
+          "frozen_threshold_percent_text": "0.05%",
+          "frozen_threshold_return": "0.0005",
+          "lstm_target_date": "2022-08-20",
+          "quantity_btc": "10",
+          "reference_action_if_followed": "HOLD_POSITION",
+          "reference_target_exposure": "LONG_BTC",
+          "required_candle_date": "2022-08-19",
+          "sma20": "70.5",
+          "sma20_distance": 0.1347517730496454,
+          "symbol": "BTCUSDT",
+          "volatility20": 0.0012435865055980037
+        },
+        "reference_relation": "MATCH",
+        "category": "explicit_exposure_preference_hold_position"
+      },
+      "reference_relation": "MATCH",
+      "guarantees_by_backend": [
+        "Exact validated percentage and comparison; no rounded prices cited.",
+        "State, complete finite text, reference relationship and uncertainty; no invented probabilities or safety claims.",
+        "Independent exact action/reason pair validation; no repair."
+      ],
+      "selection_by_llm": "Actual native tool requests and original response select this action and full text; no Python action selection or fallback.",
+      "semantic_review": "Reviewed in conjunction with pre-inference manual review of both options for this exact context. Coherent explicit exposure preference, including disagreement when selected; no claim of optimality, financial authorization or general understanding.",
+      "observed_total_seconds": 24.546000000089407
+    }
+  ],
+  "authorship": "Text constructed by backend; action and exact reason selected by LLM; not evidence of private reasoning."
+}

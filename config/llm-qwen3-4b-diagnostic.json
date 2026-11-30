@@ -1,0 +1,51 @@
+{
+  "tag": "qwen3:4b-instruct-2507-q4_K_M",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "family": "qwen3",
+  "quantization": "Q4_K_M",
+  "size_bytes": 2497293803,
+  "license": "Apache-2.0",
+  "license_sha256": "d18a5cc71b84bc4af394a31116bd3932b42241de70c77d2b76d69a314ec8aa12",
+  "capabilities": [
+    "tools",
+    "thinking",
+    "completion"
+  ],
+  "ollama_version": "0.40.19",
+  "status": "installed_identity_verified_evaluation_blocked_entry_memory_011.3",
+  "operational_use_authorized": false,
+  "selection_date": null,
+  "generation": {
+    "temperature": 0,
+    "num_ctx": 4096,
+    "num_predict": 512,
+    "num_gpu": 0,
+    "keep_alive": "5m"
+  },
+  "prompt_version": "011-prompt-v4",
+  "tools_version": "011-tools-v1",
+  "output_schema_version": "LLMProposal-007.1",
+  "contextual_generation_schema_version": "011.1-contextual-schema-v1",
+  "published_expectations_not_installed_observations": {
+    "family": "qwen3",
+    "parameters": "4.02B",
+    "quantization": "Q4_K_M",
+    "approximate_download_size": "2.5 GB",
+    "license": "Apache-2.0",
+    "required_capabilities": [
+      "completion",
+      "tools"
+    ],
+    "variant": "Instruct-2507 non-thinking",
+    "sources": [
+      "https://ollama.com/library/qwen3:4b-instruct-2507-q4_K_M",
+      "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507"
+    ]
+  },
+  "limitations": [
+    "Diagnostic only; operational_use_authorized remains false; external review pending.",
+    "Exact authorized Instruct-2507 tag observed; Ollama advertises tools, thinking, completion. Capabilities recorded verbatim; no alternate Thinking tag downloaded and no generation settings changed.",
+    "Previous 3B profile and weights retained; no model selected."
+  ],
+  "identity_observed_at": "2026-11-30T20:44:13.4517379Z"
+}

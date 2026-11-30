@@ -1,0 +1,31 @@
+{
+    "preflight_samples":  [
+                              {
+                                  "available_kib":  5100584,
+                                  "utc":  "2026-11-30T20:45:10.5663360Z"
+                              },
+                              {
+                                  "available_kib":  5226808,
+                                  "utc":  "2026-11-30T20:45:11.7558026Z"
+                              },
+                              {
+                                  "available_kib":  5230912,
+                                  "utc":  "2026-11-30T20:45:12.8551345Z"
+                              }
+                          ],
+    "incident":  "precondition_below_5_25_GiB_physical_memory",
+    "download_performed":  false,
+    "storage_after":  [
+                          {
+                              "available_bytes":  5082181632,
+                              "drive":  "C:\\"
+                          },
+                          {
+                              "available_bytes":  298984103936,
+                              "drive":  "D:\\"
+                          }
+                      ],
+    "inference_started":  false,
+    "memory_after_cleanup_kib":  5221664,
+    "suite":  "compatibility"
+}

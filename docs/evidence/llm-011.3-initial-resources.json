@@ -1,0 +1,36 @@
+{
+    "process_record_exists":  false,
+    "ollama_processes":  [
+
+                         ],
+    "samples":  [
+                    {
+                        "available_kib":  6042848,
+                        "utc":  "2026-11-30T20:33:48.6502280Z",
+                        "total_visible_kib":  16537336
+                    },
+                    {
+                        "available_kib":  6042612,
+                        "utc":  "2026-11-30T20:33:49.7255313Z",
+                        "total_visible_kib":  16537336
+                    },
+                    {
+                        "available_kib":  6060768,
+                        "utc":  "2026-11-30T20:33:50.8033882Z",
+                        "total_visible_kib":  16537336
+                    }
+                ],
+    "storage":  [
+                    {
+                        "Name":  "C:\\",
+                        "AvailableFreeSpace":  5102137344
+                    },
+                    {
+                        "Name":  "D:\\",
+                        "AvailableFreeSpace":  301610176512
+                    }
+                ],
+    "listeners":  [
+
+                  ]
+}

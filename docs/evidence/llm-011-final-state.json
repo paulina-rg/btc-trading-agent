@@ -1,0 +1,21 @@
+{
+    "server_own_pids":  [
+                            12724,
+                            20732
+                        ],
+    "storage_free_bytes":  [
+                               {
+                                   "Name":  "C:\\",
+                                   "AvailableFreeSpace":  5155180544
+                               },
+                               {
+                                   "Name":  "D:\\",
+                                   "AvailableFreeSpace":  302052573184
+                               }
+                           ],
+    "project_process_record_exists":  false,
+    "listening_11434":  0,
+    "own_processes_remaining":  [
+
+                                ]
+}

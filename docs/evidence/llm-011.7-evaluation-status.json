@@ -1,0 +1,67 @@
+{
+  "stage": "011.7",
+  "architecture": "Backend-authored grounded reason options; LLM selects action and complete text; independent exact pair validation.",
+  "suites": {
+    "compatibility": {
+      "completed": 1,
+      "technical_pass": true,
+      "qualitative_pass": true,
+      "actions": {
+        "BUY": 1
+      },
+      "matches_reference": 1,
+      "disagrees_reference": 0,
+      "assessor_exit_code": 0
+    },
+    "known": {
+      "completed": 10,
+      "technical_pass": true,
+      "qualitative_pass": true,
+      "actions": {
+        "BUY": 2,
+        "HOLD_CASH": 4,
+        "HOLD_POSITION": 1,
+        "SELL": 3
+      },
+      "matches_reference": 10,
+      "disagrees_reference": 0,
+      "assessor_exit_code": 0
+    },
+    "new": {
+      "completed": 4,
+      "technical_pass": true,
+      "qualitative_pass": true,
+      "actions": {
+        "HOLD_CASH": 2,
+        "SELL": 1,
+        "HOLD_POSITION": 1
+      },
+      "matches_reference": 4,
+      "disagrees_reference": 0,
+      "assessor_exit_code": 0
+    }
+  },
+  "completed_proposals": 15,
+  "distinct_contexts": 14,
+  "overall_actions": {
+    "BUY": 3,
+    "HOLD_CASH": 6,
+    "HOLD_POSITION": 2,
+    "SELL": 4
+  },
+  "overall_reference_matches": 15,
+  "real_disagreements_observed": 0,
+  "all_frozen_files_unchanged_after_inference": true,
+  "eligible_for_external_review_restricted_architecture": true,
+  "operational_use_authorized": false,
+  "external_approval": false,
+  "adr_012": "pending_external_review",
+  "selection": "Proposed only for external review of restricted grounded selection; not free-text Qwen3 v5 or operational/financial approval.",
+  "limitations": [
+    "The backend supplies exact facts and full reason text; no intrinsic writing or arithmetic improvement attributed to Qwen3.",
+    "All observed choices matched reference; no evidence of actual appropriate disagreement or balanced alternative use.",
+    "Small finite options, fixed alphabetical order and visible reference can bias selection.",
+    "No universal generalization, optimality or profitability claim.",
+    "Actual initial RAM approximately 6 GiB; no certification at exact 4.75 GiB boundary."
+  ]
+}

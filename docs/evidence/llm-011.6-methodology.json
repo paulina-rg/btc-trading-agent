@@ -1,0 +1,34 @@
+{
+  "stage": "011.6",
+  "frozen_before_pending_inference": "2026-11-30T21:45:46.820185+00:00",
+  "methodology_version": "011.6-qualitative-v2",
+  "changed_after_original_compatibility": true,
+  "original_compatibility_sha256": "ad5506501192d24a07ec0567497312a01bc74105461059060038a2f250012208",
+  "original_rejection_preserved": true,
+  "new_compatibility_inference": false,
+  "v5_original_frozen_files_preserved_except_explicitly_authorized_diagnostics": true,
+  "frozen_methodology_sha256": {
+    "backend/app/llm/assessment_0116.py": "22750e6af26cc608e65a412d31b1fffd11ad64997c2ebafd8fb474ac00a38f00",
+    "backend/app/llm/diagnostics.py": "55227c07dd3ff9501df5f5bf3a759d57229ba6767fe729dbb64e38673da495b6",
+    "backend/tests/fixtures/llm_rubric_011_6.json": "ac4c8f2e588b4d0567596da19d3b645994aaf5a560cdab190605eec671fe8470",
+    "backend/tests/unit/test_llm_methodology.py": "32c05024d9d627f58edfd750adebf0902ade5d924b9c8aa9479a433b9dff946d",
+    "scripts/run-llm-0116.ps1": "b3c38b404c497b700fb9e686377aad6a110fe673c6c21a788f2b9af063c694c7"
+  },
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "options": {
+    "temperature": 0,
+    "num_ctx": 2048,
+    "num_predict": 512,
+    "num_gpu": 0
+  },
+  "profile_unchanged": true,
+  "prompt_version": "011-prompt-v5",
+  "schema_version": "011.5-contextual-schema-v1",
+  "entry_bytes": 5100273664,
+  "floor_bytes": 1610612736,
+  "essential_tests": "28 passed, 1 warning in 1.24s",
+  "initial_test_issue": "Synthetic zero-duration operations rejected by positive-only duration check; corrected before freezing to allow measured zero while rejecting negative/nonfinite/over-budget values. One initial test failed; final essential suite all passed.",
+  "external_approval": false,
+  "operational_use_authorized": false
+}

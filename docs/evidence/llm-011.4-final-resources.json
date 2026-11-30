@@ -1,0 +1,34 @@
+{
+    "storage":  [
+                    {
+                        "available_bytes":  5085724672,
+                        "drive":  "C:\\"
+                    },
+                    {
+                        "available_bytes":  298853412864,
+                        "drive":  "D:\\"
+                    }
+                ],
+    "ollama_processes":  [
+
+                         ],
+    "stage":  "final_after_all_pytest_modes",
+    "listeners":  [
+
+                  ],
+    "samples":  [
+                    {
+                        "available_kib":  6565292,
+                        "utc":  "2026-11-30T21:15:15.1775183Z"
+                    },
+                    {
+                        "available_kib":  6574980,
+                        "utc":  "2026-11-30T21:15:16.4001319Z"
+                    },
+                    {
+                        "available_kib":  6568300,
+                        "utc":  "2026-11-30T21:15:17.4779593Z"
+                    }
+                ],
+    "process_record_exists":  false
+}

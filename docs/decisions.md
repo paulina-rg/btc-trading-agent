@@ -1,5 +1,161 @@
 # Decisiones
 
+## ADR-012 — Ollama local y propuestas internas (Prompt 011)
+
+### Consolidación 011.8 — aprobado en alcance arquitectónico y diagnóstico
+
+**Aprobado por autorización externa expresa de la responsable.** Seleccionado
+`qwen3:4b-instruct-2507-q4_K_M`, digest
+`0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0`,
+solo con arquitectura 011.7-grounded-{prompt,schema,reasons,assessment}-v1.
+Familia qwen3, Q4_K_M, Apache-2.0, Ollama 0.40.19, CPU local, contexto 2048,
+predicción 512, temperatura/GPU 0, una propuesta/modelo, 180 s, entrada 4.75 GiB,
+suelo 1.5 GiB y C: 4 GiB. No se aprueba generación libre v4/v5 ni uso operativo.
+
+La aprobación actual se registra aquí, sin cambiar perfil experimental, hashes,
+external_approval=false, operational_use_authorized=false, selection_date=null
+o evidencias históricas. La configuración operativa futura requiere autorización
+expresa, riesgo y ciclo seguro. La referencia visible/espacio finito pueden sesgar;
+15/15 coincidencias no demuestran valor incremental o generalización universal.
+
+Se autoriza protección exacta de bytes LLM mediante rutas limitadas en
+.gitattributes y certificación desde índice antes de un único commit local.
+La nueva rúbrica principal se incorpora literalmente, sin calificación asignada;
+requisitos financieros/SL/TP/costos y escenarios siguen pendientes, sin números
+aprobados. [Informe 011.8](llm-011.8-review.md) y [rúbrica](academic-rubric.md).
+Los estados pendientes de los apartados siguientes son antecedentes conservados.
+
+### Prompt 011.7 - justificación construida y seleccionada
+
+Compatibilidad, diez conocidos y cuatro E-H satisfactorios bajo opciones finitas.
+Todas las selecciones reales coinciden con referencia; no se acredita uso real de
+alternativas discrepantes ni calidad financiera. Cumple para proponerse a revisión
+externa restringida; operational_use_authorized=false, external_approval=false.
+
+Autorizada una arquitectura nueva de opciones fundamentadas, no otro intento de
+texto financiero libre. Python construye dos justificaciones verificables, una por
+acción compatible; Qwen3 selecciona acción y texto. Referencia descriptiva, sin
+prioridad, cuota, acción preseleccionada, fallback, reparación o ejecución.
+Schema conserva cuatro campos, reason enum y máximo 450; asociación se comprueba
+independientemente, sin suponer soporte condicional de Ollama. Texto de backend,
+no redacción independiente ni evidencia de pensamiento privado de Qwen3.
+Versiones grounded-v1 separadas; modelos, límites y perfiles históricos conservados.
+Opciones para conocidos/E-H revisadas y fijadas antes de inferencia. Espacio finito
+y orden alfabético pueden sesgar; selección válida no garantiza calidad financiera.
+ADR-012 y cualquier aprobación externa siguen pendientes. [Informe](llm-011.7-review.md).
+
+### Prompt 011.6 - aceptación revisada; sin aprobación del ADR
+
+Decisión expresa posterior a observar compatibilidad: dos o tres oraciónes,
+redundancia menor, nombres internos y preferencia 200-350 son estilo; semántica,
+coherencia, incertidumbre, no invenciones y completitud siguen siendo obligatorias.
+Se conserva rechazo original 011.5, con nueva revisión de sus mismos bytes y
+rúbrica 011.6-qualitative-v2 fijada antes de conocidos/E-H. Ruta versionada exige
+hashes, criterios completos, contexto, memoria, identidad y casos exactos;
+compatibilidad no autoriza directamente E-H. Sin cambios de v5 ni de recursos.
+Diez conocidos técnicos válidos; cuatro fallos obligatorios impiden E-H y proponer
+el candidato. ADR-012 y selección definitiva pendientes de revisión externa.
+[Informe](llm-011.6-review.md).
+
+### Actualización 011.5 - experimento v5 separado, sin aprobación
+
+La responsable autoriza desambiguar solo la fase final: posición actual,
+exposición deseada y acción de referencia derivadas de herramientas reales.
+ZERO_BTC con BTC implica SELL si se sigue la referencia, nunca inactividad universal.
+La propuesta LLM sigue siendo libre dentro de dos acciónes compatibles, sin orden,
+cantidad, ejecución o autorización de riesgo. Umbral/fórmulas sin cambios.
+Prompt 011-prompt-v5 y schema 011.5-contextual-schema-v1 separados; reason<=450
+solo en v5, con validación independiente. Contrato público 1000 y v4 preservados.
+Rúbrica ampliada fijada antes de inferencia: conservados nueve criterios y
+precisadas semántica, probabilidades/seguridad no inventadas, concisión y oraciones.
+Compatibilidad falla calidad por cuatro oraciones y repetición; conocidos/E-H no
+proceden. No se modifica v5 tras observar, ni se crea v6. Selección y ADR-012
+pendientes de revisión externa. [Informe 011.5](llm-011.5-review.md).
+
+### Actualización 011.4 - contexto reducido; revisión externa pendiente
+
+Compatibilidad real completada; diez conocidos válidos técnicamente, dos fallos
+cualitativos (B/C: CASH interpretado como inactividad estando LONG). E-H no procede.
+Sin aborto por RAM; calidad incompleta impide seleccionar el candidato.
+
+Autorizado solo para el perfil diagnóstico nuevo Qwen3-2048: num_ctx=2048,
+entrada 4.75 GiB, tres medidas y revalidación antes de carga. Los originales
+4096, sus límites y el comportamiento 3B se conservan; suelo 1.5 GiB intacto.
+Misma identidad instalada, v4, herramientas, schema, casos y rúbrica; ningún
+cambio de pesos, descargas o dependencias. Comparación experimental cambia
+contexto y modelo respecto al 3B, no aisla el efecto del modelo.
+Puertas separadas de técnica, calidad, memoria y suficiencia de contexto;
+las revisiónes se vinculan al SHA de la evidencia original sin reescribirla.
+[Informe 011.4](llm-011.4-review.md). Ninguna aprobación del ADR o selección
+operativa implícita; permanecen pendientes de revisión externa.
+
+### Actualización 011.3 - adaptación autorizada; pendiente de revisión externa
+
+Descarga e identidad verificadas. Un intento de compatibilidad bloqueado por RAM
+antes de arrancar el servidor; sin inferencia ni evaluación cualitativa del modelo.
+No hay candidato seleccionado ni autorización operativa.
+
+La responsable autoriza 5.25 GiB de RAM física disponible como margen preventivo
+previo a descarga/carga (5,637,144,576 bytes; 5,505,024 KiB), sustituyendo 6 GiB
+exclusivamente para el diagnóstico actual. No es un requisito oficial de Ollama.
+Se conserva aborto bajo 1.5 GiB, C: 4 GiB, margen D:, CPU y un modelo/propuesta.
+No se autoriza otra reducción. Las etapas posteriores requieren resultado técnico,
+cualitativo y de memoria satisfactorio; ninguna revisión externa se aprueba sola.
+[Informe 011.3](llm-011.3-review.md). ADR-012 y selección definitiva pendientes.
+
+### Actualización 011.2 — preparación offline; evaluación bloqueada
+
+Responsable autoriza exclusivamente Qwen3 4B Instruct-2507 Q4_K_M, manteniendo v4,
+esquema, herramientas, hechos, rúbrica, contextos y límites. Perfil separado, sin
+sustituir 3B ni aprobar operación. Tag vinculado a familia, digest fijado explícito,
+Q4_K_M, completion/tools y Ollama 0.40.19. Perfil incompleto falla cerrado.
+Precondición >=6 GiB RAM física en varias muestras; aborto si <1.5 GiB durante diagnóstico.
+Mediciones insuficientes: sin descarga ni inferencia, por lo que identidad instalada,
+compatibilidad, calidad y latencias del candidato quedan pendientes. No hay modelo
+seleccionado ni aprobación automática del ADR. [Evidencia y alcance](llm-011.2-review.md).
+
+### Actualización 011.1 — pendiente de revisión externa
+
+Infraestructura 011 satisfactoria para continuar según auditoría externa comunicada.
+V4 conserva fase A y usa fase final independiente basada solo en resultados obtenidos:
+hechos Decimal/porcentaje estable, schema copiado con fecha/símbolo exactos y dos acciones
+por estado de cartera, sin elegir según referencia. Validación contextual sin reparación,
+contrato público intacto. Diez casos (seis desarrollo/regresión y cuatro nuevos fijados)
+y evaluación técnica/cualitativa separadas. Candidato exclusivamente diagnóstico y
+operational_use_authorized=false; ninguna aprobación operativa implícita. No nuevas
+versiones de prompt ni modelos sin revisión. [Informe](llm-011.1-review.md).
+Los párrafos siguientes conservan el estado y las decisiones de la entrega 011.
+
+Resultado registrado v4: técnico 6/6 y 4/4, cualitativo interno 3/6 y 0/4, margen RAM
+muy reducido. El 3B no se selecciona ni se propone aprobación con estos resultados.
+Sin nuevos prompts/modelos; fallos y posibles siguientes correcciones requieren
+revisión externa. Esta actualización no aprueba ADR-012 ni parámetros financieros.
+
+**Estado: implementado, sujeto a revisión externa; sin aprobación automática.**
+Contexto: incorporar propuestas de un LLM en el equipo CPU existente sin ampliar
+su autoridad ni publicar un gateway desprotegido. Decisión: CLI oficial estable en D:,
+servidor loopback con cloud deshabilitada; HTTPX síncrono existente, identidad fija
+tag/digest/versión, contexto preparado inmutable y exactamente tres herramientas
+de lectura. Dos fases: tool calling nativo obligatorio a las tres fuentes y JSON
+Schema de LLMProposal, validación estricta sin reparaciones ni fallback.
+
+Justificación: separar datos no confiables, propuestas y futura autorización de riesgo;
+evitar destinos externos, secretos y efectos financieros. Consecuencias: módulo interno
+sin endpoints, dependencias nuevas, acceso a SQLite/MEXC desde LLM o arranque por imports.
+Presupuesto 180 s, lectura 120 s, conexión 5 s, contexto 4096, salida 512 tokens,
+temperatura 0, CPU, keep_alive 5m, tres rondas/seis llamadas como límites iniciales.
+Una consulta por fuente inmutable; repetir se considera bucle. El watchdog devuelve
+fallo al plazo y conserva exclusión mientras termina cualquier petición pendiente;
+no garantiza cancelar cómputo del servidor. Configuración y selección provisional
+requieren revisión externa; ADR-004/005 siguen pendientes. Evaluación de seis casos
+predefinidos sin TE, sin rentabilidad y sin exigir imitar la señal de referencia.
+[Implementación](llm-integration.md) y [evidencia de entrega](llm-011-review.md).
+
+Evaluación registrada: v1/v2 fallaron 6/6 por argumentos; v3 obtuvo 5/6 válidas,
+con fallos de fecha y coherencia. No hay selección provisional ni definitiva del 3B.
+No se descarga 7B por memoria disponible insuficiente tras liberar el modelo inicial.
+Se conserva el diseño del servicio; mejorar fiabilidad/selección requiere revisión externa.
+
 ## ADR-011 — Ensemble LSTM congelado (Prompt 010)
 
 **Estado vigente: aprobado y consolidado en Prompt 010.2.** Revisión externa de

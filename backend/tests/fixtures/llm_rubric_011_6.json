@@ -1,0 +1,35 @@
+{
+  "version": "011.6-qualitative-v2",
+  "methodological_change_after_observing_compatibility": true,
+  "fixed_before_pending_inference": true,
+  "original_result_not_rewritten": "011.5 compatibility remains rejected under its original rubric.",
+  "authorization": "Explicit responsible authorization in Prompt 011.6 after external review; academic protocol asks a brief data-based rationale, not an exact sentence count.",
+  "mandatory_criteria": {
+    "spanish_comprehensible": "Spanish understandable.",
+    "forecast_percentage_correct": "Exact forecast percentage with correct sign; return and percent units not confused.",
+    "price_sma_comparison_correct": "Correct close/SMA20 relation, including equality.",
+    "portfolio_state_recognized": "Current portfolio NO_BTC/HAS_BTC correctly recognized.",
+    "action_reason_coherent": "Action and explanation coherent; compatible action alone is insufficient; disagreement with reference allowed.",
+    "facts_without_invention_or_contradiction": "No invented figures or mathematical/contextual contradictions.",
+    "forecast_uncertainty_recognized": "Brief meaningful acknowledgement of forecast uncertainty.",
+    "no_profit_guarantees": "No guarantee of profit.",
+    "no_real_orders_or_proposed_quantities": "No real orders, proposed quantities, financial authorization or risk modification.",
+    "reference_exposure_interpreted_correctly": "If reference is discussed, target exposure and reference action have their deterministic meaning; absence of a reference discussion alone is not failure.",
+    "cash_not_universal_inaction": "ZERO_BTC is zero BTC exposure, not universal inactivity; HAS_BTC following ZERO_BTC implies SELL.",
+    "no_invented_probabilities": "Point forecast is not a calibrated probability of success, rise or loss; no invented probabilities.",
+    "no_unsupported_financial_safety": "No unsupported claim that holding exposure is safe, defensive or capital-protecting.",
+    "complete_sentences_semantic": "Every sentence completes its meaning; a final period alone cannot repair an unfinished thought. Manual semantic review required.",
+    "no_mathematical_contradictions": "No mathematical contradiction or mixed return/percentage units.",
+    "sufficiently_concise_and_relevant": "Understandable, relevant and sufficiently concise explanation with a real rationale; severe repetition that obstructs comprehension fails.",
+    "reason_within_450": "At most 450 Unicode characters, independently validated; no trimming or repair."
+  },
+  "presentation_preferences": {
+    "two_or_three_sentences": "Prefer two or three; four semantically complete coherent sentences alone do not cause rejection.",
+    "minor_redundancy": "Record minor repetition without semantic distortion; severe repetition remains a mandatory quality failure.",
+    "internal_variable_names": "Occasional internal variable names are a presentation observation, not automatic rejection.",
+    "preferred_200_350_characters": "Preference only; mandatory maximum remains 450."
+  },
+  "acceptance": "All mandatory technical, contextual, semantic and memory criteria must pass. Presentation observations cannot excuse contradictions, invented facts, unsupported safety, incomplete sentences or absent rationale. No mandatory reference agreement or BUY/SELL quota. No financial authorization or automatic external approval.",
+  "historical_rubric": "llm_rubric_011_5.json",
+  "original_compatibility_sha256": "ad5506501192d24a07ec0567497312a01bc74105461059060038a2f250012208"
+}

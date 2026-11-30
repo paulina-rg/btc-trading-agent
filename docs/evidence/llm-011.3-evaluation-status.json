@@ -1,0 +1,39 @@
+{
+  "stage": "011.3",
+  "download_completed": true,
+  "identity_verified": true,
+  "inference_started": false,
+  "model_loaded_for_inference": false,
+  "compatibility": {
+    "status": "not_executed_entry_precondition_failed",
+    "runtime_evidence": "llm-011.3-runtime-20261130T204510552.json",
+    "attempts": 1,
+    "completed_cases": 0,
+    "proposal": null,
+    "technical_pass": null,
+    "qualitative_pass": null,
+    "generation_latency_seconds": null
+  },
+  "known_10": {
+    "status": "not_executed_compatibility_not_passed",
+    "completed_cases": 0
+  },
+  "new_E_H": {
+    "status": "not_executed_known_10_not_passed",
+    "completed_cases": 0
+  },
+  "memory_policy": {
+    "entry_bytes": 5637144576,
+    "entry_kib": 5505024,
+    "consecutive_samples": 3,
+    "inference_floor_bytes": 1610612736,
+    "c_disk_floor_bytes": 4294967296,
+    "d_disk_margin_bytes": 5368709120
+  },
+  "operational_use_authorized": false,
+  "external_approval": false,
+  "adr_012": "pending_external_review",
+  "selection": "pending_external_review",
+  "retry_performed": false,
+  "note": "Entry failed before server startup; no inference resource abort, no received model response, and no qualitative assessment possible."
+}

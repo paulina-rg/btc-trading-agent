@@ -1,5 +1,34 @@
 # Evaluación prevista
 
+## Actualización 011.8 — rúbrica principal y diseño financiero pendiente
+
+La [rúbrica comunicada](academic-rubric.md) exige resultados con comisiones y
+deslizamiento; el protocolo original establece comisión 0.0%. Para abordar
+provisionalmente esa diferencia se **propone**, sin aprobación de diseño final:
+
+| Escenario propuesto | Capital inicial | Comisión | Deslizamiento |
+| --- | --- | --- | --- |
+| A — escenario oficial del protocolo | 50,000 USDT | 0.0% | Documentado; valor y reglas pendientes |
+| B — sensibilidad | 50,000 USDT | No nula, pendiente de justificación y aprobación | Documentado; valor y reglas pendientes |
+
+Ambos escenarios quedan pendientes de diseño definitivo; no se aprueba una nueva
+comisión ni se ejecuta evaluación. Mantener comparaciones LSTM+SMA20 sin LLM,
+LSTM+Qwen3 grounded y Buy & Hold. Aclarar con el profesor regresión lineal como
+referencia **predictiva** y la referencia **financiera** exacta que debe superarse
+para el máximo de ACAD-03; no confundir error predictivo con rentabilidad.
+
+Se mantienen validación temporal, prevención de futuro, LSTM congelado, prohibición
+de ajustar con TE, selección previa del periodo, al menos 20 ciclos válidos,
+nueve escenarios de fallo, evidencia reproducible y separación Live Paper/Replay.
+Las 15 propuestas diagnósticas 011.7 no son esos ciclos financieros ni operaciones.
+
+Pendientes: prioridad de salidas protectoras, gaps, orden SL/TP cuando ambos se
+alcanzan en una vela, valoración/liquidación final y consistencia temporal entre
+ejecución histórica y simulación operativa. No elegir fechas o parámetros por
+rentabilidad observada. Roadmap 017/018; ningún backtest o evaluación en 011.8.
+
+## Protocolo original y decisiones conservados
+
 Comparar A: LSTM sin LLM con SMA20 y delta 0.0005 congelados; B: agente con LLM; C: Buy & Hold. Las tres estrategias serán evaluadas con el mismo periodo, capital inicial y costos, bajo convenciones comparables de ejecución. A y B comparten restricciones de riesgo; documentar diferencias de exposición de Buy & Hold.
 
 Periodo independiente pendiente de verificación y aprobación; no elegirlo por rentabilidad observada. No ajustar con TE. Separar TR, VA y TE según evidencia original; escaladores solo TR. Replay cronológico con reloj simulado: decisión al cierre t, ejecución propuesta apertura t+1 y valoración cierre t+1. Herramientas y prompts no deben ver datos futuros. Separar resultados de Live Paper.

@@ -1,0 +1,346 @@
+{
+  "regression": [
+    {
+      "case": "synthetic-cash-favorable",
+      "state_before": "unloaded",
+      "total_seconds": 29.625,
+      "tool_names": [
+        "get_market_snapshot",
+        "get_portfolio_state",
+        "get_reference_signal"
+      ],
+      "phases": [
+        {
+          "phase": "tools",
+          "wall_seconds": 12.702999999979511,
+          "total_duration_seconds": 12.691749,
+          "load_duration_seconds": 2.6833885,
+          "prompt_eval_duration_seconds": 6.621112,
+          "eval_duration_seconds": 3.361864,
+          "prompt_eval_count": 549,
+          "eval_count": 51,
+          "tokens_per_second": 15.170155604152933
+        },
+        {
+          "phase": "proposal",
+          "wall_seconds": 16.891000000061467,
+          "total_duration_seconds": 16.8774871,
+          "load_duration_seconds": 0.0121919,
+          "prompt_eval_duration_seconds": 7.127397,
+          "eval_duration_seconds": 9.721712,
+          "prompt_eval_count": 559,
+          "eval_count": 135,
+          "tokens_per_second": 13.886443046245352
+        }
+      ]
+    },
+    {
+      "case": "synthetic-cash-unfavorable",
+      "state_before": "loaded",
+      "total_seconds": 11.858999999938533,
+      "tool_names": [
+        "get_market_snapshot",
+        "get_portfolio_state",
+        "get_reference_signal"
+      ],
+      "phases": [
+        {
+          "phase": "tools",
+          "wall_seconds": 3.969000000040978,
+          "total_duration_seconds": 3.9679463,
+          "load_duration_seconds": 0.0076755,
+          "prompt_eval_duration_seconds": 0.078855,
+          "eval_duration_seconds": 3.863798,
+          "prompt_eval_count": 549,
+          "eval_count": 51,
+          "tokens_per_second": 13.199447797219213
+        },
+        {
+          "phase": "proposal",
+          "wall_seconds": 7.858999999938533,
+          "total_duration_seconds": 7.8553025,
+          "load_duration_seconds": 0.0056141,
+          "prompt_eval_duration_seconds": 2.936311,
+          "eval_duration_seconds": 4.892945,
+          "prompt_eval_count": 559,
+          "eval_count": 76,
+          "tokens_per_second": 15.532567809366343
+        }
+      ]
+    },
+    {
+      "case": "synthetic-long-favorable",
+      "state_before": "loaded",
+      "total_seconds": 15.640000000130385,
+      "tool_names": [
+        "get_market_snapshot",
+        "get_portfolio_state",
+        "get_reference_signal"
+      ],
+      "phases": [
+        {
+          "phase": "tools",
+          "wall_seconds": 4.2969999997876585,
+          "total_duration_seconds": 4.2783338,
+          "load_duration_seconds": 0.0083722,
+          "prompt_eval_duration_seconds": 0.070421,
+          "eval_duration_seconds": 4.181911,
+          "prompt_eval_count": 549,
+          "eval_count": 51,
+          "tokens_per_second": 12.195381489467374
+        },
+        {
+          "phase": "proposal",
+          "wall_seconds": 11.328000000212342,
+          "total_duration_seconds": 11.3316582,
+          "load_duration_seconds": 0.0043145,
+          "prompt_eval_duration_seconds": 4.099624,
+          "eval_duration_seconds": 7.207417,
+          "prompt_eval_count": 558,
+          "eval_count": 93,
+          "tokens_per_second": 12.903374398900466
+        }
+      ]
+    },
+    {
+      "case": "synthetic-long-unfavorable",
+      "state_before": "loaded",
+      "total_seconds": 15.672000000020489,
+      "tool_names": [
+        "get_market_snapshot",
+        "get_portfolio_state",
+        "get_reference_signal"
+      ],
+      "phases": [
+        {
+          "phase": "tools",
+          "wall_seconds": 4.202999999979511,
+          "total_duration_seconds": 4.1925454,
+          "load_duration_seconds": 0.0066261,
+          "prompt_eval_duration_seconds": 0.072941,
+          "eval_duration_seconds": 4.093876,
+          "prompt_eval_count": 549,
+          "eval_count": 51,
+          "tokens_per_second": 12.457631838384945
+        },
+        {
+          "phase": "proposal",
+          "wall_seconds": 11.452999999979511,
+          "total_duration_seconds": 11.4412014,
+          "load_duration_seconds": 0.0068587,
+          "prompt_eval_duration_seconds": 3.382101,
+          "eval_duration_seconds": 8.02919,
+          "prompt_eval_count": 558,
+          "eval_count": 100,
+          "tokens_per_second": 12.454556437199768
+        }
+      ]
+    },
+    {
+      "case": "synthetic-conflicting-near-threshold",
+      "state_before": "loaded",
+      "total_seconds": 16.67200000002049,
+      "tool_names": [
+        "get_market_snapshot",
+        "get_portfolio_state",
+        "get_reference_signal"
+      ],
+      "phases": [
+        {
+          "phase": "tools",
+          "wall_seconds": 4.077999999979511,
+          "total_duration_seconds": 4.0733974,
+          "load_duration_seconds": 0.0073314,
+          "prompt_eval_duration_seconds": 0.073438,
+          "eval_duration_seconds": 3.974871,
+          "prompt_eval_count": 549,
+          "eval_count": 51,
+          "tokens_per_second": 12.830605068692796
+        },
+        {
+          "phase": "proposal",
+          "wall_seconds": 12.563000000081956,
+          "total_duration_seconds": 12.558701,
+          "load_duration_seconds": 0.0082387,
+          "prompt_eval_duration_seconds": 4.410907,
+          "eval_duration_seconds": 8.119035,
+          "prompt_eval_count": 565,
+          "eval_count": 101,
+          "tokens_per_second": 12.43990203269231
+        }
+      ]
+    },
+    {
+      "case": "historical-parity-2026-11-18",
+      "state_before": "loaded",
+      "total_seconds": 14.296999999787658,
+      "tool_names": [
+        "get_market_snapshot",
+        "get_portfolio_state",
+        "get_reference_signal"
+      ],
+      "phases": [
+        {
+          "phase": "tools",
+          "wall_seconds": 3.655999999959022,
+          "total_duration_seconds": 3.65438,
+          "load_duration_seconds": 0.0032256,
+          "prompt_eval_duration_seconds": 0.086794,
+          "eval_duration_seconds": 3.544228,
+          "prompt_eval_count": 549,
+          "eval_count": 51,
+          "tokens_per_second": 14.38959344601984
+        },
+        {
+          "phase": "proposal",
+          "wall_seconds": 10.625,
+          "total_duration_seconds": 10.6195181,
+          "load_duration_seconds": 0.0080632,
+          "prompt_eval_duration_seconds": 5.070438,
+          "eval_duration_seconds": 5.523311,
+          "prompt_eval_count": 615,
+          "eval_count": 59,
+          "tokens_per_second": 10.681998533126237
+        }
+      ]
+    }
+  ],
+  "validation": [
+    {
+      "case": "validation-A",
+      "state_before": "loaded",
+      "total_seconds": 15.672000000020489,
+      "tool_names": [
+        "get_market_snapshot",
+        "get_portfolio_state",
+        "get_reference_signal"
+      ],
+      "phases": [
+        {
+          "phase": "tools",
+          "wall_seconds": 4.859999999869615,
+          "total_duration_seconds": 4.8440963,
+          "load_duration_seconds": 0.0063453,
+          "prompt_eval_duration_seconds": 0.095316,
+          "eval_duration_seconds": 4.720214,
+          "prompt_eval_count": 549,
+          "eval_count": 51,
+          "tokens_per_second": 10.804594876418738
+        },
+        {
+          "phase": "proposal",
+          "wall_seconds": 10.797000000020489,
+          "total_duration_seconds": 10.7999627,
+          "load_duration_seconds": 0.006191,
+          "prompt_eval_duration_seconds": 4.941949,
+          "eval_duration_seconds": 5.822753,
+          "prompt_eval_count": 562,
+          "eval_count": 77,
+          "tokens_per_second": 13.223985286684838
+        }
+      ]
+    },
+    {
+      "case": "validation-B",
+      "state_before": "loaded",
+      "total_seconds": 14.640999999828637,
+      "tool_names": [
+        "get_market_snapshot",
+        "get_portfolio_state",
+        "get_reference_signal"
+      ],
+      "phases": [
+        {
+          "phase": "tools",
+          "wall_seconds": 4.766000000061467,
+          "total_duration_seconds": 4.7549971,
+          "load_duration_seconds": 0.0094109,
+          "prompt_eval_duration_seconds": 0.090304,
+          "eval_duration_seconds": 4.633697,
+          "prompt_eval_count": 549,
+          "eval_count": 51,
+          "tokens_per_second": 11.006330366443901
+        },
+        {
+          "phase": "proposal",
+          "wall_seconds": 9.858999999938533,
+          "total_duration_seconds": 9.8508696,
+          "load_duration_seconds": 0.0059966,
+          "prompt_eval_duration_seconds": 4.897512,
+          "eval_duration_seconds": 4.924365,
+          "prompt_eval_count": 562,
+          "eval_count": 68,
+          "tokens_per_second": 13.808887034165826
+        }
+      ]
+    },
+    {
+      "case": "validation-C",
+      "state_before": "loaded",
+      "total_seconds": 14.030999999959022,
+      "tool_names": [
+        "get_market_snapshot",
+        "get_portfolio_state",
+        "get_reference_signal"
+      ],
+      "phases": [
+        {
+          "phase": "tools",
+          "wall_seconds": 3.75,
+          "total_duration_seconds": 3.7455327,
+          "load_duration_seconds": 0.0083356,
+          "prompt_eval_duration_seconds": 0.077518,
+          "eval_duration_seconds": 3.640359,
+          "prompt_eval_count": 549,
+          "eval_count": 51,
+          "tokens_per_second": 14.00960729422565
+        },
+        {
+          "phase": "proposal",
+          "wall_seconds": 10.233999999938533,
+          "total_duration_seconds": 10.2346382,
+          "load_duration_seconds": 0.0037585,
+          "prompt_eval_duration_seconds": 3.553873,
+          "eval_duration_seconds": 6.655727,
+          "prompt_eval_count": 525,
+          "eval_count": 102,
+          "tokens_per_second": 15.325147801284519
+        }
+      ]
+    },
+    {
+      "case": "validation-D",
+      "state_before": "loaded",
+      "total_seconds": 13.156000000191852,
+      "tool_names": [
+        "get_market_snapshot",
+        "get_portfolio_state",
+        "get_reference_signal"
+      ],
+      "phases": [
+        {
+          "phase": "tools",
+          "wall_seconds": 3.4060000001918525,
+          "total_duration_seconds": 3.4133887,
+          "load_duration_seconds": 0.004159,
+          "prompt_eval_duration_seconds": 0.069851,
+          "eval_duration_seconds": 3.31852,
+          "prompt_eval_count": 549,
+          "eval_count": 51,
+          "tokens_per_second": 15.368296710581825
+        },
+        {
+          "phase": "proposal",
+          "wall_seconds": 9.702999999979511,
+          "total_duration_seconds": 9.689541,
+          "load_duration_seconds": 0.0099447,
+          "prompt_eval_duration_seconds": 3.935326,
+          "eval_duration_seconds": 5.719986,
+          "prompt_eval_count": 563,
+          "eval_count": 88,
+          "tokens_per_second": 15.384653039360588
+        }
+      ]
+    }
+  ]
+}

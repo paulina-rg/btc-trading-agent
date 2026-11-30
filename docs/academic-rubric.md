@@ -1,0 +1,155 @@
+# Rúbrica académica comunicada — Prompt 011.8
+
+Referencia principal de calificación actualmente comunicada por la responsable.
+Se incorpora literalmente el texto recibido; Codex no inspeccionó un documento
+adicional del profesor. Los requisitos originales del protocolo se conservan
+mientras no exista indicación explícita que los sustituya. La aprobación técnica
+de componentes no equivale a calificación académica ni cumplimiento financiero.
+No se asigna puntuación obtenida al proyecto ni se suman dos rúbricas distintas.
+
+## Texto literal recibido
+
+Calificación máxima: 100 puntos.
+
+Mínima aprobatoria: 70 puntos.
+
+Condición obligatoria:
+
+La aplicación deberá operar exclusivamente en simulación; si permite enviar órdenes reales u operar sin controles de riesgo, los criterios de estrategia financiera y reglas de operación recibirán el puntaje mínimo.
+
+### Criterio 1 — Interfaz, servidor y seguridad
+
+Máximo: 20 puntos.
+
+0 puntos:
+
+La aplicación no funciona o expone las claves de acceso.
+
+5 puntos:
+
+Funciona parcialmente; presenta fallas de integración o seguridad.
+
+15 puntos:
+
+Integra interfaz, servidor y broker; protege las claves y opera exclusivamente en simulación.
+
+20 puntos:
+
+Además, separa claramente sus componentes, maneja errores y rechaza cualquier conexión de operación real.
+
+### Criterio 2 — Estrategia financiera y control de riesgo
+
+Máximo: 25 puntos.
+
+0 puntos:
+
+Opera sin controles de riesgo o permite enviar órdenes reales.
+
+10 puntos:
+
+Define una estrategia, pero los controles de riesgo o el análisis de costos están incompletos.
+
+20 puntos:
+
+Define stop loss, take profit y tamaño antes de cada operación; presenta resultados con comisiones y deslizamiento.
+
+25 puntos:
+
+Además, justifica los límites de riesgo y analiza rentabilidad, pérdidas máximas y consistencia de la estrategia.
+
+### Criterio 3 — Modelo de aprendizaje automático y predicciones
+
+Máximo: 20 puntos.
+
+0 puntos:
+
+No presenta un modelo evaluable o utiliza información futura.
+
+5 puntos:
+
+Presenta un modelo, pero su validación temporal o comparación con una referencia es insuficiente.
+
+15 puntos:
+
+Valida con datos fuera de muestra, evita información futura y compara resultados con una referencia sencilla.
+
+20 puntos:
+
+Además, supera la referencia fuera de muestra después de costos y explica sus resultados y limitaciones.
+
+### Criterio 4 — Integración de IA en las decisiones
+
+Máximo: 15 puntos.
+
+0 puntos:
+
+La IA no está integrada o puede enviar órdenes directamente y saltarse los controles de riesgo.
+
+5 puntos:
+
+Apoya decisiones, pero sus explicaciones o registros están incompletos.
+
+10 puntos:
+
+Explica sus decisiones, respeta los controles de riesgo y deja registros que permiten revisarlas.
+
+15 puntos:
+
+Además, permite reconstruir cada decisión completa y maneja respuestas inválidas o situaciones de incertidumbre.
+
+### Criterio 5 — Reglas de operación: entradas, long/short y salidas
+
+Máximo: 20 puntos.
+
+0 puntos:
+
+No define reglas de operación, opera sin control de riesgo o permite órdenes reales.
+
+5 puntos:
+
+Define algunas reglas, pero las entradas, salidas o condiciones de invalidación están incompletas.
+
+15 puntos:
+
+Define y ejecuta entradas, dirección, salidas e invalidación de forma consistente con el backtest.
+
+20 puntos:
+
+Además, demuestra el cumplimiento de las reglas en simulación y justifica el uso de long/short o la decisión de operar únicamente long.
+
+## Matriz interna de trazabilidad
+
+ACAD identifica filas internas, no subpuntuaciones oficiales. Los máximos y niveles
+anteriores se conservan; ninguna celda asigna puntos obtenidos.
+
+| ID | Máximo | Requisitos verificables | Componentes | Evidencias existentes | Evidencias pendientes | Estado | Etapa prevista |
+| --- | ---: | --- | --- | --- | --- | --- | --- |
+| ACAD-01 | 20 | Integrar UI/servidor/broker; claves protegidas; solo simulación; errores y rechazo de conexión real | Frontend, FastAPI, gateway, PaperBroker | Bases UI/API, contratos y pruebas de Market/persistencia; aislamiento local LLM | Gateway y controles autenticados; Paper integrado; rechazo real y demostración extremo a extremo | Parcial; seguridad e integración pendientes | 012, 014, 015, 016, 018 |
+| ACAD-02 | 25 | SL, TP y tamaño previos; límites justificados; comisiones/deslizamiento; rentabilidad, pérdidas máximas y consistencia | Riesgo, simulador y evaluación | Política documental y contratos; parámetros propuestos | Implementación/aprobación numérica; costos/SL/TP; resultados netos y consistencia | Pendiente; LSTM/LLM no bastan | 013, 014, 017, 018 |
+| ACAD-03 | 20 | Validación temporal fuera de muestra sin futuro; referencia sencilla; comparación después de costos y límites | LSTM congelado, Market y evaluación | Cinco originales, escaladores, ventana/paridad CPU e integración 010 aprobadas | Evaluación independiente aprobada; referencias aclaradas; resultados después de costos | Parcial; paridad no demuestra superioridad financiera | 017, 018 |
+| ACAD-04 | 15 | IA explica, respeta riesgo y registra; reconstrucción completa; inválidos/incertidumbre | LLM grounded, gateway, riesgo, persistencia y ciclo | ADR-012 aprobado diagnósticamente; 15 propuestas/45 llamadas, validación, trazas y evaluadores | Autenticación, riesgo efectivo, persistencia operativa y reconstrucción integral | Componente diagnóstico aprobado; operación pendiente | 012, 013, 015, 018 |
+| ACAD-05 | 20 | Entradas, dirección, salidas e invalidación consistentes con backtest; demostrar reglas en simulación; justificar long-only | Riesgo, PaperBroker, ciclo y replay | Referencia LSTM+SMA20 congelada y transiciones propuestas documentadas | Paper; SL/TP/gaps/cierre final; consistencia histórica/operativa y demostración | Pendiente; propuestas no son operaciones ni backtest | 013, 014, 015, 017, 018 |
+
+Máximos: 20+25+20+15+20=100; mínima aprobatoria comunicada: 70. No hay
+calificación actual. Se conserva la condición obligatoria de simulación/riesgo
+literal y no se sustituye por contar propuestas diagnósticas.
+
+## Roadmap autorizado, sin implementación en 011.8
+
+| Etapa | Alcance previsto |
+| --- | --- |
+| 012 | Autenticación y seguridad |
+| 013 | Motor de riesgo financiero |
+| 014 | Paper Trading |
+| 015 | Ciclo autónomo del agente |
+| 016 | Dashboard financiero |
+| 017 | Replay y evaluación financiera |
+| 018 | Pruebas integrales y demostración |
+| 019 | Entrega final |
+
+Cada etapa podrá tener correcciones específicas y requiere autorización. Este
+orden prioriza los 45 puntos de estrategia/riesgo y reglas de operación. En 011.8
+solo se consolidan documentación y reproducibilidad; no se inicia 012.
+
+Pendientes: [requisitos](requirements.md), [riesgo](risk-policy.md),
+[evaluación](evaluation-protocol.md) y [trazabilidad](traceability.md).

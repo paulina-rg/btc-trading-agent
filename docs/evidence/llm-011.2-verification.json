@@ -1,0 +1,173 @@
+{
+  "status": "real_model_evaluation_blocked_by_physical_memory",
+  "new_model_downloaded": false,
+  "new_model_inference_started": false,
+  "new_installed_digest": null,
+  "compatibility_result": null,
+  "known_quality_result": null,
+  "new_quality_result": null,
+  "known_cases": [
+    {
+      "case": "synthetic-cash-favorable",
+      "status": "not_run_resource_block",
+      "response": null
+    },
+    {
+      "case": "synthetic-cash-unfavorable",
+      "status": "not_run_resource_block",
+      "response": null
+    },
+    {
+      "case": "synthetic-long-favorable",
+      "status": "not_run_resource_block",
+      "response": null
+    },
+    {
+      "case": "synthetic-long-unfavorable",
+      "status": "not_run_resource_block",
+      "response": null
+    },
+    {
+      "case": "synthetic-conflicting-near-threshold",
+      "status": "not_run_resource_block",
+      "response": null
+    },
+    {
+      "case": "historical-parity-2026-11-18",
+      "status": "not_run_resource_block",
+      "response": null
+    },
+    {
+      "case": "validation-A",
+      "status": "not_run_resource_block",
+      "response": null
+    },
+    {
+      "case": "validation-B",
+      "status": "not_run_resource_block",
+      "response": null
+    },
+    {
+      "case": "validation-C",
+      "status": "not_run_resource_block",
+      "response": null
+    },
+    {
+      "case": "validation-D",
+      "status": "not_run_resource_block",
+      "response": null
+    }
+  ],
+  "new_cases": [
+    {
+      "case": "validation-E",
+      "status": "not_run_conditional_validation",
+      "response": null
+    },
+    {
+      "case": "validation-F",
+      "status": "not_run_conditional_validation",
+      "response": null
+    },
+    {
+      "case": "validation-G",
+      "status": "not_run_conditional_validation",
+      "response": null
+    },
+    {
+      "case": "validation-H",
+      "status": "not_run_conditional_validation",
+      "response": null
+    }
+  ],
+  "previous_3b_archive": {
+    "technical": "6/6 + 4/4",
+    "qualitative": "3/6 + 0/4",
+    "selected": false
+  },
+  "tests": {
+    "normal": {
+      "passed": 778,
+      "failed": 0,
+      "warnings": 2,
+      "seconds": 44.4
+    },
+    "env": {
+      "passed": 778,
+      "failed": 0,
+      "warnings": 2,
+      "seconds": 44.32
+    },
+    "prefix": {
+      "passed": 778,
+      "failed": 0,
+      "warnings": 2,
+      "seconds": 55.5
+    }
+  },
+  "initial_files": 160,
+  "modified_since_011_1": [
+    "backend/app/llm/client.py",
+    "backend/app/llm/config.py",
+    "backend/app/llm/diagnostics.py",
+    "backend/app/llm/errors.py",
+    "docs/decisions.md",
+    "docs/development-status.md",
+    "docs/llm-integration.md",
+    "docs/traceability.md",
+    "scripts/package-review-011.py"
+  ],
+  "added_since_011_1": [
+    "backend/app/llm/resources.py",
+    "backend/tests/fixtures/llm_validation_011_2.json",
+    "backend/tests/unit/test_llm_qwen3.py",
+    "config/llm-qwen3-4b-diagnostic.json",
+    "docs/evidence/llm-011.2-cli-preflight.json",
+    "docs/evidence/llm-011.2-final-resources.json",
+    "docs/evidence/llm-011.2-preflight.json",
+    "docs/evidence/llm-011.2-runtime-20261130T200110586.json",
+    "docs/evidence/llm-011.2-runtime-20261130T200213131.json",
+    "docs/evidence/llm-011.2-verification.json",
+    "docs/llm-011.2-review.md",
+    "scripts/run-llm-0112.ps1"
+  ],
+  "historical_evidence_bytewise_unchanged": 34,
+  "previous_3b_profile_bytewise_unchanged": true,
+  "known_contexts_and_rubric_unchanged": true,
+  "v4_prompt_schema_facts_tools_validation_service_bytewise_unchanged": true,
+  "protected_components_dependencies_and_frontend_unchanged": true,
+  "ollama_executable_sha256": "61bb47664837c91af44e6bb0a9d3237e89ae9d87ed20ecdccf53284125db74b0",
+  "existing_3b_digest_verified_by_local_manifest_blob": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "existing_model_blobs_verified": 6,
+  "historical_zip_sha256": {
+    "011": "e3566f33e25acf881b3a08b8412a70424e5e134d5b221d7d74404cc875578773",
+    "011.1": "b14c1e7864618f13adee347733827c8bc450e8b59b48f2ebfedf5120ba198666"
+  },
+  "new_fixture_sha256_before_any_new_model_inference": "5c8e93ce0f2ccffe81c79b5d61b3816f7ed483b8b5d098b4e92903aaeef28ce5",
+  "new_profile_sha256": "53e593ce1674ff65509ce00f40ae20ed36f20b705b5e3769fcbe064e4b3731fd",
+  "artifact_sha256": {
+    "lstm1_seed_101.pt": "faefd4282417f88a6296d62b0986b9c78b7d75213ad1e559d465529661c33d5c",
+    "lstm1_seed_202.pt": "cfa71c008febf3523b21334f136059bbd0610861bccaf162a040875db1df1363",
+    "lstm1_seed_303.pt": "3afd98c1701b0965de2056c54809a6bd7af1a8e2c9daf0d55c3a41c7f52fd986",
+    "manifest.json": "4f3724e23b5e465753c7da0f87f65b9d7cd6cd87aabcaaa2abe9ff6c97d98eb0",
+    "scaler_X_TR.joblib": "776822c6ce005d25ea2d62c1e4931a80f3e6cfb542bfa642cd98ddc7e18f220d",
+    "scaler_y_TR.joblib": "864365c4e8083e1dbd8ed6fdf7a6bae982ddeed2abb1cd7292cee46f595bd5a7"
+  },
+  "ruff_check": "passed",
+  "ruff_format_check": "71 files already formatted",
+  "pip_check": "No broken requirements found",
+  "alembic_check": "No new upgrade operations detected",
+  "integrity_check": [
+    [
+      "ok"
+    ]
+  ],
+  "foreign_key_check": [],
+  "broken_relative_links": [],
+  "private_key_candidates": [],
+  "head": "bb29629d5ff1447e6a216781a85681a9ac8b082f",
+  "branch": "main",
+  "git_add_commit_push": false,
+  "stage_012_started": false,
+  "operational_use_authorized": false
+}

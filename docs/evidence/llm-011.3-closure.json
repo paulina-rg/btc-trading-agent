@@ -1,0 +1,22 @@
+{
+    "available_kib":  5416100,
+    "ollama_processes":  [
+
+                         ],
+    "stage":  "delivery_closure_after_tests_and_blob_verification",
+    "listeners":  [
+
+                  ],
+    "storage":  [
+                    {
+                        "available_bytes":  5086113792,
+                        "drive":  "C:\\"
+                    },
+                    {
+                        "available_bytes":  298952208384,
+                        "drive":  "D:\\"
+                    }
+                ],
+    "process_record_exists":  false,
+    "utc":  "2026-11-30T20:47:53.3446657Z"
+}
