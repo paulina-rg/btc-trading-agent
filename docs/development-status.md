@@ -1,5 +1,41 @@
 # Estado de desarrollo
 
+## Prompt 014.2 — Paper Trading consolidado
+
+ADR-015 aprobado por la responsable tras revisión independiente satisfactoria de
+014.1, solo para simulación controlada aislada. Código, tests, seis tablas y tres
+migraciones permanecen byte por byte intactos; consolidación solo documental y
+de evidencia. Referencia, causalidad, NO_ORDER, protección/cursor, contabilidad,
+bloqueos, idempotencia, atomicidad y reconciliación consolidados en ese alcance.
+Revisión externa: 323 combinadas y 323 con -O; general incompleta. Las tres
+ejecuciones previas de 1349 son de Codex Windows. [Resultados nuevos](paper-014.2-review.md).
+
+**014 — Paper Trading: consolidado. 015 — Ciclo autónomo: siguiente etapa pendiente
+de autorización.** No se inicia 015 ni mercado/LLM operativo, scheduler, monitor,
+endpoints o dashboard. Pendientes de 015: recuperación de base tras reiniciar
+proceso y reglas operativas; de 017: protección durante mismo día de apertura t+1
+con causalidad verificable y evaluación independiente. Excepción de espacio
+extendida expresamente a 014.2 y commit local. Entradas siguientes son históricas.
+
+## Prompt 014.1 — correcciones de integridad y causalidad
+
+Revisión externa de 014 confirma arquitectura y contabilidad básica, pero requiere
+corregir referencia, cotizaciones, HOLD y protección por modo/secuencia histórica.
+Se implementan NO_ORDER, fases internas sin quote en decisión y cursor persistente.
+ADR-015 continúa pendiente de revisión externa. Resultados independientes
+comunicados (79 Paper, 79 con -O y 175 riesgo) se distinguen de 1280 completas
+oficiales de 014. [Nuevas ejecuciones y límites](paper-014.1-review.md).
+La responsable amplió expresamente a 014.1 la excepción de espacio tras medir
+C inferior a 4 GiB. Sin instalaciones, operación, scheduler, datos reales,
+nuevas inferencias, backtesting, TE o Prompt 015.
+
+## Actualización Prompt 014 — simulación controlada
+
+014 autorizado para Paper Broker controlado y persistencia financiera. Implementación y pruebas locales documentadas; ADR-015 pendiente de revisión externa, sin aprobar automáticamente la etapa. No hay ejecución autónoma, endpoints financieros, mercado real, monitor ni scheduler. Prompt 015 no iniciado. La responsable exceptuó el límite de almacenamiento para esta tarea; se preserva la regla general histórica.
+
+[Diseño y límites](paper-broker.md) · [Informe y evidencia](paper-014-review.md).
+
+
 ## Prompt 013.2 — motor de riesgo consolidado
 
 ADR-014 aprobado por la responsable tras revisión independiente satisfactoria

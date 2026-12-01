@@ -1,5 +1,38 @@
 # Persistencia SQLite — Prompt 008
 
+## Consolidación 014.2 — persistencia del broker aprobada
+
+ADR-015 aprobado exclusivamente para bases/carteras aisladas. Se consolidan
+broker_accounts, broker_daily, broker_receipts, broker_positions, broker_clocks y
+broker_signal_phases. Migraciones e958db89272a, b01400000001 y b01410000001 intactas.
+Se conservan FK/UNIQUE/CHECK, dinero Decimal TEXT, política/escenario inmutables,
+revalidación bajo BEGIN IMMEDIATE, savepoints, idempotencia, atomicidad y
+reconciliación exacta, sin duplicar registros monetarios diarios/protectores.
+Protecciones, posiciones abiertas/cerradas y bloqueo diario se recuperan dentro
+del contexto aislado mediante nuevas conexiones/instancias. Recuperar una base
+persistente tras reiniciar el proceso es pendiente de 015: no se declara resuelto
+por recuperación en memoria ni por reinicio de FastAPI. No se migra base operativa.
+[Consolidación y pruebas](paper-014.2-review.md); se conservan antecedentes siguientes.
+
+## Actualización 014.1 — cursor y fases causales
+
+Revisión aditiva b01410000001 sobre b01400000001, sin modificar migraciones previas.
+broker_clocks guarda marca efectiva/revisión/intervalo consumido y evidencia;
+broker_signal_phases vincula decisión sin precio con quote incorporado después.
+Ambas entidades tienen FK a broker_accounts y guard de escritura administrada.
+El upgrade conserva finanzas y siembra cursor LEGACY conservador; no reconstruye
+autorización causal antigua. NO_ORDER se relaciona con DecisionRow mediante UUID
+en el resultado del recibo y reconciliación, sin tabla monetaria redundante.
+Savepoint incluye cursor/recibo/decisión y downgrade temporal elimina evidencia
+causal nueva. [Diseño](paper-broker.md) · [Verificación](paper-014.1-review.md).
+
+## Actualización Prompt 014 — simulación controlada
+
+Migración aditiva b01400000001 sobre e958db89272a intacta: broker_accounts, broker_daily, broker_receipts y broker_positions. Recibo canónico único; las órdenes diarias mantienen sus relaciones, las protecciones no fabrican ciclos. BEGIN IMMEDIATE, savepoints, FK, CHECK e índice único de posición abierta. Downgrade pierde las tablas nuevas; solo bases temporales.
+
+[Diseño y límites](paper-broker.md) · [Informe y evidencia](paper-014-review.md).
+
+
 Diseño aprobado para la infraestructura de persistencia (ADR-009, Prompt 008.2), tras
 revisión externa satisfactoria de Prompts 008/008.1. Diez entidades ORM y migración
 e958db89272a consolidadas, con 335 pruebas verificadas. Infraestructura síncrona;

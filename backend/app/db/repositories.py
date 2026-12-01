@@ -95,6 +95,9 @@ class ContextRepository:
         )
 
     def save_portfolio(self, portfolio: Portfolio, session_id: UUID):
+        from app.db.financial import require_broker_write
+
+        require_broker_write(self.session, portfolio.portfolio_id)
         portfolio = Portfolio.model_validate(portfolio.model_dump())
         context = required(self.session, ExecutionSession, session_id)
         if context.mode != portfolio.mode:

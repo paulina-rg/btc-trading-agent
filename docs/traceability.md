@@ -1,5 +1,34 @@
 # Trazabilidad documental
 
+## Consolidación 014.2 — ADR-015 aprobada en alcance controlado
+
+RF-13/14/16 y CP-07/08: se consolidan evidencia sintética y suites aprobadas de
+014/014.1, sin tocar código/test funcional. Referencia estricta, fases causales,
+NO_ORDER, protección por modo/cursor, recuperación aislada y transacciones se
+vinculan a app/trading, seis tablas broker y tres migraciones intactas.
+Revisión externa comunicada: 323 combinadas y 323 con -O; general incompleta.
+Resultados locales nuevos e inventario del commit en [informe 014.2](paper-014.2-review.md).
+Pendientes explícitos: reinicio persistente en 015 y protección del mismo día de
+apertura t+1 en 017; no se cuentan pruebas como ciclos ni puntos académicos.
+014 consolidado; 015 siguiente etapa sin autorización. Antecedentes conservados.
+
+## Corrección 014.1 — evidencia parcial del broker
+
+RF-13/14/16 y CP-07/08: test_paper_revision.py cubre integridad de referencia,
+secuencia decisión/precio, NO_ORDER, restricciones OHLC, cursor persistente,
+recuperación, concurrencia y rollback. Los tests previos se conservan con ajustes
+explícitos de fixtures; riesgo y contratos públicos no cambian. Evidencias nuevas
+paper-014.1 distinguen reproducciones de 014, correcciones y verificaciones locales.
+No acreditan operación autónoma, 20 ciclos, escenarios integrales o rentabilidad.
+ADR-015 sigue pendiente. [Informe 014.1](paper-014.1-review.md).
+
+## Actualización Prompt 014 — simulación controlada
+
+RF-13/14/16 y CP-07/08: app/trading, app/db/financial.py, migración b01400000001 y tests/integration/test_paper_{broker,extended,boundaries}.py aportan evidencia parcial controlada de contabilidad, protección, atomicidad, idempotencia y recuperación. Véase informe 014 para ejecuciones efectivas; no constituye validación integral ni financiera fuera de muestra.
+
+[Diseño y límites](paper-broker.md) · [Informe y evidencia](paper-014-review.md).
+
+
 ## Consolidación 013.2 — ADR-014 aprobado en alcance delimitado
 
 La responsable comunica aprobación externa de arquitectura matemática y diagnóstico

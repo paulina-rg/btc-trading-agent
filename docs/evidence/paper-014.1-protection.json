@@ -1,0 +1,516 @@
+[
+  {
+    "kind": "LIVE_OHLC",
+    "request": {
+      "request_id": "923746ea-2a81-4bfc-bf5f-3434bcce6a9a",
+      "identity": {
+        "session_id": "00000000-0000-0000-0000-000000000001",
+        "portfolio_id": "00000000-0000-0000-0000-000000000002",
+        "mode": "LIVE_PAPER",
+        "policy_id": "risk-v1",
+        "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+        "scenario": "OFFICIAL",
+        "strategy": "LLM_AGENT"
+      },
+      "quote": {
+        "symbol": "BTCUSDT",
+        "reference_price": "60000",
+        "acquired_at": "2026-12-02T00:00:00Z",
+        "source": "SYNTHETIC",
+        "max_age_seconds": 60,
+        "freshness_evidence": "synthetic test convention only",
+        "freshness_scope": "SYNTHETIC_DIAGNOSTIC"
+      },
+      "effective_at": "2026-12-02T00:00:00Z",
+      "observed_at": "2026-12-02T00:00:00Z",
+      "scope": "SYNTHETIC_DIAGNOSTIC",
+      "constraints": {
+        "symbol": "BTCUSDT",
+        "verified": true,
+        "spot_allowed": true,
+        "acquired_at": "2026-11-30T01:00:00Z",
+        "source": "synthetic quantity lattice; not MEXC",
+        "synthetic": true,
+        "quantity_precision": 8,
+        "money_precision": 2,
+        "quantity_step": "0.000001",
+        "min_quantity": "0.000001",
+        "max_quantity": null,
+        "min_notional": "1",
+        "max_notional": "4000000",
+        "unverified_reason": null
+      },
+      "position_id": "d8a10742-5816-42c0-8700-146a885c094f",
+      "candle": {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-12-01",
+        "open_time": "2026-12-01T00:00:00Z",
+        "close_time": "2026-12-02T00:00:00Z",
+        "open": "60000",
+        "high": "65000",
+        "low": "59000",
+        "close": "60000",
+        "volume_base": "1",
+        "volume_quote": null
+      }
+    },
+    "result": {
+      "status": "REJECTED",
+      "reason": "OHLC_EXECUTION_REQUIRES_REPLAY"
+    },
+    "state": {
+      "portfolio": {
+        "portfolio_id": "00000000-0000-0000-0000-000000000002",
+        "mode": "LIVE_PAPER",
+        "strategy": "LLM_AGENT",
+        "base_currency": "BTC",
+        "quote_currency": "USDT",
+        "initial_capital": "50000",
+        "cash": "37648.2272",
+        "quantity_btc": "0.20576",
+        "average_entry_price": "60030",
+        "valuation_price": "60000",
+        "equity": "49993.8272",
+        "updated_at": "2026-11-30T01:00:00Z"
+      },
+      "position_id": "d8a10742-5816-42c0-8700-146a885c094f",
+      "protection": {
+        "plan_id": "2c9a7c4b9290eb23e0af775ed831347e1f3ca1f276ba54a308368b90307aae6b",
+        "identity": {
+          "session_id": "00000000-0000-0000-0000-000000000001",
+          "portfolio_id": "00000000-0000-0000-0000-000000000002",
+          "mode": "LIVE_PAPER",
+          "policy_id": "risk-v1",
+          "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+          "scenario": "OFFICIAL",
+          "strategy": "LLM_AGENT"
+        },
+        "quantity": "0.205760",
+        "entry_price": "60030.0000",
+        "stop_price": "57628.800000",
+        "target_price": "64832.400000",
+        "risk_budget": "500.00",
+        "estimated_loss": "499.99976294400000000000",
+        "effective_at": "2026-11-30T01:00:00Z"
+      },
+      "unrealized_pnl": "-6.17280",
+      "portfolio_return": "-0.000123456",
+      "reconciliation": {
+        "ok": true,
+        "errors": [],
+        "cash": "37648.2272000000000",
+        "quantity_btc": "0.20576",
+        "realized_pnl": "0"
+      }
+    }
+  },
+  {
+    "kind": "REPLAY_VALID",
+    "request": {
+      "request_id": "db90eaa6-5cf0-447a-a646-a70f62a03e4d",
+      "identity": {
+        "session_id": "00000000-0000-0000-0000-000000000001",
+        "portfolio_id": "00000000-0000-0000-0000-000000000002",
+        "mode": "HISTORICAL_REPLAY",
+        "policy_id": "risk-v1",
+        "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+        "scenario": "OFFICIAL",
+        "strategy": "LLM_AGENT"
+      },
+      "quote": {
+        "symbol": "BTCUSDT",
+        "reference_price": "60000",
+        "acquired_at": "2026-11-22T00:00:00Z",
+        "source": "SYNTHETIC",
+        "max_age_seconds": 60,
+        "freshness_evidence": "synthetic test convention only",
+        "freshness_scope": "SYNTHETIC_DIAGNOSTIC"
+      },
+      "effective_at": "2026-11-22T00:00:00Z",
+      "observed_at": "2026-11-22T00:00:00Z",
+      "scope": "SYNTHETIC_DIAGNOSTIC",
+      "constraints": {
+        "symbol": "BTCUSDT",
+        "verified": true,
+        "spot_allowed": true,
+        "acquired_at": "2026-11-20T01:00:00Z",
+        "source": "synthetic quantity lattice; not MEXC",
+        "synthetic": true,
+        "quantity_precision": 8,
+        "money_precision": 2,
+        "quantity_step": "0.000001",
+        "min_quantity": "0.000001",
+        "max_quantity": null,
+        "min_notional": "1",
+        "max_notional": "4000000",
+        "unverified_reason": null
+      },
+      "position_id": "93cd5266-0849-411e-8444-3b88da3b9b3a",
+      "candle": {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-21",
+        "open_time": "2026-11-21T00:00:00Z",
+        "close_time": "2026-11-22T00:00:00Z",
+        "open": "60000",
+        "high": "65000",
+        "low": "59000",
+        "close": "60000",
+        "volume_base": "1",
+        "volume_quote": null
+      }
+    },
+    "result": {
+      "status": "EXECUTED",
+      "request_id": "db90eaa6-5cf0-447a-a646-a70f62a03e4d",
+      "origin": "TAKE_PROFIT",
+      "movement": {
+        "side": "SELL",
+        "quantity": "0.20576",
+        "reference": "64832.400000",
+        "price": "64799.9838000000",
+        "gross": "13333.244666688000000",
+        "commission": "0E-19",
+        "slippage": "6.669957312000000",
+        "flow": "13333.2446666880000000000"
+      },
+      "cash": "50981.4718666880000000000",
+      "equity": "50981.4718666880000000000",
+      "realized_pnl": "981.4718666880000000000",
+      "realized_return": "0.079460000000000",
+      "daily": {
+        "identity": {
+          "session_id": "00000000-0000-0000-0000-000000000001",
+          "portfolio_id": "00000000-0000-0000-0000-000000000002",
+          "mode": "HISTORICAL_REPLAY",
+          "policy_id": "risk-v1",
+          "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+          "scenario": "OFFICIAL",
+          "strategy": "LLM_AGENT"
+        },
+        "utc_day": "2026-11-22",
+        "reference_equity": "49993.82720",
+        "reference_at": "2026-11-22T00:00:00Z",
+        "reference_evidence": "controlled fresh observation exactly at UTC midnight",
+        "observed_equity": "50981.471866688",
+        "observed_at": "2026-11-22T00:00:00Z",
+        "loss": "0",
+        "loss_fraction": "0E+5",
+        "locked": false,
+        "activated_at": null
+      },
+      "temporal": {
+        "revision": 3,
+        "effective_at": "2026-11-22T00:00:00+00:00",
+        "interval_consumed": true
+      }
+    },
+    "state": {
+      "portfolio": {
+        "portfolio_id": "00000000-0000-0000-0000-000000000002",
+        "mode": "HISTORICAL_REPLAY",
+        "strategy": "LLM_AGENT",
+        "base_currency": "BTC",
+        "quote_currency": "USDT",
+        "initial_capital": "50000",
+        "cash": "50981.471866688",
+        "quantity_btc": "0",
+        "average_entry_price": null,
+        "valuation_price": "64832.4",
+        "equity": "50981.471866688",
+        "updated_at": "2026-11-22T00:00:00Z"
+      },
+      "position_id": null,
+      "protection": null,
+      "unrealized_pnl": "0",
+      "portfolio_return": "0.01962943733376",
+      "reconciliation": {
+        "ok": true,
+        "errors": [],
+        "cash": "50981.4718666880000000000",
+        "quantity_btc": "0.00000",
+        "realized_pnl": "981.471866688"
+      }
+    }
+  },
+  {
+    "kind": "REPLAY_SUPERSEDED",
+    "request": {
+      "request_id": "a5c1926a-09fe-44f6-92c8-e67c6fa1d9c4",
+      "identity": {
+        "session_id": "00000000-0000-0000-0000-000000000001",
+        "portfolio_id": "00000000-0000-0000-0000-000000000002",
+        "mode": "HISTORICAL_REPLAY",
+        "policy_id": "risk-v1",
+        "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+        "scenario": "OFFICIAL",
+        "strategy": "LLM_AGENT"
+      },
+      "quote": {
+        "symbol": "BTCUSDT",
+        "reference_price": "60000",
+        "acquired_at": "2026-11-22T01:00:00Z",
+        "source": "SYNTHETIC",
+        "max_age_seconds": 60,
+        "freshness_evidence": "synthetic test convention only",
+        "freshness_scope": "SYNTHETIC_DIAGNOSTIC"
+      },
+      "effective_at": "2026-11-22T01:00:00Z",
+      "observed_at": "2026-11-22T01:00:00Z",
+      "scope": "SYNTHETIC_DIAGNOSTIC",
+      "constraints": {
+        "symbol": "BTCUSDT",
+        "verified": true,
+        "spot_allowed": true,
+        "acquired_at": "2026-11-20T01:00:00Z",
+        "source": "synthetic quantity lattice; not MEXC",
+        "synthetic": true,
+        "quantity_precision": 8,
+        "money_precision": 2,
+        "quantity_step": "0.000001",
+        "min_quantity": "0.000001",
+        "max_quantity": null,
+        "min_notional": "1",
+        "max_notional": "4000000",
+        "unverified_reason": null
+      },
+      "position_id": "e1604fd7-b782-4ba5-a8d9-a186b6b4b63f",
+      "candle": {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-21",
+        "open_time": "2026-11-21T00:00:00Z",
+        "close_time": "2026-11-22T00:00:00Z",
+        "open": "60000",
+        "high": "65000",
+        "low": "59000",
+        "close": "60000",
+        "volume_base": "1",
+        "volume_quote": null
+      }
+    },
+    "result": {
+      "status": "REJECTED",
+      "reason": "HISTORICAL_INTERVAL_SUPERSEDED"
+    },
+    "state": {
+      "portfolio": {
+        "portfolio_id": "00000000-0000-0000-0000-000000000002",
+        "mode": "HISTORICAL_REPLAY",
+        "strategy": "LLM_AGENT",
+        "base_currency": "BTC",
+        "quote_currency": "USDT",
+        "initial_capital": "50000",
+        "cash": "37648.2272",
+        "quantity_btc": "0.20576",
+        "average_entry_price": "60030",
+        "valuation_price": "60000",
+        "equity": "49993.8272",
+        "updated_at": "2026-11-22T01:00:00Z"
+      },
+      "position_id": "e1604fd7-b782-4ba5-a8d9-a186b6b4b63f",
+      "protection": {
+        "plan_id": "422163337eecca96acbe2f65e2efab23c28e336124b3c869bc1eb3880dadc215",
+        "identity": {
+          "session_id": "00000000-0000-0000-0000-000000000001",
+          "portfolio_id": "00000000-0000-0000-0000-000000000002",
+          "mode": "HISTORICAL_REPLAY",
+          "policy_id": "risk-v1",
+          "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+          "scenario": "OFFICIAL",
+          "strategy": "LLM_AGENT"
+        },
+        "quantity": "0.205760",
+        "entry_price": "60030.0000",
+        "stop_price": "57628.800000",
+        "target_price": "64832.400000",
+        "risk_budget": "500.00",
+        "estimated_loss": "499.99976294400000000000",
+        "effective_at": "2026-11-20T01:00:00Z"
+      },
+      "unrealized_pnl": "-6.17280",
+      "portfolio_return": "-0.000123456",
+      "reconciliation": {
+        "ok": true,
+        "errors": [],
+        "cash": "37648.2272000000000",
+        "quantity_btc": "0.20576",
+        "realized_pnl": "0"
+      }
+    }
+  },
+  {
+    "kind": "REPLAY_NO_HIT",
+    "request": {
+      "request_id": "bc1d2169-3baf-4a89-a9c8-4b0472dae68c",
+      "identity": {
+        "session_id": "00000000-0000-0000-0000-000000000001",
+        "portfolio_id": "00000000-0000-0000-0000-000000000002",
+        "mode": "HISTORICAL_REPLAY",
+        "policy_id": "risk-v1",
+        "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+        "scenario": "OFFICIAL",
+        "strategy": "LLM_AGENT"
+      },
+      "quote": {
+        "symbol": "BTCUSDT",
+        "reference_price": "60000",
+        "acquired_at": "2026-11-22T00:00:00Z",
+        "source": "SYNTHETIC",
+        "max_age_seconds": 60,
+        "freshness_evidence": "synthetic test convention only",
+        "freshness_scope": "SYNTHETIC_DIAGNOSTIC"
+      },
+      "effective_at": "2026-11-22T00:00:00Z",
+      "observed_at": "2026-11-22T00:00:00Z",
+      "scope": "SYNTHETIC_DIAGNOSTIC",
+      "constraints": {
+        "symbol": "BTCUSDT",
+        "verified": true,
+        "spot_allowed": true,
+        "acquired_at": "2026-11-20T01:00:00Z",
+        "source": "synthetic quantity lattice; not MEXC",
+        "synthetic": true,
+        "quantity_precision": 8,
+        "money_precision": 2,
+        "quantity_step": "0.000001",
+        "min_quantity": "0.000001",
+        "max_quantity": null,
+        "min_notional": "1",
+        "max_notional": "4000000",
+        "unverified_reason": null
+      },
+      "position_id": "0da83396-447c-4b13-bce7-320528f29218",
+      "candle": {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-21",
+        "open_time": "2026-11-21T00:00:00Z",
+        "close_time": "2026-11-22T00:00:00Z",
+        "open": "60000",
+        "high": "61000",
+        "low": "59000",
+        "close": "60000",
+        "volume_base": "1",
+        "volume_quote": null
+      }
+    },
+    "result": {
+      "status": "REJECTED",
+      "reason": "NO_PROTECTIVE_CONDITION",
+      "detection": {
+        "identity": {
+          "session_id": "00000000-0000-0000-0000-000000000001",
+          "portfolio_id": "00000000-0000-0000-0000-000000000002",
+          "mode": "HISTORICAL_REPLAY",
+          "policy_id": "risk-v1",
+          "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+          "scenario": "OFFICIAL",
+          "strategy": "LLM_AGENT"
+        },
+        "plan_id": "e91f466c68d8a6ba75fd3226076d36cd7c802a645f50d774cb5545cb5ea087ee",
+        "reason": null,
+        "configured_level": null,
+        "observed_price": "60000",
+        "acquired_at": "2026-11-22T00:00:00Z",
+        "effective_at": "2026-11-22T00:00:00Z",
+        "agent_status": "RUNNING",
+        "daily_locked": false,
+        "eligible": false,
+        "condition_detected": false,
+        "evidence_valid": true,
+        "rejection_codes": [],
+        "crossing": "UNKNOWN",
+        "possible_adverse_gap": false,
+        "authorized": false
+      },
+      "temporal": {
+        "revision": 3,
+        "effective_at": "2026-11-22T00:00:00+00:00",
+        "interval_consumed": true
+      }
+    },
+    "state": {
+      "portfolio": {
+        "portfolio_id": "00000000-0000-0000-0000-000000000002",
+        "mode": "HISTORICAL_REPLAY",
+        "strategy": "LLM_AGENT",
+        "base_currency": "BTC",
+        "quote_currency": "USDT",
+        "initial_capital": "50000",
+        "cash": "37648.2272",
+        "quantity_btc": "0.20576",
+        "average_entry_price": "60030",
+        "valuation_price": "60000",
+        "equity": "49993.8272",
+        "updated_at": "2026-11-22T00:00:00Z"
+      },
+      "position_id": "0da83396-447c-4b13-bce7-320528f29218",
+      "protection": {
+        "plan_id": "e91f466c68d8a6ba75fd3226076d36cd7c802a645f50d774cb5545cb5ea087ee",
+        "identity": {
+          "session_id": "00000000-0000-0000-0000-000000000001",
+          "portfolio_id": "00000000-0000-0000-0000-000000000002",
+          "mode": "HISTORICAL_REPLAY",
+          "policy_id": "risk-v1",
+          "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+          "scenario": "OFFICIAL",
+          "strategy": "LLM_AGENT"
+        },
+        "quantity": "0.205760",
+        "entry_price": "60030.0000",
+        "stop_price": "57628.800000",
+        "target_price": "64832.400000",
+        "risk_budget": "500.00",
+        "estimated_loss": "499.99976294400000000000",
+        "effective_at": "2026-11-20T01:00:00Z"
+      },
+      "unrealized_pnl": "-6.17280",
+      "portfolio_return": "-0.000123456",
+      "reconciliation": {
+        "ok": true,
+        "errors": [],
+        "cash": "37648.2272000000000",
+        "quantity_btc": "0.20576",
+        "realized_pnl": "0"
+      }
+    },
+    "retry_identical": true,
+    "new_event_same_interval": {
+      "status": "REJECTED",
+      "reason": "INTERVAL_ALREADY_PROCESSED"
+    },
+    "recovered_clock": {
+      "effective_at": "2026-11-22T00:00:00+00:00",
+      "processed_interval_end": "2026-11-22T00:00:00+00:00",
+      "revision": 3,
+      "evidence": {
+        "kind": "PROTECTION",
+        "request_id": "bc1d2169-3baf-4a89-a9c8-4b0472dae68c",
+        "quote": {
+          "symbol": "BTCUSDT",
+          "reference_price": "60000",
+          "acquired_at": "2026-11-22T00:00:00Z",
+          "source": "SYNTHETIC",
+          "max_age_seconds": 60,
+          "freshness_evidence": "synthetic test convention only",
+          "freshness_scope": "SYNTHETIC_DIAGNOSTIC"
+        },
+        "candle": {
+          "symbol": "BTCUSDT",
+          "interval": "1d",
+          "candle_date": "2026-11-21",
+          "open_time": "2026-11-21T00:00:00Z",
+          "close_time": "2026-11-22T00:00:00Z",
+          "open": "60000",
+          "high": "61000",
+          "low": "59000",
+          "close": "60000",
+          "volume_base": "1",
+          "volume_quote": null
+        }
+      }
+    }
+  }
+]

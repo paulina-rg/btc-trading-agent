@@ -291,3 +291,7 @@ class EventRow(Base):
     )
     retryable: Mapped[bool | None] = mapped_column(Boolean)
     __table_args__ = (Index("ix_events_history", "timestamp", "event_id"),)
+
+
+# Register the additive ledger and managed-ORM guard also for legacy-only callers.
+from app.db import financial as _financial  # noqa: E402,F401

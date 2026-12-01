@@ -1,0 +1,22 @@
+[
+  {
+    "scenario": "OFFICIAL",
+    "result": {
+      "ok": true,
+      "errors": [],
+      "cash": "50981.47186668800000",
+      "quantity_btc": "0.00000",
+      "realized_pnl": "981.471866688"
+    }
+  },
+  {
+    "scenario": "SENSITIVITY",
+    "result": {
+      "ok": true,
+      "errors": [],
+      "cash": "50945.736450840865700",
+      "quantity_btc": "0.000000",
+      "realized_pnl": "945.7364508408657"
+    }
+  }
+]

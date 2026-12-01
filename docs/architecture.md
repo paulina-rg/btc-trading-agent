@@ -1,5 +1,26 @@
 # Arquitectura objetivo
 
+## Consolidación 014.2 — broker controlado aprobado
+
+ADR-015 aprobado por la responsable tras revisión independiente satisfactoria,
+solo para simulación financiera aislada. Se conserva la arquitectura modular
+app/trading y SQLite, sin cambios de código, ORM, repositorios o tests. Seis tablas
+financieras y fases/cursor persistidos complementan la frontera interna de pruebas;
+BEGIN IMMEDIATE, savepoints y reconciliación no convierten planes diagnósticos en
+credenciales operativas. Sin servicios nuevos o ejecución autónoma.
+Recuperación probada entre conexiones/instancias dentro del contexto vivo; reinicio
+de proceso e integración LSTM/Qwen3/riesgo/broker pendientes de 015. Scheduler,
+monitor protector 60 s y endpoints autenticados no se habilitan aquí.
+014 consolidado; 015 pendiente de autorización. Antecedentes conservados debajo.
+[Alcance, evidencia y límites](paper-014.2-review.md).
+
+## Actualización Prompt 014 — simulación controlada
+
+Se añade app/trading con frontera backend de bases temporales, contratos internos, contabilidad pura, coordinación transaccional y reconciliación. No se conecta a FastAPI, MEXC, Ollama ni scheduler. Los planes risk siguen siendo diagnósticos. ADR-015 pendiente de revisión externa.
+
+[Diseño y límites](paper-broker.md) · [Informe y evidencia](paper-014-review.md).
+
+
 ## Consolidación 013.2 — riesgo matemático y diagnóstico aprobado
 
 ADR-014 aprobado tras revisión externa satisfactoria de 013.1. Motor puro,

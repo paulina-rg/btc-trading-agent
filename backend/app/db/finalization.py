@@ -34,6 +34,9 @@ def finalize_in_session(
 
 
 def _write_terminal(session, run, decision, order, portfolio, snapshot):
+    from app.db.financial import require_broker_write
+
+    require_broker_write(session, run.portfolio_id)
     run = AgentRun.model_validate(run.model_dump())
     decision = (
         None

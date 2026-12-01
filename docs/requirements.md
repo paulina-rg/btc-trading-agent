@@ -1,5 +1,23 @@
 # Requisitos reportados
 
+## Consolidación 014.2 — evidencia parcial de ejecución/persistencia aprobada
+
+ADR-015 aprobado para simulación aislada: contabilidad Decimal, órdenes de prueba,
+causalidad, NO_ORDER, protección/bloqueos persistidos, idempotencia, atomicidad y
+reconciliación aportan evidencia parcial de RF-13/14/16 y CP-07/08. No completa
+integración operativa ni acredita 20 ciclos o nueve escenarios integrales.
+Recuperación actual entre conexiones/instancias del contexto vivo no demuestra
+reinicio persistente del proceso; pendiente de 015. Protección en mismo día de
+apertura requiere convención causal de 017. 014 consolidado; 015 sin autorización.
+No se declaran puntos ni calificación. [Evidencia y límites](paper-014.2-review.md).
+
+## Actualización Prompt 014 — simulación controlada
+
+Avance parcial de RF-13/14/16 y CP-07/08 mediante simulación controlada, persistencia, recuperación y reconciliación. No se declara satisfacción integral del agente ni se cuentan pruebas como ciclos académicos. Operación financiera fuera de bases de prueba sigue deshabilitada; integración de 015/017 pendiente.
+
+[Diseño y límites](paper-broker.md) · [Informe y evidencia](paper-014-review.md).
+
+
 ## Consolidación 013.2 — aprobación matemática y diagnóstica
 
 ADR-014 aprobado tras revisión independiente satisfactoria de 013.1 comunicada

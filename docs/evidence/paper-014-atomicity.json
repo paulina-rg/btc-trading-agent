@@ -1,0 +1,25 @@
+{
+  "provenance": "controlled synthetic tests; fault injection on temporary SQLite only",
+  "verified_by": {
+    "name": "pytest-paper-optimized",
+    "exit_code": 0,
+    "seconds": 20.034,
+    "summary": [
+      "============================== warnings summary ===============================",
+      "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+      "79 passed, 2 warnings in 16.12s"
+    ]
+  },
+  "tests": [
+    "backend\\tests\\integration\\test_paper_boundaries.py::test_failed_exit_keeps_entry_and_protection",
+    "backend\\tests\\integration\\test_paper_broker.py::test_write_failure_rolls_back_all_financial_changes",
+    "backend\\tests\\integration\\test_paper_extended.py::test_outer_transaction_can_catch_failure_without_partial_writes"
+  ],
+  "asserted_properties": [
+    "rollback of cash, quantity and protection on injected writes",
+    "failed request leaves no confirmed movement; same request can retry",
+    "savepoint protects against an exception caught inside an outer committed transaction",
+    "exit failures preserve entry protection and realized PnL"
+  ],
+  "detail": "See executable tests for injection points and exact before/after assertions. No fabricated per-test execution traces."
+}

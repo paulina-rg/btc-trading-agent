@@ -1,5 +1,24 @@
 # Rúbrica académica comunicada — Prompt 011.8
 
+## Consolidación 014.2 — aprobación técnica limitada
+
+La responsable aprueba ADR-015 en simulación controlada tras revisión externa de
+014.1. Esto consolida evidencia técnica parcial de contabilidad, causalidad,
+persistencia y protección; no concede puntos ni calificación académica.
+Operaciones sintéticas, HOLD y pruebas no son los 20 ciclos autónomos ni los nueve
+escenarios integrales, y no acreditan rentabilidad fuera de muestra. Integración,
+reinicio persistente y evaluación siguen pendientes de 015/017; 015 sin autorización.
+Se distinguen resultados independientes (323 combinadas y 323 con -O, general
+incompleta), previos oficiales Windows (tres suites de 1349) y nuevas ejecuciones
+de consolidación en el [informe 014.2](paper-014.2-review.md).
+
+## Actualización Prompt 014 — simulación controlada
+
+La simulación controlada aporta evidencia técnica parcial de ejecución y persistencia. No acredita los 20 ciclos autónomos, los nueve escenarios integrales, métricas fuera de muestra ni una calificación. No se aprueban pendientes metodológicos por los resultados sintéticos del broker.
+
+[Diseño y límites](paper-broker.md) · [Informe y evidencia](paper-014-review.md).
+
+
 Actualización 013.2: ADR-014 aprobado para arquitectura matemática y diagnóstica
 por la responsable tras revisión independiente de 013.1. Evidencia parcial de
 ACAD-02/05; no demuestra broker/Paper, protección operativa desde apertura efectiva,

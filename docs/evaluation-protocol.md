@@ -1,5 +1,41 @@
 # Evaluación prevista
 
+## Consolidación 014.2 — simulador aprobado, evaluación pendiente
+
+ADR-015 aprobado solo para simulación aislada; resultados OFFICIAL/SENSITIVITY
+de 014/014.1 se conservan como evidencia sintética, sin rentabilidad histórica.
+Referencia estricta, LLM discrepante legítimo, causalidad, NO_ORDER y restricciones
+de protección se consolidan sin reentrenar, reajustar, cambiar política o usar TE.
+
+Pendiente de 017: el broker exige posición anterior al inicio del intervalo OHLC.
+Definir causalidad verificable para proteger durante el mismo día de apertura
+t+1, sin futuro ni extremos anteriores a entrada. Conservar SL primero/gaps/open,
+sin inventar hora intravela ni prometer liquidez. Pendientes además valoración o
+liquidación final, Buy & Hold y evaluación independiente. En 015 debe probarse
+recuperación persistente tras reinicio del proceso. Ninguno se resuelve en 014.2.
+014 consolidado; 015 requiere autorización. [Informe](paper-014.2-review.md).
+
+## Corrección 014.1 — secuencia de simulación controlada
+
+Referencia exige ambas desigualdades estrictas; el broker rechaza adaptaciones
+contradictorias sin imponer referencia al LLM. Cotización fresca anterior a
+decisión no sirve para ejecutar. Igualdad de timestamps exige decisión sin quote
+persistida antes de incorporar precio de ejecución. En replay se mantienen
+generated_at real y datos hasta t; precio de apertura t+1 entra después.
+LIVE_PAPER no modela fills desde extremos OHLC. En replay solo se procesa intervalo
+completo en su fase de cierre disponible, con valoración coincidente y sin reloj
+financiero posterior; cursor persistente impide reutilización retrospectiva.
+Se preservan gaps/open/SL/TP y SL primero, sin inventar hora intravela o liquidez.
+NO_ORDER es decisión sin operación, no rechazo ni ciclo académico acreditado.
+Sin backtest, TE, nuevas métricas o avance a 017. [Informe](paper-014.1-review.md).
+
+## Actualización Prompt 014 — simulación controlada
+
+Se verifican operaciones sintéticas con costos OFFICIAL/SENSITIVITY; no son backtest, TE ni evidencia de rentabilidad. OHLC intravela usa nivel protector modelado, gap usa apertura y SL precede ante ambigüedad. No se inventa instante de cruce ni liquidez. Evaluación, fin de replay y Buy & Hold pendientes de 017.
+
+[Diseño y límites](paper-broker.md) · [Informe y evidencia](paper-014-review.md).
+
+
 ## Consolidación 013.2 — arquitectura diagnóstica aprobada
 
 ADR-014 aprobado tras revisión externa de 013.1. Política, fórmulas y los 15 campos

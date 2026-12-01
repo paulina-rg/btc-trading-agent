@@ -1,5 +1,33 @@
 # Contratos de datos — Prompt 007
 
+## Consolidación 014.2 — autorización interna de prueba aprobada
+
+ADR-015 aprobado en simulación controlada. Contratos públicos e internos del ZIP
+014.1 intactos. Las fases persistidas acreditan secuencia backend, no autenticación
+por UUID/hash ni autorización operativa. Referencia se deriva de posición persistida;
+HOLD válido persiste NO_ORDER/NOT_APPLICABLE sin authorized_quantity, orden,
+movimiento o PnL realizado. Señales y protecciones conservan procedencia propia.
+Se mantienen diagnostic_only=true, operational_authorization=false y authorized=false
+en detecciones. No se habilita mercado ni LLM operativo. Integración, reinicio de
+proceso y ciclo siguen pendientes de 015. [Informe](paper-014.2-review.md).
+
+## Actualización 014.1 — contratos internos y NO_ORDER
+
+SignalRequest añade execution_phase_id opcional, ligado a decisión sin quote y
+posterior incorporación de precio mediante el backend; no es una afirmación causal
+autenticada por su UUID. HOLD válido conserva RiskValidation.NOT_APPLICABLE sin
+authorized_quantity y persiste AgentDecision.NO_ORDER con recibo sin importes ni
+orden. Contratos públicos permanecen byte por byte intactos. Reconciliación valida
+correspondencia del recibo con decisión/riesgo y cursor temporal recuperable.
+[Detalle y límites](paper-broker.md) · [Informe 014.1](paper-014.1-review.md).
+
+## Actualización Prompt 014 — simulación controlada
+
+Contratos públicos aprobados intactos. SignalRequest, ObservationRequest y SimulationAuthorization son internos de app/trading. Una autorización no es una entrada pública ejecutable ni un hash autenticador. Las detecciones conservan authorized=false; la procedencia de protección se persiste sin LLMProposal ficticia.
+
+[Diseño y límites](paper-broker.md) · [Informe y evidencia](paper-014-review.md).
+
+
 Implementados exclusivamente como esquemas Pydantic v2 en `backend/app/schemas/`.
 No son entidades ORM, servicios, una máquina de estados ni evidencia financiera.
 Diseño aprobado para la etapa de contratos en Prompt 007.2 tras revisión técnica

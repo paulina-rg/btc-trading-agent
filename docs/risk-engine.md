@@ -1,5 +1,12 @@
 # Motor determinista de riesgo — Prompt 013
 
+## Actualización Prompt 014 — simulación controlada
+
+El broker controlado reevalúa assess contra cartera, estado, día y protección persistidos. No modifica código/pruebas de risk ni sus campos diagnósticos. Valida observaciones posteriores a apertura antes de valorar; revalida costos y restricciones y persiste el resultado en una transacción. Excepciones de salida bloqueada pendientes.
+
+[Diseño y límites](paper-broker.md) · [Informe y evidencia](paper-014-review.md).
+
+
 `backend/app/risk/` implementa planificación pura, sin endpoints, red, procesos,
 órdenes ni cambios de cartera. ADR-014 aprobado para planificación y diagnóstico
 en Prompt 013.2, tras revisión independiente satisfactoria de 013.1. La aprobación

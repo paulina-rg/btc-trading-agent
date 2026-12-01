@@ -1,5 +1,12 @@
 # Política de riesgo
 
+## Actualización Prompt 014 — simulación controlada
+
+Política risk-v1 y fingerprint e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66 intactos. El broker aplica los mismos parámetros solo en pruebas aisladas. STOPPED/PAUSED, bloqueo diario y exceso de exposición siguen bloqueando también salidas. Prevenir entrada que activaría bloqueo por costos no cambia el umbral 2%.
+
+[Diseño y límites](paper-broker.md) · [Informe y evidencia](paper-014-review.md).
+
+
 ## Consolidación vigente — Prompt 013.2
 
 ADR-014 aprobado expresamente tras revisión externa satisfactoria de 013.1,

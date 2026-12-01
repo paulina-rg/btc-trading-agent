@@ -1,5 +1,27 @@
 # BTCUSDT AI Trading Agent
 
+## Consolidación 014.2 — Paper Broker aprobado en alcance controlado
+
+La responsable aprueba ADR-015 tras revisión independiente satisfactoria de 014.1,
+exclusivamente para simulación financiera en carteras y bases aisladas. Se conservan
+código, pruebas, política, seis tablas financieras, tres migraciones y evidencias.
+Referencia estricta, causalidad, NO_ORDER, protección, bloqueo diario, idempotencia,
+atomicidad y reconciliación quedan consolidados dentro de ese alcance.
+
+**014 — Paper Trading: consolidado. 015 — Ciclo autónomo: siguiente etapa pendiente
+de autorización.** Sin mercado/LLM operativo, scheduler, monitor, endpoints
+financieros o dashboard. Recuperación tras reinicio de proceso y protección OHLC
+el mismo día de apertura siguen pendientes de 015/017; no se implementan aquí.
+Las secciones siguientes conservan los estados históricos previos a esta aprobación.
+[Informe y verificaciones nuevos](docs/paper-014.2-review.md).
+
+## Actualización Prompt 014 — simulación controlada
+
+Paper Broker v1 autorizado e implementado exclusivamente para simulaciones controladas en SQLite temporal. Contabilidad Decimal, posiciones/protecciones, bloqueo diario, recibos idempotentes y reconciliación. ADR-015 pendiente de revisión externa. Sin operación autónoma ni avance a 015.
+
+[Diseño y límites](docs/paper-broker.md) · [Informe y evidencia](docs/paper-014-review.md).
+
+
 ## Prompt 013.2 — riesgo consolidado
 
 ADR-014 aprobado por la responsable tras revisión independiente de 013.1,

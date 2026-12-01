@@ -1,5 +1,39 @@
 # Decisiones
 
+## ADR-015 — Paper Broker v1 controlado (014/014.1, consolidado en 014.2)
+
+**Estado: aprobado por la responsable tras revisión independiente satisfactoria de
+014.1, exclusivamente para simulación financiera controlada en carteras y bases aisladas.**
+Contexto: ejecución financiera simulada requiere más garantías que un plan
+risk diagnóstico. Decisión: frontera interna de bases SQLite temporales nuevas;
+revalidación bajo BEGIN IMMEDIATE; Decimal exacto; recibo canónico idempotente,
+posición/protección persistente y estado diario recuperable. Las señales conservan
+paper_orders y finalize_in_session; las protecciones no fabrican AgentRun o LLM.
+Justificación: atomicidad, trazabilidad y exclusión persistente sin servicios nuevos.
+Consecuencias aprobadas: seis tablas broker_accounts/daily/receipts/positions/clocks/
+signal_phases; cadena e958db89272a → b01400000001 → b01410000001, sin cambiar bytes.
+Se consolidan referencia estricta desde posición persistida, discrepancia legítima
+del LLM, fases causales para igualdad de timestamps, NO_ORDER sin movimiento,
+protecciones puntuales live y OHLC solo replay con cursor antirretrospectivo,
+política/escenario fijos, bloqueo diario, recuperación aislada y reconciliación
+sin doble contabilización. Código/pruebas de 014.1 y evidencia histórica intactos.
+
+La revisión externa comunicó 365 archivos/CRC/SHA correctos, 323 pruebas combinadas
+(148 broker + 175 riesgo) en 18.26 s y 323 con -O en 17.85 s; regresión general
+externa incompleta. Las tres suites completas de 1349 anteriores son de Codex
+Windows y no se atribuyen a esa revisión. Nuevas verificaciones en 014.2 separadas.
+
+No es autorización operativa ni protección frente a Python/SQL privilegiado.
+diagnostic_only=true, operational_authorization=false y authorized=false en
+detecciones se conservan. No se ejecuta sobre mercado real, aunque sea Paper.
+Recuperación tras reiniciar proceso (015), causalidad para protección en el mismo
+día de apertura t+1 (017), frescura/reglas MEXC, referencia diaria, PAUSED,
+excepciones de salida bloqueada y prioridad definitiva siguen pendientes.
+Sin ciclo, scheduler, monitor, endpoints o dashboard. 014 consolidado; 015 pendiente
+de autorización. Excepción de espacio expresamente extendida a 014.2 y su commit
+local, sin cambiar ADR-006. [Diseño](paper-broker.md) y [consolidación](paper-014.2-review.md).
+
+
 ## ADR-014 — Política risk-v1 y motor determinista (Prompt 013)
 
 **Estado: aprobado para arquitectura matemática, planificación y diagnóstico

@@ -1,0 +1,226 @@
+{
+  "stage": "014.1",
+  "kind": "synthetic controlled simulation verification",
+  "storage_exception": "User explicitly authorized ignoring minimum for 014.1 after measurement and question",
+  "measurement_note": "initial reliable measurement recorded before implementation; explicit exception granted for 014.1",
+  "measured_at": "2026-12-01T04:52:20.742799+00:00",
+  "disk_before_checks": {
+    "C:/": 3980820480,
+    "D:/": 297286557696
+  },
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "checks": [
+    {
+      "name": "pytest-full",
+      "exit_code": 0,
+      "seconds": 81.709,
+      "summary": [
+        "============================== warnings summary ===============================",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "1349 passed, 3 warnings in 77.86s (0:01:17)"
+      ]
+    },
+    {
+      "name": "pytest-invalid-env",
+      "exit_code": 0,
+      "seconds": 92.913,
+      "summary": [
+        "============================== warnings summary ===============================",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "1349 passed, 3 warnings in 89.63s (0:01:29)"
+      ]
+    },
+    {
+      "name": "pytest-invalid-prefix",
+      "exit_code": 0,
+      "seconds": 74.771,
+      "summary": [
+        "============================== warnings summary ===============================",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "1349 passed, 3 warnings in 70.89s (0:01:10)"
+      ]
+    },
+    {
+      "name": "pytest-paper-optimized",
+      "exit_code": 0,
+      "seconds": 23.853,
+      "summary": [
+        "============================== warnings summary ===============================",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "148 passed, 2 warnings in 20.16s"
+      ]
+    },
+    {
+      "name": "pytest-risk-optimized",
+      "exit_code": 0,
+      "seconds": 2.578,
+      "summary": [
+        "============================== warnings summary ===============================",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "175 passed, 3 warnings in 0.90s"
+      ]
+    },
+    {
+      "name": "ruff-check",
+      "exit_code": 0,
+      "seconds": 0.765,
+      "summary": [
+        "All checks passed!"
+      ]
+    },
+    {
+      "name": "ruff-format",
+      "exit_code": 0,
+      "seconds": 0.109,
+      "summary": []
+    },
+    {
+      "name": "ruff-script",
+      "exit_code": 0,
+      "seconds": 0.107,
+      "summary": [
+        "All checks passed!"
+      ]
+    },
+    {
+      "name": "ruff-script-format",
+      "exit_code": 0,
+      "seconds": 0.112,
+      "summary": []
+    },
+    {
+      "name": "pip-check",
+      "exit_code": 0,
+      "seconds": 1.788,
+      "summary": [
+        "No broken requirements found."
+      ]
+    },
+    {
+      "name": "alembic-upgrade",
+      "exit_code": 0,
+      "seconds": 0.964,
+      "summary": []
+    },
+    {
+      "name": "alembic-check",
+      "exit_code": 0,
+      "seconds": 1.005,
+      "summary": [
+        "No new upgrade operations detected."
+      ]
+    },
+    {
+      "name": "diff-check",
+      "exit_code": 0,
+      "seconds": 0.045,
+      "summary": [
+        "warning: in the working copy of 'docs/architecture.md', CRLF will be replaced by LF the next time Git touches it",
+        "warning: in the working copy of 'docs/data-contracts.md', CRLF will be replaced by LF the next time Git touches it",
+        "warning: in the working copy of 'docs/database-design.md', CRLF will be replaced by LF the next time Git touches it",
+        "warning: in the working copy of 'docs/decisions.md', CRLF will be replaced by LF the next time Git touches it",
+        "warning: in the working copy of 'docs/development-status.md', CRLF will be replaced by LF the next time Git touches it",
+        "warning: in the working copy of 'docs/traceability.md', CRLF will be replaced by LF the next time Git touches it"
+      ]
+    },
+    {
+      "name": "ruff-final-all-new-scripts",
+      "exit_code": 0,
+      "summary": [
+        "All checks passed; 117 files already formatted"
+      ]
+    }
+  ],
+  "versions": {
+    "pytest": "9.2.0",
+    "ruff": "0.17.6",
+    "pydantic": "2.14.4",
+    "SQLAlchemy": "2.0.58",
+    "alembic": "1.20.1",
+    "torch": "2.10.0+cpu",
+    "scikit-learn": "1.6.1"
+  },
+  "disk_initial": {
+    "C:/": 3980247040,
+    "D:/": 297288916992
+  },
+  "sqlite": {
+    "integrity_check": [
+      [
+        "ok"
+      ]
+    ],
+    "foreign_key_check": []
+  },
+  "risk_fingerprint": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+  "lstm_hashes": {
+    "lstm1_seed_101.pt": true,
+    "lstm1_seed_202.pt": true,
+    "lstm1_seed_303.pt": true,
+    "scaler_X_TR.joblib": true,
+    "scaler_y_TR.joblib": true
+  },
+  "protected_count": 129,
+  "protected_bytes_identical_to_head": true,
+  "frozen_0117": {
+    "backend/app/llm/grounded_reasons.py": true,
+    "backend/app/llm/assessment_grounded.py": true,
+    "backend/app/llm/config.py": true,
+    "backend/app/llm/service.py": true,
+    "backend/app/llm/diagnostics.py": true,
+    "backend/tests/unit/test_llm_grounded.py": true,
+    "backend/tests/fixtures/llm_rubric_011_7.json": true,
+    "backend/tests/fixtures/llm_validation_011_1.json": true,
+    "backend/tests/fixtures/llm_validation_011_2.json": true,
+    "config/llm-qwen3-4b-2048-grounded-v1.json": true,
+    "scripts/run-llm-0117.ps1": true,
+    "docs/evidence/llm-011.7-options-preflight.json": true
+  },
+  "parity_fixture_intact": true,
+  "offline_evaluators": {
+    "compatibility": 0,
+    "known": 0,
+    "new": 0
+  },
+  "frozen_git_diff_empty": true,
+  "head": "a06e4790376e411c7d146ae3ff4c8dee82de37dc",
+  "backup_ref": "2baf983f32506e73fb568d701d967190dbba9085",
+  "baseline_014": {
+    "sha256": "7a30c6be18a818ce92caa5276acfbbbd62e4a37b284633b51e01c262ed17bf40",
+    "members": 349,
+    "changed_files": [
+      "backend/app/db/financial.py",
+      "backend/app/trading/contracts.py",
+      "backend/app/trading/reconciliation.py",
+      "backend/app/trading/service.py",
+      "backend/tests/integration/test_paper_boundaries.py",
+      "backend/tests/integration/test_paper_broker.py",
+      "backend/tests/integration/test_paper_extended.py",
+      "backend/tests/paper_fixtures.py",
+      "docs/data-contracts.md",
+      "docs/database-design.md",
+      "docs/development-status.md",
+      "docs/evaluation-protocol.md",
+      "docs/paper-broker.md",
+      "docs/traceability.md"
+    ],
+    "all_other_files_byte_identical": true
+  },
+  "disk_after_checks": {
+    "C:/": 3976273920,
+    "D:/": 297140113408
+  },
+  "verified_under_explicit_storage_exception": true,
+  "disk_final": {
+    "C:/": 3976171520,
+    "D:/": 297140113408
+  },
+  "historical_documentation_bodies_preserved": true
+}

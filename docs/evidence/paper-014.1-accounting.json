@@ -1,0 +1,220 @@
+[
+  {
+    "scenario": "OFFICIAL",
+    "buy": {
+      "status": "EXECUTED",
+      "request_id": "6e410a4b-c674-4dcc-9058-d6bbdfbe02e4",
+      "origin": "SIGNAL_ENTRY",
+      "movement": {
+        "side": "BUY",
+        "quantity": "0.205760",
+        "reference": "60000",
+        "price": "60030.0000",
+        "gross": "12351.7728000000",
+        "commission": "0E-14",
+        "slippage": "6.1728000000",
+        "flow": "12351.77280000000000"
+      },
+      "cash": "37648.22720000000000",
+      "equity": "49993.82720000000000",
+      "realized_pnl": "0",
+      "realized_return": null,
+      "daily": {
+        "identity": {
+          "session_id": "00000000-0000-0000-0000-000000000001",
+          "portfolio_id": "00000000-0000-0000-0000-000000000002",
+          "mode": "LIVE_PAPER",
+          "policy_id": "risk-v1",
+          "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+          "scenario": "OFFICIAL",
+          "strategy": "LLM_AGENT"
+        },
+        "utc_day": "2026-11-30",
+        "reference_equity": "50000",
+        "reference_at": "2026-11-30T00:00:00Z",
+        "reference_evidence": "initial capital; new empty controlled portfolio",
+        "observed_equity": "49993.8272",
+        "observed_at": "2026-11-30T01:00:00Z",
+        "loss": "6.1728",
+        "loss_fraction": "0.000123456",
+        "locked": false,
+        "activated_at": null
+      },
+      "temporal": {
+        "revision": 2,
+        "effective_at": "2026-11-30T01:00:00+00:00",
+        "interval_consumed": false
+      }
+    },
+    "sell": {
+      "status": "EXECUTED",
+      "request_id": "88ffb94b-fefc-4b47-8b4b-bada6cfe29fd",
+      "origin": "TAKE_PROFIT",
+      "movement": {
+        "side": "SELL",
+        "quantity": "0.20576",
+        "reference": "64832.4",
+        "price": "64799.98380",
+        "gross": "13333.2446666880",
+        "commission": "0E-14",
+        "slippage": "6.6699573120",
+        "flow": "13333.24466668800000"
+      },
+      "cash": "50981.47186668800000",
+      "equity": "50981.47186668800000",
+      "realized_pnl": "981.47186668800000",
+      "realized_return": "0.0794600000",
+      "daily": {
+        "identity": {
+          "session_id": "00000000-0000-0000-0000-000000000001",
+          "portfolio_id": "00000000-0000-0000-0000-000000000002",
+          "mode": "LIVE_PAPER",
+          "policy_id": "risk-v1",
+          "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+          "scenario": "OFFICIAL",
+          "strategy": "LLM_AGENT"
+        },
+        "utc_day": "2026-11-30",
+        "reference_equity": "50000",
+        "reference_at": "2026-11-30T00:00:00Z",
+        "reference_evidence": "initial capital; new empty controlled portfolio",
+        "observed_equity": "50981.471866688",
+        "observed_at": "2026-11-30T01:00:01Z",
+        "loss": "0",
+        "loss_fraction": "0",
+        "locked": false,
+        "activated_at": null
+      },
+      "temporal": {
+        "revision": 3,
+        "effective_at": "2026-11-30T01:00:01+00:00",
+        "interval_consumed": false
+      }
+    },
+    "frozen_expected": [
+      "0.205760",
+      "12351.7728",
+      "37648.2272",
+      "49993.8272",
+      "981.471866688",
+      "50981.471866688"
+    ],
+    "exact_match": true,
+    "reconciliation": {
+      "ok": true,
+      "errors": [],
+      "cash": "50981.47186668800000",
+      "quantity_btc": "0.00000",
+      "realized_pnl": "981.471866688"
+    }
+  },
+  {
+    "scenario": "SENSITIVITY",
+    "buy": {
+      "status": "EXECUTED",
+      "request_id": "7054126c-7948-4454-a3f8-824a0fe47881",
+      "origin": "SIGNAL_ENTRY",
+      "movement": {
+        "side": "BUY",
+        "quantity": "0.200897",
+        "reference": "60000",
+        "price": "60030.0000",
+        "gross": "12059.8469100000",
+        "commission": "6.02992345500000",
+        "slippage": "6.0269100000",
+        "flow": "12065.87683345500000"
+      },
+      "cash": "37934.12316654500000",
+      "equity": "49987.94316654500000",
+      "realized_pnl": "0",
+      "realized_return": null,
+      "daily": {
+        "identity": {
+          "session_id": "00000000-0000-0000-0000-000000000001",
+          "portfolio_id": "00000000-0000-0000-0000-000000000002",
+          "mode": "LIVE_PAPER",
+          "policy_id": "risk-v1",
+          "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+          "scenario": "SENSITIVITY",
+          "strategy": "LLM_AGENT"
+        },
+        "utc_day": "2026-11-30",
+        "reference_equity": "50000",
+        "reference_at": "2026-11-30T00:00:00Z",
+        "reference_evidence": "initial capital; new empty controlled portfolio",
+        "observed_equity": "49987.943166545",
+        "observed_at": "2026-11-30T01:00:00Z",
+        "loss": "12.056833455",
+        "loss_fraction": "0.0002411366691",
+        "locked": false,
+        "activated_at": null
+      },
+      "temporal": {
+        "revision": 2,
+        "effective_at": "2026-11-30T01:00:00+00:00",
+        "interval_consumed": false
+      }
+    },
+    "sell": {
+      "status": "EXECUTED",
+      "request_id": "e985d04d-0c76-47fa-b5e9-7477355b587a",
+      "origin": "TAKE_PROFIT",
+      "movement": {
+        "side": "SELL",
+        "quantity": "0.200897",
+        "reference": "64832.4",
+        "price": "64799.98380",
+        "gross": "13018.12234546860",
+        "commission": "6.509061172734300",
+        "slippage": "6.51231733140",
+        "flow": "13011.613284295865700"
+      },
+      "cash": "50945.736450840865700",
+      "equity": "50945.736450840865700",
+      "realized_pnl": "945.736450840865700",
+      "realized_return": "0.07838107946026986506746626686656671664167916041979010494752623688155922038980509745127436281859070465",
+      "daily": {
+        "identity": {
+          "session_id": "00000000-0000-0000-0000-000000000001",
+          "portfolio_id": "00000000-0000-0000-0000-000000000002",
+          "mode": "LIVE_PAPER",
+          "policy_id": "risk-v1",
+          "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+          "scenario": "SENSITIVITY",
+          "strategy": "LLM_AGENT"
+        },
+        "utc_day": "2026-11-30",
+        "reference_equity": "50000",
+        "reference_at": "2026-11-30T00:00:00Z",
+        "reference_evidence": "initial capital; new empty controlled portfolio",
+        "observed_equity": "50945.7364508408657",
+        "observed_at": "2026-11-30T01:00:01Z",
+        "loss": "0",
+        "loss_fraction": "0",
+        "locked": false,
+        "activated_at": null
+      },
+      "temporal": {
+        "revision": 3,
+        "effective_at": "2026-11-30T01:00:01+00:00",
+        "interval_consumed": false
+      }
+    },
+    "frozen_expected": [
+      "0.200897",
+      "12065.876833455",
+      "37934.123166545",
+      "49987.943166545",
+      "945.7364508408657",
+      "50945.7364508408657"
+    ],
+    "exact_match": true,
+    "reconciliation": {
+      "ok": true,
+      "errors": [],
+      "cash": "50945.736450840865700",
+      "quantity_btc": "0.000000",
+      "realized_pnl": "945.7364508408657"
+    }
+  }
+]
