@@ -1,5 +1,27 @@
 # Requisitos reportados
 
+## Consolidación 013.2 — aprobación matemática y diagnóstica
+
+ADR-014 aprobado tras revisión independiente satisfactoria de 013.1 comunicada
+por la responsable; conserva evidencia parcial de RF-RUB-01/02/03/04/05/06 y de
+transiciones/invalidación. No demuestra operaciones Paper, persistencia de bloqueo,
+protección desde apertura efectiva, ausencia operativa de duplicados o evaluación
+financiera. Esos criterios requieren 014/015/017 y no se declaran completos ni se
+asignan puntos académicos. [Alcance y pendientes](risk-013.2-review.md).
+
+## Evidencia parcial de riesgo — Prompt 013
+
+Parámetros risk-v1 aprobados expresamente; motor puro implementado bajo ADR-014
+pendiente de revisión externa. RF-RUB-01/02/03: plan de SL/TP/tamaño anterior a
+autorización BUY; RF-RUB-04: justificación documentada, sin optimalidad estadística;
+RF-RUB-05/06: costos estimados en ambos escenarios, sin evaluación ejecutada;
+RF-RUB-10/11/12/13: transiciones, invalidaciones y reutilización entre modos
+probadas sintéticamente, integración/backtest/Paper pendientes. RF-RUB-07/08/09/14
+permanecen pendientes de evaluación/demostración. No se asignan puntos académicos.
+[Diseño y límites](risk-engine.md), [pruebas](risk-013-review.md).
+La aprobación no resuelve frescura del ticker, incremento de mercado, excepciones
+protectoras, PAUSED operativo, persistencia o broker. Antecedentes conservados abajo.
+
 ## Evidencia parcial de seguridad — Prompt 012
 
 Autenticación administrativa, sesiones revocables, CSRF y API key independiente

@@ -1,4 +1,49 @@
-# Política de riesgo prevista
+# Política de riesgo
+
+## Consolidación vigente — Prompt 013.2
+
+ADR-014 aprobado expresamente tras revisión externa satisfactoria de 013.1,
+solo para planificación matemática y diagnóstico. Configuración risk-v1, fingerprint,
+parámetros y fórmulas conservados byte por byte; ejemplos OFFICIAL/SENSITIVITY
+recalculados externamente con igualdad exacta de 15 campos por plan.
+No se autoriza operar: planes diagnósticos y detecciones no ejecutables.
+Persiste la limitación diagnóstica comunicada por revisión externa de una
+observación puntual adquirida un segundo antes del instante del plan que puede
+conservar eligible=true y authorized=false. La apertura real y temporalidad de
+protección deberán verificarse antes de habilitar salidas operativas en 014/015;
+no se corrige funcionalmente durante esta consolidación ni se aprueban excepciones.
+[Aprobación, evidencia y pendientes](risk-013.2-review.md). Antecedentes conservados.
+
+## Fortalecimiento 013.1 — valores intactos
+
+Sin cambios en política/fingerprint o fórmulas. Observaciones financieras se
+validan antes de derivar bloqueo; errores conservan únicamente el estado previo
+auténtico, sin actualizarlo. Replay separa corte efectivo y generación real.
+Detección protectora distingue cruce/evidencia/eligibilidad/autorización; evidencia
+inválida nunca es elegible. MEXC_TICKER permanece bloqueado mientras no exista
+política operativa de frescura aprobada; texto o intervalo no la acreditan.
+Planes sintéticos/históricos solo diagnósticos. STOPPED, PAUSED, bloqueo diario,
+exceso de exposición y excepciones pendientes conservan su comportamiento.
+[Detalles](risk-engine.md), [revisión](risk-013.1-review.md). ADR-014 pendiente.
+
+## Actualización vigente — Prompt 013
+
+La responsable aprobó expresamente risk-v1: capital 50000 USDT, riesgo 1%, SL 4%,
+TP 8%, exposición 50%, pérdida diaria 2%, cierre máximo 86400 s, deslizamiento
+0.05% por lado, comisión OFFICIAL 0% y SENSITIVITY 0.05%. BTCUSDT Spot, long-only,
+una posición, sin recompra, shorts o leverage; estado inicial STOPPED y solo Paper.
+Modelo diario UTC y supervisión futura prevista cada 60 s, sin scheduler actual.
+Si ambos niveles se alcanzan en OHLC sin orden conocido, SL primero.
+
+Implementados configuración inmutable, motor puro, dimensionamiento, protección
+previa y transiciones diarias. [Fórmulas, justificación y límites](risk-engine.md).
+No autoriza ejecución ni nuevas etapas. ADR-014 pendiente de revisión externa.
+Ticker sin frescura aprobada y reglas de mercado sin incremento verificado impiden
+autorizaciones. STOPPED, PAUSED y bloqueo diario bloquean todas las órdenes;
+excepciones para salidas protectoras/voluntarias siguen pendientes. Bloquearlas
+puede mantener exposición. Persistencia operativa de bloqueo/planes pendiente;
+no hay garantía de pérdida máxima. Lo que sigue son antecedentes históricos:
+solo los parámetros expresamente aprobados aquí sustituyen propuestas anteriores.
 
 ## Actualización 011.8 — obligaciones nuevas, sin parámetros aprobados
 

@@ -1,5 +1,27 @@
 # BTCUSDT AI Trading Agent
 
+## Prompt 013.2 — riesgo consolidado
+
+ADR-014 aprobado por la responsable tras revisión independiente de 013.1,
+exclusivamente para arquitectura matemática, planificación y diagnóstico.
+Política risk-v1, Decimal, dimensionamiento/costos/exposición, protección previa,
+estados diarios y correcciones temporales consolidados; código y pruebas intactos.
+Los planes siguen `diagnostic_only=true`, `operational_authorization=false`;
+detecciones protectoras `authorized=false`. APPROVED no basta para operar.
+[Informe y límites](docs/risk-013.2-review.md). 013 consolidado; **014 Paper Trading
+es la siguiente etapa pendiente de autorización**. Ciclo, dashboard y evaluación
+siguen pendientes. Los apartados siguientes conservan antecedentes históricos.
+
+## Prompt 013 — motor de riesgo para revisión externa
+
+Motor puro en `backend/app/risk/`, política aprobada `config/risk.json`, Decimal,
+dimensionamiento con costos, SL/TP previos, exposición y bloqueo diario. Sin ejecución,
+endpoints financieros o cambios de cartera. ADR-014 pendiente de revisión externa;
+no se inicia 014. Frescura del ticker, incremento real del par y excepciones de
+salidas bloqueadas siguen pendientes. [Diseño](docs/risk-engine.md),
+[entrega y verificaciones](docs/risk-013-review.md). Los apartados siguientes
+conservan antecedentes, incluidos parámetros pendientes en su momento histórico.
+
 ## Prompt 012.2 — autenticación y seguridad consolidadas
 
 Login/logout React integrado con sesiones revocables, CSRF y gateway privado con

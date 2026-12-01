@@ -1,0 +1,143 @@
+{
+  "kind": "synthetic diagnostic fixture; no executed or historical trades",
+  "policy": {
+    "policy_id": "risk-v1",
+    "symbol": "BTCUSDT",
+    "market": "SPOT",
+    "base_currency": "BTC",
+    "quote_currency": "USDT",
+    "initial_capital": "50000",
+    "risk_fraction": "0.01",
+    "stop_fraction": "0.04",
+    "target_fraction": "0.08",
+    "exposure_limit": "0.50",
+    "daily_loss_limit": "0.02",
+    "slippage": "0.0005",
+    "official_fee": "0.0000",
+    "sensitivity_fee": "0.0005",
+    "candle_max_age_seconds": 86400,
+    "protective_interval_seconds": 60,
+    "model_frequency": "1d UTC",
+    "max_positions": 1,
+    "direction": "LONG_ONLY",
+    "leverage": "FORBIDDEN",
+    "shorts": "FORBIDDEN",
+    "rebuy": "FORBIDDEN",
+    "initial_status": "STOPPED",
+    "execution": "PAPER_ONLY",
+    "ambiguous_ohlc": "STOP_FIRST"
+  },
+  "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+  "limitations": [
+    "Synthetic quantity lattice and ticker freshness; not verified MEXC rules",
+    "Pure transitions/serialization; no operational persistence or execution",
+    "No guaranteed maximum loss; no external approval of ADR-014"
+  ],
+  "examples": {
+    "RUNNING": {
+      "identity": {
+        "session_id": "00000000-0000-0000-0000-000000000001",
+        "portfolio_id": "00000000-0000-0000-0000-000000000002",
+        "mode": "LIVE_PAPER",
+        "policy_id": "risk-v1",
+        "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+        "scenario": "OFFICIAL",
+        "strategy": "LLM_AGENT"
+      },
+      "plan_id": "d5115cbdc79d98926ecd5b76e70027ed2afcf758a6ea2354debe5bc97ad58ef4",
+      "reason": "STOP_LOSS",
+      "configured_level": "57628.800000",
+      "observed_price": "57628.800000",
+      "acquired_at": "2026-11-30T01:00:00Z",
+      "effective_at": "2026-11-30T01:00:00Z",
+      "agent_status": "RUNNING",
+      "daily_locked": false,
+      "eligible": true,
+      "rejection_codes": [],
+      "crossing": "POINT",
+      "possible_adverse_gap": false,
+      "authorized": false
+    },
+    "RUNNING_DAILY_LOCK": {
+      "identity": {
+        "session_id": "00000000-0000-0000-0000-000000000001",
+        "portfolio_id": "00000000-0000-0000-0000-000000000002",
+        "mode": "LIVE_PAPER",
+        "policy_id": "risk-v1",
+        "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+        "scenario": "OFFICIAL",
+        "strategy": "LLM_AGENT"
+      },
+      "plan_id": "d5115cbdc79d98926ecd5b76e70027ed2afcf758a6ea2354debe5bc97ad58ef4",
+      "reason": "STOP_LOSS",
+      "configured_level": "57628.800000",
+      "observed_price": "57628.800000",
+      "acquired_at": "2026-11-30T01:00:00Z",
+      "effective_at": "2026-11-30T01:00:00Z",
+      "agent_status": "RUNNING",
+      "daily_locked": true,
+      "eligible": false,
+      "rejection_codes": [
+        "DAILY_LOSS_LIMIT",
+        "PROTECTIVE_EXIT_BLOCKED"
+      ],
+      "crossing": "POINT",
+      "possible_adverse_gap": false,
+      "authorized": false
+    },
+    "STOPPED": {
+      "identity": {
+        "session_id": "00000000-0000-0000-0000-000000000001",
+        "portfolio_id": "00000000-0000-0000-0000-000000000002",
+        "mode": "LIVE_PAPER",
+        "policy_id": "risk-v1",
+        "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+        "scenario": "OFFICIAL",
+        "strategy": "LLM_AGENT"
+      },
+      "plan_id": "d5115cbdc79d98926ecd5b76e70027ed2afcf758a6ea2354debe5bc97ad58ef4",
+      "reason": "STOP_LOSS",
+      "configured_level": "57628.800000",
+      "observed_price": "57628.800000",
+      "acquired_at": "2026-11-30T01:00:00Z",
+      "effective_at": "2026-11-30T01:00:00Z",
+      "agent_status": "STOPPED",
+      "daily_locked": false,
+      "eligible": false,
+      "rejection_codes": [
+        "AGENT_NOT_RUNNING",
+        "PROTECTIVE_EXIT_BLOCKED"
+      ],
+      "crossing": "POINT",
+      "possible_adverse_gap": false,
+      "authorized": false
+    },
+    "PAUSED": {
+      "identity": {
+        "session_id": "00000000-0000-0000-0000-000000000001",
+        "portfolio_id": "00000000-0000-0000-0000-000000000002",
+        "mode": "LIVE_PAPER",
+        "policy_id": "risk-v1",
+        "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+        "scenario": "OFFICIAL",
+        "strategy": "LLM_AGENT"
+      },
+      "plan_id": "d5115cbdc79d98926ecd5b76e70027ed2afcf758a6ea2354debe5bc97ad58ef4",
+      "reason": "STOP_LOSS",
+      "configured_level": "57628.800000",
+      "observed_price": "57628.800000",
+      "acquired_at": "2026-11-30T01:00:00Z",
+      "effective_at": "2026-11-30T01:00:00Z",
+      "agent_status": "PAUSED",
+      "daily_locked": false,
+      "eligible": false,
+      "rejection_codes": [
+        "AGENT_NOT_RUNNING",
+        "PROTECTIVE_EXIT_BLOCKED"
+      ],
+      "crossing": "POINT",
+      "possible_adverse_gap": false,
+      "authorized": false
+    }
+  }
+}

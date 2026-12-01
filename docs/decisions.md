@@ -1,5 +1,41 @@
 # Decisiones
 
+## ADR-014 — Política risk-v1 y motor determinista (Prompt 013)
+
+**Estado: aprobado para arquitectura matemática, planificación y diagnóstico
+(Prompt 013.2), tras revisión externa satisfactoria de 013.1 comunicada por la
+responsable. Parámetros aprobados expresamente en Prompt 013.** La rúbrica exige tamaño, SL/TP
+previos, costos y límites justificados. Se implementa motor puro e independiente,
+configuración inmutable versionada, Decimal local, dos escenarios, estados diarios
+explícitos y separación entre propuesta, detección protectora, elegibilidad y plan.
+[Valores, fórmulas, contratos y justificación](risk-engine.md).
+
+El presupuesto incorpora compra, venta al stop, comisión y slippage. Se redondea
+solo cantidad hacia abajo y se revalida exposición tras costos. Metadatos MEXC
+no prueban incremento: se bloquea sin inventarlo. No se elige señal ni se cambia
+la referencia LSTM+SMA20. Aprobación matemática y diagnóstica no autoriza operar
+ni aprueba el diseño de integración operativa. Esta decisión sustituye únicamente
+los parámetros financieros correspondientes de ADR-004/005; reintentos y otras
+convenciones pendientes no se aprueban por asociación.
+
+La revisión confirma las cuatro correcciones 013.1 y los 15 campos financieros
+exactos de cada escenario. Se aprueban además separación de relojes, valoración
+previa a pérdida diaria y separación detección/evidencia/elegibilidad/autorización.
+Se conservan diagnostic_only=true, operational_authorization=false y authorized=false
+para detecciones. APPROVED diagnóstico no basta para ejecutar ni modificar cartera.
+Limitación puntual comunicada: adquisición un segundo anterior al plan puede
+seguir elegible en diagnóstico; debe resolverse con apertura efectiva y procedencia
+de observaciones antes de protección operativa, sin modificar funcionalidad aquí.
+[Informe, procedencia y límites completos](risk-013.2-review.md).
+
+Consecuencias: no hay broker, endpoints, scheduler, migraciones o cambios de cartera.
+STOPPED/PAUSED/bloqueo diario impiden órdenes incluso protectoras, con intención
+visible. Excepciones y prioridad definitiva pendientes; bloquear salidas puede
+mantener exposición. Pendientes frescura del ticker, precio ejecutable de gaps,
+persistencia/recuperación de planes y bloqueos, monitor, reconciliación y revalidación
+transaccional (014/015), valoración final y rentabilidad (017). No se inicia 014.
+Los ADR anteriores conservan su contexto histórico y aprobaciones delimitadas.
+
 ## ADR-013 — autenticación local y gateway privado (Prompt 012)
 
 **Estado: aprobado en el alcance local actual (Prompt 012.2).** Contexto: un administrador,

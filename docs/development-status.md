@@ -1,5 +1,43 @@
 # Estado de desarrollo
 
+## Prompt 013.2 — motor de riesgo consolidado
+
+ADR-014 aprobado por la responsable tras revisión independiente satisfactoria
+de 013.1 para arquitectura matemática y diagnóstica. Código, pruebas, política,
+fórmulas y evidencias anteriores conservados. La revisión independiente comunicó
+175 pruebas de riesgo (0.88 s), 175 con -O (0.80 s), 1125 de regresión compatible
+(18.10 s), excluyendo 76 forecasting por dependencias; no son ejecuciones de Codex.
+Los tres pases completos de 1201 anteriores son del entorno oficial Windows.
+Resultados nuevos de consolidación en [informe 013.2](risk-013.2-review.md).
+013 consolidado; **014 Paper Trading siguiente etapa pendiente de autorización**.
+Planes/detecciones siguen sin autorización operativa. Persistencia, temporalidad
+de apertura/protección, broker, ciclo, dashboard y evaluación pendientes; no se
+aprueban excepciones ni puntos académicos. Se conservan los antecedentes siguientes.
+
+## Prompt 013.1 — correcciones bajo revisión externa
+
+La revisión externa comunicó 309 archivos/CRC/SHA correctos; 136 pruebas de riesgo
+y 136 con -O, 1086 de regresión compatible; 76 forecasting excluidas por versiones
+de Scikit-learn. Son resultados independientes distintos de las 1162 oficiales 013.
+Dimensionamiento/costos/exposición satisfactorios, con cuatro hallazgos corregidos:
+dominios temporales replay, valoración antes de derivar bloqueo, evidencia previa
+a elegibilidad protectora y rechazo de frescura operativa MEXC no aprobada.
+[Resultados oficiales nuevos](risk-013.1-review.md). Política, importes originales,
+evidencias previas y archivos protegidos conservados. ADR-014 sigue pendiente;
+sin PaperBroker, operaciones, persistencia operativa, scheduler, endpoints,
+ciclo autónomo, nuevas inferencias LLM/MEXC, backtest o avance a 014.
+
+## Prompt 013 — riesgo implementado, revisión externa pendiente
+
+Autorización expresa del motor y parámetros risk-v1 recibida en Prompt 013.
+Implementados configuración inmutable, contratos internos, cálculos Decimal,
+dimensionamiento/costos/exposición, bloqueo diario puro y detección SL/TP puntual
+y OHLC. Sin ejecución o cartera modificada. [Entrega y pruebas](risk-013-review.md).
+ADR-014 pendiente de revisión externa. Sin autorización operativa, nuevas inferencias,
+datos de mercado, instalaciones o Prompt 014. Reglas reales del incremento, frescura
+del ticker y excepciones de salidas bloqueadas pendientes; no hay persistencia
+operativa ni recuperación de bloqueo tras reinicio. Lo que sigue es histórico.
+
 ## Prompt 012.2 — autenticación y seguridad consolidadas
 
 ADR-013 aprobado para el alcance local de 012/012.1 por autorización expresa de

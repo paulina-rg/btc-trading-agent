@@ -1,0 +1,233 @@
+{
+  "kind": "synthetic diagnostic fixtures; no financial execution or backtest",
+  "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+  "operational_authorization": false,
+  "protections": {
+    "SL_valid": {
+      "identity": {
+        "session_id": "00000000-0000-0000-0000-000000000001",
+        "portfolio_id": "00000000-0000-0000-0000-000000000002",
+        "mode": "LIVE_PAPER",
+        "policy_id": "risk-v1",
+        "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+        "scenario": "OFFICIAL",
+        "strategy": "LLM_AGENT"
+      },
+      "plan_id": "c2cce2e4891e30ae8d3d2a378a580b394081713dd422d48a95dbca5799d984a3",
+      "reason": "STOP_LOSS",
+      "configured_level": "57628.800000",
+      "observed_price": "57000",
+      "acquired_at": "2026-11-30T01:00:00Z",
+      "effective_at": "2026-11-30T01:00:00Z",
+      "agent_status": "RUNNING",
+      "daily_locked": false,
+      "eligible": true,
+      "condition_detected": true,
+      "evidence_valid": true,
+      "rejection_codes": [],
+      "crossing": "POINT",
+      "possible_adverse_gap": false,
+      "authorized": false
+    },
+    "SL_stale": {
+      "identity": {
+        "session_id": "00000000-0000-0000-0000-000000000001",
+        "portfolio_id": "00000000-0000-0000-0000-000000000002",
+        "mode": "LIVE_PAPER",
+        "policy_id": "risk-v1",
+        "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+        "scenario": "OFFICIAL",
+        "strategy": "LLM_AGENT"
+      },
+      "plan_id": "c2cce2e4891e30ae8d3d2a378a580b394081713dd422d48a95dbca5799d984a3",
+      "reason": "STOP_LOSS",
+      "configured_level": "57628.800000",
+      "observed_price": "57000",
+      "acquired_at": "2026-11-30T00:50:00Z",
+      "effective_at": "2026-11-30T01:00:00Z",
+      "agent_status": "RUNNING",
+      "daily_locked": false,
+      "eligible": false,
+      "condition_detected": true,
+      "evidence_valid": false,
+      "rejection_codes": [
+        "STALE_EXECUTION_QUOTE",
+        "PROTECTIVE_EXIT_BLOCKED"
+      ],
+      "crossing": "POINT",
+      "possible_adverse_gap": false,
+      "authorized": false
+    },
+    "SL_future": {
+      "identity": {
+        "session_id": "00000000-0000-0000-0000-000000000001",
+        "portfolio_id": "00000000-0000-0000-0000-000000000002",
+        "mode": "LIVE_PAPER",
+        "policy_id": "risk-v1",
+        "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+        "scenario": "OFFICIAL",
+        "strategy": "LLM_AGENT"
+      },
+      "plan_id": "c2cce2e4891e30ae8d3d2a378a580b394081713dd422d48a95dbca5799d984a3",
+      "reason": "STOP_LOSS",
+      "configured_level": "57628.800000",
+      "observed_price": "57000",
+      "acquired_at": "2026-11-30T01:00:01Z",
+      "effective_at": "2026-11-30T01:00:00Z",
+      "agent_status": "RUNNING",
+      "daily_locked": false,
+      "eligible": false,
+      "condition_detected": true,
+      "evidence_valid": false,
+      "rejection_codes": [
+        "FUTURE_PRICE",
+        "PROTECTIVE_EXIT_BLOCKED"
+      ],
+      "crossing": "POINT",
+      "possible_adverse_gap": false,
+      "authorized": false
+    },
+    "SL_unverified": {
+      "identity": {
+        "session_id": "00000000-0000-0000-0000-000000000001",
+        "portfolio_id": "00000000-0000-0000-0000-000000000002",
+        "mode": "LIVE_PAPER",
+        "policy_id": "risk-v1",
+        "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+        "scenario": "OFFICIAL",
+        "strategy": "LLM_AGENT"
+      },
+      "plan_id": "c2cce2e4891e30ae8d3d2a378a580b394081713dd422d48a95dbca5799d984a3",
+      "reason": "STOP_LOSS",
+      "configured_level": "57628.800000",
+      "observed_price": "57000",
+      "acquired_at": "2026-11-30T01:00:00Z",
+      "effective_at": "2026-11-30T01:00:00Z",
+      "agent_status": "RUNNING",
+      "daily_locked": false,
+      "eligible": false,
+      "condition_detected": true,
+      "evidence_valid": false,
+      "rejection_codes": [
+        "TICKER_FRESHNESS_UNVERIFIED",
+        "PROTECTIVE_EXIT_BLOCKED"
+      ],
+      "crossing": "POINT",
+      "possible_adverse_gap": false,
+      "authorized": false
+    },
+    "TP_valid": {
+      "identity": {
+        "session_id": "00000000-0000-0000-0000-000000000001",
+        "portfolio_id": "00000000-0000-0000-0000-000000000002",
+        "mode": "LIVE_PAPER",
+        "policy_id": "risk-v1",
+        "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+        "scenario": "OFFICIAL",
+        "strategy": "LLM_AGENT"
+      },
+      "plan_id": "c2cce2e4891e30ae8d3d2a378a580b394081713dd422d48a95dbca5799d984a3",
+      "reason": "TAKE_PROFIT",
+      "configured_level": "64832.400000",
+      "observed_price": "65000",
+      "acquired_at": "2026-11-30T01:00:00Z",
+      "effective_at": "2026-11-30T01:00:00Z",
+      "agent_status": "RUNNING",
+      "daily_locked": false,
+      "eligible": true,
+      "condition_detected": true,
+      "evidence_valid": true,
+      "rejection_codes": [],
+      "crossing": "POINT",
+      "possible_adverse_gap": false,
+      "authorized": false
+    },
+    "TP_stale": {
+      "identity": {
+        "session_id": "00000000-0000-0000-0000-000000000001",
+        "portfolio_id": "00000000-0000-0000-0000-000000000002",
+        "mode": "LIVE_PAPER",
+        "policy_id": "risk-v1",
+        "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+        "scenario": "OFFICIAL",
+        "strategy": "LLM_AGENT"
+      },
+      "plan_id": "c2cce2e4891e30ae8d3d2a378a580b394081713dd422d48a95dbca5799d984a3",
+      "reason": "TAKE_PROFIT",
+      "configured_level": "64832.400000",
+      "observed_price": "65000",
+      "acquired_at": "2026-11-30T00:50:00Z",
+      "effective_at": "2026-11-30T01:00:00Z",
+      "agent_status": "RUNNING",
+      "daily_locked": false,
+      "eligible": false,
+      "condition_detected": true,
+      "evidence_valid": false,
+      "rejection_codes": [
+        "STALE_EXECUTION_QUOTE",
+        "PROTECTIVE_EXIT_BLOCKED"
+      ],
+      "crossing": "POINT",
+      "possible_adverse_gap": false,
+      "authorized": false
+    },
+    "TP_future": {
+      "identity": {
+        "session_id": "00000000-0000-0000-0000-000000000001",
+        "portfolio_id": "00000000-0000-0000-0000-000000000002",
+        "mode": "LIVE_PAPER",
+        "policy_id": "risk-v1",
+        "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+        "scenario": "OFFICIAL",
+        "strategy": "LLM_AGENT"
+      },
+      "plan_id": "c2cce2e4891e30ae8d3d2a378a580b394081713dd422d48a95dbca5799d984a3",
+      "reason": "TAKE_PROFIT",
+      "configured_level": "64832.400000",
+      "observed_price": "65000",
+      "acquired_at": "2026-11-30T01:00:01Z",
+      "effective_at": "2026-11-30T01:00:00Z",
+      "agent_status": "RUNNING",
+      "daily_locked": false,
+      "eligible": false,
+      "condition_detected": true,
+      "evidence_valid": false,
+      "rejection_codes": [
+        "FUTURE_PRICE",
+        "PROTECTIVE_EXIT_BLOCKED"
+      ],
+      "crossing": "POINT",
+      "possible_adverse_gap": false,
+      "authorized": false
+    },
+    "TP_unverified": {
+      "identity": {
+        "session_id": "00000000-0000-0000-0000-000000000001",
+        "portfolio_id": "00000000-0000-0000-0000-000000000002",
+        "mode": "LIVE_PAPER",
+        "policy_id": "risk-v1",
+        "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+        "scenario": "OFFICIAL",
+        "strategy": "LLM_AGENT"
+      },
+      "plan_id": "c2cce2e4891e30ae8d3d2a378a580b394081713dd422d48a95dbca5799d984a3",
+      "reason": "TAKE_PROFIT",
+      "configured_level": "64832.400000",
+      "observed_price": "65000",
+      "acquired_at": "2026-11-30T01:00:00Z",
+      "effective_at": "2026-11-30T01:00:00Z",
+      "agent_status": "RUNNING",
+      "daily_locked": false,
+      "eligible": false,
+      "condition_detected": true,
+      "evidence_valid": false,
+      "rejection_codes": [
+        "TICKER_FRESHNESS_UNVERIFIED",
+        "PROTECTIVE_EXIT_BLOCKED"
+      ],
+      "crossing": "POINT",
+      "possible_adverse_gap": false,
+      "authorized": false
+    }
+  }
+}

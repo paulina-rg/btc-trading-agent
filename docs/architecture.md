@@ -1,5 +1,27 @@
 # Arquitectura objetivo
 
+## Consolidación 013.2 — riesgo matemático y diagnóstico aprobado
+
+ADR-014 aprobado tras revisión externa satisfactoria de 013.1. Motor puro,
+contratos internos, observación financiera independiente y separación de relojes
+consolidados, conservando código y pruebas byte por byte. La frontera mantiene
+planes diagnósticos y autorización operativa false; no cambia FastAPI/React/SQLite.
+Persistencia de planes/bloqueos, apertura efectiva, observaciones posteriores a
+apertura, reconciliación, revalidación transaccional y separación de salidas
+intradiarias/ciclos diarios deberán resolverse en 014/015. [Límites](risk-013.2-review.md).
+013 consolidado; 014 Paper Trading siguiente etapa pendiente de autorización.
+
+## Prompt 013 — motor puro independiente
+
+`app/risk/{config,types,market,daily,protection,engine}.py` recibe contratos explícitos,
+revalida entradas y produce RiskAssessment/OrderPlan y RiskValidation público.
+No depende de FastAPI, HTTPX, Ollama, scheduler, sesiones administrativas o SQLite;
+adaptadores leen SymbolRules/Ticker sin red. Configuración fija del backend, sin
+overrides del LLM/HTTP/UI. Sin ejecución o cambios en módulos aprobados.
+[Diseño, idempotencia y límites](risk-engine.md). Persistencia y revalidación
+transaccional, PaperBroker y monitor quedan pendientes de 014/015.
+ADR-014 pendiente de revisión externa. Los estados que siguen son históricos.
+
 ## Prompts 012/012.1 — frontera consolidada en 012.2
 
 Implementación aprobada bajo ADR-013 para el alcance local actual. Configuración

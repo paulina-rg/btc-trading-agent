@@ -1,0 +1,162 @@
+{
+  "kind": "synthetic diagnostic fixtures; no financial execution or backtest",
+  "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+  "operational_authorization": false,
+  "all_financial_fields_exactly_equal": true,
+  "scenarios": {
+    "OFFICIAL": {
+      "quantity": {
+        "original": "0.205760",
+        "current": "0.205760",
+        "exactly_equal": true
+      },
+      "reference_price": {
+        "original": "60000",
+        "current": "60000",
+        "exactly_equal": true
+      },
+      "execution_price": {
+        "original": "60030.0000",
+        "current": "60030.0000",
+        "exactly_equal": true
+      },
+      "gross": {
+        "original": "12351.7728000000",
+        "current": "12351.7728000000",
+        "exactly_equal": true
+      },
+      "commission": {
+        "original": "0E-14",
+        "current": "0E-14",
+        "exactly_equal": true
+      },
+      "slippage_cost": {
+        "original": "6.1728000000",
+        "current": "6.1728000000",
+        "exactly_equal": true
+      },
+      "cash_flow": {
+        "original": "12351.77280000000000",
+        "current": "12351.77280000000000",
+        "exactly_equal": true
+      },
+      "remaining_cash": {
+        "original": "37648.22720000000000",
+        "current": "37648.22720000000000",
+        "exactly_equal": true
+      },
+      "position_market_value": {
+        "original": "12345.600000",
+        "current": "12345.600000",
+        "exactly_equal": true
+      },
+      "post_cost_equity": {
+        "original": "49993.82720000000000",
+        "current": "49993.82720000000000",
+        "exactly_equal": true
+      },
+      "exposure": {
+        "original": "0.2469424865316172473388874696914582286670783228214222415042471483359449624212806816278310455095544276",
+        "current": "0.2469424865316172473388874696914582286670783228214222415042471483359449624212806816278310455095544276",
+        "exactly_equal": true
+      },
+      "risk_budget": {
+        "original": "500.00",
+        "current": "500.00",
+        "exactly_equal": true
+      },
+      "estimated_loss": {
+        "original": "499.99976294400000000000",
+        "current": "499.99976294400000000000",
+        "exactly_equal": true
+      },
+      "estimated_profit": {
+        "original": "981.47186668800000000000",
+        "current": "981.47186668800000000000",
+        "exactly_equal": true
+      },
+      "net_reward_risk": {
+        "original": "1.962944664031620553359683794466403162055335968379446640316205533596837944664031620553359683794466403",
+        "current": "1.962944664031620553359683794466403162055335968379446640316205533596837944664031620553359683794466403",
+        "exactly_equal": true
+      }
+    },
+    "SENSITIVITY": {
+      "quantity": {
+        "original": "0.200897",
+        "current": "0.200897",
+        "exactly_equal": true
+      },
+      "reference_price": {
+        "original": "60000",
+        "current": "60000",
+        "exactly_equal": true
+      },
+      "execution_price": {
+        "original": "60030.0000",
+        "current": "60030.0000",
+        "exactly_equal": true
+      },
+      "gross": {
+        "original": "12059.8469100000",
+        "current": "12059.8469100000",
+        "exactly_equal": true
+      },
+      "commission": {
+        "original": "6.02992345500000",
+        "current": "6.02992345500000",
+        "exactly_equal": true
+      },
+      "slippage_cost": {
+        "original": "6.0269100000",
+        "current": "6.0269100000",
+        "exactly_equal": true
+      },
+      "cash_flow": {
+        "original": "12065.87683345500000",
+        "current": "12065.87683345500000",
+        "exactly_equal": true
+      },
+      "remaining_cash": {
+        "original": "37934.12316654500000",
+        "current": "37934.12316654500000",
+        "exactly_equal": true
+      },
+      "position_market_value": {
+        "original": "12053.820000",
+        "current": "12053.820000",
+        "exactly_equal": true
+      },
+      "post_cost_equity": {
+        "original": "49987.94316654500000",
+        "current": "49987.94316654500000",
+        "exactly_equal": true
+      },
+      "exposure": {
+        "original": "0.2411345463813193308018930095122883678325378137550086789562851098559005794467085392181055806981416711",
+        "current": "0.2411345463813193308018930095122883678325378137550086789562851098559005794467085392181055806981416711",
+        "exactly_equal": true
+      },
+      "risk_budget": {
+        "original": "500.00",
+        "current": "500.00",
+        "exactly_equal": true
+      },
+      "estimated_loss": {
+        "original": "499.99835852534160000000",
+        "current": "499.99835852534160000000",
+        "exactly_equal": true
+      },
+      "estimated_profit": {
+        "original": "945.73645084086570000000",
+        "current": "945.73645084086570000000",
+        "exactly_equal": true
+      },
+      "net_reward_risk": {
+        "original": "1.891479111311787622504327087276916219486075172649335162576917956109731460095282751274971200991033233",
+        "current": "1.891479111311787622504327087276916219486075172649335162576917956109731460095282751274971200991033233",
+        "exactly_equal": true
+      }
+    }
+  }
+}

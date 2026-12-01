@@ -1,0 +1,309 @@
+{
+  "kind": "offline synthetic verification; no execution or new market/LLM calls",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "disk_initial": {
+    "C:/": 5218177024,
+    "D:/": 298024046592
+  },
+  "checks": [
+    {
+      "name": "pytest-normal",
+      "exit_code": 0,
+      "seconds": 55.132,
+      "summary": [
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "1201 passed, 3 warnings in 52.97s"
+      ]
+    },
+    {
+      "name": "pytest-invalid-env",
+      "exit_code": 0,
+      "seconds": 59.973,
+      "summary": [
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "1201 passed, 3 warnings in 57.73s"
+      ]
+    },
+    {
+      "name": "pytest-invalid-prefix",
+      "exit_code": 0,
+      "seconds": 55.63,
+      "summary": [
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "1201 passed, 3 warnings in 53.28s"
+      ]
+    },
+    {
+      "name": "pytest-risk-optimized",
+      "exit_code": 0,
+      "seconds": 2.793,
+      "summary": [
+        "============================== warnings summary ===============================",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "175 passed, 3 warnings in 0.95s"
+      ]
+    },
+    {
+      "name": "ruff-check",
+      "exit_code": 0,
+      "seconds": 0.113,
+      "summary": [
+        "All checks passed!"
+      ]
+    },
+    {
+      "name": "ruff-format",
+      "exit_code": 0,
+      "seconds": 0.134,
+      "summary": []
+    },
+    {
+      "name": "pip-check",
+      "exit_code": 0,
+      "seconds": 0.759,
+      "summary": []
+    },
+    {
+      "name": "forecasting-parity",
+      "exit_code": 0,
+      "seconds": 6.507,
+      "summary": []
+    },
+    {
+      "name": "diff-check",
+      "exit_code": 0,
+      "seconds": 0.042,
+      "summary": [
+        "warning: in the working copy of 'docs/architecture.md', CRLF will be replaced by LF the next time Git touches it",
+        "warning: in the working copy of 'docs/decisions.md', CRLF will be replaced by LF the next time Git touches it",
+        "warning: in the working copy of 'docs/development-status.md', CRLF will be replaced by LF the next time Git touches it",
+        "warning: in the working copy of 'docs/traceability.md', CRLF will be replaced by LF the next time Git touches it"
+      ]
+    }
+  ],
+  "versions": {
+    "pydantic": "2.14.4",
+    "pytest": "9.2.0",
+    "ruff": "0.17.6",
+    "SQLAlchemy": "2.0.58",
+    "alembic": "1.20.1",
+    "torch": "2.10.0+cpu",
+    "scikit-learn": "1.6.1"
+  },
+  "parity": {
+    "verified": true,
+    "diagnostic_version": "010.1",
+    "recorded_at": "2026-12-01T02:07:00.136845+00:00",
+    "scope": "Single historical window inference parity; no training, scaler refit, backtesting, TE evaluation or trading.",
+    "versions": {
+      "torch": "2.10.0+cpu",
+      "numpy": "2.3.5",
+      "scikit-learn": "1.6.1",
+      "joblib": "1.5.3",
+      "scipy": "1.18.1",
+      "threadpoolctl": "3.8.0"
+    },
+    "python": "3.12.10",
+    "device": "cpu",
+    "torch_cuda_version": null,
+    "cuda_available": false,
+    "load_ms": 9.049199987202883,
+    "input": {
+      "shape": [
+        1,
+        20,
+        1
+      ],
+      "dtype": "torch.float32",
+      "device": "cpu"
+    },
+    "returns_max_abs_difference": 1.693523793422358e-16,
+    "scaled_tensor_equal": true,
+    "prediction_original_returns": {
+      "prediction_id": "73ac6eef-3939-4909-97cc-1195b3b9b981",
+      "symbol": "BTCUSDT",
+      "observed_candle_date": "2026-11-18",
+      "target_date": "2026-11-19",
+      "predicted_return": 0.0018271446072806914,
+      "model_version": "lstm-v1",
+      "generated_at": "2026-12-01T02:07:00.162450Z",
+      "inference_ms": 4,
+      "seed_predictions": {
+        "seed_101": 0.002219266025349498,
+        "seed_202": 0.0016888872487470508,
+        "seed_303": 0.0015732805477455258
+      }
+    },
+    "prediction_market_snapshot": {
+      "prediction_id": "41a08479-3553-41a4-b189-faafb1d0afca",
+      "symbol": "BTCUSDT",
+      "observed_candle_date": "2026-11-18",
+      "target_date": "2026-11-19",
+      "predicted_return": 0.0018271446072806914,
+      "model_version": "lstm-v1",
+      "generated_at": "2026-12-01T02:07:00.163450Z",
+      "inference_ms": 1,
+      "seed_predictions": {
+        "seed_101": 0.002219266025349498,
+        "seed_202": 0.0016888872487470508,
+        "seed_303": 0.0015732805477455258
+      }
+    },
+    "absolute_tolerance": 1e-08,
+    "relative_tolerance": 0,
+    "absolute_errors": {
+      "seed_101": 2.3283064365386963e-10,
+      "seed_202": 0.0,
+      "seed_303": 0.0,
+      "ensemble": 7.761021447900973e-11
+    },
+    "notebook_parity_verified": true,
+    "hashes_verified": true,
+    "scalers": {
+      "X": {
+        "mean": [
+          0.0016694318524739045
+        ],
+        "variance": [
+          0.0015258069950749985
+        ],
+        "scale": [
+          0.0390615795261149
+        ],
+        "n_samples_seen": 45300,
+        "n_features_in": 1
+      },
+      "y": {
+        "mean": [
+          0.0016396414805148454
+        ],
+        "variance": [
+          0.0015060023646789086
+        ],
+        "scale": [
+          0.038807246290852804
+        ],
+        "n_samples_seen": 2265,
+        "n_features_in": 1
+      }
+    },
+    "persistence": {
+      "verified": true,
+      "prediction_correspondence": {
+        "metadata_equal": true,
+        "absolute_errors": {
+          "seed_101": 0.0,
+          "seed_202": 0.0,
+          "seed_303": 0.0,
+          "ensemble": 0.0
+        },
+        "absolute_tolerance": 1e-08,
+        "relative_tolerance": 0,
+        "matches_certified": true
+      },
+      "roundtrip_equal": true,
+      "candles": {
+        "original_count": 21,
+        "recovered_count": 21,
+        "full_contracts_equal": true
+      },
+      "integrity_check": [
+        "ok"
+      ],
+      "foreign_key_check": [],
+      "operational_records": 0,
+      "alembic_check": "No new upgrade operations detected."
+    }
+  },
+  "evaluators": {
+    "compatibility": 0,
+    "known": 0,
+    "new": 0
+  },
+  "protected_count": 129,
+  "protected_identical_to_head": true,
+  "experiment_hashes": {
+    "backend/app/llm/grounded_reasons.py": true,
+    "backend/app/llm/assessment_grounded.py": true,
+    "backend/app/llm/config.py": true,
+    "backend/app/llm/service.py": true,
+    "backend/app/llm/diagnostics.py": true,
+    "backend/tests/unit/test_llm_grounded.py": true,
+    "backend/tests/fixtures/llm_rubric_011_7.json": true,
+    "backend/tests/fixtures/llm_validation_011_1.json": true,
+    "backend/tests/fixtures/llm_validation_011_2.json": true,
+    "config/llm-qwen3-4b-2048-grounded-v1.json": true,
+    "scripts/run-llm-0117.ps1": true,
+    "docs/evidence/llm-011.7-options-preflight.json": true
+  },
+  "tracked_bytes_unchanged_during_verification": true,
+  "backup_ref_intact": true,
+  "disk_final": {
+    "C:/": 5215956992,
+    "D:/": 297915150336
+  },
+  "verified": true,
+  "closure": {
+    "changed_from_013": [
+      "backend/app/risk/engine.py",
+      "backend/app/risk/protection.py",
+      "backend/app/risk/types.py",
+      "backend/tests/unit/test_risk.py",
+      "docs/development-status.md",
+      "docs/evaluation-protocol.md",
+      "docs/risk-engine.md",
+      "docs/risk-policy.md",
+      "docs/traceability.md"
+    ],
+    "original_files_unchanged": 300,
+    "original_files_removed": 0,
+    "previous_evidence_byte_identical": true,
+    "policy_bytes_identical": true,
+    "original_zip_sha256_verified": true,
+    "git_head_unchanged": true,
+    "index_empty": true,
+    "disk_free_bytes": {
+      "C:/": 3877339136,
+      "D:/": 297512546304
+    },
+    "disk_floor_c_met": false,
+    "disk_deviation": "Below 4 GiB in C after successful tests; only documentation and archive in D, no installs/downloads or unauthorized cleanup"
+  },
+  "implementation_sha256": {
+    "backend/app/risk/config.py": "8a94d3554cc063c2f290f4346487419080bbd2eccae0a5daabf3e2e411fcc039",
+    "backend/app/risk/daily.py": "6ac48597c64d5fdc019cf16969b98366e0f4021f9aabf75baeb2dac20071e0c7",
+    "backend/app/risk/engine.py": "e5d959042efe6145de43bc6d9b891f6b030664866346adb4562e8eb9cbae79b5",
+    "backend/app/risk/market.py": "5e00b45b46053eff6517146bb74c8df3d77d2c49d1a1f4be4ce0e3b61a5b2c1d",
+    "backend/app/risk/observation.py": "b0938ac608e5df6dbcca5be2375d83a8f0d2522fe0e69747cab5534dd094c40f",
+    "backend/app/risk/protection.py": "6f5721a8547aa75995ee39154f9ec9a3b9490ff83a43d6339f229d2bc69b407b",
+    "backend/app/risk/types.py": "76183cf8215a3e48c6e8701550487f77c5a6cf29aa4df6ceef58f356ca314da9",
+    "backend/app/risk/__init__.py": "4801c2e7fc1bb1bfa30d75f915e2ccd41c40b025b968140dc7c328c8badb9db6",
+    "backend/tests/unit/test_risk.py": "e858d0884d9972449841d1eb751bfd237a6feea14898b5a805fdcf36a4f2ddc1",
+    "backend/tests/unit/test_risk_revision.py": "cfc21e3caf617c0020a7ae1850e6d8584b3a2b6e7a53d7dd1738157c0ad670e0",
+    "config/risk.json": "bb183d62f1dda2ee1efd62fe19ae3ac8327e2b618f16acb5e153a293253e1b0c"
+  },
+  "script_checks": [
+    {
+      "arguments": [
+        "check"
+      ],
+      "exit_code": 0,
+      "output": "All checks passed!"
+    },
+    {
+      "arguments": [
+        "format",
+        "--check"
+      ],
+      "exit_code": 0,
+      "output": "4 files already formatted"
+    }
+  ]
+}

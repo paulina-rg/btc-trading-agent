@@ -1,5 +1,43 @@
 # Evaluación prevista
 
+## Consolidación 013.2 — arquitectura diagnóstica aprobada
+
+ADR-014 aprobado tras revisión externa de 013.1. Política, fórmulas y los 15 campos
+de ambos ejemplos conservados; son diagnósticos sintéticos, sin rentabilidad.
+No se habilita replay financiero, Paper o ciclo. Antes de integración operativa
+de protección deben comprobarse apertura efectiva y ausencia de observaciones
+anteriores: la elegibilidad diagnóstica actual no demuestra ese requisito.
+Frescura real, reglas vigentes, gaps, PAUSED, salidas durante bloqueo y prioridad
+humana/protectora siguen pendientes. Evaluación fuera de muestra en 017, sin
+ajustar con TE. [Informe y límites](risk-013.2-review.md).
+
+## Corrección temporal 013.1
+
+En replay se separa el corte efectivo de datos históricos de generated_at real
+y del procesamiento real opcional; se comprueba causalidad efectiva y cronología
+real por separado. No se cambia Prediction ni se usa generación histórica ficticia.
+La procedencia integral de ventanas permanece pendiente de 017: esto no demuestra
+ausencia de leakage del pipeline completo ni constituye un backtest. Observación
+financiera válida precede a nuevos estados diarios; cruces protectores con evidencia
+inválida son diagnósticos no elegibles. Escenarios y ejemplos financieros 013
+se conservan; fixtures/reglas históricas no certifican mercado real. Frescura
+operativa MEXC y excepciones protectoras siguen pendientes. [Corrección](risk-013.1-review.md).
+
+## Actualización vigente — Prompt 013
+
+Parámetros aprobados: OFFICIAL capital 50000 USDT, comisión 0%; SENSITIVITY mismo
+capital y comisión 0.05% por lado; ambos con slippage adverso 0.05% por lado y
+misma política risk-v1. Escenario fijado por contexto, sin selección del LLM o
+mezcla dentro de posición. [Fórmulas y límites](risk-engine.md). No se realiza
+evaluación/backtest ni se justifican valores con rentabilidad observada.
+Ambos niveles intravela sin orden conocido: SL primero; apertura cruzada se
+distingue, sin fijar precio ejecutable de gaps. Supervisión puntual 60 s y OHLC
+no son observaciones idénticas. Persistencia, revalidación, frescura del ticker,
+salidas durante bloqueo/PAUSED, valoración/liquidación final y método Buy & Hold
+siguen pendientes. Sin cambios retrospectivos de avances ni selección con TE.
+Las propuestas numéricas históricas siguientes quedan sustituidas solo por los
+valores expresamente aprobados; no se aprueban otras convenciones pendientes.
+
 ## Actualización 011.8 — rúbrica principal y diseño financiero pendiente
 
 La [rúbrica comunicada](academic-rubric.md) exige resultados con comisiones y

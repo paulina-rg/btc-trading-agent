@@ -1,0 +1,420 @@
+{
+  "kind": "synthetic diagnostic fixture; no executed or historical trades",
+  "policy": {
+    "policy_id": "risk-v1",
+    "symbol": "BTCUSDT",
+    "market": "SPOT",
+    "base_currency": "BTC",
+    "quote_currency": "USDT",
+    "initial_capital": "50000",
+    "risk_fraction": "0.01",
+    "stop_fraction": "0.04",
+    "target_fraction": "0.08",
+    "exposure_limit": "0.50",
+    "daily_loss_limit": "0.02",
+    "slippage": "0.0005",
+    "official_fee": "0.0000",
+    "sensitivity_fee": "0.0005",
+    "candle_max_age_seconds": 86400,
+    "protective_interval_seconds": 60,
+    "model_frequency": "1d UTC",
+    "max_positions": 1,
+    "direction": "LONG_ONLY",
+    "leverage": "FORBIDDEN",
+    "shorts": "FORBIDDEN",
+    "rebuy": "FORBIDDEN",
+    "initial_status": "STOPPED",
+    "execution": "PAPER_ONLY",
+    "ambiguous_ohlc": "STOP_FIRST"
+  },
+  "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+  "limitations": [
+    "Synthetic quantity lattice and ticker freshness; not verified MEXC rules",
+    "Pure transitions/serialization; no operational persistence or execution",
+    "No guaranteed maximum loss; no external approval of ADR-014"
+  ],
+  "examples": {
+    "daily_thresholds": [
+      {
+        "identity": {
+          "session_id": "00000000-0000-0000-0000-000000000001",
+          "portfolio_id": "00000000-0000-0000-0000-000000000002",
+          "mode": "LIVE_PAPER",
+          "policy_id": "risk-v1",
+          "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+          "scenario": "OFFICIAL",
+          "strategy": "LLM_AGENT"
+        },
+        "utc_day": "2026-11-30",
+        "reference_equity": "50000",
+        "reference_at": "2026-11-30T00:00:00Z",
+        "reference_evidence": "synthetic midnight fixture",
+        "observed_equity": "49001",
+        "observed_at": "2026-11-30T01:00:00Z",
+        "loss": "999",
+        "loss_fraction": "0.01998",
+        "locked": false,
+        "activated_at": null
+      },
+      {
+        "identity": {
+          "session_id": "00000000-0000-0000-0000-000000000001",
+          "portfolio_id": "00000000-0000-0000-0000-000000000002",
+          "mode": "LIVE_PAPER",
+          "policy_id": "risk-v1",
+          "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+          "scenario": "OFFICIAL",
+          "strategy": "LLM_AGENT"
+        },
+        "utc_day": "2026-11-30",
+        "reference_equity": "50000",
+        "reference_at": "2026-11-30T00:00:00Z",
+        "reference_evidence": "synthetic midnight fixture",
+        "observed_equity": "49000",
+        "observed_at": "2026-11-30T01:00:00Z",
+        "loss": "1000",
+        "loss_fraction": "0.02",
+        "locked": true,
+        "activated_at": "2026-11-30T01:00:00Z"
+      },
+      {
+        "identity": {
+          "session_id": "00000000-0000-0000-0000-000000000001",
+          "portfolio_id": "00000000-0000-0000-0000-000000000002",
+          "mode": "LIVE_PAPER",
+          "policy_id": "risk-v1",
+          "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+          "scenario": "OFFICIAL",
+          "strategy": "LLM_AGENT"
+        },
+        "utc_day": "2026-11-30",
+        "reference_equity": "50000",
+        "reference_at": "2026-11-30T00:00:00Z",
+        "reference_evidence": "synthetic midnight fixture",
+        "observed_equity": "48000",
+        "observed_at": "2026-11-30T01:00:00Z",
+        "loss": "2000",
+        "loss_fraction": "0.04",
+        "locked": true,
+        "activated_at": "2026-11-30T01:00:00Z"
+      },
+      {
+        "identity": {
+          "session_id": "00000000-0000-0000-0000-000000000001",
+          "portfolio_id": "00000000-0000-0000-0000-000000000002",
+          "mode": "LIVE_PAPER",
+          "policy_id": "risk-v1",
+          "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+          "scenario": "OFFICIAL",
+          "strategy": "LLM_AGENT"
+        },
+        "utc_day": "2026-11-30",
+        "reference_equity": "50000",
+        "reference_at": "2026-11-30T00:00:00Z",
+        "reference_evidence": "synthetic midnight fixture",
+        "observed_equity": "51000",
+        "observed_at": "2026-11-30T01:00:00Z",
+        "loss": "0",
+        "loss_fraction": "0",
+        "locked": false,
+        "activated_at": null
+      }
+    ],
+    "recovery_lock_retained": {
+      "identity": {
+        "session_id": "00000000-0000-0000-0000-000000000001",
+        "portfolio_id": "00000000-0000-0000-0000-000000000002",
+        "mode": "LIVE_PAPER",
+        "policy_id": "risk-v1",
+        "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+        "scenario": "OFFICIAL",
+        "strategy": "LLM_AGENT"
+      },
+      "utc_day": "2026-11-30",
+      "reference_equity": "50000",
+      "reference_at": "2026-11-30T00:00:00Z",
+      "reference_evidence": "synthetic midnight fixture",
+      "observed_equity": "50000",
+      "observed_at": "2026-11-30T01:00:00Z",
+      "loss": "0",
+      "loss_fraction": "0",
+      "locked": true,
+      "activated_at": "2026-11-30T00:00:00Z"
+    },
+    "blocked_cases": {
+      "STOPPED": {
+        "identity": {
+          "session_id": "00000000-0000-0000-0000-000000000001",
+          "portfolio_id": "00000000-0000-0000-0000-000000000002",
+          "mode": "LIVE_PAPER",
+          "policy_id": "risk-v1",
+          "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+          "scenario": "OFFICIAL",
+          "strategy": "LLM_AGENT"
+        },
+        "original_proposal": {
+          "action": "BUY",
+          "symbol": "BTCUSDT",
+          "candle_date": "2026-11-29",
+          "reason": "Synthetic"
+        },
+        "evaluated_action": "BUY",
+        "validation": {
+          "result": "REJECTED",
+          "rejection_codes": [
+            "AGENT_NOT_RUNNING"
+          ],
+          "detail": null,
+          "authorized_quantity": null,
+          "validated_at": "2026-11-30T01:00:00Z"
+        },
+        "plan": null,
+        "checks": [
+          "IDENTITY_PORTFOLIO_POLICY",
+          "DAILY_TEMPORAL_CONTEXT"
+        ],
+        "daily_state": {
+          "identity": {
+            "session_id": "00000000-0000-0000-0000-000000000001",
+            "portfolio_id": "00000000-0000-0000-0000-000000000002",
+            "mode": "LIVE_PAPER",
+            "policy_id": "risk-v1",
+            "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+            "scenario": "OFFICIAL",
+            "strategy": "LLM_AGENT"
+          },
+          "utc_day": "2026-11-30",
+          "reference_equity": "50000",
+          "reference_at": "2026-11-30T00:00:00Z",
+          "reference_evidence": "synthetic midnight fixture",
+          "observed_equity": "50000",
+          "observed_at": "2026-11-30T01:00:00Z",
+          "loss": "0",
+          "loss_fraction": "0",
+          "locked": false,
+          "activated_at": null
+        },
+        "protective_intent": null
+      },
+      "PAUSED": {
+        "identity": {
+          "session_id": "00000000-0000-0000-0000-000000000001",
+          "portfolio_id": "00000000-0000-0000-0000-000000000002",
+          "mode": "LIVE_PAPER",
+          "policy_id": "risk-v1",
+          "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+          "scenario": "OFFICIAL",
+          "strategy": "LLM_AGENT"
+        },
+        "original_proposal": {
+          "action": "BUY",
+          "symbol": "BTCUSDT",
+          "candle_date": "2026-11-29",
+          "reason": "Synthetic"
+        },
+        "evaluated_action": "BUY",
+        "validation": {
+          "result": "REJECTED",
+          "rejection_codes": [
+            "AGENT_NOT_RUNNING"
+          ],
+          "detail": null,
+          "authorized_quantity": null,
+          "validated_at": "2026-11-30T01:00:00Z"
+        },
+        "plan": null,
+        "checks": [
+          "IDENTITY_PORTFOLIO_POLICY",
+          "DAILY_TEMPORAL_CONTEXT"
+        ],
+        "daily_state": {
+          "identity": {
+            "session_id": "00000000-0000-0000-0000-000000000001",
+            "portfolio_id": "00000000-0000-0000-0000-000000000002",
+            "mode": "LIVE_PAPER",
+            "policy_id": "risk-v1",
+            "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+            "scenario": "OFFICIAL",
+            "strategy": "LLM_AGENT"
+          },
+          "utc_day": "2026-11-30",
+          "reference_equity": "50000",
+          "reference_at": "2026-11-30T00:00:00Z",
+          "reference_evidence": "synthetic midnight fixture",
+          "observed_equity": "50000",
+          "observed_at": "2026-11-30T01:00:00Z",
+          "loss": "0",
+          "loss_fraction": "0",
+          "locked": false,
+          "activated_at": null
+        },
+        "protective_intent": null
+      },
+      "UNVERIFIED_RULES": {
+        "identity": {
+          "session_id": "00000000-0000-0000-0000-000000000001",
+          "portfolio_id": "00000000-0000-0000-0000-000000000002",
+          "mode": "LIVE_PAPER",
+          "policy_id": "risk-v1",
+          "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+          "scenario": "OFFICIAL",
+          "strategy": "LLM_AGENT"
+        },
+        "original_proposal": {
+          "action": "BUY",
+          "symbol": "BTCUSDT",
+          "candle_date": "2026-11-29",
+          "reason": "Synthetic"
+        },
+        "evaluated_action": "BUY",
+        "validation": {
+          "result": "REJECTED",
+          "rejection_codes": [
+            "MARKET_RULES_UNVERIFIED"
+          ],
+          "detail": null,
+          "authorized_quantity": null,
+          "validated_at": "2026-11-30T01:00:00Z"
+        },
+        "plan": null,
+        "checks": [
+          "IDENTITY_PORTFOLIO_POLICY",
+          "DAILY_TEMPORAL_CONTEXT",
+          "DAILY_UNLOCKED",
+          "ACTION_QUOTE_PROTECTION"
+        ],
+        "daily_state": {
+          "identity": {
+            "session_id": "00000000-0000-0000-0000-000000000001",
+            "portfolio_id": "00000000-0000-0000-0000-000000000002",
+            "mode": "LIVE_PAPER",
+            "policy_id": "risk-v1",
+            "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+            "scenario": "OFFICIAL",
+            "strategy": "LLM_AGENT"
+          },
+          "utc_day": "2026-11-30",
+          "reference_equity": "50000",
+          "reference_at": "2026-11-30T00:00:00Z",
+          "reference_evidence": "synthetic midnight fixture",
+          "observed_equity": "50000",
+          "observed_at": "2026-11-30T01:00:00Z",
+          "loss": "0",
+          "loss_fraction": "0",
+          "locked": false,
+          "activated_at": null
+        },
+        "protective_intent": null
+      },
+      "FRESHNESS_MISSING": {
+        "identity": {
+          "session_id": "00000000-0000-0000-0000-000000000001",
+          "portfolio_id": "00000000-0000-0000-0000-000000000002",
+          "mode": "LIVE_PAPER",
+          "policy_id": "risk-v1",
+          "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+          "scenario": "OFFICIAL",
+          "strategy": "LLM_AGENT"
+        },
+        "original_proposal": {
+          "action": "BUY",
+          "symbol": "BTCUSDT",
+          "candle_date": "2026-11-29",
+          "reason": "Synthetic"
+        },
+        "evaluated_action": "BUY",
+        "validation": {
+          "result": "REJECTED",
+          "rejection_codes": [
+            "TICKER_FRESHNESS_UNVERIFIED"
+          ],
+          "detail": null,
+          "authorized_quantity": null,
+          "validated_at": "2026-11-30T01:00:00Z"
+        },
+        "plan": null,
+        "checks": [
+          "IDENTITY_PORTFOLIO_POLICY",
+          "DAILY_TEMPORAL_CONTEXT",
+          "DAILY_UNLOCKED"
+        ],
+        "daily_state": {
+          "identity": {
+            "session_id": "00000000-0000-0000-0000-000000000001",
+            "portfolio_id": "00000000-0000-0000-0000-000000000002",
+            "mode": "LIVE_PAPER",
+            "policy_id": "risk-v1",
+            "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+            "scenario": "OFFICIAL",
+            "strategy": "LLM_AGENT"
+          },
+          "utc_day": "2026-11-30",
+          "reference_equity": "50000",
+          "reference_at": "2026-11-30T00:00:00Z",
+          "reference_evidence": "synthetic midnight fixture",
+          "observed_equity": "50000",
+          "observed_at": "2026-11-30T01:00:00Z",
+          "loss": "0",
+          "loss_fraction": "0",
+          "locked": false,
+          "activated_at": null
+        },
+        "protective_intent": null
+      },
+      "DUPLICATE": {
+        "identity": {
+          "session_id": "00000000-0000-0000-0000-000000000001",
+          "portfolio_id": "00000000-0000-0000-0000-000000000002",
+          "mode": "LIVE_PAPER",
+          "policy_id": "risk-v1",
+          "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+          "scenario": "OFFICIAL",
+          "strategy": "LLM_AGENT"
+        },
+        "original_proposal": {
+          "action": "BUY",
+          "symbol": "BTCUSDT",
+          "candle_date": "2026-11-29",
+          "reason": "Synthetic"
+        },
+        "evaluated_action": "BUY",
+        "validation": {
+          "result": "REJECTED",
+          "rejection_codes": [
+            "DUPLICATE_CYCLE"
+          ],
+          "detail": null,
+          "authorized_quantity": null,
+          "validated_at": "2026-11-30T01:00:00Z"
+        },
+        "plan": null,
+        "checks": [
+          "IDENTITY_PORTFOLIO_POLICY",
+          "DAILY_TEMPORAL_CONTEXT"
+        ],
+        "daily_state": {
+          "identity": {
+            "session_id": "00000000-0000-0000-0000-000000000001",
+            "portfolio_id": "00000000-0000-0000-0000-000000000002",
+            "mode": "LIVE_PAPER",
+            "policy_id": "risk-v1",
+            "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+            "scenario": "OFFICIAL",
+            "strategy": "LLM_AGENT"
+          },
+          "utc_day": "2026-11-30",
+          "reference_equity": "50000",
+          "reference_at": "2026-11-30T00:00:00Z",
+          "reference_evidence": "synthetic midnight fixture",
+          "observed_equity": "50000",
+          "observed_at": "2026-11-30T01:00:00Z",
+          "loss": "0",
+          "loss_fraction": "0",
+          "locked": false,
+          "activated_at": null
+        },
+        "protective_intent": null
+      }
+    }
+  }
+}

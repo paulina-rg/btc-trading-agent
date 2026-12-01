@@ -1,5 +1,47 @@
 # Trazabilidad documental
 
+## Consolidación 013.2 — ADR-014 aprobado en alcance delimitado
+
+La responsable comunica aprobación externa de arquitectura matemática y diagnóstico
+de 013.1, conservando fuentes/pruebas y evidencias. Cuatro correcciones reproducidas
+externamente: relojes separados, valoración antigua rechazada sin bloqueo nuevo,
+SL obsoleto detectado pero no elegible y MEXC sin política operativa rechazado.
+15 campos financieros por escenario idénticos; no son operaciones o rentabilidad.
+RF-RUB y CP conservan estados parciales de integración, sin puntos asignados.
+Nuevo pendiente 014/015: adquisición anterior a apertura/plan puede conservar
+elegibilidad diagnóstica, nunca autorización; verificar apertura efectiva antes
+de protección operativa. [Procedencia, resultados y pendientes](risk-013.2-review.md).
+
+## Regresiones 013.1 — evidencia parcial nueva
+
+| Hallazgo | Corrección / prueba | Límite |
+| --- | --- | --- |
+| Reloj real confundido con simulado | ReplayTiming; test_risk_revision.py dominios de corte/generación/procesamiento | Ventana histórica completa pendiente de 017 |
+| Valoración antigua crea bloqueo | observe_finances independiente antes de observe_day | Sin persistencia ni cartera modificada |
+| Cruce obsoleto aparece elegible | condition_detected/evidence_valid/eligible/authorized separados | Detección sin orden; elegibilidad no ejecuta |
+| Texto arbitrario acredita frescura | MEXC_TICKER siempre bloqueado, ámbitos diagnósticos explícitos | Política operativa de ticker no aprobada |
+
+Se conservan pruebas y evidencias 013; ejemplos OFFICIAL/SENSITIVITY comparados
+exactamente. Nuevas evidencias `risk-013.1-*`, [informe](risk-013.1-review.md).
+RF-RUB-01/02/03, CP-02 y RS-07 conservan evidencia parcial de planificación; no
+completan integración, backtest/Paper, persistencia o rúbrica. ADR-014 pendiente.
+
+## Evidencia parcial vigente — Prompt 013
+
+| Requisito | Implementación/evidencia | Límite |
+| --- | --- | --- |
+| RF-RUB-01/02/03 | risk.engine, PositionProtection; risk-013-sizing.json | Plan previo; sin apertura real/virtual |
+| RF-RUB-04 | risk-engine.md, política aprobada, ADR-014 | Sin optimización o evaluación financiera |
+| RF-RUB-05/06 | OFFICIAL/SENSITIVITY, oracle Fraction en test_risk.py | Costos estimados, no ejecutados |
+| RF-RUB-10/11/12/13 | Matriz de acciones, invalidaciones y modos sintéticos | Sin replay/Paper integrado |
+| RF-10/12, RS-07/08 | Motor puro separado del LLM, sin ejecutor ni overrides | Integración/control operativo pendientes |
+| CP-02/06/07/09 | Frescura, mínimos/saldo, duplicado informado, STOPPED | Pruebas locales de planificación; no escenarios integrados completos |
+| CP-08 | Estado diario serializable y bloqueo monotónico | Persistencia/recuperación tras reinicio pendiente |
+
+[Informe](risk-013-review.md) y `backend/tests/unit/test_risk.py`; fixtures sintéticas,
+no operaciones históricas ni rentabilidad. ADR-014 pendiente de revisión externa.
+Ningún punto obtenido de rúbrica se declara. Filas anteriores son antecedentes.
+
 ## Prompt 012.2 — aceptación local y consolidación
 
 ADR-013 aprobado para el alcance local de 012/012.1; código y pruebas del ZIP

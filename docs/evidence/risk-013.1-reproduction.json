@@ -1,0 +1,165 @@
+{
+  "kind": "pure synthetic reproduction of defects in fixed original ZIP 013",
+  "baseline_sha256": "0f9824ccf5ceee36210a416a72746e207821efcc33b3ec4799eef33f177023f9",
+  "all_four_reproduced": true,
+  "results": {
+    "replay_clock": {
+      "validation": {
+        "result": "REJECTED",
+        "rejection_codes": [
+          "INVALID_PREDICTION_CONTEXT"
+        ],
+        "detail": null,
+        "authorized_quantity": null,
+        "validated_at": "2026-11-30T01:00:00Z"
+      },
+      "daily_state": null,
+      "protective_intent": null
+    },
+    "old_valuation": {
+      "validation": {
+        "result": "REJECTED",
+        "rejection_codes": [
+          "DAILY_LOSS_LIMIT"
+        ],
+        "detail": null,
+        "authorized_quantity": null,
+        "validated_at": "2026-11-30T01:00:00Z"
+      },
+      "daily_state": {
+        "identity": {
+          "session_id": "00000000-0000-0000-0000-000000000001",
+          "portfolio_id": "00000000-0000-0000-0000-000000000002",
+          "mode": "LIVE_PAPER",
+          "policy_id": "risk-v1",
+          "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+          "scenario": "OFFICIAL",
+          "strategy": "LLM_AGENT"
+        },
+        "utc_day": "2026-11-30",
+        "reference_equity": "50000",
+        "reference_at": "2026-11-30T00:00:00Z",
+        "reference_evidence": "synthetic midnight fixture",
+        "observed_equity": "48800",
+        "observed_at": "2026-11-30T01:00:00Z",
+        "loss": "1200",
+        "loss_fraction": "0.024",
+        "locked": true,
+        "activated_at": "2026-11-30T01:00:00Z"
+      },
+      "protective_intent": {
+        "identity": {
+          "session_id": "00000000-0000-0000-0000-000000000001",
+          "portfolio_id": "00000000-0000-0000-0000-000000000002",
+          "mode": "LIVE_PAPER",
+          "policy_id": "risk-v1",
+          "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+          "scenario": "OFFICIAL",
+          "strategy": "LLM_AGENT"
+        },
+        "plan_id": "d5115cbdc79d98926ecd5b76e70027ed2afcf758a6ea2354debe5bc97ad58ef4",
+        "reason": null,
+        "configured_level": null,
+        "observed_price": "60000",
+        "acquired_at": "2026-11-30T01:00:00Z",
+        "effective_at": "2026-11-30T01:00:00Z",
+        "agent_status": "RUNNING",
+        "daily_locked": true,
+        "eligible": false,
+        "rejection_codes": [
+          "DAILY_LOSS_LIMIT"
+        ],
+        "crossing": "POINT",
+        "possible_adverse_gap": false,
+        "authorized": false
+      }
+    },
+    "stale_protection": {
+      "validation": {
+        "result": "REJECTED",
+        "rejection_codes": [
+          "STALE_EXECUTION_QUOTE"
+        ],
+        "detail": null,
+        "authorized_quantity": null,
+        "validated_at": "2026-11-30T01:00:00Z"
+      },
+      "daily_state": {
+        "identity": {
+          "session_id": "00000000-0000-0000-0000-000000000001",
+          "portfolio_id": "00000000-0000-0000-0000-000000000002",
+          "mode": "LIVE_PAPER",
+          "policy_id": "risk-v1",
+          "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+          "scenario": "OFFICIAL",
+          "strategy": "LLM_AGENT"
+        },
+        "utc_day": "2026-11-30",
+        "reference_equity": "50000",
+        "reference_at": "2026-11-30T00:00:00Z",
+        "reference_evidence": "synthetic midnight fixture",
+        "observed_equity": "49400",
+        "observed_at": "2026-11-30T01:00:00Z",
+        "loss": "600",
+        "loss_fraction": "0.012",
+        "locked": false,
+        "activated_at": null
+      },
+      "protective_intent": {
+        "identity": {
+          "session_id": "00000000-0000-0000-0000-000000000001",
+          "portfolio_id": "00000000-0000-0000-0000-000000000002",
+          "mode": "LIVE_PAPER",
+          "policy_id": "risk-v1",
+          "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+          "scenario": "OFFICIAL",
+          "strategy": "LLM_AGENT"
+        },
+        "plan_id": "d5115cbdc79d98926ecd5b76e70027ed2afcf758a6ea2354debe5bc97ad58ef4",
+        "reason": "STOP_LOSS",
+        "configured_level": "57628.800000",
+        "observed_price": "57000",
+        "acquired_at": "2026-11-30T00:50:00Z",
+        "effective_at": "2026-11-30T01:00:00Z",
+        "agent_status": "RUNNING",
+        "daily_locked": false,
+        "eligible": true,
+        "rejection_codes": [],
+        "crossing": "POINT",
+        "possible_adverse_gap": false,
+        "authorized": false
+      }
+    },
+    "arbitrary_freshness": {
+      "validation": {
+        "result": "APPROVED",
+        "rejection_codes": [],
+        "detail": null,
+        "authorized_quantity": "0.205760",
+        "validated_at": "2026-11-30T01:00:00Z"
+      },
+      "daily_state": {
+        "identity": {
+          "session_id": "00000000-0000-0000-0000-000000000001",
+          "portfolio_id": "00000000-0000-0000-0000-000000000002",
+          "mode": "LIVE_PAPER",
+          "policy_id": "risk-v1",
+          "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+          "scenario": "OFFICIAL",
+          "strategy": "LLM_AGENT"
+        },
+        "utc_day": "2026-11-30",
+        "reference_equity": "50000",
+        "reference_at": "2026-11-30T00:00:00Z",
+        "reference_evidence": "synthetic midnight fixture",
+        "observed_equity": "50000",
+        "observed_at": "2026-11-30T01:00:00Z",
+        "loss": "0",
+        "loss_fraction": "0",
+        "locked": false,
+        "activated_at": null
+      },
+      "protective_intent": null
+    }
+  }
+}

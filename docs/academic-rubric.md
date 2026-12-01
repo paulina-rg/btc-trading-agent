@@ -1,5 +1,20 @@
 # Rúbrica académica comunicada — Prompt 011.8
 
+Actualización 013.2: ADR-014 aprobado para arquitectura matemática y diagnóstica
+por la responsable tras revisión independiente de 013.1. Evidencia parcial de
+ACAD-02/05; no demuestra broker/Paper, protección operativa desde apertura efectiva,
+persistencia o evaluación financiera y no otorga puntos académicos. Código,
+pruebas y texto literal de rúbrica conservados. [Consolidación](risk-013.2-review.md).
+013 consolidado; 014 pendiente de autorización. Antecedentes anteriores conservados.
+
+Actualización 013: política risk-v1 aprobada expresamente por la responsable;
+motor puro con planes previos SL/TP/tamaño, costos, exposición y bloqueo diario
+probados con fixtures sintéticas. Evidencia parcial de ACAD-02/05, sin resultados
+financieros ejecutados, integración del broker, backtest/Paper o puntos obtenidos.
+ADR-014 pendiente de revisión externa. [Diseño](risk-engine.md),
+[evidencia y límites](risk-013-review.md). Texto literal de la rúbrica intacto.
+Los estados de autorización anteriores que siguen son antecedentes históricos.
+
 Actualización 012.2: autenticación local, sesiones, CSRF y gateway privado aprobados
 bajo ADR-013 en su alcance local actual. 9/9 pruebas manuales Chrome comunicadas por
 la responsable/revisión externa; no ejecutadas por Codex. Evidencia parcial de
