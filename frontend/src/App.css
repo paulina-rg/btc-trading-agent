@@ -26,6 +26,13 @@ h2 { font-size: 1.4rem; font-weight: 550; line-height: 1.4; }
 .component-card h3 { font-size: 1.125rem; font-weight: 550; margin: var(--space-1) 0; }
 .component-card p:last-child { color: var(--color-muted); }
 .site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-2); border-top: 1px solid var(--color-border); padding: var(--space-3) 0; color: var(--color-muted); font-size: 0.875rem; }
+.auth-panel form { display: grid; gap: var(--space-2); max-width: 30rem; }
+.auth-panel input:not([type="checkbox"]) { width: 100%; box-sizing: border-box; padding: 0.8rem; color: var(--color-text); background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 0.3rem; }
+.auth-panel button { padding: 0.7rem 1rem; background: var(--color-accent); color: #151515; border: 0; border-radius: 0.3rem; cursor: pointer; font: inherit; }
+.auth-panel button:disabled { opacity: 0.6; cursor: wait; }
+.auth-panel :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+.auth-panel [role="alert"] { color: #f0b9a8; }
+.reveal { display: flex; align-items: center; gap: 0.5rem; }
 @media (max-width: 700px) {
   .app-shell { padding: 0 var(--space-3); }
   .site-header { align-items: flex-start; }

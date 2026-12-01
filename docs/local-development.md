@@ -1,5 +1,62 @@
 # Desarrollo local
 
+## Consolidación 012.2 — alternativa local comprobada por la responsable
+
+ADR-013 aprobado en el alcance local actual. La responsable comunicó 9/9 pruebas
+Chrome satisfactorias; no son pruebas visuales de Codex. Ante dificultad de entrada
+manual en el lanzador, generó dos códigos mediante secrets.token_urlsafe(32), los
+asignó al entorno del proceso y trasladó temporalmente el administrativo mediante
+Set-Clipboard. Se documenta esa alternativa sin conservar los valores utilizados.
+No se debilita el formato ni se modifica el lanzador aprobado.
+
+En una terminal PowerShell dedicada, desde la raíz, con el puerto 8000 libre:
+
+```powershell
+try {
+    $env:ADMIN_AUTH_SECRET = & .\.venv\Scripts\python.exe -c "import secrets; print(secrets.token_urlsafe(32))"
+    if ($LASTEXITCODE -ne 0) { throw 'No se pudo generar el código administrativo.' }
+    $env:LLM_GATEWAY_API_KEY = & .\.venv\Scripts\python.exe -c "import secrets; print(secrets.token_urlsafe(32))"
+    if ($LASTEXITCODE -ne 0) { throw 'No se pudo generar la clave del gateway.' }
+    $env:AUTH_ENABLED = 'true'
+    Set-Clipboard -Value $env:ADMIN_AUTH_SECRET
+    .\.venv\Scripts\python.exe -m uvicorn app.main:app --app-dir backend --host 127.0.0.1 --port 8000 --workers 1 --no-proxy-headers --no-access-log
+} finally {
+    try { Set-Clipboard -Value '' }
+    finally {
+        Remove-Item Env:ADMIN_AUTH_SECRET,Env:LLM_GATEWAY_API_KEY,Env:AUTH_ENABLED -ErrorAction SilentlyContinue
+    }
+}
+```
+
+Pegar el código administrativo en el campo enmascarado del navegador; no imprimir
+ni enviar valores al chat, Git, logs o archivos. Limpiar el portapapeles inmediatamente
+después de pegar, desde otra terminal con `Set-Clipboard -Value ''`; el finally
+repite la limpieza al detener el servidor propio con Ctrl+C y retira variables
+solo del proceso. Si se usó historial de portapapeles, retirar también la entrada
+desde su interfaz; la aplicación no puede garantizar limpieza de gestores externos.
+No establecer variables persistentes/globales ni cambiar políticas PowerShell.
+No reproducir estos comandos sobre procesos ajenos ya activos; usar el servidor
+propio y cerrar la terminal dedicada al terminar.
+
+012 consolidada; 013 motor de riesgo pendiente de autorización. Concurrencia
+interactiva avanzada, red lenta y recuento Network pendientes de 018; favicon de
+016. [Aceptación y límites](security-012.2-review.md).
+
+## Autenticación local — Prompt 012
+
+Usar entorno y node_modules existentes, sin instalar/actualizar dependencias.
+Iniciar backend con `& .\scripts\start-secure-backend.ps1`; no se guarda ni imprime
+la credencial. Generación local, alternativa manual y retirada de variables en
+[security.md](security.md#configuración-y-credenciales). Vite desde frontend con
+`npm.cmd run dev`, abrir http://127.0.0.1:5173. Un worker, loopback estricto,
+sin proxy headers ni access log. No iniciar Ollama. Autenticación desactivada
+por defecto; `.env.example` no se carga automáticamente. Preview local en 4173.
+Nunca introducir credenciales reales en Swagger/ReDoc; deshabilitados al activar
+auth. Reiniciar servidor invalida sesiones. Verificador HTTP reproducible:
+`.\.venv\Scripts\python.exe scripts/verify-security-012.py`; requiere puertos
+8000/5173 libres y 11434 detenido, usa fixtures públicos sintéticos y detiene sus
+propios procesos. No es prueba visual ni inferencia real. [Informe](security-012-review.md).
+
 ## Consolidación 011.8 — reproducción offline desde Git
 
 Componente seleccionado arquitectónicamente: Qwen3 2048 grounded-v1; únicamente

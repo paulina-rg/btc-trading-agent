@@ -1,5 +1,36 @@
 # Decisiones
 
+## ADR-013 — autenticación local y gateway privado (Prompt 012)
+
+**Estado: aprobado en el alcance local actual (Prompt 012.2).** Contexto: un administrador,
+un proceso, HTTP loopback y separación del LLM respecto de controles administrativos.
+Decisión: dos secretos aleatorios independientes del entorno; cookie HttpOnly con
+sesiones opacas revocables en memoria; CSRF sincronizado y Origin exacto; API key
+del gateway antes de leer cuerpos; límites de memoria/solicitudes/intentos y Host
+local; proxy Vite restringido a salud/auth. Sin CORS, JWT ni dependencias nuevas.
+Bitácora sanitizada independiente, sin ORM/migración o sesiones financieras falsas.
+Justificación: frontera pequeña y comprobable con dependencias existentes.
+Consecuencias: reinicio invalida sesiones/límites, HTTP no equivale a TLS; Secure y
+publicación externa requieren revisión. Diagnóstico HTTP real desactivado, sin
+adaptar supervisión congelada; activación real pendiente de Prompt 015. La inyección
+interna sirve a pruebas controladas, no autoriza ejecutores reales arbitrarios.
+No aprueba parámetros financieros pendientes de ADR-004/005 ni calificación.
+[Seguridad](security.md), [consolidación y evidencia](security-012.2-review.md).
+
+Consolidación autorizada tras revisión externa satisfactoria de 012.1: sesiones
+opacas en memoria con digest del token; 1800 s de inactividad y 28800 s absolutos,
+rotación/revocación, cookie HttpOnly/SameSite Strict, CSRF, Origin/Host, rate limiting,
+errores sanitizados y gateway X-API-Key independiente de permisos administrativos.
+OpenAPI explícito, proxy Vite restringido, login/logout React y revalidación al
+recuperar foco, sin secretos en frontend/bundle. Ejecución local, un administrador
+y proceso; reinicio invalida sesiones. HTTP loopback no está preparado para
+exposición pública ni protege frente a todo proceso malicioso con privilegios
+locales. Inferencia HTTP real y autorización financiera siguen deshabilitadas/
+pendientes; esta aprobación no autoriza operación del LLM ni parámetros financieros.
+9/9 pruebas manuales comunicadas por la responsable, con revisión externa de
+capturas y confirmaciones. Concurrencia interactiva avanzada/red lenta/Network
+pendientes de 018; favicon de 016. Sin nota académica obtenida.
+
 ## ADR-012 — Ollama local y propuestas internas (Prompt 011)
 
 ### Consolidación 011.8 — aprobado en alcance arquitectónico y diagnóstico

@@ -1,5 +1,45 @@
 # Estado de desarrollo
 
+## Prompt 012.2 — autenticación y seguridad consolidadas
+
+ADR-013 aprobado para el alcance local de 012/012.1 por autorización expresa de
+la responsable tras revisión externa satisfactoria. 289 archivos/CRC, 272 iguales,
+11 modificados y seis nuevos frente a 012; sin eliminaciones. Revisión independiente
+comunicada: 93 seguridad en 1.18 s, 93 con -O en 1.21 s y 950 regresión compatible
+en 26.44 s; 76 forecasting excluidas por dependencias. Las tres suites completas
+de 1026 anteriores pertenecen al entorno Windows oficial. No se confunden con
+la nueva verificación de consolidación en [informe 012.2](security-012.2-review.md).
+
+La responsable/revisión externa comunica 9/9 pruebas manuales Chrome satisfactorias;
+Codex no las realizó. Favicon pendiente de 016; concurrencia interactiva avanzada,
+red ralentizada y recuento Network pendientes de 018. No es auditoría exhaustiva.
+Código/pruebas aprobados conservados byte a byte. 012 consolidada; **013 motor de
+riesgo financiero es siguiente etapa pendiente de autorización**. Sin valores
+financieros definitivos, riesgo, Paper, scheduler, ciclo, dashboard o evaluación.
+Inferencia HTTP real deshabilitada y autorización operativa del LLM pendiente.
+Los apartados siguientes conservan el estado histórico de cada etapa.
+
+## Prompt 012.1 — correcciones para revisión externa
+
+La responsable comunica revisión general satisfactoria de 012 y 72 pruebas
+independientes, también bajo -O; ADR-013 continúa pendiente hasta revisar tres
+correcciones: actividad solo tras solicitudes válidas, OpenAPI explícito y
+revalidación React al recuperar foco/visibilidad sin polling. Implementadas con
+dependencias existentes; resultados nuevos en [informe 012.1](security-012.1-review.md).
+Evidencias de 012 intactas. Sin inferencia HTTP real, Ollama, riesgo, Paper, ciclo,
+scheduler o Prompt 013. Las secciones siguientes conservan el estado histórico.
+
+## Prompt 012 — autenticación implementada, revisión externa pendiente
+
+Sesiones revocables en memoria, CSRF, Origin/Host, límites y gateway con API key
+independiente; React login/logout integrado con proxy restringido. Salud conserva
+contrato y modo original. ADR-013 pendiente, sin aprobación automática.
+Diagnóstico HTTP real desactivado (503 después de autenticar); integración de
+servicio probada con transporte simulado. No se inicia Ollama ni se habilita
+riesgo, simulador, scheduler, ciclo o autorización financiera. Prompt 013 no iniciado.
+Resultados verificables, limitaciones y entrega en [informe 012](security-012-review.md)
+y [seguridad](security.md). Las secciones siguientes son antecedentes conservados.
+
 ## Consolidación 011.8 — Ollama grounded aprobado externamente
 
 ADR-012 aprobado exclusivamente como componente arquitectónico y diagnóstico.

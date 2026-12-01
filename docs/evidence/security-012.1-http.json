@@ -1,0 +1,111 @@
+{
+  "kind": "real loopback HTTP; synthetic credentials; no LLM inference",
+  "checks": [
+    {
+      "name": "health",
+      "status": 200
+    },
+    {
+      "name": "invalid login",
+      "status": 401
+    },
+    {
+      "name": "valid login",
+      "status": 200
+    },
+    {
+      "name": "session",
+      "status": 200
+    },
+    {
+      "name": "logout without CSRF",
+      "status": 403
+    },
+    {
+      "name": "logout",
+      "status": 204
+    },
+    {
+      "name": "revoked cookie",
+      "status": 401
+    },
+    {
+      "name": "gateway missing",
+      "status": 401
+    },
+    {
+      "name": "gateway incorrect",
+      "status": 401
+    },
+    {
+      "name": "gateway disabled",
+      "status": 503
+    },
+    {
+      "name": "external Origin",
+      "status": 403
+    },
+    {
+      "name": "external Host",
+      "status": 400
+    },
+    {
+      "name": "Vite HTML",
+      "status": 200
+    },
+    {
+      "name": "proxy health",
+      "status": 200
+    },
+    {
+      "name": "proxy login",
+      "status": 200
+    },
+    {
+      "name": "proxy session",
+      "status": 200
+    },
+    {
+      "name": "proxy preserves external Origin",
+      "status": 403
+    },
+    {
+      "name": "proxy logout",
+      "status": 204
+    },
+    {
+      "name": "proxy blocks /api/v1/llm/diagnostic/propose",
+      "status": 404
+    },
+    {
+      "name": "proxy blocks /api/v1/health/extra",
+      "status": 404
+    },
+    {
+      "name": "proxy blocks /api/v1/auth/login/extra",
+      "status": 404
+    }
+  ],
+  "disk_initial": {
+    "C:/": 5218635776,
+    "D:/": 298207936512
+  },
+  "html_security_headers": {
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "no-referrer",
+    "x-frame-options": "DENY",
+    "content-security-policy": null
+  },
+  "bundle_synthetic_credentials_absent": true,
+  "visual_interactive_browser": "pending; HTTP only",
+  "own_processes_stopped": true,
+  "ports_free": {
+    "8000": true,
+    "5173": true,
+    "11434": true
+  },
+  "disk_final": {
+    "C:/": 5218504704,
+    "D:/": 298207936512
+  }
+}

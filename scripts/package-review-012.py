@@ -1,0 +1,91 @@
+"""Package the authorized versionable tree with byte and CRC verification."""
+
+import hashlib
+import json
+import subprocess
+import zipfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def main():
+    # Prepare inside the workspace; publishing to the requested sibling path is
+    # a separate filesystem operation. Never overwrite an earlier review archive.
+    destination = ROOT / ".cache/btc-trading-agent-review-012.zip"
+    names = (
+        subprocess.check_output(
+            ["git", "ls-files", "--cached", "--others", "--exclude-standard", "-z"],
+            cwd=ROOT,
+        )
+        .decode()
+        .strip("\0")
+        .split("\0")
+    )
+    names = sorted(set(names))
+    excluded_parts = {
+        ".git",
+        ".venv",
+        "node_modules",
+        "dist",
+        "__pycache__",
+        ".cache",
+        ".pytest_cache",
+        ".ruff_cache",
+        ".ollama",
+    }
+    excluded_suffixes = {
+        ".sqlite3",
+        ".sqlite",
+        ".db",
+        ".exe",
+        ".dll",
+        ".zip",
+        ".log",
+        ".tmp",
+        ".temp",
+        ".key",
+        ".pem",
+        ".csv",
+        ".gguf",
+        ".safetensors",
+        ".pyc",
+    }
+    for name in names:
+        path = ROOT / name
+        if (
+            set(path.relative_to(ROOT).parts) & excluded_parts
+            or path.suffix.lower() in excluded_suffixes
+            or (path.name.startswith(".env") and path.name != ".env.example")
+            or path.name.endswith(("-wal", "-shm"))
+            or name.startswith("data/runtime/")
+            or path.is_symlink()
+            or not path.is_file()
+        ):
+            raise RuntimeError("Unexpected forbidden file in versionable inventory")
+    with zipfile.ZipFile(destination, "x", compression=zipfile.ZIP_DEFLATED) as archive:
+        for name in names:
+            archive.write(ROOT / name, name)
+    with zipfile.ZipFile(destination) as archive:
+        if archive.testzip() is not None or archive.namelist() != names:
+            raise RuntimeError("Archive CRC or inventory mismatch")
+        for name in names:
+            if archive.read(name) != (ROOT / name).read_bytes():
+                raise RuntimeError("Archive byte comparison mismatch")
+    result = {
+        "requested_path": str(ROOT.parent / destination.name),
+        "prepared_path": str(destination),
+        "files": len(names),
+        "bytes": destination.stat().st_size,
+        "crc": "ok",
+        "byte_comparison": "all_equal",
+        "sha256": hashlib.sha256(destination.read_bytes()).hexdigest(),
+    }
+    (ROOT / ".cache/012-package-result.json").write_text(
+        json.dumps(result, indent=2), encoding="utf-8"
+    )
+    print(json.dumps(result, indent=2))
+
+
+if __name__ == "__main__":
+    main()

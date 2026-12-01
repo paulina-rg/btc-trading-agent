@@ -1,0 +1,45 @@
+{
+  "stage": "012.2",
+  "kind": "reported manual acceptance; not a Codex browser execution",
+  "source": "Responsible party's Prompt 012.2 and communicated external review of captures and confirmations",
+  "performed_by": "responsible party",
+  "environment_reported": "Chrome; FastAPI and Vite on loopback; Chrome mobile emulation",
+  "codex_performed_manual_checks": false,
+  "codex_directly_inspected_captures_in_this_stage": false,
+  "provenance_limits": "No capture files, per-check capture-to-confirmation mapping, individual timings or raw HTTP logs were supplied in this stage. Overall external capture review and responsible-party confirmations are recorded as reported; no individual check is attributed to a specific capture.",
+  "checks": [
+    {"id": 1, "name": "Initial visual presentation", "result_reported": "satisfactory", "basis": "responsible-party report"},
+    {"id": 2, "name": "Incorrect credential rejected", "result_reported": "satisfactory", "basis": "responsible-party report"},
+    {"id": 3, "name": "Correct login", "result_reported": "satisfactory", "basis": "responsible-party report"},
+    {"id": 4, "name": "Session retained after reload", "result_reported": "satisfactory", "basis": "responsible-party report"},
+    {"id": 5, "name": "Session shared between tabs", "result_reported": "satisfactory", "basis": "responsible-party report"},
+    {"id": 6, "name": "Cross-tab revocation without reload", "result_reported": "satisfactory", "basis": "responsible-party report"},
+    {"id": 7, "name": "Stopped backend shows unverified session and distinguishes unavailability from revocation", "result_reported": "satisfactory", "basis": "responsible-party report"},
+    {"id": 8, "name": "Backend restart invalidates earlier session and requests login", "result_reported": "satisfactory", "basis": "responsible-party report"},
+    {"id": 9, "name": "Responsive layout in Chrome mobile emulation, no visible overlaps", "result_reported": "satisfactory", "basis": "responsible-party report"}
+  ],
+  "summary_reported": {"satisfactory": 9, "total": 9},
+  "console_review_reported": {
+    "basis": "communicated external review of captures and responsible-party confirmations; not a direct new Codex capture inspection",
+    "entries": [
+      {"observation": "401 when checking a nonexistent session", "interpretation_reported": "expected behavior"},
+      {"observation": "favicon.ico 404", "interpretation_reported": "missing visual asset; no authentication impact", "follow_up": "Prompt 016"},
+      {"observation": "React DevTools informational message", "interpretation_reported": "normal development environment behavior"},
+      {"observation": "No unexpected React errors observed in reviewed captures", "interpretation_reported": "limited to the externally reviewed captures; not exhaustive"}
+    ]
+  },
+  "configuration_reported": {
+    "credential_values_retained": false,
+    "method": "Two independent secrets.token_urlsafe(32) values assigned directly to process environment; admin code temporarily transferred with Set-Clipboard",
+    "server": "127.0.0.1:8000; one worker; no proxy headers; no access log",
+    "documentation": "docs/local-development.md contains a local alternative with process-variable and clipboard cleanup; no real credentials generated or clipboard changed by Codex"
+  },
+  "automated_evidence_distinction": "Automated Windows verification in docs/security-012.2-review.md is separate from these reported interactive observations. Prior 012/012.1 automated HTTP and mock-transport evidence is unchanged.",
+  "pending_interactive_checks": {
+    "stage": "018",
+    "explicitly_performed": false,
+    "items": ["Advanced interactive concurrency", "Late responses under throttled network", "Request counts using Network"]
+  },
+  "acceptance_scope": "Local authentication and security of 012/012.1; ADR-013 approved by responsible party",
+  "not_claimed": ["Exhaustive security audit", "Academic grade awarded", "Operational LLM authorization", "Financial authorization", "Real HTTP inference"]
+}

@@ -1,0 +1,121 @@
+{
+  "environment": {
+    "python": "3.12.10",
+    "node": "24.22.1",
+    "npm": "11.6.2",
+    "new_dependencies": false
+  },
+  "checks": [
+    {
+      "name": "pytest-normal",
+      "exit_code": 0,
+      "seconds": 86.0,
+      "pytest_summary": "1005 passed, 2 warnings in 82.76s (0:01:22)"
+    },
+    {
+      "name": "pytest-invalid-env",
+      "exit_code": 0,
+      "seconds": 84.7,
+      "pytest_summary": "1005 passed, 2 warnings in 81.12s (0:01:21)"
+    },
+    {
+      "name": "pytest-invalid-prefix",
+      "exit_code": 0,
+      "seconds": 84.69,
+      "pytest_summary": "1005 passed, 2 warnings in 81.35s (0:01:21)"
+    },
+    {
+      "name": "security-optimized",
+      "exit_code": 0,
+      "seconds": 8.36,
+      "pytest_summary": "72 passed, 2 warnings in 2.55s"
+    },
+    {
+      "name": "ruff-check",
+      "exit_code": 0,
+      "seconds": 0.16,
+      "pytest_summary": null
+    },
+    {
+      "name": "ruff-format",
+      "exit_code": 0,
+      "seconds": 0.25,
+      "pytest_summary": null
+    },
+    {
+      "name": "pip-check",
+      "exit_code": 0,
+      "seconds": 1.06,
+      "pytest_summary": null
+    },
+    {
+      "name": "alembic-upgrade",
+      "exit_code": 0,
+      "seconds": 1.78,
+      "pytest_summary": null
+    },
+    {
+      "name": "alembic-current",
+      "exit_code": 0,
+      "seconds": 1.67,
+      "pytest_summary": null
+    },
+    {
+      "name": "alembic-check",
+      "exit_code": 0,
+      "seconds": 1.75,
+      "pytest_summary": null
+    }
+  ],
+  "frontend": [
+    {
+      "name": "lint",
+      "exit_code": 0
+    },
+    {
+      "name": "typecheck",
+      "exit_code": 0
+    },
+    {
+      "name": "build",
+      "exit_code": 0
+    },
+    {
+      "name": "npm ls",
+      "exit_code": 0
+    }
+  ],
+  "sqlite": {
+    "integrity_check": [
+      [
+        "ok"
+      ]
+    ],
+    "foreign_keys": 1,
+    "foreign_key_check": []
+  },
+  "security_focused_final": {
+    "passed": 72,
+    "failed": 0
+  },
+  "security_under_optimization": "See security-optimized check; pytest assertion rewriting remains enabled for tests",
+  "security_code_assert_nodes": 0,
+  "normal_warnings_preserved": [
+    "Starlette HTTPX deprecation",
+    "Pydantic serializer unexpected date in intentional negative test"
+  ],
+  "optimization_additional_warning": "pytest warns about assert outside rewritten test modules under -O",
+  "gateway_controlled_integration": "Existing LLMService + HTTPX.MockTransport, no real Ollama or MEXC",
+  "sanitization": "Sentinel absence asserted in responses/captured INFO security logs/OpenAPI/configuration errors; real server logs and built bundle checked",
+  "visual_browser": "not performed; Python Playwright and local node Playwright/Puppeteer absent",
+  "powershell_launcher_parser_errors": 0,
+  "interactive_launcher": "pending operator test, no real credentials generated",
+  "csp": "not configured or claimed effective; real Vite HTML headers recorded separately",
+  "final_refinements": "Focused security tests repeated after bounded chunk-copy and INFO log assertion refinement",
+  "initial_failures_corrected": [
+    "Synthetic fixture lengths",
+    "LLM test client needs explicit close",
+    "Health-only route catalog preserved through conditional registration",
+    "Snapshot path corrected to workspace .cache"
+  ]
+}

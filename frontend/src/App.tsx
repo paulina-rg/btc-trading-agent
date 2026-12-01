@@ -1,4 +1,5 @@
 import { PlannedComponents } from './components/PlannedComponents'
+import { AuthPanel } from './features/auth/AuthPanel'
 import './App.css'
 
 function App() {
@@ -23,15 +24,7 @@ function App() {
           </dl>
         </section>
 
-        <section className="development-panel" aria-labelledby="estado">
-          <div>
-            <p className="eyebrow">Estado de desarrollo</p>
-            <h2 id="estado">La base está tomando forma.</h2>
-            <p>Interfaz inicial. El backend aún no está integrado.</p>
-          </div>
-          <p className="development-note">Los datos de mercado, los pronósticos y la
-            simulación estarán disponibles en etapas posteriores autorizadas.</p>
-        </section>
+        <AuthPanel />
 
         <PlannedComponents />
       </main>

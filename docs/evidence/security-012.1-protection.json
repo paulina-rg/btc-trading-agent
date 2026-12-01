@@ -1,0 +1,45 @@
+{
+  "initial_files_matched_012_zip": 283,
+  "modified_paths_since_012": [
+    "backend/app/api/routes/auth.py",
+    "backend/app/core/security.py",
+    "backend/app/core/sessions.py",
+    "backend/app/main.py",
+    "docs/api-contracts.md",
+    "docs/development-status.md",
+    "docs/security.md",
+    "docs/traceability.md",
+    "frontend/src/api/auth.ts",
+    "frontend/src/features/auth/AuthPanel.tsx",
+    "frontend/src/types/auth.ts"
+  ],
+  "all_other_012_files_byte_identical": true,
+  "historical_012_evidence_and_review_intact": true,
+  "protected_count": 129,
+  "all_protected_identical": true,
+  "current_experiment_hashes_passed": 12,
+  "five_lstm_artifacts_verified": 5,
+  "evaluators": [
+    {
+      "suite": "compatibility",
+      "exit_code": 0
+    },
+    {
+      "suite": "known",
+      "exit_code": 0
+    },
+    {
+      "suite": "new",
+      "exit_code": 0
+    }
+  ],
+  "backup_ref_intact": true,
+  "disk_initial": {
+    "C:/": 5073784832,
+    "D:/": 298323361792
+  },
+  "disk_final": {
+    "C:/": 5218443264,
+    "D:/": 298207924224
+  }
+}

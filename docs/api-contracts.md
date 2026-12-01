@@ -1,5 +1,58 @@
 # Diseño de API — Prompt 007
 
+## Consolidación 012.2
+
+ADR-013 aprobado para autenticación local de 012/012.1. Se conservan byte a byte
+los contratos HTTP y el código OpenAPI aprobado: cookie administrativa/CSRF y
+X-API-Key independiente, proxy restringido y modo salud original. Login/logout,
+recarga y revocación entre pestañas aceptados por la responsable en pruebas Chrome;
+su procedencia y límites figuran en [consolidación](security-012.2-review.md).
+503 del diagnóstico real deshabilitado permanece vigente. No se crean rutas
+financieras ni se concede autoridad operativa al LLM. 013 requiere autorización.
+
+## Corrección de documentación y actividad — Prompt 012.1
+
+Modo autenticado: OpenAPI representa cuerpos requeridos mediante referencias a
+LoginRequest (login) y EmptyRequest (logout/diagnóstico). SessionResponse conserva
+su esquema de salida. components.securitySchemes incluye AdminSession como apiKey
+en cookie btc_agent_session, AdminCSRF como apiKey en header X-CSRF-Token y
+GatewayAPIKey como apiKey en header X-API-Key. Login no requiere sesión previa;
+GET session exige AdminSession; logout exige AdminSession **y** AdminCSRF; gateway
+exige exclusivamente GatewayAPIKey. Origin exacto documentado para login/logout.
+Respuestas 400/401/403/413/415/422/429/503 y 502/504 diagnósticas documentadas según
+corresponde. No se aceptan secretos de ejemplo ni credenciales intercambiables.
+Diagnóstico desactivado por defecto, 503 después de autenticar.
+
+Los metadatos no añaden dependencias que lean body o consuman limitadores. La
+frontera ASGI sigue autenticando antes del cuerpo. Catálogo histórico de salud
+intacto; Swagger/ReDoc siguen deshabilitados con auth. GET session válido renueva
+inactividad; logout rechazado no renueva y logout válido revalida y revoca.
+Contratos financieros sin cambios. [Informe](security-012.1-review.md).
+
+## Contratos implementados en Prompt 012
+
+Salud conserva su JSON y acceso público. Sin `AUTH_ENABLED`, catálogo original
+de salud y documentación; fronteras auth/llm cerradas con 503. Con autenticación:
+
+| Método/ruta /api/v1 | Solicitud | Autorización | Respuesta |
+| --- | --- | --- | --- |
+| POST auth/login | JSON `{ "secret": "código local" }` | Origin exacto + credencial admin | 200, cookie HttpOnly, SessionResponse |
+| GET auth/session | Sin query | Cookie válida | 200, SessionResponse |
+| POST auth/logout | JSON `{}` | Cookie + Origin + X-CSRF-Token | 204, revoca y borra cookie |
+| POST llm/diagnostic/propose | JSON `{}` | X-API-Key privada independiente | 503 por defecto; 200 diagnóstico solo con ejecutor interno controlado |
+
+SessionResponse: authenticated=true, role=admin, csrf_token, created_at,
+last_activity, absolute_expires_at (UTC), idle_timeout_seconds=1800 y
+expires_in_seconds (restante monotónico). Nunca token de sesión/admin/API key.
+Diagnóstico controlado: diagnostic_only=true, profile y proposal validada grounded.
+Solo contexto sintético fijo; no es orden. `/llm/propose` operativo no se registra.
+Máximo 4096 bytes reales, JSON sin duplicados/campos adicionales; sin query.
+401 autenticación, 403 Origin/CSRF, 400 ambigüedad/JSON, 413 tamaño, 415 contenido,
+422 contrato, 429 con Retry-After, 502 inválido, 503 desactivado/ocupado, 504 tiempo.
+Errores genéricos sin inputs. GET logout no admitido. Swagger/ReDoc solo modo salud;
+OpenAPI local sin secretos. Contratos financieros existentes intactos.
+[Modelo de seguridad](security.md), [pruebas](security-012-review.md).
+
 Actualización Prompt 011: existe servicio LLM **interno** con contexto preparado y
 validación estricta. `POST /api/v1/llm/propose` continúa pendiente hasta implementar
 autenticación del gateway. No se registran endpoints nuevos; salud conserva su contrato.

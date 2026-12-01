@@ -1,0 +1,119 @@
+{
+  "environment": {
+    "python": "3.12.10",
+    "node": "24.22.1",
+    "npm": "11.6.2",
+    "new_dependencies": false
+  },
+  "checks": [
+    {
+      "name": "pytest-normal",
+      "exit_code": 0,
+      "seconds": 57.88,
+      "pytest_summary": "1026 passed, 2 warnings in 54.85s"
+    },
+    {
+      "name": "pytest-invalid-env",
+      "exit_code": 0,
+      "seconds": 53.23,
+      "pytest_summary": "1026 passed, 2 warnings in 51.07s"
+    },
+    {
+      "name": "pytest-invalid-prefix",
+      "exit_code": 0,
+      "seconds": 54.03,
+      "pytest_summary": "1026 passed, 2 warnings in 51.96s"
+    },
+    {
+      "name": "security-optimized",
+      "exit_code": 0,
+      "seconds": 3.42,
+      "pytest_summary": "93 passed, 2 warnings in 1.58s"
+    },
+    {
+      "name": "ruff-check",
+      "exit_code": 0,
+      "seconds": 0.12,
+      "pytest_summary": null
+    },
+    {
+      "name": "ruff-format",
+      "exit_code": 0,
+      "seconds": 0.12,
+      "pytest_summary": null
+    },
+    {
+      "name": "pip-check",
+      "exit_code": 0,
+      "seconds": 0.86,
+      "pytest_summary": null
+    },
+    {
+      "name": "alembic-upgrade",
+      "exit_code": 0,
+      "seconds": 1.08,
+      "pytest_summary": null
+    },
+    {
+      "name": "alembic-current",
+      "exit_code": 0,
+      "seconds": 0.97,
+      "pytest_summary": null
+    },
+    {
+      "name": "alembic-check",
+      "exit_code": 0,
+      "seconds": 1.08,
+      "pytest_summary": null
+    }
+  ],
+  "frontend": [
+    {
+      "name": "lint",
+      "exit_code": 0
+    },
+    {
+      "name": "typecheck",
+      "exit_code": 0
+    },
+    {
+      "name": "build",
+      "exit_code": 0
+    },
+    {
+      "name": "npm ls",
+      "exit_code": 0
+    }
+  ],
+  "sqlite": {
+    "integrity_check": [
+      [
+        "ok"
+      ]
+    ],
+    "foreign_keys": 1,
+    "foreign_key_check": []
+  },
+  "new_regressions": 21,
+  "existing_tests_preserved": 1005,
+  "total_security_tests": 93,
+  "session_regressions": "Ten rejected mutation cases keep original idle deadline; valid GET commits activity; stale/revoked/expired sessions cannot renew; final logout rechecks under lock",
+  "openapi_regressions": "LoginRequest/EmptyRequest request bodies; SessionResponse; independent cookie/CSRF/gateway schemes; AND for logout; no secrets; health-only catalog intact",
+  "prebody_auth_and_rate_limit": "Original raw ASGI receive-forbidden test retained. Five invalid gateway calls consume exactly five failures; valid gateway checked once. OpenAPI does not authenticate.",
+  "security_code_assert_nodes": 0,
+  "normal_warnings_preserved": [
+    "Starlette/HTTPX deprecation",
+    "Pydantic serializer warning in intentional negative test"
+  ],
+  "optimization_warnings": [
+    "pytest assert outside rewritten tests under -O",
+    "Starlette/HTTPX deprecation"
+  ],
+  "real_http_inference": false,
+  "diagnostic_executor_default": "disabled; authenticated request returns 503",
+  "real_http_vs_mock": "HTTP loopback auth/proxy checks are real; previous LLMService integration tests use HTTPX.MockTransport, not real Ollama",
+  "frontend_visual_test": "Not performed; no installed local Playwright/Puppeteer. Manual procedure in docs/security-012.1-review.md",
+  "frontend_review": "Abort signals plus request generation; blur/hidden and focus/visible transition deduplication; no polling; 401 clears session/CSRF; unavailable remains unverified; expiration timer retained",
+  "frontend_checks_scope": "Lint/typecheck/build and HTTP integration; these do not establish interactive event behavior",
+  "git_diff_check": "Passed normal and cr-at-eol process override; existing line-ending warnings retained"
+}

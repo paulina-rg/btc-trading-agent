@@ -1,5 +1,20 @@
 # Requisitos reportados
 
+## Evidencia parcial de seguridad — Prompt 012
+
+Autenticación administrativa, sesiones revocables, CSRF y API key independiente
+del gateway aprobados bajo ADR-013 en su alcance local actual (Prompt 012.2).
+[Seguridad](security.md) distingue recomendaciones OWASP de decisiones locales.
+CP-05 cubierto en autenticación: rechazo previo a servicio y eventos AUTH_REJECTED
+sanitizados; ciclo/persistencia operativa y protección de futuros controles aún
+pendientes. No se declara cumplimiento integral ni los 20 puntos de la rúbrica.
+Sin riesgo, Paper, ciclo o autorización financiera; requisitos previos conservados.
+9/9 pruebas manuales Chrome comunicadas por la responsable/revisión externa,
+sin atribuirlas a Codex. Pruebas interactivas avanzadas pendientes de 018 y
+favicon de 016. La aceptación local no es auditoría exhaustiva ni calificación
+académica obtenida. 012 consolidada; 013 motor de riesgo pendiente de autorización.
+[Informe de consolidación](security-012.2-review.md).
+
 ## Actualización 011.8 — referencia principal de calificación
 
 La [nueva rúbrica comunicada](academic-rubric.md) es la referencia principal de

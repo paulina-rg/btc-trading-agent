@@ -1,5 +1,24 @@
 # Arquitectura objetivo
 
+## Prompts 012/012.1 — frontera consolidada en 012.2
+
+Implementación aprobada bajo ADR-013 para el alcance local actual. Configuración
+independiente `core/security_config.py`, estado por aplicación `core/sessions.py`,
+dependencias y frontera ASGI `core/security.py`, contratos `schemas/auth.py` y
+routers auth/diagnostic. La frontera autentica gateway antes de recibir cuerpo;
+estado acotado y concurrente. React usa cookie HttpOnly y CSRF en memoria mediante
+proxy exacto Vite. No se mezcla sesión administrativa con sesión financiera SQLite.
+Sin cambios ORM, migraciones, código LLM/market/forecasting congelado o perfiles.
+Ejecutor diagnóstico real ausente; la inyección interna se prueba con transporte
+simulado. Operación financiera y supervisión real HTTP pendientes de etapa 015.
+[Detalles y amenazas](security.md), [consolidación y pruebas](security-012.2-review.md).
+OpenAPI declara cookie/CSRF y gateway independientes; React revalida al recuperar
+foco. Sesiones opacas con digest, 1800 s inactividad y 28800 s absolutos, rotación
+y revocación, sin renovación tras rechazos. Validación manual 9/9 comunicada por
+la responsable/revisión externa; pruebas avanzadas interactivas pendientes de 018.
+012 consolidada; 013 motor de riesgo es siguiente etapa pendiente de autorización.
+Los apartados siguientes conservan estados históricos.
+
 ## Consolidación 011.8 — componente LLM aprobado, sin operación
 
 ADR-012 aprobado externamente por la responsable solo para selección fundamentada

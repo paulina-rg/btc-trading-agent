@@ -1,5 +1,19 @@
 # BTCUSDT AI Trading Agent
 
+## Prompt 012.2 — autenticación y seguridad consolidadas
+
+Login/logout React integrado con sesiones revocables, CSRF y gateway privado con
+API key independiente. Activación explícita mediante `AUTH_ENABLED`; modo salud
+conservado. Ejecutar `& .\scripts\start-secure-backend.ps1` y Vite en
+http://127.0.0.1:5173 con dependencias existentes. Procedimiento y límites en
+[seguridad](docs/security.md); [consolidación 012.2](docs/security-012.2-review.md).
+ADR-013 aprobado para el alcance local de 012/012.1. La responsable comunicó
+9/9 comprobaciones manuales satisfactorias en Chrome; no fueron realizadas por
+Codex. Pruebas interactivas avanzadas pendientes de 018 y favicon pendiente de 016.
+Inferencia HTTP real desactivada (503); riesgo, Paper Trading, ciclo y autorización
+financiera pendientes. 013 es la siguiente etapa, pendiente de autorización. Los apartados
+siguientes conservan el contexto histórico de cada etapa.
+
 ## Descripción y objetivo
 
 Proyecto académico de Deep Learning para Finanzas: construir un agente que observe MEXC Spot, pronostique con LSTM, consulte un LLM local y simule decisiones bajo riesgo determinista. No será solo un chatbot de precios.
@@ -19,7 +33,8 @@ La [rúbrica académica nueva](docs/academic-rubric.md) es la referencia princip
 de calificación comunicada (100 puntos, mínima 70), sin nota obtenida asignada.
 Roadmap autorizado: 012 seguridad, 013 riesgo, 014 Paper, 015 ciclo, 016 dashboard,
 017 evaluación, 018 integración/demostración, 019 entrega; no se implementan aquí.
-Gateway autenticado, riesgo efectivo, Paper y ciclo siguen pendientes.
+Gateway privado autenticado implementado y consolidado en 012.2; riesgo efectivo,
+Paper y ciclo siguen pendientes. No se concede autorización operativa al LLM.
 
 ### Antecedentes históricos conservados
 
@@ -182,7 +197,7 @@ Las tres estrategias —LSTM sin LLM, agente con LLM y Buy & Hold— serán eval
 7. Integración MEXC — aprobada y consolidada en Prompt 009.2.
 8. Integración del ensemble LSTM congelado — aprobada y consolidada en Prompt 010.2.
 9. Ollama local — servicio interno implementado bajo revisión; modelo sin seleccionar.
-10. Autenticación.
+10. Autenticación y seguridad — consolidadas en 012.2; 013 riesgo pendiente de autorización.
 11. Ciclo del agente.
 12. Riesgo y Paper Trading.
 13. Dashboard.

@@ -1,5 +1,14 @@
 # Rúbrica académica comunicada — Prompt 011.8
 
+Actualización 012.2: autenticación local, sesiones, CSRF y gateway privado aprobados
+bajo ADR-013 en su alcance local actual. 9/9 pruebas manuales Chrome comunicadas por
+la responsable/revisión externa; no ejecutadas por Codex. Evidencia parcial de
+ACAD-01 y CP-05 en [consolidación](security-012.2-review.md); protección de controles financieros del simulador
+e integración completa todavía pendientes. No se declaran obtenidos los 20 puntos
+de interfaz/servidor/seguridad ni se modifican los niveles literales siguientes.
+012 consolidada; 013 riesgo requiere autorización. Sin operación financiera o
+auditoría exhaustiva; pruebas interactivas avanzadas pendientes de 018.
+
 Referencia principal de calificación actualmente comunicada por la responsable.
 Se incorpora literalmente el texto recibido; Codex no inspeccionó un documento
 adicional del profesor. Los requisitos originales del protocolo se conservan

@@ -4,6 +4,15 @@ import { defineConfig } from 'vite'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-  server: { host: 'localhost', port: 5173, strictPort: true },
-  preview: { host: 'localhost', port: 4173, strictPort: true },
+  server: {
+    host: '127.0.0.1', port: 5173, strictPort: true,
+    allowedHosts: ['localhost'],
+    headers: { 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'no-referrer', 'X-Frame-Options': 'DENY' },
+    proxy: {
+      '^/api/v1/(health|auth/(login|session|logout))$': {
+        target: 'http://127.0.0.1:8000', changeOrigin: false,
+      },
+    },
+  },
+  preview: { host: '127.0.0.1', port: 4173, strictPort: true },
 })

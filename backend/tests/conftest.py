@@ -6,7 +6,15 @@ from app.core.config import Settings
 
 @pytest.fixture(autouse=True)
 def isolate_environment(monkeypatch: pytest.MonkeyPatch) -> None:
-    for name in ("APP_SERVICE_NAME", "APP_VERSION", "APP_ENV", "APP_API_PREFIX"):
+    for name in (
+        "APP_SERVICE_NAME",
+        "APP_VERSION",
+        "APP_ENV",
+        "APP_API_PREFIX",
+        "AUTH_ENABLED",
+        "ADMIN_AUTH_SECRET",
+        "LLM_GATEWAY_API_KEY",
+    ):
         monkeypatch.delenv(name, raising=False)
 
 

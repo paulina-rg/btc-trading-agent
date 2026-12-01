@@ -1,5 +1,49 @@
 # Trazabilidad documental
 
+## Prompt 012.2 — aceptación local y consolidación
+
+ADR-013 aprobado para el alcance local de 012/012.1; código y pruebas del ZIP
+012.1 preservados. [Informe](security-012.2-review.md) separa verificación Windows
+nueva, revisión independiente comunicada y [aceptación manual](evidence/security-012.2-manual-acceptance.json).
+
+| Evidencia | Procedencia | Alcance y pendiente |
+| --- | --- | --- |
+| 9/9 comprobaciones Chrome | Responsable y revisión externa comunicada de capturas/confirmaciones | No realizadas por Codex; sin mapeo individual de capturas aportado |
+| 93 seguridad, 93 -O, 950 compatibles | Revisión independiente comunicada | 76 forecasting excluidas; no sustituye 1026 oficiales |
+| Código/artefactos y verificación desde índice | Comprobaciones nuevas de 012.2 | Sin cambios funcionales, dependencias o evidencia histórica |
+| Consola esperada y emulación móvil | Reporte manual/revisión externa comunicados | Favicon 016; concurrencia avanzada/red lenta/Network 018 |
+
+CP-05 cubierto en autenticación, sin persistencia/ciclo integral; ACAD-01 parcial,
+sin puntos obtenidos o controles financieros implementados. 012 consolidada;
+013 riesgo siguiente etapa pendiente de autorización. LLM sin autorización operativa.
+
+## Prompt 012.1 — regresiones y contrato visible
+
+| Hallazgo externo | Corrección | Evidencia |
+| --- | --- | --- |
+| Logout con CSRF erróneo renovaba inactividad | resolve sin touch; commit/revocación revalidados bajo lock | Regresiones de rechazos cerca del plazo original, actividad válida y sesión retirada |
+| OpenAPI omitía cuerpos y seguridad | Esquemas explícitos independientes sin autenticar de nuevo | requestBody/SessionResponse/securitySchemes, cupos y lectura previa de body |
+| UI podía mostrar sesión retirada | Foco/visibilidad, deduplicación, cancelación y respuesta por generación | lint/typecheck/build y HTTP; procedimiento manual visual pendiente |
+
+Se conservan las 1005 pruebas anteriores. [Informe y resultados 012.1](security-012.1-review.md),
+[HTTP nuevo](evidence/security-012.1-http.json),
+[verificaciones nuevas](evidence/security-012.1-verification.json).
+ADR-013 aún pendiente. Sin autorización financiera ni inferencia HTTP real.
+
+## Prompt 012 — seguridad local
+
+| Alcance | Implementación/evidencia | Pendiente |
+| --- | --- | --- |
+| Autenticación admin | security_config, sessions, routers auth; pruebas de expiración/revocación/concurrencia | Persistencia/multiusuario fuera de alcance |
+| CP-05 acceso rechazado | AUTH_REJECTED sanitizado, 401/403/429; prueba gateway antes de recibir cuerpo | Ciclo y persistencia integral |
+| CSRF/red | Token sincronizado, Origin/Host exactos, HTTP real y proxy Vite restringido | TLS y revisión de exposición externa |
+| Gateway privado | X-API-Key, integración LLMService con MockTransport, 503 por defecto | Supervisor HTTP real Prompt 015 y autorización financiera |
+| ACAD-01 seguridad | React login/logout, servidor, secretos fuera de frontend | Simulador integrado y pruebas integrales; sin puntos obtenidos |
+
+ADR-013 pendiente de revisión externa. [Informe](security-012-review.md),
+[modelo de amenazas](security.md), [HTTP real](evidence/security-012-http.json).
+Se conservan evidencia y contratos anteriores, sin aprobar parámetros financieros.
+
 ## Consolidación 011.8 — aprobación y rúbrica principal
 
 ADR-012 aprobado externamente para Qwen3 2048 grounded-v1 solo en diagnóstico y

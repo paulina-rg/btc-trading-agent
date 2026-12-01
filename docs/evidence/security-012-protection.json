@@ -1,0 +1,50 @@
+{
+  "changed_tracked_paths": [
+    ".env.example",
+    "README.md",
+    "backend/app/main.py",
+    "backend/tests/conftest.py",
+    "docs/academic-rubric.md",
+    "docs/api-contracts.md",
+    "docs/architecture.md",
+    "docs/decisions.md",
+    "docs/development-status.md",
+    "docs/local-development.md",
+    "docs/requirements.md",
+    "docs/traceability.md",
+    "frontend/src/App.css",
+    "frontend/src/App.tsx",
+    "frontend/vite.config.ts"
+  ],
+  "all_other_initial_tracked_files_byte_identical": true,
+  "protected_count": 129,
+  "all_protected_identical": true,
+  "market_forecasting_llm_code_identical": true,
+  "dependency_lockfiles_identical": true,
+  "historical_evidence_identical": true,
+  "backup_ref_intact": true,
+  "current_experiment_hashes_passed": 12,
+  "five_lstm_artifacts_verified": 5,
+  "evaluators": [
+    {
+      "suite": "compatibility",
+      "exit_code": 0
+    },
+    {
+      "suite": "known",
+      "exit_code": 0
+    },
+    {
+      "suite": "new",
+      "exit_code": 0
+    }
+  ],
+  "disk_initial": {
+    "C:/": 5098659840,
+    "D:/": 298468966400
+  },
+  "disk_final": {
+    "C:/": 5078429696,
+    "D:/": 298325291008
+  }
+}
