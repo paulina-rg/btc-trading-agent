@@ -22,7 +22,11 @@ from app.agent.api_contracts import (
 from app.agent.errors import AgentError
 from app.agent.executions import execution_history
 from app.api.routes.auth import parse
-from app.core.security import renew_admin_activity, require_admin_session
+from app.core.security import (
+    renew_admin_activity,
+    require_admin_session,
+    session_cookie,
+)
 from app.db.agent import AgentEvidence
 from app.db.models import DecisionRow, SnapshotRow
 from app.db.session import transaction
@@ -70,10 +74,25 @@ def control(request, target):
     no_query(request)
     parse(request, EmptyRequest)
     agent = integration(request)
+    current_session = require_admin_session(request)
+
+    def session_still_valid():
+        session, _ = request.app.state.security.sessions.resolve(
+            session_cookie(request)
+        )
+        return session is current_session
+
     try:
-        result = agent.controls.change(target)
+        result = (
+            agent.start(validate_session=session_still_valid)
+            if target == "RUNNING" and hasattr(agent, "start")
+            else agent.controls.change(target)
+        )
     except AgentError as error:
-        raise HTTPException(503, {"code": error.code}) from None
+        raise HTTPException(
+            401 if error.code == "ADMIN_SESSION_INVALIDATED" else 503,
+            {"code": error.code},
+        ) from None
     if target == "RUNNING" and request.app.state.agent_scheduler is not None:
         request.app.state.agent_scheduler.notify_start()
     return accepted(request, result)
@@ -100,7 +119,10 @@ def snapshot(request: Request):
     result = integration(request).last_snapshot
     if result is None:
         raise HTTPException(404, {"code": "NO_SNAPSHOT"})
-    return accepted(request, {"provenance": "SYNTHETIC_FIXTURE", "snapshot": result})
+    return accepted(
+        request,
+        {"provenance": integration(request).snapshot_provenance, "snapshot": result},
+    )
 
 
 @router.get("/portfolio", response_model=PortfolioResponse)
@@ -109,7 +131,7 @@ def portfolio(request: Request):
     agent = integration(request)
     return accepted(
         request,
-        {"provenance": "CONTROLLED_015A", **agent.broker.inspect(agent.identity)},
+        {"provenance": agent.provenance, **agent.broker.inspect(agent.identity)},
     )
 
 
@@ -162,7 +184,7 @@ def history(request, model, order):
             "items": data,
             "limit": page.limit,
             "offset": page.offset,
-            "provenance": "CONTROLLED_015A",
+            "provenance": agent.provenance,
         },
     )
 
@@ -190,7 +212,7 @@ def orders(request: Request):
             "items": items,
             "limit": page.limit,
             "offset": page.offset,
-            "provenance": "CONTROLLED_015A",
+            "provenance": agent.provenance,
         },
     )
 
@@ -227,7 +249,7 @@ def propose(request: Request):
     except Exception:
         raise HTTPException(502, {"code": "PROPOSAL_FAILED"}) from None
     return {
-        "provenance": "CONTROLLED_EXECUTOR",
+        "provenance": agent.proposal_provenance,
         "diagnostic_only": True,
         "proposal": result.proposal.model_dump(mode="json"),
     }

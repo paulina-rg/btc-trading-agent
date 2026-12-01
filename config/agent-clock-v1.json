@@ -1,0 +1,10 @@
+{
+  "identifier": "agent-clock",
+  "version": 1,
+  "absolute_tolerance_seconds": 1,
+  "initial_consecutive_samples": 3,
+  "server_resolution_seconds": 0.001,
+  "estimator": "server-minus-reception;server-plus-resolution-minus-start",
+  "authorization": "Prompt 015.B.1; explicit responsible authorization",
+  "fingerprint": "cfd4f5ae01eb4707702d95f7dbf917e3f09d65ece4abe4e10b68644e49f920f7"
+}

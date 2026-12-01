@@ -1,0 +1,55 @@
+{
+  "at": "2026-12-01T23:06:25.995282+00:00",
+  "kind": "RESPONSIBLE_REPORTED_EXTERNAL_APPROVAL",
+  "prompt": "015.B.3",
+  "adr": "ADR-017",
+  "status": "APPROVED",
+  "scope": "operational Live Paper; exclusively virtual execution",
+  "reviewed_zip_sha256": "f6f60e5132a914d91d5b9fde2446f30d2327730bd94bcfc648ceeea2dbe6647c",
+  "archive_members": 515,
+  "archive_crc": "ok",
+  "inventory_hashes_correct": 515,
+  "vs_015b1": {
+    "identical": 477,
+    "modified": 25,
+    "new": 13,
+    "deleted": 0
+  },
+  "protected_paths": 129,
+  "frozen_0117": 12,
+  "lstm_artifacts": 5,
+  "policies": 3,
+  "external_environment": {
+    "os": "Linux",
+    "python": "3.13.5",
+    "scikit_learn": "1.8.0"
+  },
+  "external_tests": {
+    "focused": {
+      "passed": 101,
+      "seconds": 68.42
+    },
+    "same_focused_optimized": {
+      "passed": 101,
+      "warnings": 1,
+      "seconds": 71.5
+    },
+    "paper_risk": {
+      "passed": 323,
+      "warnings": 1,
+      "seconds": 17.82
+    },
+    "distinct": 424
+  },
+  "external_full_suite_executed": false,
+  "external_private_database_inspected": false,
+  "external_new_mexc_ollama_connections": false,
+  "code_or_historical_resolution_adapted": false,
+  "real_money_authorized": false,
+  "commit_authorization": {
+    "count": 1,
+    "local_only": true,
+    "message": "feat(agent): enable verified live paper trading",
+    "push": false
+  }
+}

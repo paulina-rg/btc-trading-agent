@@ -1,0 +1,13 @@
+{
+  "activation_id": "live-paper-v1",
+  "mode": "LIVE_PAPER",
+  "strategy": "LLM_AGENT",
+  "scenario": "OFFICIAL",
+  "risk_fingerprint": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+  "agent_fingerprint": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789",
+  "llm_profile": "qwen3-4b-2048-grounded-v1",
+  "llm_tag": "qwen3:4b-instruct-2507-q4_K_M",
+  "llm_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "database": "data/runtime/agent.sqlite3",
+  "execution": "PAPER_ONLY"
+}

@@ -1,0 +1,224 @@
+{
+  "at": "2026-12-01T21:43:03.805948+00:00",
+  "offline_verification": "agent-015b.1-verification-20261201T211805.json",
+  "real_check": "agent-015b.1-real-check-20261201T214043.json",
+  "phases": {
+    "D_market": "PASSED",
+    "E_models": "PASSED",
+    "F_cycle": {
+      "run_id": "b3b5b980-7c9c-4500-a472-27d8cf422dc5",
+      "session_id": "16f8f862-b41a-4a99-a051-0460641d24f7",
+      "portfolio_id": "a111f559-46b3-4f8f-9e52-44f30a3a44e4",
+      "symbol": "BTCUSDT",
+      "mode": "LIVE_PAPER",
+      "candle_date": "2026-11-30",
+      "status": "COMPLETED",
+      "started_at": "2026-12-01T21:40:58.591041Z",
+      "finished_at": "2026-12-01T21:41:44.173248Z",
+      "simulated_at": null,
+      "total_ms": null,
+      "decision_id": "1da81916-e7b9-4064-8b6a-ac7ada69cfe0"
+    },
+    "G_monitor": {
+      "code": "MONITOR_NO_POSITION",
+      "at": "2026-12-01T21:41:54.364858+00:00",
+      "payload": {
+        "status": "NO_POSITION"
+      }
+    },
+    "authenticated_controls": {
+      "start": {
+        "status": "RUNNING",
+        "generation": 11
+      },
+      "pause": {
+        "status": "PAUSED",
+        "generation": 12
+      },
+      "stop": {
+        "status": "STOPPED",
+        "generation": 13
+      }
+    },
+    "lifespan_recreation": {
+      "kind": "APPLICATION_LIFESPAN_RECREATION_SAME_PROCESS",
+      "equal": true
+    },
+    "full_process_recovery": {
+      "kind": "FULL_PYTHON_PROCESS_RECOVERY",
+      "pid": 16796,
+      "prior_evidence": "agent-015b.1-real-check-20261201T214043.json",
+      "new_cycle_started": false,
+      "status": {
+        "state": {
+          "status": "STOPPED",
+          "mode": "LIVE_PAPER",
+          "portfolio_id": "a111f559-46b3-4f8f-9e52-44f30a3a44e4",
+          "session_id": "16f8f862-b41a-4a99-a051-0460641d24f7",
+          "last_candle_date": null,
+          "changed_at": "2026-12-01T21:42:01.904382Z",
+          "reason": "PROCESS_RECOVERY"
+        },
+        "generation": 17,
+        "recovery_error": null,
+        "cooldown": {},
+        "provenance": "LIVE_PAPER_015B",
+        "policy_hash": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789"
+      },
+      "financial": {
+        "portfolio": {
+          "portfolio_id": "a111f559-46b3-4f8f-9e52-44f30a3a44e4",
+          "mode": "LIVE_PAPER",
+          "strategy": "LLM_AGENT",
+          "base_currency": "BTC",
+          "quote_currency": "USDT",
+          "initial_capital": "50000",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": null,
+          "equity": "50000",
+          "updated_at": "2026-12-01T21:41:44.155235Z"
+        },
+        "position_id": null,
+        "protection": null,
+        "unrealized_pnl": "0",
+        "portfolio_return": "0",
+        "reconciliation": {
+          "ok": true,
+          "errors": [],
+          "cash": "50000",
+          "quantity_btc": "0",
+          "realized_pnl": "0"
+        }
+      },
+      "same_financial_state": true,
+      "reconciliation": {
+        "ok": true,
+        "errors": [],
+        "cash": "50000",
+        "quantity_btc": "0",
+        "realized_pnl": "0"
+      },
+      "stop": {
+        "status": "STOPPED",
+        "generation": 17
+      },
+      "verified": true
+    }
+  },
+  "real_failure": null,
+  "real_failure_category": null,
+  "state": {
+    "context_id": "live",
+    "status": "STOPPED",
+    "mode": "LIVE_PAPER",
+    "session_id": "16f8f862-b41a-4a99-a051-0460641d24f7",
+    "portfolio_id": "a111f559-46b3-4f8f-9e52-44f30a3a44e4",
+    "last_candle_date": null,
+    "changed_at": "2026-12-01T21:42:02.059542+00:00",
+    "reason": "APPLICATION_SHUTDOWN"
+  },
+  "portfolio": {
+    "portfolio_id": "a111f559-46b3-4f8f-9e52-44f30a3a44e4",
+    "session_id": "16f8f862-b41a-4a99-a051-0460641d24f7",
+    "mode": "LIVE_PAPER",
+    "strategy": "LLM_AGENT",
+    "base_currency": "BTC",
+    "quote_currency": "USDT",
+    "initial_capital": "50000",
+    "cash": "50000",
+    "quantity_btc": "0",
+    "average_entry_price": null,
+    "valuation_price": null,
+    "equity": "50000",
+    "updated_at": "2026-12-01T21:41:44.155235+00:00"
+  },
+  "counts": {
+    "agent_runs": 1,
+    "predictions": 1,
+    "decisions": 1,
+    "paper_orders": 0,
+    "broker_receipts": 1,
+    "broker_positions": 0,
+    "equity_snapshots": 2,
+    "agent_evidence": 65
+  },
+  "integrity": [
+    [
+      "ok"
+    ]
+  ],
+  "foreign_keys": [],
+  "resources_final": {
+    "C:/": 5332160512,
+    "D:/": 293580791808
+  },
+  "old_015b_preserved": {
+    "config/agent-live-paper-v1.json": true,
+    "docs/agent-015b-review.md": true,
+    "docs/evidence/agent-015b-clock.json": true,
+    "docs/evidence/agent-015b-final-resources-194106.json": true,
+    "docs/evidence/agent-015b-final-resources.json": true,
+    "docs/evidence/agent-015b-market-acquisition.json": true,
+    "docs/evidence/agent-015b-market-rules-final.json": true,
+    "docs/evidence/agent-015b-market-rules.json": true,
+    "docs/evidence/agent-015b-percent-price-analysis.json": true,
+    "docs/evidence/agent-015b-preflight.json": true,
+    "docs/evidence/agent-015b-real-check-20261201T180722.json": true,
+    "docs/evidence/agent-015b-real-check-20261201T194106.json": true,
+    "docs/evidence/agent-015b-stage-outcomes.json": true,
+    "docs/evidence/agent-015b-ticker.json": true,
+    "docs/evidence/agent-015b-verification-20261201T172227.json": true,
+    "docs/evidence/agent-015b-verification-20261201T174616.json": true,
+    "docs/evidence/agent-015b-verification-20261201T182530.json": true,
+    "scripts/check-agent-015b.py": true,
+    "scripts/package-review-015b.py": true,
+    "scripts/verify-agent-015b.py": true
+  },
+  "git_head": "f1e34509529a644d694ef6d359f46fd4168c0a4a",
+  "backup_branch": "2baf983f32506e73fb568d701d967190dbba9085",
+  "ollama_started": true,
+  "ollama_stopped": true,
+  "predictions": [
+    {
+      "prediction_id": "6be2c91d-2f03-4f4c-a626-5081018859db",
+      "symbol": "BTCUSDT",
+      "observed_candle_date": "2026-11-30",
+      "target_date": "2026-12-01",
+      "predicted_return": 0.000647989145363681,
+      "model_version": "lstm-v1",
+      "generated_at": "2026-12-01T21:40:58.610933+00:00",
+      "inference_ms": 7,
+      "seed_predictions": "{\"seed_101\": -0.0001494518801337108, \"seed_202\": 0.0010391907999292016, \"seed_303\": 0.0010542285162955523}"
+    }
+  ],
+  "virtual_results": [
+    {
+      "request_id": "91059cd7-53c4-4a52-93d0-e4d8756b3890",
+      "side": null,
+      "quantity": "0",
+      "gross": "0",
+      "commission": "0",
+      "result": {
+        "status": "NO_ORDER",
+        "decision_id": "1da81916-e7b9-4064-8b6a-ac7ada69cfe0",
+        "action": "HOLD_CASH",
+        "signal_origin": "LLM_PROPOSAL",
+        "risk": {
+          "result": "NOT_APPLICABLE",
+          "rejection_codes": [],
+          "detail": null,
+          "authorized_quantity": null,
+          "validated_at": "2026-12-01T21:41:44.155235Z"
+        },
+        "protective_intent": null,
+        "temporal": {
+          "revision": 1,
+          "effective_at": "2026-12-01T21:41:44.155235+00:00",
+          "interval_consumed": false
+        }
+      }
+    }
+  ]
+}

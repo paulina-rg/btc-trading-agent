@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-01T21:26:16.099059+00:00",
+  "kind": "OFFLINE_SIMULATED_CLOCK_AND_HTTP; NO_NETWORK",
+  "scenario": "Slow own ticker attempt interleaved with fast unrelated time response; deterministic barriers",
+  "results": {
+    "original_015b": {
+      "own_success_seconds": 11.0,
+      "interleaved_endpoint": "/api/v3/time",
+      "accepted": true,
+      "selected_seconds": 0.1
+    },
+    "corrected_015b1": {
+      "own_success_seconds": 11.0,
+      "interleaved_endpoint": "/api/v3/time",
+      "accepted": false,
+      "error": "TICKER_ACQUISITION_EXCEEDED"
+    }
+  },
+  "reproduced_original_bug": true,
+  "corrected_rejects_own_slow_attempt": true,
+  "reproduction_code": "\nimport json,threading\nfrom concurrent.futures import ThreadPoolExecutor\nfrom datetime import datetime,UTC\nimport httpx\nfrom app.market.client import MexcClient\nfrom app.agent.live.market import acquire_ticker\nready,release=threading.Event(),threading.Event()\nlocal=threading.local()\ndef mono(): return getattr(local,'elapsed',0)\ndef transport(request):\n    local.elapsed=11 if request.url.path.endswith('price') else .1\n    return httpx.Response(200,json={'symbol':'BTCUSDT','price':'60000'} if request.url.path.endswith('price') else {'serverTime':1796151600000})\nclass Client(MexcClient):\n    def ticker(self):\n        result=super().ticker()\n        ready.set()\n        if not release.wait(5): raise RuntimeError('Barrier timeout')\n        return result\nwith Client(transport=httpx.MockTransport(transport),clock=lambda:datetime(2026,12,1,12,tzinfo=UTC),monotonic=mono) as client:\n    with ThreadPoolExecutor(1) as pool:\n        future=pool.submit(acquire_ticker,client,context='OFFLINE_SYNTHETIC_CORRELATION')\n        if not ready.wait(5): raise RuntimeError('No ticker')\n        try: client.server_time()\n        finally: release.set()\n        result={'own_success_seconds':client.metadata[0].duration_ms/1000,'interleaved_endpoint':client.metadata[1].endpoint}\n        try:\n            ticker=future.result(timeout=5)\n            result.update(accepted=True,selected_seconds=ticker.finished_monotonic-ticker.started_monotonic)\n        except Exception as error:\n            result.update(accepted=False,error=getattr(error,'code',type(error).__name__))\nprint(json.dumps(result))\n"
+}

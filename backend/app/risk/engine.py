@@ -121,7 +121,9 @@ def _quote_error(ctx):
 
 def _plan(ctx, policy):
     p, rules, quote = ctx.portfolio, ctx.constraints, ctx.quote
-    if ctx.evidence_scope == "REAL_MARKET" or (
+    from app.risk.operational import verified_context
+
+    if (ctx.evidence_scope == "REAL_MARKET" and not verified_context(ctx)) or (
         rules is not None
         and rules.synthetic
         and ctx.evidence_scope != "SYNTHETIC_DIAGNOSTIC"

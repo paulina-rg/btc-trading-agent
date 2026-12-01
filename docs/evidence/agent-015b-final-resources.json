@@ -1,0 +1,96 @@
+{
+  "stage": "015.B",
+  "recorded_at": "2026-12-01T18:09:27.348668+00:00",
+  "C_free_bytes": 4348444672,
+  "D_free_bytes": 294881964032,
+  "ram_available_bytes": 6396428288,
+  "C_minimum_bytes": 4294967296,
+  "measurement_methods": [
+    "shutil.disk_usage",
+    "GlobalMemoryStatusEx"
+  ],
+  "sqlite": {
+    "integrity_check": [
+      [
+        "ok"
+      ]
+    ],
+    "foreign_key_check": [],
+    "revision": [
+      [
+        "b015a0000001"
+      ]
+    ],
+    "counts": {
+      "sessions": 1,
+      "portfolios": 1,
+      "agent_runs": 0,
+      "paper_orders": 0,
+      "broker_accounts": 1,
+      "broker_positions": 0,
+      "broker_receipts": 0,
+      "equity_snapshots": 1,
+      "agent_evidence": 5
+    }
+  },
+  "runtime_lease_released": true,
+  "loopback_ports": {
+    "8000": {
+      "listening": false
+    },
+    "11434": {
+      "listening": false
+    }
+  },
+  "ollama_process_record_exists": false,
+  "final_control": {
+    "state": {
+      "status": "STOPPED",
+      "mode": "LIVE_PAPER",
+      "portfolio_id": "a111f559-46b3-4f8f-9e52-44f30a3a44e4",
+      "session_id": "16f8f862-b41a-4a99-a051-0460641d24f7",
+      "last_candle_date": null,
+      "changed_at": "2026-12-01T18:07:27.496442Z",
+      "reason": "APPLICATION_SHUTDOWN"
+    },
+    "generation": 2,
+    "recovery_error": null,
+    "cooldown": {},
+    "signature": "8118f8d3783da16125cb4a268c52d9d53ce100616aef4607ab8a1422021be3cd",
+    "provenance": "LIVE_PAPER_015B",
+    "policy_hash": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789"
+  },
+  "final_financial": {
+    "portfolio": {
+      "portfolio_id": "a111f559-46b3-4f8f-9e52-44f30a3a44e4",
+      "mode": "LIVE_PAPER",
+      "strategy": "LLM_AGENT",
+      "base_currency": "BTC",
+      "quote_currency": "USDT",
+      "initial_capital": "50000",
+      "cash": "50000",
+      "quantity_btc": "0",
+      "average_entry_price": null,
+      "valuation_price": null,
+      "equity": "50000",
+      "updated_at": "2026-12-01T18:07:26.741312Z"
+    },
+    "position_id": null,
+    "protection": null,
+    "unrealized_pnl": "0",
+    "portfolio_return": "0",
+    "reconciliation": {
+      "ok": true,
+      "errors": [],
+      "cash": "50000",
+      "quantity_btc": "0",
+      "realized_pnl": "0"
+    }
+  },
+  "authenticated_controls": "NOT_EXECUTED; preflight blocked before starting HTTP server",
+  "ollama_started_by_check": false,
+  "backend_server_started_by_check": false,
+  "orders_after_shutdown": 0,
+  "cycle": "NOT_EXECUTED",
+  "blocker": "MARKET_FILTER_UNVERIFIED"
+}

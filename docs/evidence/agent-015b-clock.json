@@ -1,0 +1,14 @@
+{
+  "kind": "MEASURED_REAL_PREFLIGHT_REJECTION",
+  "server_time": "2026-12-01T19:41:12.335000+00:00",
+  "local_successful_attempt_start": "2026-12-01 19:41:12.703184+00:00",
+  "local_response_received": "2026-12-01 19:41:12.988159+00:00",
+  "observed_server_minus_reception_seconds": -0.653159,
+  "request_monotonic_seconds": 0.2809999999590218,
+  "server_timestamp_resolution_seconds": 0.001,
+  "criterion": "Intersection of local acquisition interval and represented server millisecond interval",
+  "result": "MARKET_CLOCK_COHERENCE_UNVERIFIED",
+  "new_drift_tolerance_authorized": false,
+  "system_clock_modified": false,
+  "dependent_phases": "E/F/G NOT_EXECUTED"
+}

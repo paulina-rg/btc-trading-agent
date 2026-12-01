@@ -62,6 +62,10 @@ D = Decimal
 
 
 class PaperBroker:
+    authorization_model = SimulationAuthorization
+    initialization_label = "controlled simulation"
+    initial_reference = "initial capital; new empty controlled portfolio"
+
     def __init__(self, key, boundary, engine):
         if key is not _CONSTRUCTION or not boundary._active:
             raise SimulationError("UNAUTHORIZED_DATABASE")
@@ -103,7 +107,7 @@ class PaperBroker:
                         identity.session_id,
                         identity.mode,
                         datetime.now(UTC),
-                        "controlled simulation",
+                        self.initialization_label,
                     )
                 )
             if identity.mode == "LIVE_PAPER" and session.get(StateRow, "live"):
@@ -148,9 +152,10 @@ class PaperBroker:
                 identity,
                 "50000",
                 at.replace(hour=0, minute=0, second=0, microsecond=0),
-                "initial capital; new empty controlled portfolio",
+                self.initial_reference,
                 self.policy,
             )
+            daily = observe_day(daily, p.equity, at, self.policy)
             self._save_daily(session, daily)
             self._snapshot(session, p)
         return p
@@ -760,7 +765,7 @@ class PaperBroker:
                     else detection.model_dump(mode="json"),
                     position_id=None if position is None else str(position.position_id),
                 )
-                authorization = SimulationAuthorization(
+                authorization = self._make_authorization(
                     request_id=request.request_id,
                     request_hash=digest(canonical_request(request, operation)),
                     identity=identity,
@@ -840,6 +845,9 @@ class PaperBroker:
                     dict(status="REJECTED", reason=str(error)),
                     at,
                 )
+
+    def _make_authorization(self, **fields):
+        return self.authorization_model(**fields)
 
     def _reject_signal(self, session, request, reason):
         ctx = request.context

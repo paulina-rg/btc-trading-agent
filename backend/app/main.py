@@ -48,10 +48,19 @@ def create_app(
                 monitor_clean = monitor.stop()
                 clean = scheduler_clean and monitor_clean
                 application.state.agent_shutdown_complete = clean
-                if not clean or controlled_agent.guard.locked():
+                if (
+                    not clean
+                    or controlled_agent.guard.locked()
+                    or (
+                        hasattr(controlled_agent, "preparation")
+                        and controlled_agent.preparation.locked()
+                    )
+                ):
                     # No claim that a running inference was terminated.
                     raise RuntimeError("Controlled worker still active after shutdown")
                 controlled_agent.broker.close()
+                if hasattr(controlled_agent, "close"):
+                    controlled_agent.close()
 
     application = FastAPI(
         title=config.service_name,

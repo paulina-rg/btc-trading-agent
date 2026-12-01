@@ -1,0 +1,10 @@
+{
+  "at": "2026-12-01T21:23:22.614996+00:00",
+  "kind": "OFFLINE_ORIGINAL_015B_REPRODUCTION",
+  "original_zip_sha256": "e6986d738f54ae3334598c52ccb58328149766204485e2a4a1ac826e79dec132",
+  "new_test_sha256": "8c881d9128209b631f94e7858eeb0636eb308f1a3af5e6fcc456e8fc0c234abd",
+  "exit_code": 1,
+  "expected_failure": false,
+  "summary": [],
+  "no_actual_runtime_database": "isolated extracted tree and fixture database under .cache"
+}

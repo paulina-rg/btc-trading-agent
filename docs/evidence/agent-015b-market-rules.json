@@ -1,0 +1,89 @@
+{
+  "stage": "015.B",
+  "kind": "REAL_PUBLIC_MEXC_OBSERVATION",
+  "observed": {
+    "fields": {
+      "symbol": "BTCUSDT",
+      "status": "1",
+      "baseAsset": "BTC",
+      "baseAssetPrecision": 8,
+      "quoteAsset": "USDT",
+      "quotePrecision": 2,
+      "quoteAssetPrecision": 2,
+      "baseCommissionPrecision": 8,
+      "quoteCommissionPrecision": 2,
+      "orderTypes": [
+        "LIMIT",
+        "MARKET",
+        "LIMIT_MAKER"
+      ],
+      "isSpotTradingAllowed": true,
+      "isMarginTradingAllowed": false,
+      "quoteAmountPrecision": "1",
+      "baseSizePrecision": "0.000001",
+      "permissions": [
+        "SPOT"
+      ],
+      "filters": [
+        {
+          "filterType": "PERCENT_PRICE_BY_SIDE",
+          "bidMultiplierUp": "0.005",
+          "askMultiplierDown": "0.005"
+        }
+      ],
+      "maxQuoteAmount": "4000000",
+      "makerCommission": "0",
+      "takerCommission": "0.0005",
+      "quoteAmountPrecisionMarket": "1",
+      "maxQuoteAmountMarket": "4000000",
+      "fullName": "Bitcoin",
+      "tradeSideType": 1,
+      "contractAddress": "",
+      "conceptPlateIds": [
+        50,
+        5,
+        39,
+        12
+      ],
+      "firstOpenTime": 1506787200000,
+      "conceptPlates": [
+        "Main",
+        "LAYER 1 / LAYER 2",
+        "BTC Ecosystem",
+        "POW"
+      ],
+      "st": false
+    },
+    "acquired_at": "2026-12-01T18:07:27.486880+00:00",
+    "source": "https://api.mexc.com/api/v3/exchangeInfo?symbol=BTCUSDT",
+    "transport": "PUBLIC_TLS_HTTP",
+    "runtime_id": "5c60a702-8b4f-419f-98c0-773679551294"
+  },
+  "http_requests": [
+    {
+      "endpoint": "/api/v3/exchangeInfo",
+      "parameters": {
+        "symbol": "BTCUSDT"
+      },
+      "status": 200,
+      "duration_ms": 311.9999999180436,
+      "attempt": 1,
+      "observed_at": "2026-12-01 18:07:27.486880+00:00",
+      "failure": null,
+      "started_monotonic": 2228945.359,
+      "finished_monotonic": 2228945.671,
+      "started_at": "2026-12-01 18:07:27.180044+00:00"
+    }
+  ],
+  "operational_certification": false,
+  "blocking_code": "MARKET_FILTER_UNVERIFIED",
+  "paper_increment": "0.000001",
+  "increment_origin": "PAPER_CONVENTION_NOT_OFFICIAL_STEP_SIZE",
+  "official_quantity_lattice_verified": false,
+  "unverified_filter": "PERCENT_PRICE_BY_SIDE",
+  "ticker": "NOT_EXECUTED",
+  "daily_acquisition": "NOT_EXECUTED",
+  "forecast": "NOT_EXECUTED",
+  "qwen_inference": "NOT_EXECUTED",
+  "cycle": "NOT_EXECUTED"
+}

@@ -1,0 +1,1278 @@
+{
+  "stage": "015.B.1",
+  "started_at": "2026-12-01T20:44:32.821488+00:00",
+  "offline_verification": "agent-015b.1-verification-20261201T202145.json",
+  "cycle": {
+    "status": "NOT_EXECUTED"
+  },
+  "phases": {
+    "D": {
+      "rules": {
+        "symbol": "BTCUSDT",
+        "verified": true,
+        "spot_allowed": true,
+        "acquired_at": "2026-12-01T20:44:38.629944Z",
+        "source": "https://api.mexc.com/api/v3/exchangeInfo?symbol=BTCUSDT",
+        "synthetic": false,
+        "quantity_precision": 8,
+        "money_precision": 2,
+        "quantity_step": "0.000001",
+        "min_quantity": "0.000001",
+        "max_quantity": null,
+        "min_notional": "1",
+        "max_notional": "4000000",
+        "unverified_reason": null
+      },
+      "quote": {
+        "symbol": "BTCUSDT",
+        "reference_price": "60533.89",
+        "acquired_at": "2026-12-01T20:44:39.241406Z",
+        "source": "MEXC_TICKER",
+        "max_age_seconds": 30,
+        "freshness_evidence": "Measured acquisition c5a20261-04d3-45bf-8fbb-b9127b2456e3; Paper use only",
+        "freshness_scope": "REAL_MARKET"
+      },
+      "market_cutoff": "2026-12-01T20:44:38.852000+00:00",
+      "server_offset_seconds": -0.693355,
+      "snapshot": {
+        "symbol": "BTCUSDT",
+        "candle_date": "2026-11-30",
+        "close": "59607.11",
+        "returns20": [
+          0.002964694441048848,
+          -0.03433357916546971,
+          -0.04408502983437907,
+          -0.06109203136852158,
+          0.01886109711440602,
+          -0.007287167146096967,
+          0.0010181017096709951,
+          -0.028798141840780552,
+          -0.017298465598323428,
+          -0.04882071685507285,
+          0.02133712563515062,
+          0.017549695710720244,
+          0.0001767610616435841,
+          -0.023653238790221538,
+          0.010428291518825428,
+          0.001727747374717225,
+          -0.010506632469650615,
+          -0.009119093924798349,
+          0.010770480687710122,
+          -0.006807886404371923
+        ],
+        "sma20": "62981.686",
+        "sma20_distance": -0.0535802741133351,
+        "volatility20": 0.023433937674983935
+      }
+    }
+  },
+  "gateway": "Internal invocation of the same ProposalGate and LLMService; no HTTP gateway request claimed",
+  "ollama_started_by_this_check": false,
+  "resources_initial": {
+    "C_free_bytes": 5288562688,
+    "ram_available_bytes": 6075113472
+  },
+  "failure": "OLLAMA_PROCESS_OWNERSHIP_UNVERIFIED",
+  "final_control": {
+    "state": {
+      "status": "STOPPED",
+      "mode": "LIVE_PAPER",
+      "portfolio_id": "a111f559-46b3-4f8f-9e52-44f30a3a44e4",
+      "session_id": "16f8f862-b41a-4a99-a051-0460641d24f7",
+      "last_candle_date": null,
+      "changed_at": "2026-12-01T20:48:05.639853Z",
+      "reason": "APPLICATION_SHUTDOWN"
+    },
+    "generation": 6,
+    "recovery_error": null,
+    "cooldown": {},
+    "signature": "8118f8d3783da16125cb4a268c52d9d53ce100616aef4607ab8a1422021be3cd",
+    "provenance": "LIVE_PAPER_015B",
+    "policy_hash": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789"
+  },
+  "final_financial": {
+    "portfolio": {
+      "portfolio_id": "a111f559-46b3-4f8f-9e52-44f30a3a44e4",
+      "mode": "LIVE_PAPER",
+      "strategy": "LLM_AGENT",
+      "base_currency": "BTC",
+      "quote_currency": "USDT",
+      "initial_capital": "50000",
+      "cash": "50000",
+      "quantity_btc": "0",
+      "average_entry_price": null,
+      "valuation_price": null,
+      "equity": "50000",
+      "updated_at": "2026-12-01T18:07:26.741312Z"
+    },
+    "position_id": null,
+    "protection": null,
+    "unrealized_pnl": "0",
+    "portfolio_return": "0",
+    "reconciliation": {
+      "ok": true,
+      "errors": [],
+      "cash": "50000",
+      "quantity_btc": "0",
+      "realized_pnl": "0"
+    }
+  },
+  "events": [
+    {
+      "code": "LIVE_PAPER_INITIALIZED",
+      "at": "2026-12-01T18:07:26.836851+00:00",
+      "generation": 0,
+      "payload": {
+        "kind": "LIVE_PAPER_015B",
+        "identity": {
+          "session_id": "16f8f862-b41a-4a99-a051-0460641d24f7",
+          "portfolio_id": "a111f559-46b3-4f8f-9e52-44f30a3a44e4",
+          "mode": "LIVE_PAPER",
+          "policy_id": "risk-v1",
+          "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+          "scenario": "OFFICIAL",
+          "strategy": "LLM_AGENT"
+        },
+        "activation": {
+          "activation_id": "live-paper-v1",
+          "mode": "LIVE_PAPER",
+          "strategy": "LLM_AGENT",
+          "scenario": "OFFICIAL",
+          "risk_fingerprint": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+          "agent_fingerprint": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789",
+          "llm_profile": "qwen3-4b-2048-grounded-v1",
+          "llm_tag": "qwen3:4b-instruct-2507-q4_K_M",
+          "llm_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+          "database": "data/runtime/agent.sqlite3",
+          "execution": "PAPER_ONLY"
+        }
+      }
+    },
+    {
+      "code": "PROCESS_RECOVERY",
+      "at": "2026-12-01T18:07:27.152956+00:00",
+      "generation": 1,
+      "payload": {
+        "status": "STOPPED"
+      }
+    },
+    {
+      "code": "RECOVERY_CHECKED",
+      "at": "2026-12-01T18:07:27.171981+00:00",
+      "generation": 1,
+      "payload": {
+        "ok": true,
+        "errors": [],
+        "cancelled": 0
+      }
+    },
+    {
+      "code": "LIVE_RULES_ACQUIRED",
+      "at": "2026-12-01T18:07:27.487879+00:00",
+      "generation": 0,
+      "payload": {
+        "fields": {
+          "symbol": "BTCUSDT",
+          "status": "1",
+          "baseAsset": "BTC",
+          "baseAssetPrecision": 8,
+          "quoteAsset": "USDT",
+          "quotePrecision": 2,
+          "quoteAssetPrecision": 2,
+          "baseCommissionPrecision": 8,
+          "quoteCommissionPrecision": 2,
+          "orderTypes": [
+            "LIMIT",
+            "MARKET",
+            "LIMIT_MAKER"
+          ],
+          "isSpotTradingAllowed": true,
+          "isMarginTradingAllowed": false,
+          "quoteAmountPrecision": "1",
+          "baseSizePrecision": "0.000001",
+          "permissions": [
+            "SPOT"
+          ],
+          "filters": [
+            {
+              "filterType": "PERCENT_PRICE_BY_SIDE",
+              "bidMultiplierUp": "0.005",
+              "askMultiplierDown": "0.005"
+            }
+          ],
+          "maxQuoteAmount": "4000000",
+          "makerCommission": "0",
+          "takerCommission": "0.0005",
+          "quoteAmountPrecisionMarket": "1",
+          "maxQuoteAmountMarket": "4000000",
+          "fullName": "Bitcoin",
+          "tradeSideType": 1,
+          "contractAddress": "",
+          "conceptPlateIds": [
+            50,
+            5,
+            39,
+            12
+          ],
+          "firstOpenTime": 1506787200000,
+          "conceptPlates": [
+            "Main",
+            "LAYER 1 / LAYER 2",
+            "BTC Ecosystem",
+            "POW"
+          ],
+          "st": false
+        },
+        "acquired_at": "2026-12-01T18:07:27.486880+00:00",
+        "source": "https://api.mexc.com/api/v3/exchangeInfo?symbol=BTCUSDT",
+        "transport": "PUBLIC_TLS_HTTP",
+        "runtime_id": "5c60a702-8b4f-419f-98c0-773679551294"
+      }
+    },
+    {
+      "code": "APPLICATION_SHUTDOWN",
+      "at": "2026-12-01T18:07:27.496442+00:00",
+      "generation": 2,
+      "payload": {
+        "status": "STOPPED"
+      }
+    },
+    {
+      "code": "PROCESS_RECOVERY",
+      "at": "2026-12-01T19:41:10.803459+00:00",
+      "generation": 3,
+      "payload": {
+        "status": "STOPPED"
+      }
+    },
+    {
+      "code": "RECOVERY_CHECKED",
+      "at": "2026-12-01T19:41:10.925001+00:00",
+      "generation": 3,
+      "payload": {
+        "ok": true,
+        "errors": [],
+        "cancelled": 0
+      }
+    },
+    {
+      "code": "LIVE_RULES_ACQUIRED",
+      "at": "2026-12-01T19:41:11.865856+00:00",
+      "generation": 0,
+      "payload": {
+        "fields": {
+          "symbol": "BTCUSDT",
+          "status": "1",
+          "baseAsset": "BTC",
+          "baseAssetPrecision": 8,
+          "quoteAsset": "USDT",
+          "quotePrecision": 2,
+          "quoteAssetPrecision": 2,
+          "baseCommissionPrecision": 8,
+          "quoteCommissionPrecision": 2,
+          "orderTypes": [
+            "LIMIT",
+            "MARKET",
+            "LIMIT_MAKER"
+          ],
+          "isSpotTradingAllowed": true,
+          "isMarginTradingAllowed": false,
+          "quoteAmountPrecision": "1",
+          "baseSizePrecision": "0.000001",
+          "permissions": [
+            "SPOT"
+          ],
+          "filters": [
+            {
+              "filterType": "PERCENT_PRICE_BY_SIDE",
+              "bidMultiplierUp": "0.005",
+              "askMultiplierDown": "0.005"
+            }
+          ],
+          "maxQuoteAmount": "4000000",
+          "makerCommission": "0",
+          "takerCommission": "0.0005",
+          "quoteAmountPrecisionMarket": "1",
+          "maxQuoteAmountMarket": "4000000",
+          "fullName": "Bitcoin",
+          "tradeSideType": 1,
+          "contractAddress": "",
+          "conceptPlateIds": [
+            50,
+            5,
+            39,
+            12
+          ],
+          "firstOpenTime": 1506787200000,
+          "conceptPlates": [
+            "Main",
+            "LAYER 1 / LAYER 2",
+            "BTC Ecosystem",
+            "POW"
+          ],
+          "st": false
+        },
+        "acquired_at": "2026-12-01T19:41:11.863847+00:00",
+        "source": "https://api.mexc.com/api/v3/exchangeInfo?symbol=BTCUSDT",
+        "transport": "PUBLIC_TLS_HTTP",
+        "runtime_id": "d7a3d346-806c-4eb7-8f71-eb38f0c372e7"
+      }
+    },
+    {
+      "code": "LIVE_RULES_VERIFIED",
+      "at": "2026-12-01T19:41:11.878644+00:00",
+      "generation": 0,
+      "payload": {
+        "fields": {
+          "symbol": "BTCUSDT",
+          "status": "1",
+          "baseAsset": "BTC",
+          "baseAssetPrecision": 8,
+          "quoteAsset": "USDT",
+          "quotePrecision": 2,
+          "quoteAssetPrecision": 2,
+          "baseCommissionPrecision": 8,
+          "quoteCommissionPrecision": 2,
+          "orderTypes": [
+            "LIMIT",
+            "MARKET",
+            "LIMIT_MAKER"
+          ],
+          "isSpotTradingAllowed": true,
+          "isMarginTradingAllowed": false,
+          "quoteAmountPrecision": "1",
+          "baseSizePrecision": "0.000001",
+          "permissions": [
+            "SPOT"
+          ],
+          "filters": [
+            {
+              "filterType": "PERCENT_PRICE_BY_SIDE",
+              "bidMultiplierUp": "0.005",
+              "askMultiplierDown": "0.005"
+            }
+          ],
+          "maxQuoteAmount": "4000000",
+          "makerCommission": "0",
+          "takerCommission": "0.0005",
+          "quoteAmountPrecisionMarket": "1",
+          "maxQuoteAmountMarket": "4000000",
+          "fullName": "Bitcoin",
+          "tradeSideType": 1,
+          "contractAddress": "",
+          "conceptPlateIds": [
+            50,
+            5,
+            39,
+            12
+          ],
+          "firstOpenTime": 1506787200000,
+          "conceptPlates": [
+            "Main",
+            "LAYER 1 / LAYER 2",
+            "BTC Ecosystem",
+            "POW"
+          ],
+          "st": false
+        },
+        "acquired_at": "2026-12-01T19:41:11.863847+00:00",
+        "constraints": {
+          "symbol": "BTCUSDT",
+          "verified": true,
+          "spot_allowed": true,
+          "acquired_at": "2026-12-01T19:41:11.863847Z",
+          "source": "https://api.mexc.com/api/v3/exchangeInfo?symbol=BTCUSDT",
+          "synthetic": false,
+          "quantity_precision": 8,
+          "money_precision": 2,
+          "quantity_step": "0.000001",
+          "min_quantity": "0.000001",
+          "max_quantity": null,
+          "min_notional": "1",
+          "max_notional": "4000000",
+          "unverified_reason": null
+        },
+        "quantity_step_origin": "PAPER_CONVENTION_NOT_OFFICIAL_STEP_SIZE",
+        "unverified": [
+          "official quantity lattice beyond explicit received filters"
+        ],
+        "transport": "PUBLIC_TLS_HTTP",
+        "price_filter_compatibility": {
+          "source": "https://www.mexc.com/api-docs/spot-v3/market-data-endpoints/exchange-information",
+          "frozen_slippage": "0.0005",
+          "check": "Paper slippage <= each observed PERCENT_PRICE_BY_SIDE ratio; fixed acquired quote as lastPrice reference",
+          "scope": "PAPER_CONVENTION_ONLY_NOT_A_REAL_ORDER_COMPLIANCE_GUARANTEE"
+        },
+        "runtime_id": "d7a3d346-806c-4eb7-8f71-eb38f0c372e7"
+      }
+    },
+    {
+      "code": "LIVE_TICKER_ACQUIRED",
+      "at": "2026-12-01T19:41:12.684021+00:00",
+      "generation": 0,
+      "payload": {
+        "acquisition_id": "65a453d4-39f9-418f-90a6-a4936b959802",
+        "endpoint": "/api/v3/ticker/price",
+        "quote": {
+          "symbol": "BTCUSDT",
+          "reference_price": "60749.04",
+          "acquired_at": "2026-12-01T19:41:12.684021Z",
+          "source": "MEXC_TICKER",
+          "max_age_seconds": 30,
+          "freshness_evidence": "Measured acquisition 65a453d4-39f9-418f-90a6-a4936b959802; Paper use only",
+          "freshness_scope": "REAL_MARKET"
+        },
+        "started_monotonic": 2234570.062,
+        "finished_monotonic": 2234570.859,
+        "successful_seconds": 0.7970000002533197,
+        "logical_seconds": 0.7970000002533197,
+        "attempts": [
+          {
+            "endpoint": "/api/v3/ticker/price",
+            "parameters": {
+              "symbol": "BTCUSDT"
+            },
+            "status": 200,
+            "duration_ms": 797.0000002533197,
+            "attempt": 1,
+            "observed_at": "2026-12-01T19:41:12.684021+00:00",
+            "failure": null,
+            "started_monotonic": 2234570.062,
+            "finished_monotonic": 2234570.859,
+            "started_at": "2026-12-01T19:41:11.885645+00:00"
+          }
+        ],
+        "context": "d7a3d346-806c-4eb7-8f71-eb38f0c372e7",
+        "transport": "PUBLIC_TLS_HTTP",
+        "runtime_id": "d7a3d346-806c-4eb7-8f71-eb38f0c372e7"
+      }
+    },
+    {
+      "code": "LIVE_DAILY_ACQUIRED",
+      "at": "2026-12-01T19:41:13.332337+00:00",
+      "generation": 0,
+      "payload": {
+        "cutoff": "2026-12-01T19:41:12.335000+00:00",
+        "acquired_at": "2026-12-01T19:41:13.297558+00:00",
+        "server_offset_seconds": -0.653159,
+        "snapshot": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2026-11-30",
+          "close": "59607.11",
+          "returns20": [
+            0.002964694441048848,
+            -0.03433357916546971,
+            -0.04408502983437907,
+            -0.06109203136852158,
+            0.01886109711440602,
+            -0.007287167146096967,
+            0.0010181017096709951,
+            -0.028798141840780552,
+            -0.017298465598323428,
+            -0.04882071685507285,
+            0.02133712563515062,
+            0.017549695710720244,
+            0.0001767610616435841,
+            -0.023653238790221538,
+            0.010428291518825428,
+            0.001727747374717225,
+            -0.010506632469650615,
+            -0.009119093924798349,
+            0.010770480687710122,
+            -0.006807886404371923
+          ],
+          "sma20": "62981.686",
+          "sma20_distance": -0.0535802741133351,
+          "volatility20": 0.023433937674983935
+        },
+        "closed_count": 21,
+        "close_conventions": [
+          "exclusive"
+        ],
+        "transport": "PUBLIC_TLS_HTTP",
+        "runtime_id": "d7a3d346-806c-4eb7-8f71-eb38f0c372e7"
+      }
+    },
+    {
+      "code": "APPLICATION_SHUTDOWN",
+      "at": "2026-12-01T19:41:13.338351+00:00",
+      "generation": 4,
+      "payload": {
+        "status": "STOPPED"
+      }
+    },
+    {
+      "code": "PROCESS_RECOVERY",
+      "at": "2026-12-01T20:44:37.036769+00:00",
+      "generation": 5,
+      "payload": {
+        "status": "STOPPED"
+      }
+    },
+    {
+      "code": "RECOVERY_CHECKED",
+      "at": "2026-12-01T20:44:37.141352+00:00",
+      "generation": 5,
+      "payload": {
+        "ok": true,
+        "errors": [],
+        "cancelled": 0
+      }
+    },
+    {
+      "code": "LIVE_CLOCK_MEASURED",
+      "at": "2026-12-01T20:44:37.504113+00:00",
+      "generation": 0,
+      "payload": {
+        "policy": {
+          "identifier": "agent-clock",
+          "version": 1,
+          "absolute_tolerance_seconds": 1,
+          "initial_consecutive_samples": 3,
+          "server_resolution_seconds": 0.001,
+          "estimator": "server-minus-reception;server-plus-resolution-minus-start",
+          "authorization": "Prompt 015.B.1; explicit responsible authorization",
+          "fingerprint": "cfd4f5ae01eb4707702d95f7dbf917e3f09d65ece4abe4e10b68644e49f920f7"
+        },
+        "server_time": "2026-12-01T20:44:36.863000+00:00",
+        "verdict": "ACCEPTED",
+        "receipt": {
+          "request_id": "9082eec7-d3c0-4d01-8b79-3d72414d7747",
+          "endpoint": "/api/v3/time",
+          "parameters_json": "{}",
+          "response_json": "{\"serverTime\":1796157876863}",
+          "response_sha256": "e2a8287fd733782d2cce18471e978cd444e26280088bdb5e417f0ab64cd8fb4c",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/time",
+              "parameters": {},
+              "status": 200,
+              "duration_ms": 358.99999970570207,
+              "attempt": 1,
+              "observed_at": "2026-12-01 20:44:37.503097+00:00",
+              "failure": null,
+              "started_monotonic": 2238375.328,
+              "finished_monotonic": 2238375.687,
+              "started_at": "2026-12-01 20:44:37.148328+00:00",
+              "logical_request_id": "9082eec7-d3c0-4d01-8b79-3d72414d7747"
+            }
+          ],
+          "wire_json": "{\"serverTime\":1796157876863}",
+          "admission_wait_seconds": 0.0
+        },
+        "request_id": "9082eec7-d3c0-4d01-8b79-3d72414d7747",
+        "initial_at": "2026-12-01T20:44:37.148328+00:00",
+        "received_at": "2026-12-01T20:44:37.503097+00:00",
+        "monotonic_seconds": 0.35899999970570207,
+        "utc_seconds": 0.354769,
+        "lower_seconds": -0.640097,
+        "upper_seconds": -0.284328,
+        "center_seconds": -0.4622125,
+        "uncertainty_seconds": 0.1778845,
+        "utc_resolution_seconds": 0.015625,
+        "monotonic_resolution_seconds": 0.015625,
+        "reason": "FULL_INTERVAL_WITHIN_APPROVED_TOLERANCE",
+        "effective_cutoff": "2026-12-01T20:44:36.863000+00:00",
+        "runtime_id": "244127a4-3008-4cac-bce3-a6c9a3f2a62a"
+      }
+    },
+    {
+      "code": "LIVE_CLOCK_MEASURED",
+      "at": "2026-12-01T20:44:37.813242+00:00",
+      "generation": 0,
+      "payload": {
+        "policy": {
+          "identifier": "agent-clock",
+          "version": 1,
+          "absolute_tolerance_seconds": 1,
+          "initial_consecutive_samples": 3,
+          "server_resolution_seconds": 0.001,
+          "estimator": "server-minus-reception;server-plus-resolution-minus-start",
+          "authorization": "Prompt 015.B.1; explicit responsible authorization",
+          "fingerprint": "cfd4f5ae01eb4707702d95f7dbf917e3f09d65ece4abe4e10b68644e49f920f7"
+        },
+        "server_time": "2026-12-01T20:44:37.119000+00:00",
+        "verdict": "ACCEPTED",
+        "receipt": {
+          "request_id": "b9cdcf30-180a-4947-92c1-4836c2de7685",
+          "endpoint": "/api/v3/time",
+          "parameters_json": "{}",
+          "response_json": "{\"serverTime\":1796157877119}",
+          "response_sha256": "f700f634aacb9fb2bc11cee5a771888ec5b2bb70e80726530c460c33e5dd916c",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/time",
+              "parameters": {},
+              "status": 200,
+              "duration_ms": 296.99999978765845,
+              "attempt": 1,
+              "observed_at": "2026-12-01 20:44:37.811250+00:00",
+              "failure": null,
+              "started_monotonic": 2238375.703,
+              "finished_monotonic": 2238376.0,
+              "started_at": "2026-12-01 20:44:37.524004+00:00",
+              "logical_request_id": "b9cdcf30-180a-4947-92c1-4836c2de7685"
+            }
+          ],
+          "wire_json": "{\"serverTime\":1796157877119}",
+          "admission_wait_seconds": 0.0
+        },
+        "request_id": "b9cdcf30-180a-4947-92c1-4836c2de7685",
+        "initial_at": "2026-12-01T20:44:37.524004+00:00",
+        "received_at": "2026-12-01T20:44:37.811250+00:00",
+        "monotonic_seconds": 0.29699999978765845,
+        "utc_seconds": 0.287246,
+        "lower_seconds": -0.69225,
+        "upper_seconds": -0.404004,
+        "center_seconds": -0.548127,
+        "uncertainty_seconds": 0.14412300000000003,
+        "utc_resolution_seconds": 0.015625,
+        "monotonic_resolution_seconds": 0.015625,
+        "reason": "FULL_INTERVAL_WITHIN_APPROVED_TOLERANCE",
+        "effective_cutoff": "2026-12-01T20:44:37.119000+00:00",
+        "runtime_id": "244127a4-3008-4cac-bce3-a6c9a3f2a62a"
+      }
+    },
+    {
+      "code": "LIVE_CLOCK_MEASURED",
+      "at": "2026-12-01T20:44:38.115148+00:00",
+      "generation": 0,
+      "payload": {
+        "policy": {
+          "identifier": "agent-clock",
+          "version": 1,
+          "absolute_tolerance_seconds": 1,
+          "initial_consecutive_samples": 3,
+          "server_resolution_seconds": 0.001,
+          "estimator": "server-minus-reception;server-plus-resolution-minus-start",
+          "authorization": "Prompt 015.B.1; explicit responsible authorization",
+          "fingerprint": "cfd4f5ae01eb4707702d95f7dbf917e3f09d65ece4abe4e10b68644e49f920f7"
+        },
+        "server_time": "2026-12-01T20:44:37.418000+00:00",
+        "verdict": "ACCEPTED",
+        "receipt": {
+          "request_id": "6e3acde8-28ac-4fc3-a619-adcec055c702",
+          "endpoint": "/api/v3/time",
+          "parameters_json": "{}",
+          "response_json": "{\"serverTime\":1796157877418}",
+          "response_sha256": "82dd8f0fc3725504d3fecbca3b70a0d724673a6e0406760822225d8fc063dd78",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/time",
+              "parameters": {},
+              "status": 200,
+              "duration_ms": 280.9999999590218,
+              "attempt": 1,
+              "observed_at": "2026-12-01 20:44:38.114150+00:00",
+              "failure": null,
+              "started_monotonic": 2238376.015,
+              "finished_monotonic": 2238376.296,
+              "started_at": "2026-12-01 20:44:37.827240+00:00",
+              "logical_request_id": "6e3acde8-28ac-4fc3-a619-adcec055c702"
+            }
+          ],
+          "wire_json": "{\"serverTime\":1796157877418}",
+          "admission_wait_seconds": 0.01500000013038516
+        },
+        "request_id": "6e3acde8-28ac-4fc3-a619-adcec055c702",
+        "initial_at": "2026-12-01T20:44:37.827240+00:00",
+        "received_at": "2026-12-01T20:44:38.114150+00:00",
+        "monotonic_seconds": 0.2809999999590218,
+        "utc_seconds": 0.28691,
+        "lower_seconds": -0.69615,
+        "upper_seconds": -0.40824,
+        "center_seconds": -0.552195,
+        "uncertainty_seconds": 0.14395500000000003,
+        "utc_resolution_seconds": 0.015625,
+        "monotonic_resolution_seconds": 0.015625,
+        "reason": "FULL_INTERVAL_WITHIN_APPROVED_TOLERANCE",
+        "effective_cutoff": "2026-12-01T20:44:37.418000+00:00",
+        "runtime_id": "244127a4-3008-4cac-bce3-a6c9a3f2a62a"
+      }
+    },
+    {
+      "code": "LIVE_RULES_ACQUIRED",
+      "at": "2026-12-01T20:44:38.632068+00:00",
+      "generation": 0,
+      "payload": {
+        "fields": {
+          "symbol": "BTCUSDT",
+          "status": "1",
+          "baseAsset": "BTC",
+          "baseAssetPrecision": 8,
+          "quoteAsset": "USDT",
+          "quotePrecision": 2,
+          "quoteAssetPrecision": 2,
+          "baseCommissionPrecision": 8,
+          "quoteCommissionPrecision": 2,
+          "orderTypes": [
+            "LIMIT",
+            "MARKET",
+            "LIMIT_MAKER"
+          ],
+          "isSpotTradingAllowed": true,
+          "isMarginTradingAllowed": false,
+          "quoteAmountPrecision": "1",
+          "baseSizePrecision": "0.000001",
+          "permissions": [
+            "SPOT"
+          ],
+          "filters": [
+            {
+              "filterType": "PERCENT_PRICE_BY_SIDE",
+              "bidMultiplierUp": "0.005",
+              "askMultiplierDown": "0.005"
+            }
+          ],
+          "maxQuoteAmount": "4000000",
+          "makerCommission": "0",
+          "takerCommission": "0.0005",
+          "quoteAmountPrecisionMarket": "1",
+          "maxQuoteAmountMarket": "4000000",
+          "fullName": "Bitcoin",
+          "tradeSideType": 1,
+          "contractAddress": "",
+          "conceptPlateIds": [
+            50,
+            5,
+            39,
+            12
+          ],
+          "firstOpenTime": 1506787200000,
+          "conceptPlates": [
+            "Main",
+            "LAYER 1 / LAYER 2",
+            "BTC Ecosystem",
+            "POW"
+          ],
+          "st": false
+        },
+        "acquired_at": "2026-12-01T20:44:38.629944+00:00",
+        "source": "https://api.mexc.com/api/v3/exchangeInfo?symbol=BTCUSDT",
+        "receipt": {
+          "request_id": "a0163fcc-c6ce-4acd-97d6-b8b59cfeaa00",
+          "endpoint": "/api/v3/exchangeInfo",
+          "parameters_json": "{\"symbol\":\"BTCUSDT\"}",
+          "response_json": "{\"exchangeFilters\":[],\"rateLimits\":[],\"serverTime\":1796157861781,\"symbols\":[{\"baseAsset\":\"BTC\",\"baseAssetPrecision\":8,\"baseCommissionPrecision\":8,\"baseSizePrecision\":\"0.000001\",\"conceptPlateIds\":[50,5,39,12],\"conceptPlates\":[\"Main\",\"LAYER 1 / LAYER 2\",\"BTC Ecosystem\",\"POW\"],\"contractAddress\":\"\",\"filters\":[{\"askMultiplierDown\":\"0.005\",\"bidMultiplierUp\":\"0.005\",\"filterType\":\"PERCENT_PRICE_BY_SIDE\"}],\"firstOpenTime\":1506787200000,\"fullName\":\"Bitcoin\",\"isMarginTradingAllowed\":false,\"isSpotTradingAllowed\":true,\"makerCommission\":\"0\",\"maxQuoteAmount\":\"4000000\",\"maxQuoteAmountMarket\":\"4000000\",\"orderTypes\":[\"LIMIT\",\"MARKET\",\"LIMIT_MAKER\"],\"permissions\":[\"SPOT\"],\"quoteAmountPrecision\":\"1\",\"quoteAmountPrecisionMarket\":\"1\",\"quoteAsset\":\"USDT\",\"quoteAssetPrecision\":2,\"quoteCommissionPrecision\":2,\"quotePrecision\":2,\"st\":false,\"status\":\"1\",\"symbol\":\"BTCUSDT\",\"takerCommission\":\"0.0005\",\"tradeSideType\":1}],\"timezone\":\"CST\"}",
+          "response_sha256": "5d6ce81bf6fd6f803591e0bd430b170b7470065163947b94fb46bc8e6b43b837",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/exchangeInfo",
+              "parameters": {
+                "symbol": "BTCUSDT"
+              },
+              "status": 200,
+              "duration_ms": 500.0,
+              "attempt": 1,
+              "observed_at": "2026-12-01 20:44:38.629944+00:00",
+              "failure": null,
+              "started_monotonic": 2238376.312,
+              "finished_monotonic": 2238376.812,
+              "started_at": "2026-12-01 20:44:38.127166+00:00",
+              "logical_request_id": "a0163fcc-c6ce-4acd-97d6-b8b59cfeaa00"
+            }
+          ],
+          "wire_json": "{\"timezone\":\"CST\",\"serverTime\":1796157861781,\"rateLimits\":[],\"exchangeFilters\":[],\"symbols\":[{\"symbol\":\"BTCUSDT\",\"status\":\"1\",\"baseAsset\":\"BTC\",\"baseAssetPrecision\":8,\"quoteAsset\":\"USDT\",\"quotePrecision\":2,\"quoteAssetPrecision\":2,\"baseCommissionPrecision\":8,\"quoteCommissionPrecision\":2,\"orderTypes\":[\"LIMIT\",\"MARKET\",\"LIMIT_MAKER\"],\"isSpotTradingAllowed\":true,\"isMarginTradingAllowed\":false,\"quoteAmountPrecision\":\"1\",\"baseSizePrecision\":\"0.000001\",\"permissions\":[\"SPOT\"],\"filters\":[{\"filterType\":\"PERCENT_PRICE_BY_SIDE\",\"bidMultiplierUp\":\"0.005\",\"askMultiplierDown\":\"0.005\"}],\"maxQuoteAmount\":\"4000000\",\"makerCommission\":\"0\",\"takerCommission\":\"0.0005\",\"quoteAmountPrecisionMarket\":\"1\",\"maxQuoteAmountMarket\":\"4000000\",\"fullName\":\"Bitcoin\",\"tradeSideType\":1,\"contractAddress\":\"\",\"conceptPlateIds\":[50,5,39,12],\"firstOpenTime\":1506787200000,\"conceptPlates\":[\"Main\",\"LAYER 1 / LAYER 2\",\"BTC Ecosystem\",\"POW\"],\"st\":false}]}",
+          "admission_wait_seconds": 0.0
+        },
+        "transport": "PUBLIC_TLS_HTTP",
+        "runtime_id": "244127a4-3008-4cac-bce3-a6c9a3f2a62a"
+      }
+    },
+    {
+      "code": "LIVE_RULES_VERIFIED",
+      "at": "2026-12-01T20:44:38.641377+00:00",
+      "generation": 0,
+      "payload": {
+        "fields": {
+          "symbol": "BTCUSDT",
+          "status": "1",
+          "baseAsset": "BTC",
+          "baseAssetPrecision": 8,
+          "quoteAsset": "USDT",
+          "quotePrecision": 2,
+          "quoteAssetPrecision": 2,
+          "baseCommissionPrecision": 8,
+          "quoteCommissionPrecision": 2,
+          "orderTypes": [
+            "LIMIT",
+            "MARKET",
+            "LIMIT_MAKER"
+          ],
+          "isSpotTradingAllowed": true,
+          "isMarginTradingAllowed": false,
+          "quoteAmountPrecision": "1",
+          "baseSizePrecision": "0.000001",
+          "permissions": [
+            "SPOT"
+          ],
+          "filters": [
+            {
+              "filterType": "PERCENT_PRICE_BY_SIDE",
+              "bidMultiplierUp": "0.005",
+              "askMultiplierDown": "0.005"
+            }
+          ],
+          "maxQuoteAmount": "4000000",
+          "makerCommission": "0",
+          "takerCommission": "0.0005",
+          "quoteAmountPrecisionMarket": "1",
+          "maxQuoteAmountMarket": "4000000",
+          "fullName": "Bitcoin",
+          "tradeSideType": 1,
+          "contractAddress": "",
+          "conceptPlateIds": [
+            50,
+            5,
+            39,
+            12
+          ],
+          "firstOpenTime": 1506787200000,
+          "conceptPlates": [
+            "Main",
+            "LAYER 1 / LAYER 2",
+            "BTC Ecosystem",
+            "POW"
+          ],
+          "st": false
+        },
+        "acquired_at": "2026-12-01T20:44:38.629944+00:00",
+        "constraints": {
+          "symbol": "BTCUSDT",
+          "verified": true,
+          "spot_allowed": true,
+          "acquired_at": "2026-12-01T20:44:38.629944Z",
+          "source": "https://api.mexc.com/api/v3/exchangeInfo?symbol=BTCUSDT",
+          "synthetic": false,
+          "quantity_precision": 8,
+          "money_precision": 2,
+          "quantity_step": "0.000001",
+          "min_quantity": "0.000001",
+          "max_quantity": null,
+          "min_notional": "1",
+          "max_notional": "4000000",
+          "unverified_reason": null
+        },
+        "quantity_step_origin": "PAPER_CONVENTION_NOT_OFFICIAL_STEP_SIZE",
+        "unverified": [
+          "official quantity lattice beyond explicit received filters"
+        ],
+        "transport": "PUBLIC_TLS_HTTP",
+        "price_filter_compatibility": {
+          "source": "https://www.mexc.com/api-docs/spot-v3/market-data-endpoints/exchange-information",
+          "frozen_slippage": "0.0005",
+          "check": "Paper slippage <= each observed PERCENT_PRICE_BY_SIDE ratio; fixed acquired quote as lastPrice reference",
+          "scope": "PAPER_CONVENTION_ONLY_NOT_A_REAL_ORDER_COMPLIANCE_GUARANTEE"
+        },
+        "runtime_id": "244127a4-3008-4cac-bce3-a6c9a3f2a62a"
+      }
+    },
+    {
+      "code": "LIVE_CLOCK_MEASURED",
+      "at": "2026-12-01T20:44:38.933222+00:00",
+      "generation": 0,
+      "payload": {
+        "policy": {
+          "identifier": "agent-clock",
+          "version": 1,
+          "absolute_tolerance_seconds": 1,
+          "initial_consecutive_samples": 3,
+          "server_resolution_seconds": 0.001,
+          "estimator": "server-minus-reception;server-plus-resolution-minus-start",
+          "authorization": "Prompt 015.B.1; explicit responsible authorization",
+          "fingerprint": "cfd4f5ae01eb4707702d95f7dbf917e3f09d65ece4abe4e10b68644e49f920f7"
+        },
+        "server_time": "2026-12-01T20:44:38.242000+00:00",
+        "verdict": "ACCEPTED",
+        "receipt": {
+          "request_id": "93de302d-03b4-4f52-af36-04b45a75da50",
+          "endpoint": "/api/v3/time",
+          "parameters_json": "{}",
+          "response_json": "{\"serverTime\":1796157878242}",
+          "response_sha256": "a53d3f7477c77358e808e406b5616c3734539bbd382cc839f740da7200a9c672",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/time",
+              "parameters": {},
+              "status": 200,
+              "duration_ms": 280.9999999590218,
+              "attempt": 1,
+              "observed_at": "2026-12-01 20:44:38.931231+00:00",
+              "failure": null,
+              "started_monotonic": 2238376.828,
+              "finished_monotonic": 2238377.109,
+              "started_at": "2026-12-01 20:44:38.648376+00:00",
+              "logical_request_id": "93de302d-03b4-4f52-af36-04b45a75da50"
+            }
+          ],
+          "wire_json": "{\"serverTime\":1796157878242}",
+          "admission_wait_seconds": 0.0
+        },
+        "request_id": "93de302d-03b4-4f52-af36-04b45a75da50",
+        "initial_at": "2026-12-01T20:44:38.648376+00:00",
+        "received_at": "2026-12-01T20:44:38.931231+00:00",
+        "monotonic_seconds": 0.2809999999590218,
+        "utc_seconds": 0.282855,
+        "lower_seconds": -0.689231,
+        "upper_seconds": -0.405376,
+        "center_seconds": -0.5473035,
+        "uncertainty_seconds": 0.1419275,
+        "utc_resolution_seconds": 0.015625,
+        "monotonic_resolution_seconds": 0.015625,
+        "reason": "FULL_INTERVAL_WITHIN_APPROVED_TOLERANCE",
+        "effective_cutoff": "2026-12-01T20:44:38.242000+00:00",
+        "runtime_id": "244127a4-3008-4cac-bce3-a6c9a3f2a62a"
+      }
+    },
+    {
+      "code": "LIVE_TICKER_ACQUIRED",
+      "at": "2026-12-01T20:44:39.242403+00:00",
+      "generation": 0,
+      "payload": {
+        "acquisition_id": "c5a20261-04d3-45bf-8fbb-b9127b2456e3",
+        "endpoint": "/api/v3/ticker/price",
+        "quote": {
+          "symbol": "BTCUSDT",
+          "reference_price": "60533.89",
+          "acquired_at": "2026-12-01T20:44:39.241406Z",
+          "source": "MEXC_TICKER",
+          "max_age_seconds": 30,
+          "freshness_evidence": "Measured acquisition c5a20261-04d3-45bf-8fbb-b9127b2456e3; Paper use only",
+          "freshness_scope": "REAL_MARKET"
+        },
+        "started_monotonic": 2238377.125,
+        "finished_monotonic": 2238377.421,
+        "successful_seconds": 0.29600000008940697,
+        "logical_seconds": 0.29600000008940697,
+        "attempts": [
+          {
+            "endpoint": "/api/v3/ticker/price",
+            "parameters": {
+              "symbol": "BTCUSDT"
+            },
+            "status": 200,
+            "duration_ms": 296.00000008940697,
+            "attempt": 1,
+            "observed_at": "2026-12-01T20:44:39.241406+00:00",
+            "failure": null,
+            "started_monotonic": 2238377.125,
+            "finished_monotonic": 2238377.421,
+            "started_at": "2026-12-01T20:44:38.943292+00:00",
+            "logical_request_id": "c5a20261-04d3-45bf-8fbb-b9127b2456e3"
+          }
+        ],
+        "context": "244127a4-3008-4cac-bce3-a6c9a3f2a62a",
+        "receipt": {
+          "request_id": "c5a20261-04d3-45bf-8fbb-b9127b2456e3",
+          "endpoint": "/api/v3/ticker/price",
+          "parameters_json": "{\"symbol\":\"BTCUSDT\"}",
+          "response_json": "{\"price\":\"60533.89\",\"symbol\":\"BTCUSDT\"}",
+          "response_sha256": "b8feede60688cbf48ecc363172376747b4d33780662245f41e19b7f27b239cf6",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/ticker/price",
+              "parameters": {
+                "symbol": "BTCUSDT"
+              },
+              "status": 200,
+              "duration_ms": 296.00000008940697,
+              "attempt": 1,
+              "observed_at": "2026-12-01 20:44:39.241406+00:00",
+              "failure": null,
+              "started_monotonic": 2238377.125,
+              "finished_monotonic": 2238377.421,
+              "started_at": "2026-12-01 20:44:38.943292+00:00",
+              "logical_request_id": "c5a20261-04d3-45bf-8fbb-b9127b2456e3"
+            }
+          ],
+          "wire_json": "{\"symbol\":\"BTCUSDT\",\"price\":\"60533.89\"}",
+          "admission_wait_seconds": 0.0
+        },
+        "transport": "PUBLIC_TLS_HTTP",
+        "runtime_id": "244127a4-3008-4cac-bce3-a6c9a3f2a62a"
+      }
+    },
+    {
+      "code": "LIVE_CLOCK_MEASURED",
+      "at": "2026-12-01T20:44:39.547647+00:00",
+      "generation": 0,
+      "payload": {
+        "policy": {
+          "identifier": "agent-clock",
+          "version": 1,
+          "absolute_tolerance_seconds": 1,
+          "initial_consecutive_samples": 3,
+          "server_resolution_seconds": 0.001,
+          "estimator": "server-minus-reception;server-plus-resolution-minus-start",
+          "authorization": "Prompt 015.B.1; explicit responsible authorization",
+          "fingerprint": "cfd4f5ae01eb4707702d95f7dbf917e3f09d65ece4abe4e10b68644e49f920f7"
+        },
+        "server_time": "2026-12-01T20:44:38.852000+00:00",
+        "verdict": "ACCEPTED",
+        "receipt": {
+          "request_id": "ac95c029-a92d-4e6f-b63e-68b30984a0e3",
+          "endpoint": "/api/v3/time",
+          "parameters_json": "{}",
+          "response_json": "{\"serverTime\":1796157878852}",
+          "response_sha256": "c72a773ed255d0576344d14a29d7bebd5306cae5d03e439fdcfce8b1af398ce1",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/time",
+              "parameters": {},
+              "status": 200,
+              "duration_ms": 297.00000025331974,
+              "attempt": 1,
+              "observed_at": "2026-12-01 20:44:39.545355+00:00",
+              "failure": null,
+              "started_monotonic": 2238377.437,
+              "finished_monotonic": 2238377.734,
+              "started_at": "2026-12-01 20:44:39.260868+00:00",
+              "logical_request_id": "ac95c029-a92d-4e6f-b63e-68b30984a0e3"
+            }
+          ],
+          "wire_json": "{\"serverTime\":1796157878852}",
+          "admission_wait_seconds": 0.0
+        },
+        "request_id": "ac95c029-a92d-4e6f-b63e-68b30984a0e3",
+        "initial_at": "2026-12-01T20:44:39.260868+00:00",
+        "received_at": "2026-12-01T20:44:39.545355+00:00",
+        "monotonic_seconds": 0.29700000025331974,
+        "utc_seconds": 0.284487,
+        "lower_seconds": -0.693355,
+        "upper_seconds": -0.407868,
+        "center_seconds": -0.5506115,
+        "uncertainty_seconds": 0.14274350000000002,
+        "utc_resolution_seconds": 0.015625,
+        "monotonic_resolution_seconds": 0.015625,
+        "reason": "FULL_INTERVAL_WITHIN_APPROVED_TOLERANCE",
+        "effective_cutoff": "2026-12-01T20:44:38.852000+00:00",
+        "runtime_id": "244127a4-3008-4cac-bce3-a6c9a3f2a62a"
+      }
+    },
+    {
+      "code": "LIVE_DAILY_ACQUIRED",
+      "at": "2026-12-01T20:44:39.882201+00:00",
+      "generation": 0,
+      "payload": {
+        "cutoff": "2026-12-01T20:44:38.852000+00:00",
+        "acquired_at": "2026-12-01T20:44:39.855032+00:00",
+        "server_offset_seconds": -0.693355,
+        "snapshot": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2026-11-30",
+          "close": "59607.11",
+          "returns20": [
+            0.002964694441048848,
+            -0.03433357916546971,
+            -0.04408502983437907,
+            -0.06109203136852158,
+            0.01886109711440602,
+            -0.007287167146096967,
+            0.0010181017096709951,
+            -0.028798141840780552,
+            -0.017298465598323428,
+            -0.04882071685507285,
+            0.02133712563515062,
+            0.017549695710720244,
+            0.0001767610616435841,
+            -0.023653238790221538,
+            0.010428291518825428,
+            0.001727747374717225,
+            -0.010506632469650615,
+            -0.009119093924798349,
+            0.010770480687710122,
+            -0.006807886404371923
+          ],
+          "sma20": "62981.686",
+          "sma20_distance": -0.0535802741133351,
+          "volatility20": 0.023433937674983935
+        },
+        "closed_count": 21,
+        "close_conventions": [
+          "exclusive"
+        ],
+        "transport": "PUBLIC_TLS_HTTP",
+        "server_receipt": {
+          "request_id": "ac95c029-a92d-4e6f-b63e-68b30984a0e3",
+          "endpoint": "/api/v3/time",
+          "parameters_json": "{}",
+          "response_json": "{\"serverTime\":1796157878852}",
+          "response_sha256": "c72a773ed255d0576344d14a29d7bebd5306cae5d03e439fdcfce8b1af398ce1",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/time",
+              "parameters": {},
+              "status": 200,
+              "duration_ms": 297.00000025331974,
+              "attempt": 1,
+              "observed_at": "2026-12-01 20:44:39.545355+00:00",
+              "failure": null,
+              "started_monotonic": 2238377.437,
+              "finished_monotonic": 2238377.734,
+              "started_at": "2026-12-01 20:44:39.260868+00:00",
+              "logical_request_id": "ac95c029-a92d-4e6f-b63e-68b30984a0e3"
+            }
+          ],
+          "wire_json": "{\"serverTime\":1796157878852}",
+          "admission_wait_seconds": 0.0
+        },
+        "klines_receipt": {
+          "request_id": "e7f66b7e-8f36-4ef2-9553-5f8867528e50",
+          "endpoint": "/api/v3/klines",
+          "parameters_json": "{\"interval\":\"1d\",\"limit\":22,\"symbol\":\"BTCUSDT\"}",
+          "response_json": "[[1794268800000,\"75346.36\",\"75425.82\",\"72763\",\"73788.38\",\"4920.89891876\",1794355200000,\"363959029.44\"],[1794355200000,\"73788.38\",\"74788.61\",\"73217.09\",\"74007.14\",\"3441.27229083\",1794441600000,\"254326622.77\"],[1794441600000,\"74007.14\",\"74219.11\",\"71150.01\",\"71466.21\",\"2370.94862391\",1794528000000,\"171699498.18\"],[1794528000000,\"71466.21\",\"71536.78\",\"67718.67\",\"68315.62\",\"4566.28615728\",1794614400000,\"315769185.8\"],[1794614400000,\"68315.62\",\"68448.84\",\"63365.44\",\"64142.08\",\"4955.45076361\",1794700800000,\"326812394.14\"],[1794700800000,\"64142.08\",\"66118.25\",\"62071.86\",\"65351.87\",\"4534.19973788\",1794787200000,\"292333734.64\"],[1794787200000,\"65351.87\",\"65620.31\",\"63903.3\",\"64875.64\",\"3358.31963193\",1794873600000,\"217573766.04\"],[1794873600000,\"64875.64\",\"65452.98\",\"63374\",\"64941.69\",\"7061.74949305\",1794960000000,\"455392437.67\"],[1794960000000,\"64941.69\",\"64987.5\",\"62100\",\"63071.49\",\"4775.19812223\",1795046400000,\"303564505.95\"],[1795046400000,\"63071.49\",\"64081.64\",\"61441.68\",\"61980.45\",\"5066.45279858\",1795132800000,\"318838201.56\"],[1795132800000,\"61980.45\",\"62617.05\",\"58000\",\"58954.52\",\"9867.81467008\",1795219200000,\"593044170.39\"],[1795219200000,\"58954.52\",\"60940\",\"55230\",\"60212.44\",\"11613.9396272\",1795305600000,\"675491217.33\"],[1795305600000,\"60212.44\",\"61635\",\"58786.89\",\"61269.15\",\"5195.37735434\",1795392000000,\"313697553.49\"],[1795392000000,\"61269.15\",\"64617.98\",\"60400\",\"61279.98\",\"10778.54287358\",1795478400000,\"670194721.02\"],[1795478400000,\"61279.98\",\"61660\",\"59276.68\",\"59830.51\",\"5576.9254571\",1795564800000,\"335925455.97\"],[1795564800000,\"59830.51\",\"60555\",\"57326.21\",\"60454.44\",\"7840.05640963\",1795651200000,\"462578783.27\"],[1795651200000,\"60454.44\",\"61600\",\"59950\",\"60558.89\",\"3397.75350998\",1795737600000,\"206365493.89\"],[1795737600000,\"60558.89\",\"62186.14\",\"58855.67\",\"59922.62\",\"4308.68327144\",1795824000000,\"261763503.49\"],[1795824000000,\"59922.62\",\"60268.22\",\"58950\",\"59376.18\",\"1912.88707514\",1795910400000,\"113909685.95\"],[1795910400000,\"59376.18\",\"60931.88\",\"58300.77\",\"60015.69\",\"3766.57629715\",1795996800000,\"223954240.15\"],[1795996800000,\"60015.69\",\"60643.69\",\"57882.88\",\"59607.11\",\"6798.66685316\",1796083200000,\"402581253.96\"],[1796083200000,\"59607.11\",\"61483.14\",\"59268.51\",\"60533.89\",\"5499.77505215\",1796169600000,\"333177330.55\"]]",
+          "response_sha256": "45c6e293626940ffe8f5270fa4888acaa1607010b0e3fe4a2d07bd80d01cad23",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/klines",
+              "parameters": {
+                "symbol": "BTCUSDT",
+                "interval": "1d",
+                "limit": 22
+              },
+              "status": 200,
+              "duration_ms": 280.9999999590218,
+              "attempt": 1,
+              "observed_at": "2026-12-01 20:44:39.855032+00:00",
+              "failure": null,
+              "started_monotonic": 2238377.75,
+              "finished_monotonic": 2238378.031,
+              "started_at": "2026-12-01 20:44:39.560864+00:00",
+              "logical_request_id": "e7f66b7e-8f36-4ef2-9553-5f8867528e50"
+            }
+          ],
+          "wire_json": "[[1794268800000,\"75346.36\",\"75425.82\",\"72763\",\"73788.38\",\"4920.89891876\",1794355200000,\"363959029.44\"],[1794355200000,\"73788.38\",\"74788.61\",\"73217.09\",\"74007.14\",\"3441.27229083\",1794441600000,\"254326622.77\"],[1794441600000,\"74007.14\",\"74219.11\",\"71150.01\",\"71466.21\",\"2370.94862391\",1794528000000,\"171699498.18\"],[1794528000000,\"71466.21\",\"71536.78\",\"67718.67\",\"68315.62\",\"4566.28615728\",1794614400000,\"315769185.8\"],[1794614400000,\"68315.62\",\"68448.84\",\"63365.44\",\"64142.08\",\"4955.45076361\",1794700800000,\"326812394.14\"],[1794700800000,\"64142.08\",\"66118.25\",\"62071.86\",\"65351.87\",\"4534.19973788\",1794787200000,\"292333734.64\"],[1794787200000,\"65351.87\",\"65620.31\",\"63903.3\",\"64875.64\",\"3358.31963193\",1794873600000,\"217573766.04\"],[1794873600000,\"64875.64\",\"65452.98\",\"63374\",\"64941.69\",\"7061.74949305\",1794960000000,\"455392437.67\"],[1794960000000,\"64941.69\",\"64987.5\",\"62100\",\"63071.49\",\"4775.19812223\",1795046400000,\"303564505.95\"],[1795046400000,\"63071.49\",\"64081.64\",\"61441.68\",\"61980.45\",\"5066.45279858\",1795132800000,\"318838201.56\"],[1795132800000,\"61980.45\",\"62617.05\",\"58000\",\"58954.52\",\"9867.81467008\",1795219200000,\"593044170.39\"],[1795219200000,\"58954.52\",\"60940\",\"55230\",\"60212.44\",\"11613.9396272\",1795305600000,\"675491217.33\"],[1795305600000,\"60212.44\",\"61635\",\"58786.89\",\"61269.15\",\"5195.37735434\",1795392000000,\"313697553.49\"],[1795392000000,\"61269.15\",\"64617.98\",\"60400\",\"61279.98\",\"10778.54287358\",1795478400000,\"670194721.02\"],[1795478400000,\"61279.98\",\"61660\",\"59276.68\",\"59830.51\",\"5576.9254571\",1795564800000,\"335925455.97\"],[1795564800000,\"59830.51\",\"60555\",\"57326.21\",\"60454.44\",\"7840.05640963\",1795651200000,\"462578783.27\"],[1795651200000,\"60454.44\",\"61600\",\"59950\",\"60558.89\",\"3397.75350998\",1795737600000,\"206365493.89\"],[1795737600000,\"60558.89\",\"62186.14\",\"58855.67\",\"59922.62\",\"4308.68327144\",1795824000000,\"261763503.49\"],[1795824000000,\"59922.62\",\"60268.22\",\"58950\",\"59376.18\",\"1912.88707514\",1795910400000,\"113909685.95\"],[1795910400000,\"59376.18\",\"60931.88\",\"58300.77\",\"60015.69\",\"3766.57629715\",1795996800000,\"223954240.15\"],[1795996800000,\"60015.69\",\"60643.69\",\"57882.88\",\"59607.11\",\"6798.66685316\",1796083200000,\"402581253.96\"],[1796083200000,\"59607.11\",\"61483.14\",\"59268.51\",\"60533.89\",\"5499.77505215\",1796169600000,\"333177330.55\"]]",
+          "admission_wait_seconds": 0.015999999828636646
+        },
+        "runtime_id": "244127a4-3008-4cac-bce3-a6c9a3f2a62a"
+      }
+    },
+    {
+      "code": "APPLICATION_SHUTDOWN",
+      "at": "2026-12-01T20:48:05.639853+00:00",
+      "generation": 6,
+      "payload": {
+        "status": "STOPPED"
+      }
+    }
+  ],
+  "market_requests": [
+    {
+      "endpoint": "/api/v3/time",
+      "parameters": {},
+      "status": 200,
+      "duration_ms": 358.99999970570207,
+      "attempt": 1,
+      "observed_at": "2026-12-01 20:44:37.503097+00:00",
+      "failure": null,
+      "started_monotonic": 2238375.328,
+      "finished_monotonic": 2238375.687,
+      "started_at": "2026-12-01 20:44:37.148328+00:00",
+      "logical_request_id": "9082eec7-d3c0-4d01-8b79-3d72414d7747"
+    },
+    {
+      "endpoint": "/api/v3/time",
+      "parameters": {},
+      "status": 200,
+      "duration_ms": 296.99999978765845,
+      "attempt": 1,
+      "observed_at": "2026-12-01 20:44:37.811250+00:00",
+      "failure": null,
+      "started_monotonic": 2238375.703,
+      "finished_monotonic": 2238376.0,
+      "started_at": "2026-12-01 20:44:37.524004+00:00",
+      "logical_request_id": "b9cdcf30-180a-4947-92c1-4836c2de7685"
+    },
+    {
+      "endpoint": "/api/v3/time",
+      "parameters": {},
+      "status": 200,
+      "duration_ms": 280.9999999590218,
+      "attempt": 1,
+      "observed_at": "2026-12-01 20:44:38.114150+00:00",
+      "failure": null,
+      "started_monotonic": 2238376.015,
+      "finished_monotonic": 2238376.296,
+      "started_at": "2026-12-01 20:44:37.827240+00:00",
+      "logical_request_id": "6e3acde8-28ac-4fc3-a619-adcec055c702"
+    },
+    {
+      "endpoint": "/api/v3/exchangeInfo",
+      "parameters": {
+        "symbol": "BTCUSDT"
+      },
+      "status": 200,
+      "duration_ms": 500.0,
+      "attempt": 1,
+      "observed_at": "2026-12-01 20:44:38.629944+00:00",
+      "failure": null,
+      "started_monotonic": 2238376.312,
+      "finished_monotonic": 2238376.812,
+      "started_at": "2026-12-01 20:44:38.127166+00:00",
+      "logical_request_id": "a0163fcc-c6ce-4acd-97d6-b8b59cfeaa00"
+    },
+    {
+      "endpoint": "/api/v3/time",
+      "parameters": {},
+      "status": 200,
+      "duration_ms": 280.9999999590218,
+      "attempt": 1,
+      "observed_at": "2026-12-01 20:44:38.931231+00:00",
+      "failure": null,
+      "started_monotonic": 2238376.828,
+      "finished_monotonic": 2238377.109,
+      "started_at": "2026-12-01 20:44:38.648376+00:00",
+      "logical_request_id": "93de302d-03b4-4f52-af36-04b45a75da50"
+    },
+    {
+      "endpoint": "/api/v3/ticker/price",
+      "parameters": {
+        "symbol": "BTCUSDT"
+      },
+      "status": 200,
+      "duration_ms": 296.00000008940697,
+      "attempt": 1,
+      "observed_at": "2026-12-01 20:44:39.241406+00:00",
+      "failure": null,
+      "started_monotonic": 2238377.125,
+      "finished_monotonic": 2238377.421,
+      "started_at": "2026-12-01 20:44:38.943292+00:00",
+      "logical_request_id": "c5a20261-04d3-45bf-8fbb-b9127b2456e3"
+    },
+    {
+      "endpoint": "/api/v3/time",
+      "parameters": {},
+      "status": 200,
+      "duration_ms": 297.00000025331974,
+      "attempt": 1,
+      "observed_at": "2026-12-01 20:44:39.545355+00:00",
+      "failure": null,
+      "started_monotonic": 2238377.437,
+      "finished_monotonic": 2238377.734,
+      "started_at": "2026-12-01 20:44:39.260868+00:00",
+      "logical_request_id": "ac95c029-a92d-4e6f-b63e-68b30984a0e3"
+    },
+    {
+      "endpoint": "/api/v3/klines",
+      "parameters": {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "limit": 22
+      },
+      "status": 200,
+      "duration_ms": 280.9999999590218,
+      "attempt": 1,
+      "observed_at": "2026-12-01 20:44:39.855032+00:00",
+      "failure": null,
+      "started_monotonic": 2238377.75,
+      "finished_monotonic": 2238378.031,
+      "started_at": "2026-12-01 20:44:39.560864+00:00",
+      "logical_request_id": "e7f66b7e-8f36-4ef2-9553-5f8867528e50"
+    }
+  ],
+  "finished_at": "2026-12-01T20:48:05.657193+00:00",
+  "resources_final": {
+    "C_free_bytes": 5286711296,
+    "ram_available_bytes": 5822758912
+  }
+}

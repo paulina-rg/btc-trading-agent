@@ -1,5 +1,9 @@
 # Motor determinista de riesgo — Prompt 013
 
+## 015.B — procedencia operativa verificada
+
+Se añade un scope interno acotado a la transacción Live Paper para validar las observaciones exactas verificadas por el broker. Fuera de ese scope, assess y observación diagnósticos continúan rechazando MEXC_TICKER. No cambian política, sizing, costos, protección o campos de autorización diagnósticos. [Diseño y regresiones](agent-live-paper.md).
+
 ## Actualización Prompt 014 — simulación controlada
 
 El broker controlado reevalúa assess contra cartera, estado, día y protección persistidos. No modifica código/pruebas de risk ni sus campos diagnósticos. Valida observaciones posteriores a apertura antes de valorar; revalida costos y restricciones y persiste el resultado en una transacción. Excepciones de salida bloqueada pendientes.

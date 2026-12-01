@@ -3,6 +3,8 @@
 from typing import Literal
 from uuid import UUID
 
+from pydantic import Field
+
 from app.schemas.agent import AgentState
 from app.schemas.common import (
     Contract,
@@ -28,12 +30,15 @@ class StatusResponse(Contract):
     generation: int
     recovery_error: str | None
     cooldown: dict
-    provenance: Literal["CONTROLLED_015A"]
+    provenance: Literal["CONTROLLED_015A", "LIVE_PAPER_015B"]
     policy_hash: str
+    dependency_status: dict | None = Field(
+        default=None, exclude_if=lambda value: value is None
+    )
 
 
 class PortfolioResponse(Contract):
-    provenance: Literal["CONTROLLED_015A"]
+    provenance: Literal["CONTROLLED_015A", "LIVE_PAPER_015B"]
     portfolio: Portfolio
     position_id: UUID | None
     protection: dict | None
@@ -43,7 +48,7 @@ class PortfolioResponse(Contract):
 
 
 class SnapshotResponse(Contract):
-    provenance: Literal["SYNTHETIC_FIXTURE"]
+    provenance: Literal["SYNTHETIC_FIXTURE", "MEXC_PUBLIC"]
     snapshot: MarketSnapshot
 
 
@@ -51,7 +56,7 @@ class HistoryResponse[T](Contract):
     items: list[T]
     limit: int
     offset: int
-    provenance: Literal["CONTROLLED_015A"]
+    provenance: Literal["CONTROLLED_015A", "LIVE_PAPER_015B"]
 
 
 class EventResponse(Contract):
@@ -65,7 +70,7 @@ class EventResponse(Contract):
 
 
 class ProposalResponse(Contract):
-    provenance: Literal["CONTROLLED_EXECUTOR"]
+    provenance: Literal["CONTROLLED_EXECUTOR", "OLLAMA_LOCAL_GROUNDED"]
     diagnostic_only: Literal[True]
     proposal: LLMProposal
 

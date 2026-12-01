@@ -23,7 +23,7 @@ class ObservationRequest(Frozen):
     quote: ExecutionQuote
     effective_at: Instant
     observed_at: Instant
-    scope: Literal["SYNTHETIC_DIAGNOSTIC", "HISTORICAL_DIAGNOSTIC"]
+    scope: Literal["SYNTHETIC_DIAGNOSTIC", "HISTORICAL_DIAGNOSTIC", "REAL_MARKET"]
     constraints: MarketConstraints
     position_id: UUID | None = None
     candle: MarketCandle | None = None

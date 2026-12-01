@@ -1,5 +1,35 @@
 # BTCUSDT AI Trading Agent
 
+## Consolidación 015.B.3 — ADR-017 aprobada externamente
+
+ADR-017 aprobada externamente para integración Live Paper exclusivamente virtual. 015.A consolidada; 015.B aprobada y consolidada; 015 se completa al registrar el commit local de esta consolidación. 016 es siguiente etapa pendiente de autorización. Código/pruebas/configuraciones conservan los bytes del ZIP 015.B.2 aprobado. No se repite el ciclo real ni se inicia servicio. El proyecto y su evaluación académica no se declaran completados.
+
+[Informe de consolidación](docs/agent-015b.3-review.md). Las secciones siguientes conservan antecedentes históricos; sus estados pendientes no sustituyen esta aprobación.
+
+
+## 015.B.2 — correcciones temporales y preparación ordinaria validadas offline
+
+Captura UTC/monotónico acotada y portable, START con preparación posterior al
+lifespan y reanudación desde PAUSED, cancelación por generación y sesión vigente.
+1661 pruebas completas en cada una de tres ejecuciones; Live 147 con Python -O.
+No se repitió el ciclo real: cartera y evidencias de 015.B.1 conservadas, STOPPED,
+50000 USDT virtuales y 0 BTC. ADR-017 pendiente de revisión externa, sin 016 ni TE.
+[Informe y límites](docs/agent-015b.2-review.md). Antecedentes conservados abajo.
+
+## 015.B.1 — comprobación Live Paper acotada completada
+
+Corregidos reloj, transición UTC y correlación de solicitudes. Tres ejecuciones
+completas de 1630 pruebas y 116 Live con -O aprobadas. MEXC público, LSTM original
+y Qwen3 local realizaron un ciclo legítimo: HOLD_CASH / NO_ORDER. Misma cartera,
+50000 USDT virtuales, 0 BTC, reconciliada y STOPPED tras recuperación en otro
+proceso. Servicios propios cerrados. ADR-017 continúa pendiente de revisión
+externa; 016 y TE no iniciadas. [Informe y evidencia](docs/agent-015b.1-review.md).
+Las entradas siguientes conservan los antecedentes de las etapas anteriores.
+
+## 015.B — validación offline; activación pendiente por reloj
+
+Composición Live Paper exclusivamente virtual: tres suites de 1598 pruebas y 84 Live Paper con -O aprobadas. El preflight real obtuvo reglas, ticker y 21 velas cerradas, pero bloqueó por coherencia temporal; no se ejecutaron LSTM/Qwen3 reales ni un ciclo. Cartera STOPPED, 50000 USDT virtuales y 0 BTC. ADR-017 pendiente de revisión externa; la aplicación normal sigue no operativa y no se declara terminada 015. [Diseño](docs/agent-live-paper.md) — [Informe](docs/agent-015b-review.md).
+
 ## Consolidación 015.A.2
 
 **015.A consolidada; ADR-016 aprobada exclusivamente para integración autónoma

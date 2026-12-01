@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-01T20:10:52.470738+00:00",
+  "kind": "READ_ONLY_INITIAL_015B1",
+  "tables": {
+    "portfolios": [
+      {
+        "portfolio_id": "a111f559-46b3-4f8f-9e52-44f30a3a44e4",
+        "session_id": "16f8f862-b41a-4a99-a051-0460641d24f7",
+        "mode": "LIVE_PAPER",
+        "strategy": "LLM_AGENT",
+        "base_currency": "BTC",
+        "quote_currency": "USDT",
+        "initial_capital": "50000",
+        "cash": "50000",
+        "quantity_btc": "0",
+        "average_entry_price": null,
+        "valuation_price": null,
+        "equity": "50000",
+        "updated_at": "2026-12-01T18:07:26.741312+00:00"
+      }
+    ],
+    "broker_accounts": [
+      {
+        "portfolio_id": "a111f559-46b3-4f8f-9e52-44f30a3a44e4",
+        "identity": "{\"session_id\": \"16f8f862-b41a-4a99-a051-0460641d24f7\", \"portfolio_id\": \"a111f559-46b3-4f8f-9e52-44f30a3a44e4\", \"mode\": \"LIVE_PAPER\", \"policy_id\": \"risk-v1\", \"policy_hash\": \"e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66\", \"scenario\": \"OFFICIAL\", \"strategy\": \"LLM_AGENT\"}",
+        "replay_status": null,
+        "changed_at": "2026-12-01T19:41:13.338351+00:00",
+        "blocked_reason": null
+      }
+    ],
+    "agent_controls": [
+      {
+        "portfolio_id": "a111f559-46b3-4f8f-9e52-44f30a3a44e4",
+        "generation": 4,
+        "policy_hash": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789",
+        "recovery_error": null,
+        "cooldown": "{}"
+      }
+    ],
+    "sessions": [
+      {
+        "session_id": "16f8f862-b41a-4a99-a051-0460641d24f7",
+        "mode": "LIVE_PAPER",
+        "created_at": "2026-12-01T18:07:26.751312+00:00",
+        "label": "live-paper-v1; public market; virtual funds only"
+      }
+    ],
+    "agent_state": [
+      {
+        "context_id": "live",
+        "status": "STOPPED",
+        "mode": "LIVE_PAPER",
+        "session_id": "16f8f862-b41a-4a99-a051-0460641d24f7",
+        "portfolio_id": "a111f559-46b3-4f8f-9e52-44f30a3a44e4",
+        "last_candle_date": null,
+        "changed_at": "2026-12-01T19:41:13.338351+00:00",
+        "reason": "APPLICATION_SHUTDOWN"
+      }
+    ],
+    "broker_daily": [
+      {
+        "portfolio_id": "a111f559-46b3-4f8f-9e52-44f30a3a44e4",
+        "utc_day": "2026-12-01",
+        "evidence": "{\"identity\": {\"session_id\": \"16f8f862-b41a-4a99-a051-0460641d24f7\", \"portfolio_id\": \"a111f559-46b3-4f8f-9e52-44f30a3a44e4\", \"mode\": \"LIVE_PAPER\", \"policy_id\": \"risk-v1\", \"policy_hash\": \"e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66\", \"scenario\": \"OFFICIAL\", \"strategy\": \"LLM_AGENT\"}, \"utc_day\": \"2026-12-01\", \"reference_equity\": \"50000\", \"reference_at\": \"2026-12-01T00:00:00Z\", \"reference_evidence\": \"initial capital; first UTC day of new Live Paper portfolio\", \"observed_equity\": \"50000\", \"observed_at\": \"2026-12-01T18:07:26.741312Z\", \"loss\": \"0\", \"loss_fraction\": \"0\", \"locked\": false, \"activated_at\": null}"
+      }
+    ]
+  },
+  "counts": {
+    "alembic_version": 1,
+    "market_candles": 21,
+    "sessions": 1,
+    "portfolios": 1,
+    "predictions": 0,
+    "agent_runs": 0,
+    "agent_state": 1,
+    "equity_snapshots": 1,
+    "decisions": 0,
+    "paper_orders": 0,
+    "error_events": 0,
+    "broker_accounts": 1,
+    "broker_daily": 1,
+    "broker_receipts": 0,
+    "broker_positions": 0,
+    "broker_clocks": 1,
+    "broker_signal_phases": 0,
+    "agent_test_provenance": 0,
+    "agent_controls": 1,
+    "agent_evidence": 12
+  },
+  "integrity": [
+    [
+      "ok"
+    ]
+  ],
+  "foreign_keys": [],
+  "resources": {
+    "C_free": 5303779328,
+    "D_free": 294495948800,
+    "RAM": 5382545408
+  },
+  "additional_read_at": "2026-12-01T20:24:24.613652+00:00"
+}

@@ -1,5 +1,16 @@
 # Rúbrica académica comunicada — Prompt 011.8
 
+## Consolidación 015.B.3 — ADR-017 aprobada externamente
+
+La aprobación técnica externa de ADR-017 no asigna puntos. Un ciclo real HOLD_CASH / NO_ORDER es evidencia funcional y no prueba superioridad del LLM, rentabilidad futura o cumplimiento integral. Siguen pendientes TE, comparación LSTM_REFERENCE/LLM_AGENT/BUY_AND_HOLD, OFFICIAL/SENSITIVITY, valoración/liquidación final, protección OHLC del día de apertura, excepciones protectoras en bloqueos, métricas, 20 ciclos válidos, nueve escenarios y entrega. No se cuentan fixtures como ciclos reales.
+
+[Informe de consolidación](agent-015b.3-review.md). Las secciones siguientes conservan antecedentes históricos; sus estados pendientes no sustituyen esta aprobación.
+
+
+## 015.B — evidencia de integración por procedencia
+
+La autorización de implementación y sus pruebas técnicas no conceden puntos. Se conservan literalmente rúbricas y evaluadores; ni fixtures de dos días ni pruebas de protección equivalen a ciclos académicos. Los resultados reales y pasos no ejecutados se separan en [el informe](agent-015b-review.md). Sin TE, replay o comparación de rentabilidad.
+
 ## Consolidación 015.A.2
 
 ADR-016 aprobada exclusivamente para integración autónoma controlada. La revisión

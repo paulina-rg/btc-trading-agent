@@ -5,16 +5,20 @@ import logging
 import math
 import ssl
 import time
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, replace
 from datetime import UTC, datetime
 from decimal import Decimal
 from email.utils import parsedate_to_datetime
+from hashlib import sha256
+from uuid import uuid4
 
 import httpx
 
 from app.market.config import MarketSettings
 from app.market.errors import Failure, MarketError
 from app.market.normalization import decimal_value, instant, milliseconds
+from app.market.receipt import RequestReceipt, RequestResult, canonical
+from app.market.timing import ClockReading, capture
 from app.market.types import ServerTime, SymbolRules, Ticker
 
 logger = logging.getLogger(__name__)
@@ -36,6 +40,13 @@ class RequestMetadata:
     attempt: int
     observed_at: datetime
     failure: str | None
+    started_monotonic: float | None = None
+    finished_monotonic: float | None = None
+    started_at: datetime | None = None
+    logical_request_id: str | None = None
+    start_reading: ClockReading | None = None
+    reception_reading: ClockReading | None = None
+    processing_finished_monotonic: float | None = None
 
 
 def _object(pairs):
@@ -124,8 +135,11 @@ class MexcClient:
         if path not in _PATHS:
             raise ValueError("Unauthorized market endpoint")
         self._cooldown()
+        request_id = str(uuid4())
+        attempts = []
         for attempt in range(1, self.settings.max_attempts + 1):
-            started = self.monotonic()
+            start_reading = capture(self.clock, self.monotonic)
+            started, started_at = start_reading.before, instant(start_reading.utc)
             status = None
             error = None
             response = None
@@ -147,7 +161,8 @@ class MexcClient:
                 error = MarketError(category)
             except httpx.HTTPError:
                 error = MarketError(Failure.CLIENT)
-            observed = instant(self.clock())
+            reception = capture(self.clock, self.monotonic)
+            observed = instant(reception.utc)
             if response is not None:
                 if status == 429:
                     error = self._rate_limit(
@@ -176,19 +191,38 @@ class MexcClient:
                     )
                 except (ValueError, UnicodeError):
                     error = MarketError(Failure.JSON)
+            processing_finished = self.monotonic()
             metadata = RequestMetadata(
                 path,
                 dict(params),
                 status,
-                max(0.0, (self.monotonic() - started) * 1000),
+                max(0.0, (processing_finished - started) * 1000),
                 attempt,
                 observed,
                 error.category.value if error else None,
+                started,
+                processing_finished,
+                started_at,
+                request_id,
+                start_reading,
+                reception,
+                processing_finished,
             )
+            attempts.append(metadata)
             self.metadata.append(metadata)
             logger.info("MEXC public request %s", asdict(metadata))
             if error is None:
-                return data, observed
+                raw = canonical(data)
+                receipt = RequestReceipt(
+                    request_id,
+                    path,
+                    canonical(params),
+                    raw,
+                    sha256(raw.encode()).hexdigest(),
+                    tuple(attempts),
+                    response.text,
+                )
+                return RequestResult(data, observed, receipt)
             if (
                 error.category
                 not in (
@@ -203,10 +237,17 @@ class MexcClient:
         raise AssertionError("Unreachable")
 
     def server_time(self) -> ServerTime:
-        payload, observed = self._get("/api/v3/time", {})
+        result = self._get("/api/v3/time", {})
+        payload, observed = result
         if not isinstance(payload, dict) or "serverTime" not in payload:
             raise MarketError(Failure.STRUCTURE)
-        return ServerTime(milliseconds(payload["serverTime"]), observed)
+        value = milliseconds(payload["serverTime"])
+        return ServerTime(value, observed, self._normalized_receipt(result))
+
+    def _normalized_receipt(self, result):
+        return replace(
+            result.receipt, normalization_finished_monotonic=self.monotonic()
+        )
 
     def daily_klines(self, *, limit=22):
         # Sin rangos históricos: no inferir semántica de extremos no verificada.
@@ -217,15 +258,21 @@ class MexcClient:
         )
 
     def ticker(self) -> Ticker:
-        payload, observed = self._get("/api/v3/ticker/price", {"symbol": "BTCUSDT"})
+        result = self._get("/api/v3/ticker/price", {"symbol": "BTCUSDT"})
+        payload, observed = result
         if not isinstance(payload, dict):
             raise MarketError(Failure.STRUCTURE)
         if payload.get("symbol") != "BTCUSDT":
             raise MarketError(Failure.SYMBOL)
-        return Ticker(decimal_value(payload.get("price"), positive=True), observed)
+        return Ticker(
+            decimal_value(payload.get("price"), positive=True),
+            observed,
+            receipt=self._normalized_receipt(result),
+        )
 
     def symbol_rules(self) -> SymbolRules:
-        payload, observed = self._get("/api/v3/exchangeInfo", {"symbol": "BTCUSDT"})
+        result = self._get("/api/v3/exchangeInfo", {"symbol": "BTCUSDT"})
+        payload, observed = result
         if not isinstance(payload, dict) or not isinstance(
             payload.get("symbols"), list
         ):
@@ -291,4 +338,4 @@ class MexcClient:
         ):
             raise MarketError(Failure.STRUCTURE)
         # Estados pausados/offline son metadatos; no autorizan operaciones.
-        return SymbolRules(fields, observed)
+        return SymbolRules(fields, observed, receipt=self._normalized_receipt(result))

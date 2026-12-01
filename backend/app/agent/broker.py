@@ -33,7 +33,9 @@ def position_signature(broker, session, identity):
     )
 
 
-class IntegratedTestBroker(PaperBroker):
+class LedgerReferenceBroker(PaperBroker):
+    ledger_kind = "controlled"
+
     def __init__(self, key, boundary, engine, clock):
         super().__init__(key, boundary, engine)
         self.clock = clock
@@ -87,15 +89,30 @@ class IntegratedTestBroker(PaperBroker):
                     raise AgentError("DAILY_REFERENCE_UNVERIFIED")
                 equity = cash + quantity * candle.close
                 source = (
-                    "controlled ledger before UTC midnight + persisted previous close"
+                    f"{self.ledger_kind} ledger before UTC midnight"
+                    " + persisted previous close"
                 )
             else:
                 equity = cash
-                source = "controlled ledger cash before UTC midnight"
+                source = f"{self.ledger_kind} ledger cash before UTC midnight"
             daily = start_day(identity, equity, midnight, source, self.policy)
         self._save_daily(session, daily)
+        self._reference_snapshot(
+            session,
+            p,
+            midnight,
+            cash,
+            quantity,
+            candle.close if quantity else None,
+            equity,
+        )
         return daily
 
+    def _reference_snapshot(self, session, p, at, cash, quantity, price, equity):
+        pass
+
+
+class IntegratedTestBroker(LedgerReferenceBroker):
     def dispatch_controlled(
         self, request, generation, signature, *, operation="SIGNAL", duration=None
     ):

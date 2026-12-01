@@ -1,5 +1,23 @@
 # Desarrollo local
 
+## Consolidación 015.B.3 — ADR-017 aprobada externamente
+
+Consolidación aprobada de 015.B: la composición específica y verificaciones habilitan Live Paper sin alterar flags diagnósticos históricos. La línea base administrativa usa START con renovación, cookie/CSRF y modelo local previamente gestionado por mecanismos aprobados. En 015.B.3 no se inicia ningún servicio ni se repite el ciclo. Siguiente etapa 016 pendiente de autorización; no hay cambios de frontend, proxy, dependencias o configuración global.
+
+[Informe de consolidación](agent-015b.3-review.md). Las secciones siguientes conservan antecedentes históricos; sus estados pendientes no sustituyen esta aprobación.
+
+
+## Continuación 015.B.2
+
+La composición deliberada create_live_app sigue requiriendo autenticación y arranca STOPPED. Con dependencias ya gestionadas por sus mecanismos aprobados, el administrador usa login y POST /api/v1/agent/start con cookie, CSRF, Origin y {}. START prepara automáticamente; tras PAUSE prolongada se usa la misma ruta. Si Ollama está ausente devuelve 503, sin iniciarlo. No hace falta invocar preflight desde Python. Este flujo se prueba offline en 015.B.2: no se repite el ciclo operativo aceptado. El backend normal app.main conserva su modo no operativo.
+
+[Informe y evidencia](agent-015b.2-review.md). Las secciones siguientes conservan los antecedentes.
+
+
+## 015.B — comprobación acotada
+
+Usar exclusivamente .venv con Python 3.12.10, sin instalar paquetes ni descargar modelos. Con TEMP/TMP, PIP_CACHE_DIR y TORCH_HOME en D:, ejecutar primero `.\.venv\Scripts\python.exe scripts/verify-agent-015b.py`. Solo con fuentes idénticas y verificación satisfactoria, el comprobador autorizado `scripts/check-agent-015b.py` realiza preflight, como máximo un ciclo, controles, recuperación y cierre. Revisar [informe](agent-015b-review.md) antes de repetirlo; no dejar ejecución desatendida. No cambiar políticas globales.
+
 ## Actualización 015.A — integración controlada
 
 Para reproducir verificación 015.A usar .venv/Scripts/python.exe scripts/verify-agent-015a.py, sin instalaciones. Temporales y bases aisladas quedan en .cache en D:. No iniciar MEXC/Ollama ni agente real. Generar ejemplos con scripts/agent-015a-evidence.py solo si no existen sus archivos de evidencia.

@@ -1,0 +1,51 @@
+{
+  "stage": "015.B",
+  "phase": "A_AUDIT_IN_PROGRESS",
+  "recorded_at": "2026-12-01T16:50:59.679087+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "head": "f1e34509529a644d694ef6d359f46fd4168c0a4a",
+  "branch": "main",
+  "initial_worktree_clean": true,
+  "local_origin_main_divergence": "0\t0",
+  "remote_not_fetched": true,
+  "rebase_in_progress": false,
+  "operational_database_exists": false,
+  "initial_resources": {
+    "C_free_bytes": 4324179968,
+    "D_free_bytes": 295525011456,
+    "ram_available_bytes": 5554495488
+  },
+  "current_resources": {
+    "C_free_bytes": 4321669120,
+    "D_free_bytes": 295481851904,
+    "ram_available_bytes": 5338353664
+  },
+  "storage_minimum_bytes": 4294967296,
+  "protected_count": 129,
+  "protected_unchanged": true,
+  "frozen_0117": {
+    "backend/app/llm/grounded_reasons.py": true,
+    "backend/app/llm/assessment_grounded.py": true,
+    "backend/app/llm/config.py": true,
+    "backend/app/llm/service.py": true,
+    "backend/app/llm/diagnostics.py": true,
+    "backend/tests/unit/test_llm_grounded.py": true,
+    "backend/tests/fixtures/llm_rubric_011_7.json": true,
+    "backend/tests/fixtures/llm_validation_011_1.json": true,
+    "backend/tests/fixtures/llm_validation_011_2.json": true,
+    "config/llm-qwen3-4b-2048-grounded-v1.json": true,
+    "scripts/run-llm-0117.ps1": true,
+    "docs/evidence/llm-011.7-options-preflight.json": true
+  },
+  "lstm_hashes": {
+    "lstm1_seed_101.pt": true,
+    "lstm1_seed_202.pt": true,
+    "lstm1_seed_303.pt": true,
+    "scaler_X_TR.joblib": true,
+    "scaler_y_TR.joblib": true
+  },
+  "financial_services_started": false,
+  "external_requests": 0,
+  "baseline_tests": "RUNNING",
+  "implementation": "NOT_STARTED"
+}

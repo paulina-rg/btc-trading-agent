@@ -1,5 +1,33 @@
 # Arquitectura objetivo
 
+## Consolidación 015.B.3 — ADR-017 aprobada externamente
+
+ADR-017 aprobada externamente para la composición operativa Live Paper: cliente público compartido y restricciones, datos/tiempo/recibos verificados, LSTM original y Qwen3 local, herramientas de lectura, riesgo/Paper Broker, persistencia y API autenticada. Se preserva monorepositorio modular y todos los bytes funcionales del ZIP aprobado. No se amplía el backend normal, el proxy Vite ni la exposición del gateway a React.
+
+[Informe de consolidación](agent-015b.3-review.md). Las secciones siguientes conservan antecedentes históricos; sus estados pendientes no sustituyen esta aprobación.
+
+
+## Continuación 015.B.2
+
+Las lecturas UTC se capturan entre dos monotónicas y conservan resolución/procedencia en el recibo. Recepción, parseo y normalización son fases distintas. START coordina preparación en LiveRuntime fuera de transacciones financieras y confirma generación en Controls. Sin procesos nuevos ni cambios del motor financiero.
+
+[Informe y evidencia](agent-015b.2-review.md). Las secciones siguientes conservan los antecedentes.
+
+
+## Continuación 015.B.1
+
+Recibos locales por solicitud sustituyen índices del historial global. Una
+política complementaria verifica intervalos antes de admitir ventanas/quotes.
+DailyPreparation coordina monitor/ciclo sin red dentro de transacciones financieras.
+No se añaden servicios, dependencias, migraciones o modelos.
+
+[Informe y evidencia vigente](agent-015b.1-review.md).
+
+
+## 015.B — composición operativa explícita
+
+app/agent/live separa activación, admisión compartida, evidencia, base, LLM, broker y runtime. Reutiliza orquestador, scheduler, monitor, controles y matemáticas; conserva la composición controlada y la aplicación normal. ADR-017 pendiente de revisión externa. [Fronteras y cambios concretos](agent-live-paper.md).
+
 ## Consolidación 015.A.2 — ADR-016 aprobada
 
 Se aprueba la arquitectura de integración controlada de 015.A/015.A.1: un proceso,

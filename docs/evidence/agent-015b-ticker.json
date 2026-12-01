@@ -1,0 +1,42 @@
+{
+  "kind": "REAL_PUBLIC_MEXC",
+  "observed": {
+    "acquisition_id": "65a453d4-39f9-418f-90a6-a4936b959802",
+    "endpoint": "/api/v3/ticker/price",
+    "quote": {
+      "symbol": "BTCUSDT",
+      "reference_price": "60749.04",
+      "acquired_at": "2026-12-01T19:41:12.684021Z",
+      "source": "MEXC_TICKER",
+      "max_age_seconds": 30,
+      "freshness_evidence": "Measured acquisition 65a453d4-39f9-418f-90a6-a4936b959802; Paper use only",
+      "freshness_scope": "REAL_MARKET"
+    },
+    "started_monotonic": 2234570.062,
+    "finished_monotonic": 2234570.859,
+    "successful_seconds": 0.7970000002533197,
+    "logical_seconds": 0.7970000002533197,
+    "attempts": [
+      {
+        "endpoint": "/api/v3/ticker/price",
+        "parameters": {
+          "symbol": "BTCUSDT"
+        },
+        "status": 200,
+        "duration_ms": 797.0000002533197,
+        "attempt": 1,
+        "observed_at": "2026-12-01T19:41:12.684021+00:00",
+        "failure": null,
+        "started_monotonic": 2234570.062,
+        "finished_monotonic": 2234570.859,
+        "started_at": "2026-12-01T19:41:11.885645+00:00"
+      }
+    ],
+    "context": "d7a3d346-806c-4eb7-8f71-eb38f0c372e7",
+    "transport": "PUBLIC_TLS_HTTP",
+    "runtime_id": "d7a3d346-806c-4eb7-8f71-eb38f0c372e7"
+  },
+  "used_for_financial_execution": false,
+  "proposal": "NOT_EXECUTED",
+  "global_temporal_preflight": "BLOCKED"
+}

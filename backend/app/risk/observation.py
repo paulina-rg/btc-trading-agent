@@ -22,6 +22,10 @@ def quote_evidence_error(quote, effective_at, mode, scope):
         return "FUTURE_PRICE"
     # No user-supplied string, flag or diagnostic criterion approves production.
     if quote.source == "MEXC_TICKER":
+        from app.risk.operational import verified_quote
+
+        if verified_quote(quote, effective_at, mode, scope):
+            return None
         return "OPERATIONAL_FRESHNESS_UNAPPROVED"
     if scope == "REAL_MARKET":
         return "QUOTE_PROVENANCE_MISMATCH"

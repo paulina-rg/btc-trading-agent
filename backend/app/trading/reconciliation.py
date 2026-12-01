@@ -19,7 +19,7 @@ from app.risk.protection import validate_protection
 from app.risk.types import DailyRiskState, ExecutionQuote, PositionProtection
 from app.schemas.market import MarketCandle
 from app.trading.accounting import movement
-from app.trading.contracts import SignalRequest, SimulationAuthorization
+from app.trading.contracts import SignalRequest
 
 D = Decimal
 
@@ -91,7 +91,7 @@ def reconcile_history(broker, session, identity):
             errors.append("AUTHORIZATION_CONTEXT_MISMATCH")
             continue
         try:
-            authorization = SimulationAuthorization.model_validate(auth)
+            authorization = broker.authorization_model.model_validate(auth)
             if authorization.request_id != receipt.request_id:
                 errors.append("AUTHORIZATION_ID_MISMATCH")
         except ValueError:

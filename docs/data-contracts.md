@@ -1,5 +1,9 @@
 # Contratos de datos — Prompt 007
 
+## 015.B — autorización interna separada
+
+LiveAuthorization distingue el recibo interno operativo por runtime, generación y evidencias persistidas; no es un contrato HTTP consumible. ObservationRequest admite REAL_MARKET como dato, que no confiere permisos. Quote, reglas, propuesta y contexto se contrastan con evidencia propia antes de mover fondos. OrderPlan, RiskAssessment, ProtectiveExitAssessment y ProposalResult conservan su semántica diagnóstica. [Frontera](agent-live-paper.md).
+
 ## Corrección 015.A.1 — ejecución financiera unificada
 
 FinancialExecution es un contrato nuevo de la API de agente, todavía bajo revisión;

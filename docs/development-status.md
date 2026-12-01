@@ -1,5 +1,43 @@
 # Estado de desarrollo
 
+## Consolidación 015.B.3 — ADR-017 aprobada externamente
+
+015.A consolidada. 015.B aprobada externamente y consolidada bajo ADR-017. 015 se considera completada al materializar el único commit local autorizado de esta consolidación. 016 siguiente etapa pendiente de autorización; no se inicia. Se conserva cartera STOPPED, 50000 USDT virtuales, BTC 0, un ciclo real COMPLETED / NO_ORDER y cero órdenes. Esta etapa solo actualiza documentos/evidencia y verifica offline, sin cambiar código o repetir operación real.
+
+[Informe de consolidación](agent-015b.3-review.md). Las secciones siguientes conservan antecedentes históricos; sus estados pendientes no sustituyen esta aprobación.
+
+
+## Continuación 015.B.2 — validada offline; revisión externa pendiente
+
+Correcciones temporales y preparación ordinaria implementadas. Oficial Windows:
+1661×3; con -O, Live 147, agente 165, API 188, Paper 148 y riesgo 175. Ruff, pip,
+Alembic, SQLite y congelados aprobados. Cartera operativa idéntica byte por byte:
+STOPPED, 50000 USDT virtuales, 0 BTC; un ciclo real aceptado de 015.B.1, sin repetirlo.
+Sin consultas reales MEXC/Ollama ni servicios nuevos. La evidencia externa de 3.13
+y los fixtures adaptados se distinguen de las suites oficiales Windows. ADR-017
+pendiente; sin 016, TE, instalaciones o cambios de políticas/estrategia.
+
+[Informe y evidencia](agent-015b.2-review.md). Las secciones siguientes conservan los antecedentes.
+
+
+## Continuación 015.B.1 — comprobación acotada completada; revisión pendiente
+
+Se conservan los cambios de 015.B y la misma cartera. Corregidos reloj, correlación
+concurrente y preparación UTC. Verificación final: 1630×3; Live 116 con -O, agente
+165, API 188, Paper 148 y riesgo 175 con -O. Un ciclo legítimo con MEXC público,
+LSTM original y Qwen3 local completó HOLD_CASH / NO_ORDER. Cash/equity 50000 USDT
+virtuales, BTC 0, cero órdenes. Monitor nominal, controles autenticados y recuperación
+en otro Python verificados; reconciliación OK, STOPPED y servicios propios cerrados.
+ADR-017 pendiente de revisión externa, sin aprobar toda 015 ni iniciar 016 o TE.
+Las entradas siguientes son históricas.
+
+[Informe y evidencia vigente](agent-015b.1-review.md).
+
+
+## 015.B — validada offline; activación pendiente por coherencia temporal
+
+Implementación separada de 015.A: tres suites completas de 1598 y 84 Live Paper -O aprobadas; políticas y congelados intactos. El filtro PERCENT_PRICE_BY_SIDE se validó con la definición oficial, sin cambiar slippage. El preflight público posterior obtuvo reglas, ticker y 21 velas, pero rechazó coherencia UTC: offset observado -0.653159 s fuera del intervalo local de adquisición. Sin tolerancia nueva ni cambios al reloj. E/F/G no ejecutadas; misma cartera STOPPED, 50000 USDT virtuales, 0 BTC y cero ciclos/órdenes. No se declara completada 015 ni aprobada ADR-017. [Informe y evidencias](agent-015b-review.md).
+
 ## Prompt 015.A.2 — integración controlada consolidada
 
 La responsable aprueba ADR-016 tras revisión independiente satisfactoria de 015.A.1.

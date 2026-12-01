@@ -1,0 +1,120 @@
+{
+  "stage": "015.B",
+  "recorded_at": "2026-12-01T19:43:18.312313+00:00",
+  "C_free_bytes": 5283069952,
+  "D_free_bytes": 294539784192,
+  "ram_available_bytes": 5793374208,
+  "C_minimum_bytes": 4294967296,
+  "sqlite": {
+    "integrity_check": [
+      [
+        "ok"
+      ]
+    ],
+    "foreign_key_check": [],
+    "revision": [
+      [
+        "b015a0000001"
+      ]
+    ],
+    "counts": {
+      "sessions": 1,
+      "portfolios": 1,
+      "agent_runs": 0,
+      "paper_orders": 0,
+      "broker_accounts": 1,
+      "broker_daily": 1,
+      "broker_positions": 0,
+      "broker_receipts": 0,
+      "equity_snapshots": 1,
+      "agent_evidence": 12,
+      "market_candles": 21
+    }
+  },
+  "daily_states": [
+    {
+      "identity": {
+        "session_id": "16f8f862-b41a-4a99-a051-0460641d24f7",
+        "portfolio_id": "a111f559-46b3-4f8f-9e52-44f30a3a44e4",
+        "mode": "LIVE_PAPER",
+        "policy_id": "risk-v1",
+        "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+        "scenario": "OFFICIAL",
+        "strategy": "LLM_AGENT"
+      },
+      "utc_day": "2026-12-01",
+      "reference_equity": "50000",
+      "reference_at": "2026-12-01T00:00:00Z",
+      "reference_evidence": "initial capital; first UTC day of new Live Paper portfolio",
+      "observed_equity": "50000",
+      "observed_at": "2026-12-01T18:07:26.741312Z",
+      "loss": "0",
+      "loss_fraction": "0",
+      "locked": false,
+      "activated_at": null
+    }
+  ],
+  "runtime_lease_released": true,
+  "loopback_ports": {
+    "8000": {
+      "listening": false
+    },
+    "11434": {
+      "listening": false
+    }
+  },
+  "ollama_process_record_exists": false,
+  "final_control": {
+    "state": {
+      "status": "STOPPED",
+      "mode": "LIVE_PAPER",
+      "portfolio_id": "a111f559-46b3-4f8f-9e52-44f30a3a44e4",
+      "session_id": "16f8f862-b41a-4a99-a051-0460641d24f7",
+      "last_candle_date": null,
+      "changed_at": "2026-12-01T19:41:13.338351Z",
+      "reason": "APPLICATION_SHUTDOWN"
+    },
+    "generation": 4,
+    "recovery_error": null,
+    "cooldown": {},
+    "signature": "8118f8d3783da16125cb4a268c52d9d53ce100616aef4607ab8a1422021be3cd",
+    "provenance": "LIVE_PAPER_015B",
+    "policy_hash": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789"
+  },
+  "final_financial": {
+    "portfolio": {
+      "portfolio_id": "a111f559-46b3-4f8f-9e52-44f30a3a44e4",
+      "mode": "LIVE_PAPER",
+      "strategy": "LLM_AGENT",
+      "base_currency": "BTC",
+      "quote_currency": "USDT",
+      "initial_capital": "50000",
+      "cash": "50000",
+      "quantity_btc": "0",
+      "average_entry_price": null,
+      "valuation_price": null,
+      "equity": "50000",
+      "updated_at": "2026-12-01T18:07:26.741312Z"
+    },
+    "position_id": null,
+    "protection": null,
+    "unrealized_pnl": "0",
+    "portfolio_return": "0",
+    "reconciliation": {
+      "ok": true,
+      "errors": [],
+      "cash": "50000",
+      "quantity_btc": "0",
+      "realized_pnl": "0"
+    }
+  },
+  "authenticated_controls": "NOT_EXECUTED; temporal preflight blocked before HTTP launch",
+  "ollama_started_by_check": false,
+  "backend_server_started_by_check": false,
+  "orders_after_shutdown": 0,
+  "cycle": "NOT_EXECUTED",
+  "blocker": "MARKET_CLOCK_COHERENCE_UNVERIFIED",
+  "head": "f1e34509529a644d694ef6d359f46fd4168c0a4a",
+  "branch": "main",
+  "backup_ref": "2baf983f32506e73fb568d701d967190dbba9085"
+}

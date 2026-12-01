@@ -1,5 +1,33 @@
 # Seguridad local — Prompt 012
 
+## Consolidación 015.B.3 — ADR-017 aprobada externamente
+
+ADR-017 aprobada externamente solo para composición local Live Paper y ejecución virtual. Autoridad ligada a procedencia, recursos, generación, sesión y transacción de riesgo; las etiquetas o indicadores diagnósticos no conceden permisos. No se cambia autenticación, secretos, políticas o gateway. La consolidación no inicia servicios o conexiones reales; se mantiene STOPPED. No se autoriza despliegue público ni dinero real.
+
+[Informe de consolidación](agent-015b.3-review.md). Las secciones siguientes conservan antecedentes históricos; sus estados pendientes no sustituyen esta aprobación.
+
+
+## Continuación 015.B.2
+
+Preparación con sesión/CSRF/Origin/Host y body anterior; la sesión se revalida antes de confirmar. Rechazos no renuevan actividad. STOP/PAUSE incrementan generación cuando invalidan trabajo pendiente incluso si ya tenían ese estado. Ninguna petición inicia Ollama o administra procesos. Gateway LLM no recibe autoridad administrativa. Código de riesgo, perfiles y secretos se conservan.
+
+[Informe y evidencia](agent-015b.2-review.md). Las secciones siguientes conservan los antecedentes.
+
+
+## Continuación 015.B.1
+
+START exige ambos preflights y startup invalida autorización previa. STOP no
+espera el lock de red y se comprueba otra vez al preparar la referencia. UUID
+correlaciona evidencia; no confiere por sí solo autoridad financiera. Se mantienen
+autenticación, secretos en servidor/memoria, inferencia local y control de riesgo.
+
+[Informe y evidencia vigente](agent-015b.1-review.md).
+
+
+## 015.B — frontera Live Paper
+
+La composición exige autenticación, controles previos a inferencia, lease exclusivo y arranque STOPPED. Conserva cookie/CSRF/Origin/Host y API key independiente. Los permisos de evidencia no se construyen por HTTP ni con hashes; el gateway solo propone. El comprobador genera secretos en memoria y usa loopback sin proxy headers. [Diseño y límites](agent-live-paper.md).
+
 ## Consolidación 015.A.2 — aprobación limitada
 
 Se aprueban autenticación y control de la integración sintética de ADR-016 sin

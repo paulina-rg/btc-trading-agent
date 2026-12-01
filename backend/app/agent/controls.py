@@ -79,7 +79,14 @@ class Controls:
                 policy_hash=control.policy_hash,
             )
 
-    def change(self, status, reason="ADMIN_CONTROL", *, recovery=False):
+    def change(
+        self,
+        status,
+        reason="ADMIN_CONTROL",
+        *,
+        recovery=False,
+        expected_generation=None,
+    ):
         if status not in ("RUNNING", "PAUSED", "STOPPED"):
             raise AgentError("INVALID_CONTROL")
         # Availability checks occur outside any financial transaction.
@@ -92,6 +99,11 @@ class Controls:
             control = session.get(AgentControl, self.identity.portfolio_id)
             if control is None:
                 raise AgentError("CONTROL_UNINITIALIZED")
+            if (
+                expected_generation is not None
+                and control.generation != expected_generation
+            ):
+                raise AgentError("CONTROL_INVALIDATED")
             if status == "RUNNING":
                 if (
                     control.recovery_error

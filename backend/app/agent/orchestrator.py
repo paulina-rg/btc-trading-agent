@@ -26,6 +26,13 @@ from app.trading.contracts import SignalRequest
 
 
 class Orchestrator:
+    provenance = "CONTROLLED_015A"
+    snapshot_provenance = "SYNTHETIC_FIXTURE"
+    proposal_provenance = "CONTROLLED_EXECUTOR"
+    evidence_scope = "SYNTHETIC_DIAGNOSTIC"
+    inference_label = "SYNTHETIC_NOT_EXECUTED"
+    duration_field = "synthetic_elapsed_seconds"
+
     def __init__(self, boundary, identity, dependencies):
         from app.agent.boundary import PersistentTestSimulation
 
@@ -46,6 +53,9 @@ class Orchestrator:
 
     def startup(self):
         return recover(self.controls)
+
+    def _prepare_daily(self, generation, *, observation=False):
+        return None
 
     def shutdown(self):
         self.closed = True
@@ -77,6 +87,9 @@ class Orchestrator:
             if not self.dependencies.available():
                 raise AgentError("DEPENDENCY_UNAVAILABLE")
             self.controls.market_ready()
+            waiting = self._prepare_daily(generation)
+            if waiting is not None:
+                return waiting
             if not self.broker.reconcile(self.identity)["ok"]:
                 raise AgentError("RECONCILIATION_FAILED")
             financial = self.broker.inspect(self.identity)["portfolio"]
@@ -129,7 +142,7 @@ class Orchestrator:
                     now,
                     "CYCLE_RESERVED",
                     generation,
-                    {"provenance": "SYNTHETIC_FIXTURE"},
+                    {"provenance": self.snapshot_provenance},
                     run.run_id,
                 )
             run_id = run.run_id
@@ -160,12 +173,15 @@ class Orchestrator:
                     "portfolio": context.portfolio(),
                     "reference": context.reference(),
                     "prediction": prediction.model_dump(mode="json"),
-                    "inference": "SYNTHETIC_NOT_EXECUTED",
+                    "inference": self.inference_label,
                     "context_immutable": True,
                 },
                 run_id,
             )
             result = self.gate.propose(context_id)
+            self._proposal_ready(
+                run_id, generation, result, snapshot, prediction, portfolio
+            )
             decision_at = self.dependencies.clock()
             self._event(
                 "PROPOSAL_VALIDATED",
@@ -173,7 +189,7 @@ class Orchestrator:
                 {
                     "proposal": result.proposal.model_dump(mode="json"),
                     "tools": result.obtained,
-                    "provenance": "CONTROLLED_EXECUTOR",
+                    "provenance": self.proposal_provenance,
                 },
                 run_id,
             )
@@ -217,10 +233,10 @@ class Orchestrator:
                     daily=daily_evidence,
                     quote=quote,
                     constraints=rules,
-                    evidence_scope="SYNTHETIC_DIAGNOSTIC",
+                    evidence_scope=self.evidence_scope,
                 ),
             )
-            outcome = self.broker.dispatch_controlled(
+            outcome = self._dispatch_request(
                 request, generation, initial["signature"], duration=duration
             )
             self._event(
@@ -228,7 +244,7 @@ class Orchestrator:
                 generation,
                 {
                     "result": outcome,
-                    "synthetic_elapsed_seconds": self.dependencies.monotonic() - start,
+                    self.duration_field: self.dependencies.monotonic() - start,
                     "prediction_id": str(prediction.prediction_id),
                 },
                 run_id,
@@ -253,3 +269,16 @@ class Orchestrator:
         finally:
             # Only actual completion releases concurrency, including late LLM calls.
             self.guard.release()
+
+    def _proposal_ready(
+        self, run_id, generation, result, snapshot, prediction, portfolio
+    ):
+        """Extension point for mandatory persisted operational inference evidence."""
+
+    def _dispatch_request(self, request, generation, signature, *, duration=None):
+        return self.broker.dispatch_controlled(
+            request, generation, signature, duration=duration
+        )
+
+    def _dispatch_observation(self, request, generation, signature, **kwargs):
+        return self.broker.dispatch_controlled(request, generation, signature, **kwargs)

@@ -1,0 +1,32 @@
+{
+  "stage": "015.B",
+  "kind": "OFFICIAL_DOCUMENTATION_AND_PAPER_COMPATIBILITY_ANALYSIS",
+  "recorded_at": "2026-12-01T18:25:30.854240+00:00",
+  "official_source": "https://www.mexc.com/api-docs/spot-v3/market-data-endpoints/exchange-information",
+  "initial_observation": "agent-015b-real-check-20261201T180722.json",
+  "observed_filter": {
+    "filterType": "PERCENT_PRICE_BY_SIDE",
+    "bidMultiplierUp": "0.005",
+    "askMultiplierDown": "0.005"
+  },
+  "official_anchor": "latest trade price",
+  "official_buy_types": [
+    "LIMIT",
+    "IMMEDIATE_OR_CANCEL",
+    "FILL_OR_KILL"
+  ],
+  "official_buy_constraint": "orderPrice <= lastPrice * (1 + bidMultiplierUp)",
+  "official_sell_constraint": "orderPrice >= lastPrice * (1 - askMultiplierDown)",
+  "paper_reference": "validated positive acquired ticker quote, not a future exchange fill",
+  "frozen_slippage": "0.0005",
+  "policy_fingerprint": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+  "algebraic_check_for_positive_reference": {
+    "buy": true,
+    "sell": true
+  },
+  "scope": "Conservative compatibility of the frozen Paper price convention, not a real-order compliance or fill guarantee",
+  "policy_changed": false,
+  "initial_rejection_preserved": true,
+  "next_step": "New complete offline verification before any new real preflight",
+  "actual_cycle": "NOT_EXECUTED"
+}

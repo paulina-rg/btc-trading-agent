@@ -1,5 +1,15 @@
 # Política de riesgo
 
+## Continuación 015.B.1
+
+La política de ±1 segundo se limita al reloj de adquisición: no cambia riesgo,
+slippage, cantidades, SL/TP, bloqueo diario ni permisos de PAUSED/STOPPED.
+WAITING_DAILY_REFERENCE no autoriza órdenes. risk-v1 y agent.json permanecen
+congelados; la referencia usa saldos anteriores a medianoche y cierre diario.
+
+[Informe y evidencia vigente](agent-015b.1-review.md).
+
+
 ## Actualización 015.A — integración controlada
 
 risk-v1 permanece byte por byte intacta. La nueva política operativa no habilita salidas durante PAUSED, STOPPED, bloqueo diario o exceso de exposición; tampoco promete pérdida máxima garantizada. Pruebas exclusivamente sintéticas.

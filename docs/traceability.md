@@ -1,5 +1,34 @@
 # Trazabilidad documental
 
+## Consolidación 015.B.3 — ADR-017 aprobada externamente
+
+La revisión externa de 015.B.2 valida 101 pruebas focalizadas normales y las mismas 101 con -O, más 323 de Paper/riesgo: 424 distintas. Linux/Python 3.13.5/scikit-learn 1.8.0, sin adaptar código o resolución histórica. Los 1661×3 y bloques completos son oficiales Windows, no independientes. Las cinco correcciones remiten a 015.B.1/B.2; sus fuentes, pruebas y evidencias se conservan intactas. ADR-017 aprobada externamente.
+
+[Informe de consolidación](agent-015b.3-review.md). Las secciones siguientes conservan antecedentes históricos; sus estados pendientes no sustituyen esta aprobación.
+
+
+## Continuación 015.B.2
+
+Tiempo: market/timing.py, client, receipt y live/clock.py; regresiones test_live_clock y test_live_clock_portability. Administración: LiveRuntime.start, AcquisitionBoundary.prepare, Controls.change(expected_generation), ruta START y test_live_preparation. Se mantienen todos los casos anteriores y el ciclo real aceptado. Verificador y empaquetador nuevos con prefijo 015b2, sin driver real.
+
+[Informe y evidencia](agent-015b.2-review.md). Las secciones siguientes conservan los antecedentes.
+
+
+## Continuación 015.B.1
+
+Reloj: config/agent-clock-v1.json, live/clock.py y test_live_clock.py.
+Correlación: market/receipt.py y test_live_request_correlation.py.
+Transición UTC: live/daily.py y fixture_days/next_fixture_day en
+test_live_signal_position.py. Recuperación completa: check-agent-015b1.py y
+recover-agent-015b1.py después de terminar el primer proceso Python.
+
+[Informe y evidencia vigente](agent-015b.1-review.md).
+
+
+## 015.B — nueva trazabilidad
+
+app/agent/live y tests/integration/test_live_* vinculan procedencia, admisión, autorización, API, monitor y recuperación; tests/unit/test_live_* verifican reglas y tiempos. Los transportes simulados no son observaciones reales. scripts/verify-agent-015b.py y scripts/check-agent-015b.py separan ambas evidencias. [Informe](agent-015b-review.md).
+
 ## Consolidación 015.A.2 — ADR-016 aprobada
 
 La aprobación externa consolida 015.A/015.A.1 en integración controlada. Las tres

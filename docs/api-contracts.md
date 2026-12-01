@@ -1,5 +1,23 @@
 # Diseño de API — Prompt 007
 
+## Consolidación 015.B.3 — ADR-017 aprobada externamente
+
+Línea base aprobada para futura 016: GET /api/v1/agent/status; POST /api/v1/agent/start, /agent/pause, /agent/stop; GET /api/v1/market/snapshot, /portfolio, /decisions, /orders, /equity, /events. Body administrativo {} y ControlResponse status/generation. START prepara cuando corresponde. dependency_status incluye ready, preparing, market_ready_at, models_verified, last_failure. 503 PREPARATION_ACTIVE, CONTROL_INVALIDATED o indisponibilidad/restricciones; 401 ADMIN_SESSION_INVALIDATED. Disponibilidad registrada no garantiza continuidad. Sin nuevos endpoints, proxy Vite ampliado o gateway en React.
+
+[Informe de consolidación](agent-015b.3-review.md). Las secciones siguientes conservan antecedentes históricos; sus estados pendientes no sustituyen esta aprobación.
+
+
+## Continuación 015.B.2
+
+POST /api/v1/agent/start conserva body {} y ControlResponse, y prepara/renueva Live desde STOPPED o PAUSED. Devuelve 503 sanitizado ante dependencias, preparación ocupada o generación invalidada; 401 ADMIN_SESSION_INVALIDATED si la sesión vence durante la preparación. GET /agent/status añade en Live dependency_status (ready, preparing, market_ready_at, models_verified, last_failure). Los defaults controlados omiten el campo. Ready es evidencia registrada más recursos actuales, no un sondeo remoto continuo ni permiso financiero. No hay endpoint de procesos ni de configuración/riesgo.
+
+[Informe y evidencia](agent-015b.2-review.md). Las secciones siguientes conservan los antecedentes.
+
+
+## 015.B — procedencia operativa diferenciada
+
+Las envolturas de agente admiten LIVE_PAPER_015B, MEXC_PUBLIC y OLLAMA_LOCAL_GROUNDED, asignados por composición interna. Los defaults controlados se conservan. ProposalResponse sigue diagnostic_only=true; ninguna etiqueta concede autoridad. Se reutilizan las rutas autenticadas y el gate, sin BUY/SELL HTTP ni prompts libres. El flujo interno no se presenta como una solicitud HTTP al gateway. [Detalles](agent-live-paper.md).
+
 ## Consolidación 015.A.2 — contratos controlados aprobados
 
 ADR-016 aprobada para la API autenticada y el gateway controlado de 015.A/015.A.1,

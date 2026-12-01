@@ -1,5 +1,33 @@
 # Orquestación controlada 015.A
 
+## Consolidación 015.B.3 — ADR-017 aprobada externamente
+
+Se consolida integración operativa de scheduler, monitor, gate, modelos, riesgo/broker, controles y recuperación bajo ADR-017 aprobada externamente. El ciclo real completado mantuvo efectivo y produjo NO_ORDER; monitor real NO_POSITION. Protección y recuperación con posiciones abiertas son evidencia controlada. START ordinario y sus correcciones se validaron offline, sin otro ciclo real. ADR-016 conserva su alcance controlado original.
+
+[Informe de consolidación](agent-015b.3-review.md). Las secciones siguientes conservan antecedentes históricos; sus estados pendientes no sustituyen esta aprobación.
+
+
+## Continuación 015.B.2
+
+Una preparación activa admite un solo START; otra petición recibe PREPARATION_ACTIVE. STOP/PAUSE siguen libres y el CAS de generación dentro de la transacción impide reactivación antigua. La confirmación requiere sesión aún válida. Los controles no fuerzan otro ciclo para una vela ya procesada. Scheduler 00:05 UTC y monitor 60 s intactos.
+
+[Informe y evidencia](agent-015b.2-review.md). Las secciones siguientes conservan los antecedentes.
+
+
+## Continuación 015.B.1
+
+Monitor y ciclo comparten preparación de referencia UTC. La espera antes de
+00:05 es resultado/evento, sin nuevo AgentStatus ni inferencia. Se comprueba
+generación al guardar la referencia; STOP invalida autorizaciones anteriores.
+Los defaults de la integración controlada conservan su comportamiento.
+
+[Informe y evidencia vigente](agent-015b.1-review.md).
+
+
+## 015.B — extensión autorizada para Live Paper
+
+El constructor controlado continúa exigiendo PersistentTestSimulation. LiveRuntime compone otra frontera, con procedencia propia, adaptadores medidos y autorización dentro de la transacción. Los hooks de persistencia/dispatch conservan los defaults anteriores. Scheduler 00:05 UTC y monitor 60 s compartidos, sin ampliar frecuencia. [Diseño](agent-live-paper.md) — [Evidencia](agent-015b-review.md).
+
 ## Consolidación 015.A.2 — alcance aprobado
 
 ADR-016 aprobada por la responsable tras revisión independiente satisfactoria de

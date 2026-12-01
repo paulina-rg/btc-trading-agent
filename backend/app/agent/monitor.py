@@ -27,8 +27,17 @@ class Monitor:
         try:
             broker, identity = self.agent.broker, self.agent.identity
             self.agent.controls.market_ready()
+            waiting = self.agent._prepare_daily(control["generation"], observation=True)
+            if waiting is not None:
+                return waiting
             portfolio = broker.inspect(identity)
             if portfolio["position_id"] is None:
+                if self.agent.evidence_scope == "REAL_MARKET":
+                    self.agent._event(
+                        "MONITOR_NO_POSITION",
+                        control["generation"],
+                        {"status": "NO_POSITION"},
+                    )
                 return {"status": "NO_POSITION"}
             started = self.agent.dependencies.monotonic()
             quote = self.agent.controls.market_call(
@@ -49,19 +58,23 @@ class Monitor:
                 quote=quote,
                 effective_at=now,
                 observed_at=quote.acquired_at,
-                scope="SYNTHETIC_DIAGNOSTIC",
+                scope=self.agent.evidence_scope,
                 constraints=rules,
                 position_id=portfolio["position_id"],
             )
-            result = broker.dispatch_controlled(
+            result = self.agent._dispatch_observation(
                 request,
                 control["generation"],
                 control["signature"],
                 duration=duration,
                 operation="VALUE" if status == "PAUSED" else "PROTECT",
             )
-            detection = None
-            if status == "PAUSED" and result["status"] == "VALUED":
+            detection = result.get("paused_detection")
+            if (
+                status == "PAUSED"
+                and result["status"] == "VALUED"
+                and self.agent.evidence_scope != "REAL_MARKET"
+            ):
                 from app.risk.protection import detect_protection
                 from app.risk.types import (
                     DailyRiskState,
@@ -91,7 +104,7 @@ class Monitor:
                         effective_at=now,
                         daily=daily,
                         quote=quote,
-                        evidence_scope="SYNTHETIC_DIAGNOSTIC",
+                        evidence_scope=self.agent.evidence_scope,
                     ),
                 ).model_dump(mode="json")
             self.agent._event(

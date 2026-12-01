@@ -1,5 +1,58 @@
 # Decisiones
 
+## Consolidación 015.B.3 — ADR-017 aprobada externamente
+
+ADR-017 aprobada externamente por autorización expresa de Prompt 015.B.3 tras revisión satisfactoria de 015.B.2. Incluye las cinco correcciones acumuladas y la integración operativa exclusivamente Paper con datos públicos e inferencias auténticas. No modifica ADR-014/015/016, sus alcances, políticas, perfiles o indicadores diagnósticos históricos. No autoriza dinero real, evaluación TE, dashboard o nuevos ciclos en esta consolidación.
+
+[Informe de consolidación](agent-015b.3-review.md). Las secciones siguientes conservan antecedentes históricos; sus estados pendientes no sustituyen esta aprobación.
+
+
+## Continuación 015.B.2
+
+ADR-017 sigue pendiente de revisión externa. Prompt 015.B.2 conserva intacta agent-clock-v1 y sustituye comparación de duraciones con extremos distintos por captura emparejada con procedencia. Autoriza preparación administrativa ordinaria a través de START, con generación y cancelación; no autoriza otro ciclo real ni nuevos permisos financieros. La aceptación funcional del ciclo de 015.B.1 se conserva sin aprobar toda 015.
+
+[Informe y evidencia](agent-015b.2-review.md). Las secciones siguientes conservan los antecedentes.
+
+
+## Continuación 015.B.1
+
+La responsable autoriza explícitamente ±1 segundo, resolución pública de 1 ms
+y tres muestras iniciales en una política complementaria a las congeladas.
+Sustituye el criterio temporal de 015.B. Se añade correlación por solicitud y
+preparación UTC compartida con espera hasta 00:05. **ADR-017 sigue pendiente de
+revisión externa; no se aprueba automáticamente.**
+
+[Informe y evidencia vigente](agent-015b.1-review.md).
+
+
+## ADR-017 — frontera Live Paper con evidencia verificada (015.B)
+
+**Estado: aprobada externamente por la responsable en Prompt 015.B.3, solo Live Paper.**
+Contexto: autorización expresa de Prompt 015.B para datos públicos MEXC,
+ensemble original y Qwen3 congelado, exclusivamente con dinero virtual.
+Decisión: composición interna separada, configuración versionada independiente,
+base fija con identidad y lease, admisión serializada por solicitud lógica,
+evidencia observada persistida y autorización transaccional propia. Se comparten
+las matemáticas, contabilidad y mecanismos de control aprobados; las vías
+controladas y campos diagnósticos conservan sus defaults.
+
+Justificación: evitar que una etiqueta, hash, body HTTP o propuesta del LLM
+adquiera autoridad financiera. La comprobación temporal exige coherencia con el
+intervalo de adquisición y resolución milisegundo de la hora pública; si no puede
+establecerse, bloquea sin inventar tolerancia adicional. Consecuencias: rechazo
+conservador de reglas/filtros no verificables, exigencia de recursos y dependencias
+reales antes de iniciar, ausencia de fallback y STOPPED tras recuperación. Las
+pruebas offline y comprobaciones reales se acreditan separadamente. No modifica
+políticas, modelo, estrategia, archivos LLM congelados o migraciones históricas.
+[Diseño](agent-live-paper.md) — [Resultados y limitaciones](agent-015b-review.md).
+
+Durante 015.B se documentó la compatibilidad del filtro PERCENT_PRICE_BY_SIDE
+con el slippage congelado y se añadieron regresiones; no es un cambio de estrategia
+ni de parámetros. El preflight real posterior quedó bloqueado por coherencia
+temporal. No se autorizó una tolerancia adicional ni se modificó el reloj.
+La implementación queda validada offline, con activación pendiente y ADR-017
+sin aprobación externa automática.
+
 ## ADR-016 — Orquestación y recuperación controladas (015.A)
 
 Estado: **aprobada por la responsable tras revisión independiente satisfactoria de

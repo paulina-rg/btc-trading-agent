@@ -1,5 +1,16 @@
 # Requisitos reportados
 
+## Consolidación 015.B.3 — ADR-017 aprobada externamente
+
+La integración Live Paper de ADR-017 queda aprobada externamente: datos públicos, pronóstico original, propuesta local, riesgo, simulación, control, persistencia y consulta autenticada. El ciclo funcional real conserva HOLD_CASH y no acredita veinte ciclos, nueve escenarios integrales, rentabilidad o todos los requisitos académicos. La aceptación técnica no concede puntos ni sustituye evaluación TE/comparativa o entrega final.
+
+[Informe de consolidación](agent-015b.3-review.md). Las secciones siguientes conservan antecedentes históricos; sus estados pendientes no sustituyen esta aprobación.
+
+
+## 015.B — integración autorizada, acreditación pendiente
+
+La nueva frontera vincula dependencias públicas/locales, riesgo y ejecución virtual. RF de integración, control y recuperación deben distinguir pruebas offline de observaciones reales. No acredita veinte ciclos, rentabilidad ni requisitos académicos completos. [Informe y límites](agent-015b-review.md).
+
 ## Consolidación 015.A.2 — aprobación técnica acotada
 
 ADR-016 aprobada solo para integración autónoma controlada. Se consolida evidencia

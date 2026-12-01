@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-01T21:18:36.630043+00:00",
+  "kind": "REAL_OPERATOR_LAUNCHER_DIAGNOSIS",
+  "server_pid": 25424,
+  "server_parent_pid": 29672,
+  "server_executable": "D:/AI-Dev/ollama/app/ollama.exe",
+  "server_started_utc": "2026-12-01T20:44:40.2492321Z",
+  "launcher_already_exited": true,
+  "loopback_confirmed": true,
+  "cloud_disabled_confirmed": true,
+  "diagnosis": "Popen.communicate waited for EOF retained by a descendant after the launcher exited",
+  "cleanup": "approved scripts/stop-ollama.ps1; exit 0; model files retained",
+  "no_daily_cycle_consumed": true,
+  "related_evidence": "agent-015b.1-real-check-20261201T204432.json",
+  "regression_normal": "1 passed",
+  "regression_optimized": "1 passed"
+}

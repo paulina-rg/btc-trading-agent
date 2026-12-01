@@ -1,5 +1,33 @@
 # Evaluación prevista
 
+## Consolidación 015.B.3 — ADR-017 aprobada externamente
+
+Se acepta el ciclo real de 015.B.1 como evidencia funcional: LSTM 7 ms, retorno predicho +0.0647989145363681%, Qwen3 HOLD_CASH, NO_ORDER y riesgo NOT_APPLICABLE. Gateway interno, no HTTP al gateway. Recuperación en otro Python con TestClient, sin segundo TCP. Sin BTC, monitor real NO_POSITION, sin venta protectora real. START corregido y posiciones/protección se comprobaron offline. Se mantienen todos los pendientes académicos; sin TE/backtesting, comparación de rentabilidad o nuevos ciclos en esta consolidación.
+
+[Informe de consolidación](agent-015b.3-review.md). Las secciones siguientes conservan antecedentes históricos; sus estados pendientes no sustituyen esta aprobación.
+
+
+## Continuación 015.B.2
+
+La aceptación funcional de 015.B.1 no se repite para buscar una compra. 015.B.2 utiliza solo bases aisladas y transportes controlados. Las resoluciones equivalentes a Linux/Windows son fixtures explícitos: no acreditan una suite nativa Linux. No se suman subconjuntos superpuestos ni se confunden las 15 pruebas externas adaptadas con una ejecución íntegra. Sin evaluación TE o rentabilidad.
+
+[Informe y evidencia](agent-015b.2-review.md). Las secciones siguientes conservan los antecedentes.
+
+
+## Continuación 015.B.1
+
+Pruebas con transportes simulados, observación pública, inferencias auténticas
+y recuperación en otro proceso se acreditan por separado. Recrear lifespan no
+demuestra reinicio de Python. No se extrapolan pruebas a rentabilidad o veinte
+ciclos académicos. Fases no ejecutadas conservan su causa en el informe.
+
+[Informe y evidencia vigente](agent-015b.1-review.md).
+
+
+## 015.B — comprobación operativa sin evaluación
+
+Los tests nuevos usan transportes y relojes sintéticos explícitos, sin TE, replay o optimización. Un ciclo real, si llega a completarse, solo acredita su ejecución observada, no veinte ciclos, rentabilidad fuera de muestra ni superioridad frente a Buy & Hold. Las fases omitidas se registran como no ejecutadas en [el informe](agent-015b-review.md).
+
 ## Consolidación 015.A.2 — sin autorización de evaluación
 
 ADR-016 aprobada para integración controlada, sin ejecutar TE, backtesting o

@@ -1,0 +1,20 @@
+{
+  "at": "2026-12-01T21:44:01.198453+00:00",
+  "real_evidence": "agent-015b.1-real-check-20261201T214043.json",
+  "server_pid": 14572,
+  "recorded_children": [
+    21152,
+    20452
+  ],
+  "remaining_recorded_processes": [],
+  "observation": "Get-Process of the three recorded PID returned no processes after checker exit",
+  "ollama_record_exists": false,
+  "backend_worker_exit_code": 0,
+  "parent_checker_exit_code": 0,
+  "state": "STOPPED",
+  "owned_ollama_stopped": true,
+  "resources": {
+    "C:/": 5331148800,
+    "D:/": 293580738560
+  }
+}

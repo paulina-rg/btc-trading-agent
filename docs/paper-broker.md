@@ -1,5 +1,9 @@
 # Paper Broker v1 — Prompt 014
 
+## 015.B — reutilización transaccional
+
+LiveBroker reutiliza el dispatch financiero original con controles, evidencia y frescura revalidados en la misma transacción. Se extrae la reconstrucción UTC común, se separa el tipo de autorización/lectura y se corrige la observación de inicialización fuera de medianoche usando observe_day existente. Los defaults controlados y todas las fórmulas se conservan. [Cambios y pruebas](agent-015b-review.md).
+
 ## Actualización 015.A — integración controlada
 
 El broker y frontera temporal originales conservan bytes. IntegratedTestBroker añade controles de generación, posición y frescura dentro de su transacción. PersistentTestSimulation permite reinicio de procesos solo en directorios propios con procedencia y lease. Sin base operativa real.

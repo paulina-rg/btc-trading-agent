@@ -1,5 +1,19 @@
 # Persistencia SQLite — Prompt 008
 
+## Continuación 015.B.1
+
+La referencia diaria se guarda con snapshot histórico reconstruido desde los
+recibos anteriores a medianoche y cierre persistido, sin sustituir cartera actual.
+Una transacción y clave por cartera/día evitan referencias competidoras. Reloj y
+recibos de transporte usan AgentEvidence existente. No se añaden migraciones.
+
+[Informe y evidencia vigente](agent-015b.1-review.md).
+
+
+## 015.B — identidad de la base operativa
+
+Ruta fija desde raíz: data/runtime/agent.sqlite3, fuera de Git. Lease OS, manifiesto propio e identidad/evidencia persistidas impiden adopción automática y reinicialización. Se comprueban revisión, integridad y claves; cuatro migraciones anteriores intactas, sin nueva migración. La observación inicial se vincula al snapshot a su hora efectiva. [Inicialización y recuperación](agent-live-paper.md).
+
 ## Actualización 015.A — integración controlada
 
 Nueva revisión b015a0000001 después de b01410000001: agent_controls (generación/huella/cooldown), agent_evidence (traza por run) y agent_test_provenance (identidad aislada). No duplica status ni modifica las tres migraciones anteriores. No se migra data/runtime.

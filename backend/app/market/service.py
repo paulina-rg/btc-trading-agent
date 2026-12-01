@@ -1,5 +1,7 @@
 """Adquisición explícita: toda E/S remota termina antes de BEGIN IMMEDIATE."""
 
+from dataclasses import replace
+
 from app.db.repositories import MarketRepository
 from app.db.session import transaction
 from app.market.client import MexcClient, utc_now
@@ -15,17 +17,38 @@ from app.market.types import Acquisition
 
 
 class MarketService:
-    def __init__(self, client: MexcClient, engine, *, clock=utc_now):
+    def __init__(
+        self, client: MexcClient, engine, *, clock=utc_now, cutoff_selector=None
+    ):
         self.client, self.engine, self.clock = client, engine, clock
+        self.cutoff_selector = cutoff_selector
 
     def acquire(self) -> Acquisition:
         server = self.client.server_time()
-        cutoff = server.time
-        payload, acquired = self.client.daily_klines(limit=22)
+        cutoff = (
+            server.time
+            if self.cutoff_selector is None
+            else self.cutoff_selector(server)
+        )
+        result = self.client.daily_klines(limit=22)
+        payload, acquired = result
+        receipt = getattr(result, "receipt", None)
+        if receipt is not None:
+            last = receipt.verify(
+                "/api/v3/klines",
+                {"symbol": "BTCUSDT", "interval": "1d", "limit": 22},
+                payload,
+            )
+            if acquired != last.observed_at:
+                raise ValueError("Klines acquisition timestamp mismatch")
         candles = normalize_klines(payload)
         closed = closed_candles(candles, cutoff=cutoff)
         window = recent_window(closed, cutoff=cutoff)
         snapshot = build_snapshot(window)
+        if receipt is not None:
+            receipt = replace(
+                receipt, normalization_finished_monotonic=self.client.monotonic()
+            )
         conventions = tuple(
             sorted(
                 {
@@ -50,6 +73,8 @@ class MarketService:
             inserted_count=inserted,
             close_conventions=conventions,
             server_offset_seconds=(server.time - server.acquired_at).total_seconds(),
+            server=server,
+            receipt=receipt,
         )
 
     def historical_snapshot(self, *, cutoff):
