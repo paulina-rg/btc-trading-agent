@@ -1,5 +1,54 @@
 # Decisiones
 
+## ADR-016 — Orquestación y recuperación controladas (015.A)
+
+Estado: **aprobada por la responsable tras revisión independiente satisfactoria de
+015.A.1, exclusivamente para integración autónoma controlada (Prompt 015.A.2)**.
+No autoriza 015.B, dependencias reales, Paper con precios actuales, inferencia
+operativa Qwen3, base operativa, evaluación histórica u operaciones reales.
+
+Decisión aprobada en ese alcance: separar política operativa de risk-v1; coordinar
+los servicios mediante puertos internos sintéticos, una reserva persistente por
+vela/cartera y generaciones de control comprobadas dentro del commit del broker.
+Añadir una frontera persistente de prueba con procedencia verificable y lease de
+proceso, sin adoptar rutas arbitrarias. Scheduler/monitor usan biblioteca estándar;
+API conserva sesión/CSRF/Origin y gateway independiente sin autoridad financiera.
+
+Se añaden tres tablas y la migración b015a0000001; las anteriores permanecen
+intactas. Broker, riesgo, forecasting, prompts, generador grounded y frontend no
+se modifican. Las rutas nuevas exigen ampliar SensitiveBoundary, create_app y OpenAPI;
+una prueba histórica cambia únicamente 404 por 503 para el nuevo gateway registrado.
+
+La reconstrucción diaria exige recibos y cierre previo persistido; si falta orden
+verificable a medianoche se bloquea. Se conserva la prohibición de ventas durante
+bloqueos, incluso protectoras. La frontera de aplicación no resiste código local
+privilegiado. Ningún UUID/hash/flag aprueba ejecución real.
+
+Se consolidan las correcciones 015.A.1: handler común ciclo/monitor para 418/429,
+cooldowns persistentes compuestos por máximo UTC, comparación de generación y
+pausa automática atómicas, intentos antiguos cancelados sin dañar generaciones
+nuevas e historial FinancialExecution desde BrokerReceipt. Incluye señales y
+protecciones sin duplicar PaperOrder ni inventar ciclos. Rechazo financiero
+ordinario no causa pausa; una restricción aplicable del proveedor se conserva.
+
+La aprobación incluye scheduler diario, monitor, cancelación lógica, recuperación
+entre procesos propios, riesgo/broker, API autenticada, gateway controlado y
+reconstrucción de evidencia sintética. Los indicadores diagnósticos anteriores y
+los tres flags de activación real false permanecen intactos.
+
+Revisión externa comunicada: Python 3.13.5, 165 pruebas de integración y 165 con -O,
+323 de riesgo/broker, 488 distintas aprobadas. Regresión general externa iniciada
+pero incompleta: no se considera aprobada. Las tres suites de 1514 anteriores son
+de Codex Windows. [Consolidación y verificaciones nuevas](agent-015a.2-review.md).
+
+Una comprobación previa a adquirir datos no garantiza exclusión global de llamadas
+simultáneas. 015.B deberá implementar y verificar cliente, restricciones y frontera
+de concurrencia compartidos para adquisiciones reales del ciclo y monitor.
+015.A consolidada; 015.B siguiente etapa sin autorización. No se completa toda 015.
+
+[Diseño y limitaciones](agent-orchestration.md) — [Informe](agent-015a-review.md).
+
+
 ## ADR-015 — Paper Broker v1 controlado (014/014.1, consolidado en 014.2)
 
 **Estado: aprobado por la responsable tras revisión independiente satisfactoria de

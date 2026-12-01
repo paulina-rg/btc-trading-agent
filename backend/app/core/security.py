@@ -36,6 +36,7 @@ class SecurityState:
         self.sessions = Sessions(clock, wall_clock)
         self.login_limit = FailureLimiter(clock)
         self.gateway_limit = FailureLimiter(clock)
+        self.control_limit = FailureLimiter(clock)
         self.events = deque(maxlen=256)
         self.lock = threading.Lock()
         self.diagnostic_lock = threading.Lock()
@@ -157,7 +158,23 @@ class SensitiveBoundary:
         if scope["type"] != "http":
             return await self.app(scope, receive, send)
         path = scope["path"]
-        sensitive = path.startswith((self.prefix + "/auth", self.prefix + "/llm"))
+        financial = path.startswith(
+            tuple(
+                self.prefix + p
+                for p in (
+                    "/agent",
+                    "/market",
+                    "/portfolio",
+                    "/decisions",
+                    "/orders",
+                    "/equity",
+                    "/events",
+                )
+            )
+        )
+        sensitive = financial or path.startswith(
+            (self.prefix + "/auth", self.prefix + "/llm")
+        )
         request = Request(scope, receive)
         scope["app"] = self.application
 
@@ -183,6 +200,16 @@ class SensitiveBoundary:
                     reject(request, 503, "auth_disabled")
                 if path.startswith(self.prefix + "/llm"):
                     require_gateway_api_key(request)
+                elif financial:
+                    if request.method == "POST":
+                        require_admin_csrf(request)
+                        retry = self.application.state.security.control_limit.check(
+                            failed=True
+                        )
+                        if retry:
+                            reject(request, 429, "control_rate_limit", retry)
+                    else:
+                        require_admin_session(request)
                 elif request.method == "POST":
                     if path == self.prefix + "/auth/login":
                         require_origin(request)
@@ -191,7 +218,7 @@ class SensitiveBoundary:
                             reject(request, 429, "login_rate_limit", retry)
                     else:
                         require_admin_csrf(request)
-                if request.query_params:
+                if request.query_params and not (financial and request.method == "GET"):
                     reject(request, 400, "query_not_allowed")
                 if request.method == "POST":
                     if (

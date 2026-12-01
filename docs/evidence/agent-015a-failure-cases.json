@@ -1,0 +1,502 @@
+{
+  "stage": "015.A",
+  "recorded_at": "2026-12-01T05:56:13.863786+00:00",
+  "provenance": "CONTROLLED_FIXTURES_AND_REAL_OWNED_TEST_PROCESSES",
+  "real_inference": false,
+  "cp06_note": "60000 USDT synthetic minimum exceeds 50000 available; real risk/broker reject MINIMUM_ORDER_NOT_MET without resetting cash or pausing.",
+  "cases": {
+    "CP-01": {
+      "result": {
+        "status": "FAILED",
+        "reason": "DEPENDENCY_OR_CONTRACT_FAILED"
+      },
+      "events": [
+        "RECOVERY_CHECKED",
+        "PROCESS_RECOVERY",
+        "ADMIN_CONTROL",
+        "DEPENDENCY_OR_CONTRACT_FAILED",
+        "DEPENDENCY_FAILURE"
+      ],
+      "control": {
+        "state": {
+          "status": "PAUSED",
+          "mode": "LIVE_PAPER",
+          "portfolio_id": "a4d3ca0d-ff3f-45a5-8b8b-9b75b38d38c8",
+          "session_id": "f0f2217f-dc5c-40e1-9b97-2e4cd5f15b7b",
+          "last_candle_date": null,
+          "changed_at": "2026-11-25T01:00:00Z",
+          "reason": "DEPENDENCY_FAILURE"
+        },
+        "generation": 3,
+        "recovery_error": null,
+        "cooldown": {},
+        "signature": "8118f8d3783da16125cb4a268c52d9d53ce100616aef4607ab8a1422021be3cd",
+        "provenance": "CONTROLLED_015A",
+        "policy_hash": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789"
+      },
+      "portfolio": {
+        "portfolio": {
+          "portfolio_id": "a4d3ca0d-ff3f-45a5-8b8b-9b75b38d38c8",
+          "mode": "LIVE_PAPER",
+          "strategy": "LLM_AGENT",
+          "base_currency": "BTC",
+          "quote_currency": "USDT",
+          "initial_capital": "50000",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": null,
+          "equity": "50000",
+          "updated_at": "2026-11-25T00:00:00Z"
+        },
+        "position_id": null,
+        "protection": null,
+        "unrealized_pnl": "0",
+        "portfolio_return": "0",
+        "reconciliation": {
+          "ok": true,
+          "errors": [],
+          "cash": "50000",
+          "quantity_btc": "0",
+          "realized_pnl": "0"
+        }
+      }
+    },
+    "CP-02": {
+      "result": {
+        "status": "FAILED",
+        "reason": "MARKET_STALE"
+      },
+      "events": [
+        "PROCESS_RECOVERY",
+        "RECOVERY_CHECKED",
+        "ADMIN_CONTROL",
+        "MARKET_STALE",
+        "DEPENDENCY_FAILURE"
+      ],
+      "control": {
+        "state": {
+          "status": "PAUSED",
+          "mode": "LIVE_PAPER",
+          "portfolio_id": "c7e2012c-4453-4411-9e8d-102292ec30c9",
+          "session_id": "fd90a0f8-8f90-402c-86cb-697382b94689",
+          "last_candle_date": null,
+          "changed_at": "2026-11-25T01:00:00Z",
+          "reason": "DEPENDENCY_FAILURE"
+        },
+        "generation": 3,
+        "recovery_error": null,
+        "cooldown": {},
+        "signature": "8118f8d3783da16125cb4a268c52d9d53ce100616aef4607ab8a1422021be3cd",
+        "provenance": "CONTROLLED_015A",
+        "policy_hash": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789"
+      },
+      "portfolio": {
+        "portfolio": {
+          "portfolio_id": "c7e2012c-4453-4411-9e8d-102292ec30c9",
+          "mode": "LIVE_PAPER",
+          "strategy": "LLM_AGENT",
+          "base_currency": "BTC",
+          "quote_currency": "USDT",
+          "initial_capital": "50000",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": null,
+          "equity": "50000",
+          "updated_at": "2026-11-25T00:00:00Z"
+        },
+        "position_id": null,
+        "protection": null,
+        "unrealized_pnl": "0",
+        "portfolio_return": "0",
+        "reconciliation": {
+          "ok": true,
+          "errors": [],
+          "cash": "50000",
+          "quantity_btc": "0",
+          "realized_pnl": "0"
+        }
+      }
+    },
+    "CP-03": {
+      "result": {
+        "status": "FAILED",
+        "reason": "LLM_UNAVAILABLE"
+      },
+      "events": [
+        "RECOVERY_CHECKED",
+        "PROCESS_RECOVERY",
+        "ADMIN_CONTROL",
+        "CONTEXT_PREPARED",
+        "LLM_UNAVAILABLE",
+        "DEPENDENCY_FAILURE",
+        "CYCLE_RESERVED"
+      ],
+      "control": {
+        "state": {
+          "status": "PAUSED",
+          "mode": "LIVE_PAPER",
+          "portfolio_id": "7b9d4562-5501-4c14-975a-09a57fcda97f",
+          "session_id": "0dee27d3-4353-4fd1-b56a-adec70c817a5",
+          "last_candle_date": null,
+          "changed_at": "2026-11-25T01:00:00Z",
+          "reason": "DEPENDENCY_FAILURE"
+        },
+        "generation": 3,
+        "recovery_error": null,
+        "cooldown": {},
+        "signature": "8118f8d3783da16125cb4a268c52d9d53ce100616aef4607ab8a1422021be3cd",
+        "provenance": "CONTROLLED_015A",
+        "policy_hash": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789"
+      },
+      "portfolio": {
+        "portfolio": {
+          "portfolio_id": "7b9d4562-5501-4c14-975a-09a57fcda97f",
+          "mode": "LIVE_PAPER",
+          "strategy": "LLM_AGENT",
+          "base_currency": "BTC",
+          "quote_currency": "USDT",
+          "initial_capital": "50000",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": null,
+          "equity": "50000",
+          "updated_at": "2026-11-25T00:00:00Z"
+        },
+        "position_id": null,
+        "protection": null,
+        "unrealized_pnl": "0",
+        "portfolio_return": "0",
+        "reconciliation": {
+          "ok": true,
+          "errors": [],
+          "cash": "50000",
+          "quantity_btc": "0",
+          "realized_pnl": "0"
+        }
+      }
+    },
+    "CP-04": {
+      "result": {
+        "status": "FAILED",
+        "reason": "LLM_INVALID_JSON"
+      },
+      "events": [
+        "RECOVERY_CHECKED",
+        "PROCESS_RECOVERY",
+        "ADMIN_CONTROL",
+        "LLM_INVALID_JSON",
+        "CYCLE_RESERVED",
+        "CONTEXT_PREPARED",
+        "DEPENDENCY_FAILURE"
+      ],
+      "control": {
+        "state": {
+          "status": "PAUSED",
+          "mode": "LIVE_PAPER",
+          "portfolio_id": "23fdb42a-1a0f-4a18-93a0-96d29471090a",
+          "session_id": "d8141117-fb30-4052-b9ec-906b92e384db",
+          "last_candle_date": null,
+          "changed_at": "2026-11-25T01:00:00Z",
+          "reason": "DEPENDENCY_FAILURE"
+        },
+        "generation": 3,
+        "recovery_error": null,
+        "cooldown": {},
+        "signature": "8118f8d3783da16125cb4a268c52d9d53ce100616aef4607ab8a1422021be3cd",
+        "provenance": "CONTROLLED_015A",
+        "policy_hash": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789"
+      },
+      "portfolio": {
+        "portfolio": {
+          "portfolio_id": "23fdb42a-1a0f-4a18-93a0-96d29471090a",
+          "mode": "LIVE_PAPER",
+          "strategy": "LLM_AGENT",
+          "base_currency": "BTC",
+          "quote_currency": "USDT",
+          "initial_capital": "50000",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": null,
+          "equity": "50000",
+          "updated_at": "2026-11-25T00:00:00Z"
+        },
+        "position_id": null,
+        "protection": null,
+        "unrealized_pnl": "0",
+        "portfolio_return": "0",
+        "reconciliation": {
+          "ok": true,
+          "errors": [],
+          "cash": "50000",
+          "quantity_btc": "0",
+          "realized_pnl": "0"
+        }
+      }
+    },
+    "CP-06": {
+      "result": {
+        "status": "REJECTED",
+        "reason": "MINIMUM_ORDER_NOT_MET",
+        "temporal": {
+          "revision": 1,
+          "effective_at": "2026-11-25T01:00:00.100000+00:00",
+          "interval_consumed": false
+        }
+      },
+      "events": [
+        "ADMIN_CONTROL",
+        "PROCESS_RECOVERY",
+        "RECOVERY_CHECKED",
+        "CYCLE_RESERVED",
+        "CONTEXT_PREPARED",
+        "PROPOSAL_VALIDATED",
+        "CYCLE_FINISHED"
+      ],
+      "control": {
+        "state": {
+          "status": "RUNNING",
+          "mode": "LIVE_PAPER",
+          "portfolio_id": "eab144a7-c059-4e7b-b153-1a9062d8308c",
+          "session_id": "f3237610-4059-4764-a1c0-e3afa8ca256d",
+          "last_candle_date": null,
+          "changed_at": "2026-11-25T00:00:00Z",
+          "reason": "ADMIN_CONTROL"
+        },
+        "generation": 2,
+        "recovery_error": null,
+        "cooldown": {},
+        "signature": "8118f8d3783da16125cb4a268c52d9d53ce100616aef4607ab8a1422021be3cd",
+        "provenance": "CONTROLLED_015A",
+        "policy_hash": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789"
+      },
+      "portfolio": {
+        "portfolio": {
+          "portfolio_id": "eab144a7-c059-4e7b-b153-1a9062d8308c",
+          "mode": "LIVE_PAPER",
+          "strategy": "LLM_AGENT",
+          "base_currency": "BTC",
+          "quote_currency": "USDT",
+          "initial_capital": "50000",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": "60000",
+          "equity": "50000",
+          "updated_at": "2026-11-25T01:00:00.100000Z"
+        },
+        "position_id": null,
+        "protection": null,
+        "unrealized_pnl": "0",
+        "portfolio_return": "0",
+        "reconciliation": {
+          "ok": true,
+          "errors": [],
+          "cash": "50000",
+          "quantity_btc": "0",
+          "realized_pnl": "0"
+        }
+      }
+    },
+    "CP-07": {
+      "result": {
+        "status": "SKIPPED",
+        "reason": "CYCLE_RESERVED_OR_COMPLETED"
+      },
+      "events": [
+        "RECOVERY_CHECKED",
+        "ADMIN_CONTROL",
+        "PROCESS_RECOVERY",
+        "CYCLE_RESERVED",
+        "PROPOSAL_VALIDATED",
+        "CONTEXT_PREPARED",
+        "CYCLE_FINISHED",
+        "DUPLICATE_CYCLE"
+      ],
+      "control": {
+        "state": {
+          "status": "RUNNING",
+          "mode": "LIVE_PAPER",
+          "portfolio_id": "62fab3c6-c80b-440c-aa19-79f24ba11002",
+          "session_id": "fd64faa0-81f9-48b8-a677-aa581ea23114",
+          "last_candle_date": null,
+          "changed_at": "2026-11-25T00:00:00Z",
+          "reason": "ADMIN_CONTROL"
+        },
+        "generation": 2,
+        "recovery_error": null,
+        "cooldown": {},
+        "signature": "718381ec6e4678bb557405a69c305c635edf86edfd7db54f21a5807078f8d50e",
+        "provenance": "CONTROLLED_015A",
+        "policy_hash": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789"
+      },
+      "portfolio": {
+        "portfolio": {
+          "portfolio_id": "62fab3c6-c80b-440c-aa19-79f24ba11002",
+          "mode": "LIVE_PAPER",
+          "strategy": "LLM_AGENT",
+          "base_currency": "BTC",
+          "quote_currency": "USDT",
+          "initial_capital": "50000",
+          "cash": "37648.2272",
+          "quantity_btc": "0.20576",
+          "average_entry_price": "60030",
+          "valuation_price": "60000",
+          "equity": "49993.8272",
+          "updated_at": "2026-11-25T01:00:00.100000Z"
+        },
+        "position_id": "ecf3921a-d72b-4eaa-94e5-92c72a1cf49d",
+        "protection": {
+          "plan_id": "667e8ae1a9540f5afc5a002644c4aae2b6acf4aa37cc72e5e96289af1d38d819",
+          "identity": {
+            "session_id": "fd64faa0-81f9-48b8-a677-aa581ea23114",
+            "portfolio_id": "62fab3c6-c80b-440c-aa19-79f24ba11002",
+            "mode": "LIVE_PAPER",
+            "policy_id": "risk-v1",
+            "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+            "scenario": "OFFICIAL",
+            "strategy": "LLM_AGENT"
+          },
+          "quantity": "0.205760",
+          "entry_price": "60030.0000",
+          "stop_price": "57628.800000",
+          "target_price": "64832.400000",
+          "risk_budget": "500.00",
+          "estimated_loss": "499.99976294400000000000",
+          "effective_at": "2026-11-25T01:00:00.100000Z"
+        },
+        "unrealized_pnl": "-6.17280",
+        "portfolio_return": "-0.000123456",
+        "reconciliation": {
+          "ok": true,
+          "errors": [],
+          "cash": "37648.2272000000000",
+          "quantity_btc": "0.20576",
+          "realized_pnl": "0"
+        }
+      }
+    },
+    "CP-05": {
+      "http_status": 401,
+      "message": {
+        "detail": "Request rejected"
+      },
+      "events": [
+        {
+          "timestamp": "2026-12-01T05:56:13.807346+00:00",
+          "component": "security",
+          "code": "AUTH_REJECTED",
+          "category": "gateway_rejected",
+          "correlation_id": "bd0336f9-b183-4767-948b-f0e85ac6479d",
+          "result": "rejected"
+        }
+      ],
+      "llm_calls": 0
+    },
+    "CP-09": {
+      "http_status": 200,
+      "control": {
+        "status": "STOPPED",
+        "generation": 5
+      },
+      "late_cycle": {
+        "status": "CANCELLED",
+        "reason": "CONTROL_INVALIDATED"
+      },
+      "portfolio": {
+        "portfolio": {
+          "portfolio_id": "185daca2-cc8b-4913-abe9-504b34485bdf",
+          "mode": "LIVE_PAPER",
+          "strategy": "LLM_AGENT",
+          "base_currency": "BTC",
+          "quote_currency": "USDT",
+          "initial_capital": "50000",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": null,
+          "equity": "50000",
+          "updated_at": "2026-11-25T00:00:00Z"
+        },
+        "position_id": null,
+        "protection": null,
+        "unrealized_pnl": "0",
+        "portfolio_return": "0",
+        "reconciliation": {
+          "ok": true,
+          "errors": [],
+          "cash": "50000",
+          "quantity_btc": "0",
+          "realized_pnl": "0"
+        }
+      }
+    },
+    "CP-08": {
+      "source": "agent-015a-recovery.json",
+      "actual_process_cases": {
+        "committed": {
+          "exit_codes": [
+            0,
+            0
+          ],
+          "recovery": {
+            "ok": true,
+            "errors": [],
+            "cash": "37648.2272000000000",
+            "quantity_btc": "0.20576",
+            "realized_pnl": "0"
+          },
+          "status": "STOPPED"
+        },
+        "uncommitted": {
+          "exit_codes": [
+            0,
+            0
+          ],
+          "recovery": {
+            "ok": true,
+            "errors": [],
+            "cash": "37648.2272000000000",
+            "quantity_btc": "0.20576",
+            "realized_pnl": "0"
+          },
+          "status": "STOPPED"
+        },
+        "locked": {
+          "exit_codes": [
+            0,
+            0
+          ],
+          "recovery": {
+            "ok": true,
+            "errors": [],
+            "cash": "37648.2272000000000",
+            "quantity_btc": "0.20576",
+            "realized_pnl": "0"
+          },
+          "status": "STOPPED"
+        },
+        "inconsistent": {
+          "exit_codes": [
+            0,
+            0
+          ],
+          "recovery": {
+            "ok": false,
+            "errors": [
+              "BALANCE_MISMATCH",
+              "CURRENT_SNAPSHOT_MISSING"
+            ],
+            "cash": "37648.2272000000000",
+            "quantity_btc": "0.20576",
+            "realized_pnl": "0"
+          },
+          "status": "STOPPED"
+        }
+      }
+    }
+  }
+}

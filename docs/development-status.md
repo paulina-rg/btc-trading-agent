@@ -1,5 +1,44 @@
 # Estado de desarrollo
 
+## Prompt 015.A.2 — integración controlada consolidada
+
+La responsable aprueba ADR-016 tras revisión independiente satisfactoria de 015.A.1.
+**015.A consolidada. 015.B siguiente etapa, pendiente de autorización expresa.**
+Se consolidan restricciones del proveedor, errores tardíos por generación e historial
+financiero unificado; código/pruebas del ZIP permanecen idénticos. No se activa
+mercado/LLM real, base operativa, evaluación o dashboard; no se completa toda 015.
+
+Revisión externa comunicada con Python 3.13.5: 424 miembros/CRC/hashes correctos;
+397 idénticos, 13 modificados, 14 nuevos frente a 015.A. Integración 165 y 165 con -O;
+riesgo/broker 323; 488 distintas. Regresión general externa incompleta, no aprobada.
+Las tres suites de 1514 de 015.A.1 son ejecuciones oficiales Windows de Codex.
+La responsable autorizó excepción puntual para verificaciones y único commit local
+de 015.A.2 tras medir C: 4135301120 bytes, inferior a 4 GiB.
+[Resultados locales nuevos, commit y límites](agent-015a.2-review.md).
+Las entradas siguientes son históricas y conservan las mediciones anteriores.
+
+## Prompt 015.A.1 — correcciones de integración bajo revisión
+
+Revisión externa comunicada de 015.A: 410 archivos/CRC/hashes correctos, 103 pruebas
+nuevas y 103 con -O, 323 de riesgo/broker; las tres suites completas de 1452 son
+ejecuciones oficiales Windows de Codex, no resultados externos. Se reproducen
+localmente los tres defectos del ZIP: monitor sin restricción persistida, pausa de
+generación nueva por error antiguo e historial sin salida protectora.
+
+015.A.1 unifica fallos/control transaccional, conserva cooldown por máximo UTC y
+proyecta ejecuciones canónicas en /orders. Sin cambios a políticas, matemáticas,
+esquema/migraciones o componentes congelados. La responsable autorizó expresamente
+la excepción puntual de almacenamiento de 015.A.1 tras medir C: 3927547904 bytes.
+[Resultados nuevos y límites](agent-015a.1-review.md). Evidencia anterior intacta.
+ADR-016 continúa pendiente; no se declara terminada 015 ni se activa 015.B/016.
+
+## Actualización 015.A — integración controlada
+
+015.A autorizada e implementada para pruebas sintéticas, bajo revisión externa pendiente. Excepción de almacenamiento concedida expresamente en esta conversación tras medir C: 3963432960 bytes. 014 permanece consolidado; 015.B, 016 y dependencias reales no se activan.
+
+[Diseño, contratos y límites](agent-orchestration.md) — [Informe y verificaciones](agent-015a-review.md).
+
+
 ## Prompt 014.2 — Paper Trading consolidado
 
 ADR-015 aprobado por la responsable tras revisión independiente satisfactoria de

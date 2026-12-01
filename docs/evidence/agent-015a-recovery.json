@@ -1,0 +1,260 @@
+{
+  "stage": "015.A",
+  "recorded_at": "2026-12-01T05:50:30.537873+00:00",
+  "provenance": "SYNTHETIC_CONTROLLED_CODE_INTEGRATION",
+  "real_inference": false,
+  "real_market_requests": false,
+  "data": {
+    "committed": {
+      "commands": [
+        [
+          "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+          "D:\\GitHub\\btc-trading-agent\\backend\\tests\\agent_process_worker.py",
+          "create",
+          "committed"
+        ],
+        [
+          "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+          "D:\\GitHub\\btc-trading-agent\\backend\\tests\\agent_process_worker.py",
+          "restore",
+          "035972f3-6c09-4237-a0bd-bef4dcf8e365"
+        ]
+      ],
+      "exit_codes": [
+        0,
+        0
+      ],
+      "result": {
+        "recovery": {
+          "ok": true,
+          "errors": [],
+          "cash": "37648.2272000000000",
+          "quantity_btc": "0.20576",
+          "realized_pnl": "0"
+        },
+        "control": {
+          "state": {
+            "status": "STOPPED",
+            "mode": "LIVE_PAPER",
+            "portfolio_id": "8803658e-f682-4922-9eec-5839d2c68511",
+            "session_id": "b424c6fb-73b3-4999-a410-dafc5c032f3c",
+            "last_candle_date": null,
+            "changed_at": "2026-11-25T01:00:01Z",
+            "reason": "PROCESS_RECOVERY"
+          },
+          "generation": 3,
+          "recovery_error": null,
+          "cooldown": {},
+          "signature": "e870734fa50660d7c7dc2bddb34747217b630b2f2cf2b83e5ff25007b0dc3573",
+          "provenance": "CONTROLLED_015A",
+          "policy_hash": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789"
+        },
+        "pending": 0,
+        "portfolio": {
+          "portfolio_id": "8803658e-f682-4922-9eec-5839d2c68511",
+          "mode": "LIVE_PAPER",
+          "strategy": "LLM_AGENT",
+          "base_currency": "BTC",
+          "quote_currency": "USDT",
+          "initial_capital": "50000",
+          "cash": "37648.2272",
+          "quantity_btc": "0.20576",
+          "average_entry_price": "60030",
+          "valuation_price": "60000",
+          "equity": "49993.8272",
+          "updated_at": "2026-11-25T01:00:00.100000Z"
+        }
+      },
+      "kind": "TWO_REAL_PYTHON_PROCESSES_SYNTHETIC_FINANCES"
+    },
+    "uncommitted": {
+      "commands": [
+        [
+          "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+          "D:\\GitHub\\btc-trading-agent\\backend\\tests\\agent_process_worker.py",
+          "create",
+          "uncommitted"
+        ],
+        [
+          "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+          "D:\\GitHub\\btc-trading-agent\\backend\\tests\\agent_process_worker.py",
+          "restore",
+          "afe8c2ad-2b46-4da0-9ad8-c39e76b8ef55"
+        ]
+      ],
+      "exit_codes": [
+        0,
+        0
+      ],
+      "result": {
+        "recovery": {
+          "ok": true,
+          "errors": [],
+          "cash": "37648.2272000000000",
+          "quantity_btc": "0.20576",
+          "realized_pnl": "0"
+        },
+        "control": {
+          "state": {
+            "status": "STOPPED",
+            "mode": "LIVE_PAPER",
+            "portfolio_id": "18a14058-4797-48a2-9302-90f880d1c9a6",
+            "session_id": "b7201d71-b07e-41c6-b34f-aa168ed82e70",
+            "last_candle_date": null,
+            "changed_at": "2026-11-25T01:00:01Z",
+            "reason": "PROCESS_RECOVERY"
+          },
+          "generation": 3,
+          "recovery_error": null,
+          "cooldown": {},
+          "signature": "174129de1ba6f7e93181a9d920f5b770469b764f79f93cf42b784520bce0454d",
+          "provenance": "CONTROLLED_015A",
+          "policy_hash": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789"
+        },
+        "pending": 0,
+        "portfolio": {
+          "portfolio_id": "18a14058-4797-48a2-9302-90f880d1c9a6",
+          "mode": "LIVE_PAPER",
+          "strategy": "LLM_AGENT",
+          "base_currency": "BTC",
+          "quote_currency": "USDT",
+          "initial_capital": "50000",
+          "cash": "37648.2272",
+          "quantity_btc": "0.20576",
+          "average_entry_price": "60030",
+          "valuation_price": "60000",
+          "equity": "49993.8272",
+          "updated_at": "2026-11-25T01:00:00.100000Z"
+        }
+      },
+      "kind": "TWO_REAL_PYTHON_PROCESSES_SYNTHETIC_FINANCES"
+    },
+    "locked": {
+      "commands": [
+        [
+          "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+          "D:\\GitHub\\btc-trading-agent\\backend\\tests\\agent_process_worker.py",
+          "create",
+          "locked"
+        ],
+        [
+          "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+          "D:\\GitHub\\btc-trading-agent\\backend\\tests\\agent_process_worker.py",
+          "restore",
+          "72a0bb29-1d15-487e-ab90-c42cdafd5d14"
+        ]
+      ],
+      "exit_codes": [
+        0,
+        0
+      ],
+      "result": {
+        "recovery": {
+          "ok": true,
+          "errors": [],
+          "cash": "37648.2272000000000",
+          "quantity_btc": "0.20576",
+          "realized_pnl": "0"
+        },
+        "control": {
+          "state": {
+            "status": "STOPPED",
+            "mode": "LIVE_PAPER",
+            "portfolio_id": "0d078c6b-bf66-4820-abb2-009b3fdff828",
+            "session_id": "3c306264-7998-4ffc-b189-cd6beac2cb16",
+            "last_candle_date": null,
+            "changed_at": "2026-11-25T01:00:01Z",
+            "reason": "PROCESS_RECOVERY"
+          },
+          "generation": 3,
+          "recovery_error": null,
+          "cooldown": {},
+          "signature": "a4ee0144c67cf43640cf25ace59b1173ca1c6a714143bbc7df71a9166bdd344b",
+          "provenance": "CONTROLLED_015A",
+          "policy_hash": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789"
+        },
+        "pending": 0,
+        "portfolio": {
+          "portfolio_id": "0d078c6b-bf66-4820-abb2-009b3fdff828",
+          "mode": "LIVE_PAPER",
+          "strategy": "LLM_AGENT",
+          "base_currency": "BTC",
+          "quote_currency": "USDT",
+          "initial_capital": "50000",
+          "cash": "37648.2272",
+          "quantity_btc": "0.20576",
+          "average_entry_price": "60030",
+          "valuation_price": "50000",
+          "equity": "47936.2272",
+          "updated_at": "2026-11-25T01:00:00.200000Z"
+        }
+      },
+      "kind": "TWO_REAL_PYTHON_PROCESSES_SYNTHETIC_FINANCES"
+    },
+    "inconsistent": {
+      "commands": [
+        [
+          "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+          "D:\\GitHub\\btc-trading-agent\\backend\\tests\\agent_process_worker.py",
+          "create",
+          "inconsistent"
+        ],
+        [
+          "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+          "D:\\GitHub\\btc-trading-agent\\backend\\tests\\agent_process_worker.py",
+          "restore",
+          "3f34af24-a9cf-4e16-9d16-0d53e9628011"
+        ]
+      ],
+      "exit_codes": [
+        0,
+        0
+      ],
+      "result": {
+        "recovery": {
+          "ok": false,
+          "errors": [
+            "BALANCE_MISMATCH",
+            "CURRENT_SNAPSHOT_MISSING"
+          ],
+          "cash": "37648.2272000000000",
+          "quantity_btc": "0.20576",
+          "realized_pnl": "0"
+        },
+        "control": {
+          "state": {
+            "status": "STOPPED",
+            "mode": "LIVE_PAPER",
+            "portfolio_id": "eb08b608-cfd4-4292-9278-649d59bec41d",
+            "session_id": "df56054d-f3f6-4183-aa99-3eb8aa6bc9eb",
+            "last_candle_date": null,
+            "changed_at": "2026-11-25T01:00:01Z",
+            "reason": "PROCESS_RECOVERY"
+          },
+          "generation": 3,
+          "recovery_error": "RECONCILIATION_FAILED",
+          "cooldown": {},
+          "signature": "5e26e802462510f362bf55826054864c5a4ea37b833a7065053d531eef147332",
+          "provenance": "CONTROLLED_015A",
+          "policy_hash": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789"
+        },
+        "pending": 0,
+        "portfolio": {
+          "portfolio_id": "eb08b608-cfd4-4292-9278-649d59bec41d",
+          "mode": "LIVE_PAPER",
+          "strategy": "LLM_AGENT",
+          "base_currency": "BTC",
+          "quote_currency": "USDT",
+          "initial_capital": "50000",
+          "cash": "1",
+          "quantity_btc": "0.20576",
+          "average_entry_price": "60030",
+          "valuation_price": "60000",
+          "equity": "49993.8272",
+          "updated_at": "2026-11-25T01:00:00.100000Z"
+        }
+      },
+      "kind": "TWO_REAL_PYTHON_PROCESSES_SYNTHETIC_FINANCES"
+    }
+  }
+}

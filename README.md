@@ -1,5 +1,23 @@
 # BTCUSDT AI Trading Agent
 
+## Consolidación 015.A.2
+
+**015.A consolidada; ADR-016 aprobada exclusivamente para integración autónoma
+controlada. 015.B es la siguiente etapa y requiere autorización expresa.** Se
+conservan código, pruebas y políticas del ZIP 015.A.1: orquestador, scheduler,
+monitor, generaciones, recuperación, fallos compartidos, historial financiero y
+API/gateway con fixtures. No se activan MEXC, LSTM/Qwen3 operativos, base operativa
+ni dashboard. La aprobación técnica no acredita rentabilidad ni ciclos académicos.
+[Alcance aprobado, resultados y pendientes](docs/agent-015a.2-review.md).
+Las actualizaciones siguientes se conservan como antecedentes históricos.
+
+## Actualización 015.A — integración controlada
+
+015.A incorpora integración controlada del ciclo, controles persistentes, scheduler UTC, monitor y API autenticada. Sin dependencias reales; 015.B requiere autorización posterior. ADR-016 pendiente de revisión externa.
+
+[Diseño, contratos y límites](docs/agent-orchestration.md) — [Informe y verificaciones](docs/agent-015a-review.md).
+
+
 ## Consolidación 014.2 — Paper Broker aprobado en alcance controlado
 
 La responsable aprueba ADR-015 tras revisión independiente satisfactoria de 014.1,

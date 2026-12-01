@@ -1,5 +1,35 @@
 # Trazabilidad documental
 
+## Consolidación 015.A.2 — ADR-016 aprobada
+
+La aprobación externa consolida 015.A/015.A.1 en integración controlada. Las tres
+correcciones se vinculan a los mismos módulos, suites y evidencias conservados;
+esta etapa cambia únicamente documentación y añade evidencia sanitizada. Revisión
+externa: 488 pruebas distintas aprobadas; regresión general externa incompleta.
+Tres suites oficiales de 1514 pertenecen a Codex Windows, no a esa revisión.
+[Consolidación, verificaciones y commit](agent-015a.2-review.md). La prueba desde
+el índice verifica rutas protegidas y reproducibilidad congelada, sin inferencia
+nueva. CP y fixtures no acreditan los 20 ciclos ni la demostración integral.
+015.A consolidada; 015.B pendiente de autorización. Antecedentes debajo.
+
+## Corrección 015.A.1
+
+Los tres hallazgos externos se reproducen con el ZIP verificado 015.A y quedan en
+agent-015a.1-reproductions.json. Gestión de proveedor/generaciones se vincula a
+app/agent/{controls,failures,monitor,orchestrator}.py y test_agent_failure_revision.py;
+historial canónico a app/agent/{executions,api_contracts}.py, la ruta /orders y
+test_agent_execution_history.py. Procesos distintos se ejercitan mediante
+agent_revision_process.py. Evidencia nueva con prefijo agent-015a.1, sin sobrescribir
+015.A. CP-01/02/07/08/09 reciben regresiones controladas adicionales; no constituyen
+demostración con dependencias reales ni ciclos académicos. [Informe](agent-015a.1-review.md).
+
+## Actualización 015.A — integración controlada
+
+RF de ciclo/control/recuperación se vinculan a app/agent y test_agent_{orchestration,extended,validation,api_security}. CP-01..09 se verifican con fixtures y procesos propios; revisión y evidencia real de 018 pendientes.
+
+[Diseño, contratos y límites](agent-orchestration.md) — [Informe y verificaciones](agent-015a-review.md).
+
+
 ## Consolidación 014.2 — ADR-015 aprobada en alcance controlado
 
 RF-13/14/16 y CP-07/08: se consolidan evidencia sintética y suites aprobadas de

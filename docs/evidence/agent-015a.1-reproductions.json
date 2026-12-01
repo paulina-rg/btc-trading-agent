@@ -1,0 +1,89 @@
+{
+  "stage": "015.A.1",
+  "provenance": "ACTUAL_EXECUTION_OF_VERIFIED_015A_ZIP_WITH_CONTROLLED_FIXTURES",
+  "baseline_sha256": "a1f4412c11f8360d47da2823333cc01131dde6ca9b990082873bffef47f005c4",
+  "reproductions": {
+    "monitor_418": {
+      "result": {
+        "status": "FAILED",
+        "reason": "MONITOR_DEPENDENCY_FAILURE"
+      },
+      "control": {
+        "state": {
+          "status": "RUNNING",
+          "mode": "LIVE_PAPER",
+          "portfolio_id": "c55c955e-a081-4aab-ac09-7a3b6cfb476f",
+          "session_id": "83237e07-da89-4122-af54-16e92e1dff57",
+          "last_candle_date": null,
+          "changed_at": "2026-11-25T00:00:00Z",
+          "reason": "ADMIN_CONTROL"
+        },
+        "generation": 2,
+        "recovery_error": null,
+        "cooldown": {},
+        "signature": "ef2592688b0fd9ada1d6c081f37ed34408dfccceaf3dcbd5294935007658c7a3",
+        "provenance": "CONTROLLED_015A",
+        "policy_hash": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789"
+      }
+    },
+    "late_error": {
+      "result": {
+        "status": "FAILED",
+        "reason": "DEPENDENCY_OR_CONTRACT_FAILED"
+      },
+      "control": {
+        "state": {
+          "status": "PAUSED",
+          "mode": "LIVE_PAPER",
+          "portfolio_id": "eae82c49-2415-49a6-82e4-711c2c471621",
+          "session_id": "5643ee3a-e7c7-4911-810e-07d297b7d241",
+          "last_candle_date": null,
+          "changed_at": "2026-11-25T01:00:00Z",
+          "reason": "DEPENDENCY_FAILURE"
+        },
+        "generation": 5,
+        "recovery_error": null,
+        "cooldown": {},
+        "signature": "8118f8d3783da16125cb4a268c52d9d53ce100616aef4607ab8a1422021be3cd",
+        "provenance": "CONTROLLED_015A",
+        "policy_hash": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789"
+      }
+    },
+    "financial_history": {
+      "buy": "EXECUTED",
+      "protection": "EXECUTED",
+      "http_status": 200,
+      "items": [
+        {
+          "order_id": "91879900-bff8-4aa2-9c75-5fb3fe455b16",
+          "decision_id": "84bf738f-9dcf-450e-a388-d14ffa39daf5",
+          "portfolio_id": "b4926e18-3629-4ed8-8a9d-549c781ad30d",
+          "symbol": "BTCUSDT",
+          "side": "BUY",
+          "quantity_btc": "0.20576",
+          "execution_price": "60030",
+          "gross_amount": "12351.7728",
+          "commission": "0",
+          "slippage_cost": "6.1728",
+          "executed_at": "2026-11-25T01:00:00.100000Z",
+          "candle_date": "2026-11-24",
+          "mode": "LIVE_PAPER"
+        }
+      ],
+      "portfolio": {
+        "portfolio_id": "b4926e18-3629-4ed8-8a9d-549c781ad30d",
+        "mode": "LIVE_PAPER",
+        "strategy": "LLM_AGENT",
+        "base_currency": "BTC",
+        "quote_currency": "USDT",
+        "initial_capital": "50000",
+        "cash": "51015.94",
+        "quantity_btc": "0",
+        "average_entry_price": null,
+        "valuation_price": "65000",
+        "equity": "51015.94",
+        "updated_at": "2026-11-25T01:01:00.200000Z"
+      }
+    }
+  }
+}

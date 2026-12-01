@@ -1,5 +1,39 @@
 # Diseño de API — Prompt 007
 
+## Consolidación 015.A.2 — contratos controlados aprobados
+
+ADR-016 aprobada para la API autenticada y el gateway controlado de 015.A/015.A.1,
+incluida FinancialExecution desde BrokerReceipt: señales y protecciones confirmadas,
+sin duplicar órdenes, con paginación unificada, aislamiento y Decimal como cadenas.
+PaperOrder histórico y código HTTP/OpenAPI conservan bytes. No se añade autoridad
+financiera al gateway ni ejecutor real; la aplicación normal sigue informando
+indisponibilidad de integración operativa. [Aprobación y límites](agent-015a.2-review.md).
+Las referencias a aprobación pendiente en secciones anteriores son históricas.
+
+## Evolución 015.A.1 del historial de agente
+
+`GET /api/v1/orders` devuelve `HistoryResponse[FinancialExecution]` en lugar de la
+envoltura de PaperOrder de 015.A. Incluye BUY/SELL por señal y STOP_LOSS/TAKE_PROFIT
+confirmados, una vez por execution_id = BrokerReceipt.request_id. No incluye HOLD,
+rechazos, valoraciones o protección bloqueada. order_id es nulo para protecciones;
+position_id procede de la posición persistida, sin fabricar registros diarios.
+net_cash_amount es el flujo neto positivo persistido con cash_direction DEBIT o
+CREDIT; realized_pnl es nulo para BUY. Decimales siguen siendo cadenas exactas.
+
+Una sola consulta de ledger filtra cartera y estado ejecutado y ordena por
+effective_at, recorded_at y request_id antes de aplicar limit/offset. La API exige
+la misma sesión administrativa, límites y validación de filtros; falla cerrada si
+la reconciliación no es válida. OpenAPI declara FinancialExecution y esta evolución.
+No cambia el contrato histórico PaperOrder ni se habilita ejecución desde HTTP.
+[Campos, pruebas y límites](agent-015a.1-review.md). ADR-016 pendiente.
+
+## Actualización 015.A — integración controlada
+
+Se registran rutas administrativas/financieras y llm/propose con autenticación explícita y 503 por defecto sin integración. Cookie/CSRF/Origin para control, API key independiente para gateway, paginación acotada y dinero exacto. No hay BUY/SELL HTTP ni prompts libres.
+
+[Diseño, contratos y límites](agent-orchestration.md) — [Informe y verificaciones](agent-015a-review.md).
+
+
 ## Consolidación 012.2
 
 ADR-013 aprobado para autenticación local de 012/012.1. Se conservan byte a byte

@@ -1,0 +1,398 @@
+{
+  "stage": "015.A.1",
+  "source_sha256": {
+    "backend\\app\\agent\\__init__.py": "defe204a9a9102726bc15f7cf043a60c6bf826dc5cb19f2885a93b0058806b6e",
+    "backend\\app\\agent\\api_contracts.py": "b5e1e2a11727ff03066ce6a4229906eb429fe72f5455f8731c3fd0eab6ef6927",
+    "backend\\app\\agent\\boundary.py": "49656495d0bb2067f1a511e8020100f1600d3bf15840280a102dfb538b14c848",
+    "backend\\app\\agent\\broker.py": "2773285c06764de344134c0d53485007891824b07d9d6d1450432cb7cfac3664",
+    "backend\\app\\agent\\config.py": "fa12212baed16772864deaf5e2e6766e19c607f0b3cf5bb29954c749d8d75a6d",
+    "backend\\app\\agent\\context.py": "146f6eaa19940b39e3ca95de31a3cc77da2d8501b86351328a1f3a452bef7967",
+    "backend\\app\\agent\\controls.py": "f95a41f2152f3d0c960c6103a6bf2b15d76ee215785b775d68c580601af8e7b4",
+    "backend\\app\\agent\\dependencies.py": "aa0c9b0352ef6d352ceda71f78f58430c8f6c438ee8072d352050ae7e0e00bab",
+    "backend\\app\\agent\\errors.py": "bab4d13813b658ad5eda47a61a31b42af5ae8dd5b924c45b06997f1dd9b56839",
+    "backend\\app\\agent\\executions.py": "b06f2d6137710050a305b3a7796c836079ee93ca22635ce0cf138f636410297b",
+    "backend\\app\\agent\\failures.py": "5434f86ce21ca7c87403c6d0ab9c5871dc35a7aaabfddb32e8990da906f26f99",
+    "backend\\app\\agent\\monitor.py": "918e0d578421c637f7bd38da847d0b6550b718b4bf8f0296d8aafc777d99f809",
+    "backend\\app\\agent\\orchestrator.py": "e4ff027d5d9742299c85b00787eb225862230388661eef5bc322955d81255302",
+    "backend\\app\\agent\\recovery.py": "de39fda4c1e692c12c5c49f1ad8a234fcdb482e422999a2d7444584471b7fd94",
+    "backend\\app\\agent\\scheduler.py": "2148bbbe2a73ca31a34765c7a806ca7feb59536ed7a0ded7f5c2de9b35486fea",
+    "backend\\app\\main.py": "bef0b2c76a151247262d0e64dfe20fb6081eccdf6abc6c12a43eeaccd688c92b",
+    "backend\\app\\core\\security.py": "7201a95cb0a2539648de07b690d3a7514e77ba5aac8b92ed37f8f301e18cf0e1",
+    "backend\\app\\api\\routes\\agent.py": "eebbe6c2c63af51dd8d7f9448f835c7bc0357cb3a0620171503e5ace4b0841a3",
+    "backend\\app\\api\\security_docs.py": "810437626249ec279713aa2c07090d6b535bb467a77bf49a65dcad7ab8dbbedd",
+    "backend\\app\\db\\agent.py": "cdab0a7a31850512fede956201ce93d5c38eb95a65f68fe90b3851b299ae2942",
+    "backend\\migrations\\env.py": "6502781cb8b82df1853579148e005e3e1c899d0ee927414cb0e74f30593b668e",
+    "backend\\migrations\\versions\\b015a0000001_agent_control.py": "d606150025e192ab1ca3b42fd2e6fc33184f6e8abc2134f5f0700b128726382e",
+    "backend\\tests\\agent_fixtures.py": "e2fae224695ab891a2eaa602597fd09666f660da496b40c66c3fff7df829abbb",
+    "backend\\tests\\agent_process_worker.py": "57245764d06f415985c748f57770bae62dd6809b843076fefcff4140260c0433",
+    "backend\\tests\\agent_revision_process.py": "62bbe620b5f95d672ca2850199d8763000f6a9a25dce74a36acf88dbfb7d1184",
+    "backend\\tests\\integration\\test_agent_api_security.py": "4e51d6e02b09ab490fa5f919dde51e7b1cc78818778fcca4f4b32b618c048bb5",
+    "backend\\tests\\integration\\test_agent_execution_history.py": "28231a79eb8dfcedad6822975e5de83e62e34389662ee664822072609f5dbe96",
+    "backend\\tests\\integration\\test_agent_extended.py": "136c17ca9585284f3f3efc00b5ed6d20b102be3ac17cc98f1047cd5baa89c3a8",
+    "backend\\tests\\integration\\test_agent_failure_revision.py": "3d1bd36be564c3c3c89cf8657e87ea2cb4e5fdd0fae762b597423d074a6ec592",
+    "backend\\tests\\integration\\test_agent_lifecycle.py": "4de797feade73eee10f40c983f070247faf5841a6aae98e97d465455a193c592",
+    "backend\\tests\\integration\\test_agent_orchestration.py": "b85d1026571543446575238d38e93c087f64be3e9098e154de7bb1259695d95b",
+    "backend\\tests\\integration\\test_agent_validation.py": "f185cbf760e886626381e73f47b1ef7a3c6d45b6efd6413f3051f1a2b07b5aa9"
+  },
+  "disk_initial": {
+    "C:/": 3927547904,
+    "D:/": 296490311680
+  },
+  "kind": "synthetic controlled simulation verification",
+  "storage_exception": "User expressly approved the specific 015.A.1 exception after being informed of C below 4 GiB.",
+  "measurement_note": "initial reliable measurement recorded before implementation; explicit exception granted for 015.A.1",
+  "measured_at": "2026-12-01T06:33:41.987112+00:00",
+  "disk_before_checks": {
+    "C:/": 3924422656,
+    "D:/": 296425488384
+  },
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "checks": [
+    {
+      "name": "pytest-full",
+      "exit_code": 0,
+      "seconds": 144.216,
+      "command": [
+        "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "summary": [
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "1512 passed, 5 warnings in 139.34s (0:02:19)"
+      ]
+    },
+    {
+      "name": "pytest-invalid-env",
+      "exit_code": 0,
+      "seconds": 143.195,
+      "command": [
+        "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "summary": [
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "1512 passed, 5 warnings in 138.29s (0:02:18)"
+      ]
+    },
+    {
+      "name": "pytest-invalid-prefix",
+      "exit_code": 0,
+      "seconds": 144.416,
+      "command": [
+        "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "summary": [
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "1512 passed, 5 warnings in 139.31s (0:02:19)"
+      ]
+    },
+    {
+      "name": "pytest-paper-optimized",
+      "exit_code": 0,
+      "seconds": 26.922,
+      "command": [
+        "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+        "-O",
+        "-m",
+        "pytest",
+        "tests\\integration\\test_paper_boundaries.py",
+        "tests\\integration\\test_paper_broker.py",
+        "tests\\integration\\test_paper_extended.py",
+        "tests\\integration\\test_paper_revision.py",
+        "-q"
+      ],
+      "summary": [
+        "============================== warnings summary ===============================",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "148 passed, 2 warnings in 23.66s"
+      ]
+    },
+    {
+      "name": "pytest-risk-optimized",
+      "exit_code": 0,
+      "seconds": 2.857,
+      "command": [
+        "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+        "-O",
+        "-m",
+        "pytest",
+        "tests/unit/test_risk.py",
+        "tests/unit/test_risk_revision.py",
+        "-q"
+      ],
+      "summary": [
+        "============================== warnings summary ===============================",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "175 passed, 3 warnings in 0.94s"
+      ]
+    },
+    {
+      "name": "pytest-agent-optimized",
+      "exit_code": 0,
+      "seconds": 58.579,
+      "command": [
+        "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+        "-O",
+        "-m",
+        "pytest",
+        "tests\\integration\\test_agent_api_security.py",
+        "tests\\integration\\test_agent_execution_history.py",
+        "tests\\integration\\test_agent_extended.py",
+        "tests\\integration\\test_agent_failure_revision.py",
+        "tests\\integration\\test_agent_lifecycle.py",
+        "tests\\integration\\test_agent_orchestration.py",
+        "tests\\integration\\test_agent_validation.py",
+        "-q"
+      ],
+      "summary": [
+        "============================== warnings summary ===============================",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "165 passed, 4 warnings in 55.22s"
+      ]
+    },
+    {
+      "name": "pytest-api-optimized",
+      "exit_code": 0,
+      "seconds": 35.639,
+      "command": [
+        "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+        "-O",
+        "-m",
+        "pytest",
+        "tests/integration/test_agent_api_security.py",
+        "tests/integration/test_agent_execution_history.py",
+        "tests/integration/test_agent_failure_revision.py",
+        "tests/integration/test_security.py",
+        "tests/integration/test_security_revision.py",
+        "-q"
+      ],
+      "summary": [
+        "============================== warnings summary ===============================",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "188 passed, 2 warnings in 32.70s"
+      ]
+    },
+    {
+      "name": "ruff-check",
+      "exit_code": 0,
+      "seconds": 0.141,
+      "command": [
+        "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+        "-m",
+        "ruff",
+        "check",
+        "."
+      ],
+      "summary": [
+        "All checks passed!"
+      ]
+    },
+    {
+      "name": "ruff-format",
+      "exit_code": 0,
+      "seconds": 0.138,
+      "command": [
+        "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+        "-m",
+        "ruff",
+        "format",
+        "--check",
+        "."
+      ],
+      "summary": []
+    },
+    {
+      "name": "ruff-script",
+      "exit_code": 0,
+      "seconds": 0.121,
+      "command": [
+        "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+        "-m",
+        "ruff",
+        "check",
+        "scripts/verify-agent-015a1.py"
+      ],
+      "summary": [
+        "All checks passed!"
+      ]
+    },
+    {
+      "name": "ruff-script-format",
+      "exit_code": 0,
+      "seconds": 0.11,
+      "command": [
+        "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+        "-m",
+        "ruff",
+        "format",
+        "--check",
+        "scripts/verify-agent-015a1.py"
+      ],
+      "summary": []
+    },
+    {
+      "name": "pip-check",
+      "exit_code": 0,
+      "seconds": 0.672,
+      "command": [
+        "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "summary": [
+        "No broken requirements found."
+      ]
+    },
+    {
+      "name": "alembic-upgrade",
+      "exit_code": 0,
+      "seconds": 1.125,
+      "command": [
+        "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+        "-m",
+        "alembic",
+        "upgrade",
+        "head"
+      ],
+      "summary": []
+    },
+    {
+      "name": "alembic-check",
+      "exit_code": 0,
+      "seconds": 1.156,
+      "command": [
+        "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+        "-m",
+        "alembic",
+        "check"
+      ],
+      "summary": [
+        "No new upgrade operations detected."
+      ]
+    },
+    {
+      "name": "diff-check",
+      "exit_code": 0,
+      "seconds": 0.051,
+      "command": [
+        "git",
+        "-c",
+        "core.whitespace=cr-at-eol",
+        "diff",
+        "--check"
+      ],
+      "summary": [
+        "warning: in the working copy of 'docs/architecture.md', CRLF will be replaced by LF the next time Git touches it",
+        "warning: in the working copy of 'docs/data-contracts.md', CRLF will be replaced by LF the next time Git touches it",
+        "warning: in the working copy of 'docs/database-design.md', CRLF will be replaced by LF the next time Git touches it",
+        "warning: in the working copy of 'docs/decisions.md', CRLF will be replaced by LF the next time Git touches it",
+        "warning: in the working copy of 'docs/development-status.md', CRLF will be replaced by LF the next time Git touches it",
+        "warning: in the working copy of 'docs/traceability.md', CRLF will be replaced by LF the next time Git touches it"
+      ]
+    }
+  ],
+  "versions": {
+    "pytest": "9.2.0",
+    "ruff": "0.17.6",
+    "pydantic": "2.14.4",
+    "SQLAlchemy": "2.0.58",
+    "alembic": "1.20.1",
+    "torch": "2.10.0+cpu",
+    "scikit-learn": "1.6.1"
+  },
+  "sqlite": {
+    "integrity_check": [
+      [
+        "ok"
+      ]
+    ],
+    "foreign_key_check": []
+  },
+  "risk_fingerprint": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+  "operational_policy": {
+    "id": "agent-operational-v1",
+    "fingerprint": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789"
+  },
+  "sources_unchanged_during_checks": false,
+  "lstm_hashes": {
+    "lstm1_seed_101.pt": true,
+    "lstm1_seed_202.pt": true,
+    "lstm1_seed_303.pt": true,
+    "scaler_X_TR.joblib": true,
+    "scaler_y_TR.joblib": true
+  },
+  "protected_count": 129,
+  "protected_bytes_identical_to_head": true,
+  "frozen_0117": {
+    "backend/app/llm/grounded_reasons.py": true,
+    "backend/app/llm/assessment_grounded.py": true,
+    "backend/app/llm/config.py": true,
+    "backend/app/llm/service.py": true,
+    "backend/app/llm/diagnostics.py": true,
+    "backend/tests/unit/test_llm_grounded.py": true,
+    "backend/tests/fixtures/llm_rubric_011_7.json": true,
+    "backend/tests/fixtures/llm_validation_011_1.json": true,
+    "backend/tests/fixtures/llm_validation_011_2.json": true,
+    "config/llm-qwen3-4b-2048-grounded-v1.json": true,
+    "scripts/run-llm-0117.ps1": true,
+    "docs/evidence/llm-011.7-options-preflight.json": true
+  },
+  "parity_fixture_intact": true,
+  "offline_evaluators": {
+    "compatibility": 0,
+    "known": 0,
+    "new": 0
+  },
+  "frozen_git_diff_empty": true,
+  "head": "2594e50ad552f2c14363a4cba99b78d786b242c9",
+  "backup_ref": "2baf983f32506e73fb568d701d967190dbba9085",
+  "baseline_015a": {
+    "sha256": "a1f4412c11f8360d47da2823333cc01131dde6ca9b990082873bffef47f005c4",
+    "members": 410,
+    "changed": [
+      "backend/app/agent/api_contracts.py",
+      "backend/app/agent/controls.py",
+      "backend/app/agent/monitor.py",
+      "backend/app/agent/orchestrator.py",
+      "backend/app/api/routes/agent.py",
+      "backend/app/api/security_docs.py",
+      "backend/tests/agent_fixtures.py",
+      "docs/agent-orchestration.md",
+      "docs/api-contracts.md",
+      "docs/data-contracts.md",
+      "docs/development-status.md",
+      "docs/security.md",
+      "docs/traceability.md"
+    ],
+    "other_members_byte_identical": true
+  },
+  "policies_byte_identical": true,
+  "disk_after_checks": {
+    "C:/": 4129607680,
+    "D:/": 296063930368
+  },
+  "verified_under_explicit_storage_exception": false
+}

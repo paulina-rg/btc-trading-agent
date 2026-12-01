@@ -1,5 +1,12 @@
 # Política de riesgo
 
+## Actualización 015.A — integración controlada
+
+risk-v1 permanece byte por byte intacta. La nueva política operativa no habilita salidas durante PAUSED, STOPPED, bloqueo diario o exceso de exposición; tampoco promete pérdida máxima garantizada. Pruebas exclusivamente sintéticas.
+
+[Diseño, contratos y límites](agent-orchestration.md) — [Informe y verificaciones](agent-015a-review.md).
+
+
 ## Actualización Prompt 014 — simulación controlada
 
 Política risk-v1 y fingerprint e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66 intactos. El broker aplica los mismos parámetros solo en pruebas aisladas. STOPPED/PAUSED, bloqueo diario y exceso de exposición siguen bloqueando también salidas. Prevenir entrada que activaría bloqueo por costos no cambia el umbral 2%.

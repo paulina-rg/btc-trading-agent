@@ -1,0 +1,29 @@
+{
+  "stage": "015.A",
+  "provenance": "ACTUAL_PYTEST_ASGI_CONTROLLED_FIXTURES",
+  "checks": [
+    {
+      "name": "pytest-api-optimized",
+      "exit_code": 0,
+      "seconds": 8.21,
+      "command": [
+        "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+        "-O",
+        "-m",
+        "pytest",
+        "tests/integration/test_agent_api_security.py",
+        "tests/integration/test_security.py",
+        "tests/integration/test_security_revision.py",
+        "-q"
+      ],
+      "summary": [
+        "============================== warnings summary ===============================",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "126 passed, 2 warnings in 5.94s"
+      ]
+    }
+  ],
+  "source": "agent-015a-verification.json",
+  "real_gateway_executor": false,
+  "real_inference": false
+}

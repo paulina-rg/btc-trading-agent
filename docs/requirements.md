@@ -1,5 +1,22 @@
 # Requisitos reportados
 
+## Consolidación 015.A.2 — aprobación técnica acotada
+
+ADR-016 aprobada solo para integración autónoma controlada. Se consolida evidencia
+parcial de RF de orquestación, supervisión, control humano, persistencia y consulta
+financiera con riesgo/broker reales del código y dependencias sintéticas. La API
+autenticada y el gateway controlado no autorizan dependencias reales. No se declaran
+requisitos académicos completos, rentabilidad ni puntos. 015.B sigue pendiente,
+incluidos cliente/restricciones/concurrencia reales, referencia UTC y frontera Paper
+operativa. [Alcance y resultados separados por procedencia](agent-015a.2-review.md).
+
+## Actualización 015.A — integración controlada
+
+RF de ciclo, control, persistencia, supervisión y API reciben implementación controlada en 015.A. Sus resultados con mercado/LSTM/Qwen3 reales siguen pendientes de 015.B; no se declara cumplimiento académico final.
+
+[Diseño, contratos y límites](agent-orchestration.md) — [Informe y verificaciones](agent-015a-review.md).
+
+
 ## Consolidación 014.2 — evidencia parcial de ejecución/persistencia aprobada
 
 ADR-015 aprobado para simulación aislada: contabilidad Decimal, órdenes de prueba,

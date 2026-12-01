@@ -1,0 +1,49 @@
+{
+  "stage": "015.A",
+  "recorded_at": "2026-12-01T05:50:19.995146+00:00",
+  "provenance": "SYNTHETIC_CONTROLLED_CODE_INTEGRATION",
+  "real_inference": false,
+  "real_market_requests": false,
+  "data": {
+    "stop": {
+      "status": "STOPPED",
+      "generation": 3
+    },
+    "restart": {
+      "status": "RUNNING",
+      "generation": 4
+    },
+    "guard_while_pending": true,
+    "late_result": {
+      "status": "CANCELLED",
+      "reason": "CONTROL_INVALIDATED"
+    },
+    "portfolio": {
+      "portfolio": {
+        "portfolio_id": "7d7788ec-a905-46ed-b5c0-87ead8984c1d",
+        "mode": "LIVE_PAPER",
+        "strategy": "LLM_AGENT",
+        "base_currency": "BTC",
+        "quote_currency": "USDT",
+        "initial_capital": "50000",
+        "cash": "50000",
+        "quantity_btc": "0",
+        "average_entry_price": null,
+        "valuation_price": null,
+        "equity": "50000",
+        "updated_at": "2026-11-25T00:00:00Z"
+      },
+      "position_id": null,
+      "protection": null,
+      "unrealized_pnl": "0",
+      "portfolio_return": "0",
+      "reconciliation": {
+        "ok": true,
+        "errors": [],
+        "cash": "50000",
+        "quantity_btc": "0",
+        "realized_pnl": "0"
+      }
+    }
+  }
+}

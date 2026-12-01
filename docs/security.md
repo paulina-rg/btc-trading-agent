@@ -1,5 +1,37 @@
 # Seguridad local — Prompt 012
 
+## Consolidación 015.A.2 — aprobación limitada
+
+Se aprueban autenticación y control de la integración sintética de ADR-016 sin
+modificar secretos, código de seguridad, políticas, gateway o API. Quedan aprobadas
+la comparación transaccional de generación y las restricciones persistentes 418/429
+en el contexto controlado; START no las evade. No se certifica exclusión global de
+adquisiciones reales concurrentes: 015.B debe compartir cliente, restricciones y
+frontera de concurrencia apropiada. No se activa MEXC/Ollama ni base operativa.
+[Alcance, evidencia e inspección del índice](agent-015a.2-review.md).
+
+## Corrección 015.A.1 — restricciones y control por generación
+
+La gestión común conserva 418/review_required y 429/Retry-After aplicable incluso
+si llega desde una generación antigua. Composición por máximo de instantes UTC,
+sin comparación lexicográfica ni bypass por START/reinicio. Una pausa automática
+ordinaria compara generación y cambia estado dentro de una sola transacción;
+el error antiguo conserva evidencia y termina cancelado. Solo restricciones de
+proveedor aplicables o integridad financiera actual pueden tener efecto entre
+generaciones. Cada llamada a mercado pasa la comprobación persistente.
+
+El historial unificado mantiene sesión administrativa, filtro de cartera y
+paginación acotada. No se cambian CSRF, Origin, Host, límites, credenciales,
+renovación de sesión ni autoridad del gateway. Sin dependencias reales ni base
+operativa. [Reproducciones y verificación](agent-015a.1-review.md).
+
+## Actualización 015.A — integración controlada
+
+SensitiveBoundary se extiende explícitamente a rutas de agente y datos financieros: autentica antes del body y exige CSRF/Origin en POST. Gateway opaco comparte guard, no ejecuta órdenes; auth deshabilitada o integración ausente no permiten operar.
+
+[Diseño, contratos y límites](agent-orchestration.md) — [Informe y verificaciones](agent-015a-review.md).
+
+
 Implementación aprobada dentro del alcance local actual (ADR-013, Prompt 012.2).
 Un administrador, un proceso
 FastAPI y simulación exclusivamente. La autenticación administrativa y la API key

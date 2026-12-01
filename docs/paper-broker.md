@@ -1,5 +1,12 @@
 # Paper Broker v1 — Prompt 014
 
+## Actualización 015.A — integración controlada
+
+El broker y frontera temporal originales conservan bytes. IntegratedTestBroker añade controles de generación, posición y frescura dentro de su transacción. PersistentTestSimulation permite reinicio de procesos solo en directorios propios con procedencia y lease. Sin base operativa real.
+
+[Diseño, contratos y límites](agent-orchestration.md) — [Informe y verificaciones](agent-015a-review.md).
+
+
 ## Consolidación vigente 014.2 — ADR-015 aprobada para simulación controlada
 
 La responsable comunica revisión independiente satisfactoria de 014.1 y aprueba

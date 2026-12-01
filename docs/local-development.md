@@ -1,5 +1,12 @@
 # Desarrollo local
 
+## Actualización 015.A — integración controlada
+
+Para reproducir verificación 015.A usar .venv/Scripts/python.exe scripts/verify-agent-015a.py, sin instalaciones. Temporales y bases aisladas quedan en .cache en D:. No iniciar MEXC/Ollama ni agente real. Generar ejemplos con scripts/agent-015a-evidence.py solo si no existen sus archivos de evidencia.
+
+[Diseño, contratos y límites](agent-orchestration.md) — [Informe y verificaciones](agent-015a-review.md).
+
+
 ## Consolidación 012.2 — alternativa local comprobada por la responsable
 
 ADR-013 aprobado en el alcance local actual. La responsable comunicó 9/9 pruebas

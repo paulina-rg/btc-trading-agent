@@ -1,5 +1,23 @@
 # Arquitectura objetivo
 
+## Consolidación 015.A.2 — ADR-016 aprobada
+
+Se aprueba la arquitectura de integración controlada de 015.A/015.A.1: un proceso,
+backend modular, puertos sintéticos explícitos, scheduler/monitor stdlib, control
+persistente por generación y commit financiero transaccional, recuperación aislada
+e historial canónico desde recibos. Código, ORM, migraciones y dependencias intactos.
+No es autorización de dependencias reales ni garantía global de concurrencia de
+adquisiciones. Cliente MEXC, restricciones y exclusión compartidas, frontera Paper
+operativa y referencia UTC real permanecen en 015.B sin autorización.
+[Aprobación y pendientes completos](agent-015a.2-review.md). Antecedentes debajo.
+
+## Actualización 015.A — integración controlada
+
+Se añade app/agent: puertos controlados, orquestación, scheduler/monitor stdlib, generaciones transaccionales y frontera persistente aislada. Riesgo y broker conservan sus matemáticas y contratos diagnósticos.
+
+[Diseño, contratos y límites](agent-orchestration.md) — [Informe y verificaciones](agent-015a-review.md).
+
+
 ## Consolidación 014.2 — broker controlado aprobado
 
 ADR-015 aprobado por la responsable tras revisión independiente satisfactoria,

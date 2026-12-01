@@ -1,5 +1,23 @@
 # Contratos de datos — Prompt 007
 
+## Corrección 015.A.1 — ejecución financiera unificada
+
+FinancialExecution es un contrato nuevo de la API de agente, todavía bajo revisión;
+PaperOrder y los contratos públicos históricos conservan bytes. Cada ejecución
+corresponde a un único recibo con movimiento confirmado. Incluye identidad,
+posición, origen, cantidad, referencia/fill, costos, flujo de efectivo, PnL aplicable,
+fechas UTC, políticas/escenario y referencia de evidencia realmente persistidos.
+No se inventan predicción, propuesta o ciclo para una protección. No se expone la
+autorización interna como credencial. Campos no aplicables son null y dinero se
+serializa como cadena. [Contrato y correspondencia](agent-015a.1-review.md).
+
+## Actualización 015.A — integración controlada
+
+Contratos públicos originales, planes de riesgo y ProposalResult intactos. Nuevos contratos internos y ContextRequest opaco vinculan permisos a generación; ningún campo diagnóstico adquiere autoridad operativa.
+
+[Diseño, contratos y límites](agent-orchestration.md) — [Informe y verificaciones](agent-015a-review.md).
+
+
 ## Consolidación 014.2 — autorización interna de prueba aprobada
 
 ADR-015 aprobado en simulación controlada. Contratos públicos e internos del ZIP

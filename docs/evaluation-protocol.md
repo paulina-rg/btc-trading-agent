@@ -1,5 +1,22 @@
 # Evaluación prevista
 
+## Consolidación 015.A.2 — sin autorización de evaluación
+
+ADR-016 aprobada para integración controlada, sin ejecutar TE, backtesting o
+evaluación histórica. Los resultados sintéticos originales se conservan: ejemplo
+SENSITIVITY BUY/TAKE_PROFIT con PnL 979.37312612125 USDT, patrimonio final
+50979.37312612125 USDT y cero BTC; no son rentabilidad histórica ni ganancias reales.
+Fixtures repetidos no son ciclos académicos. Protección OHLC del día de apertura,
+comparación LSTM/agente/Buy & Hold y convención de valoración/liquidación siguen
+pendientes. [Alcance y fuentes de la aprobación](agent-015a.2-review.md).
+
+## Actualización 015.A — integración controlada
+
+Los ciclos y reinicios de 015.A son pruebas controladas; no cuentan como ciclos académicos reales ni backtest/TE. Evaluaci?n independiente, Buy & Hold, valoración final y protección OHLC del día de apertura permanecen pendientes.
+
+[Diseño, contratos y límites](agent-orchestration.md) — [Informe y verificaciones](agent-015a-review.md).
+
+
 ## Consolidación 014.2 — simulador aprobado, evaluación pendiente
 
 ADR-015 aprobado solo para simulación aislada; resultados OFFICIAL/SENSITIVITY

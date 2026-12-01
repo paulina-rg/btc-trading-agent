@@ -5,6 +5,7 @@ from contextlib import nullcontext
 from alembic import context
 
 from app.db import (
+    agent,  # noqa: F401
     financial,  # noqa: F401
     models,  # noqa: F401
 )

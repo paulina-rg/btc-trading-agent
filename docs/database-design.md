@@ -1,5 +1,12 @@
 # Persistencia SQLite — Prompt 008
 
+## Actualización 015.A — integración controlada
+
+Nueva revisión b015a0000001 después de b01410000001: agent_controls (generación/huella/cooldown), agent_evidence (traza por run) y agent_test_provenance (identidad aislada). No duplica status ni modifica las tres migraciones anteriores. No se migra data/runtime.
+
+[Diseño, contratos y límites](agent-orchestration.md) — [Informe y verificaciones](agent-015a-review.md).
+
+
 ## Consolidación 014.2 — persistencia del broker aprobada
 
 ADR-015 aprobado exclusivamente para bases/carteras aisladas. Se consolidan

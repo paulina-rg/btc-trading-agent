@@ -141,6 +141,91 @@ def install_security_openapi(application):
                         ),
                     }
                 )
+        from app.api.routes.agent import ContextRequest
+
+        models["ContextRequest"] = ContextRequest.model_json_schema()
+        financial = {
+            "/agent/status",
+            "/agent/start",
+            "/agent/pause",
+            "/agent/stop",
+            "/market/snapshot",
+            "/portfolio",
+            "/decisions",
+            "/orders",
+            "/equity",
+            "/events",
+            "/llm/propose",
+        }
+        for path in financial:
+            for method, operation in schema["paths"][prefix + path].items():
+                gateway = path == "/llm/propose"
+                operation["security"] = (
+                    [{GATEWAY_SCHEME: []}]
+                    if gateway
+                    else [{COOKIE_SCHEME: [], CSRF_SCHEME: []}]
+                    if method == "post"
+                    else [{COOKIE_SCHEME: []}]
+                )
+                operation["description"] = (
+                    "015.A controlled fixtures only; "
+                    "real integration unavailable (503). "
+                    "No HTTP parameter enables real dependencies. "
+                    "Exact money is serialized as strings."
+                )
+                if path == "/orders":
+                    operation["description"] += (
+                        " 015.A.1: unified confirmed ledger executions, including "
+                        "signal BUY/SELL and STOP_LOSS/TAKE_PROFIT. execution_id is "
+                        "the canonical broker receipt ID; "
+                        "order_id is null for protection. "
+                        "net_cash_amount is positive and exact, "
+                        "with DEBIT/CREDIT direction; "
+                        "realized_pnl is null for BUY. One ordered, portfolio-filtered "
+                        "query is paginated after excluding non-movement receipts. "
+                        "Historical PaperOrder remains unchanged."
+                    )
+                for code, description in common.items():
+                    operation["responses"][str(code)] = {"description": description}
+                if method == "post":
+                    model = ContextRequest if gateway else EmptyRequest
+                    operation["requestBody"] = {
+                        "required": True,
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": f"#/components/schemas/{model.__name__}"
+                                }
+                            }
+                        },
+                    }
+                    if not gateway:
+                        operation.setdefault("parameters", []).append(
+                            {
+                                "name": "Origin",
+                                "in": "header",
+                                "required": True,
+                                "schema": {"type": "string"},
+                                "description": "Exact allowed local Origin.",
+                            }
+                        )
+                elif path in {"/decisions", "/orders", "/equity", "/events"}:
+                    operation["parameters"] = [
+                        {
+                            "name": name,
+                            "in": "query",
+                            "schema": {
+                                "type": "integer",
+                                "minimum": low,
+                                "maximum": high,
+                                "default": default,
+                            },
+                        }
+                        for name, low, high, default in (
+                            ("limit", 1, 100, 50),
+                            ("offset", 0, 10000, 0),
+                        )
+                    ]
         application.openapi_schema = schema
         return schema
 

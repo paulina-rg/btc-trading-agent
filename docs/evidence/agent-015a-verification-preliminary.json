@@ -1,0 +1,334 @@
+{
+  "stage": "015.A",
+  "disk_initial": {
+    "C:/": 3963432960,
+    "D:/": 297076346880
+  },
+  "kind": "synthetic controlled simulation verification",
+  "storage_exception": "User explicitly approved a storage exception for 015.A after C was measured below 4 GiB",
+  "measurement_note": "initial reliable measurement recorded before implementation; explicit exception granted for 015.A",
+  "measured_at": "2026-12-01T05:49:20.169925+00:00",
+  "disk_before_checks": {
+    "C:/": 3950882816,
+    "D:/": 296988991488
+  },
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "checks": [
+    {
+      "name": "pytest-full",
+      "exit_code": 0,
+      "seconds": 115.848,
+      "command": [
+        "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "summary": [
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "1446 passed, 5 warnings in 111.58s (0:01:51)"
+      ]
+    },
+    {
+      "name": "pytest-invalid-env",
+      "exit_code": 0,
+      "seconds": 120.947,
+      "command": [
+        "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "summary": [
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "1446 passed, 5 warnings in 117.10s (0:01:57)"
+      ]
+    },
+    {
+      "name": "pytest-invalid-prefix",
+      "exit_code": 0,
+      "seconds": 99.703,
+      "command": [
+        "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "summary": [
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "1446 passed, 5 warnings in 95.78s (0:01:35)"
+      ]
+    },
+    {
+      "name": "pytest-paper-optimized",
+      "exit_code": 0,
+      "seconds": 24.35,
+      "command": [
+        "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+        "-O",
+        "-m",
+        "pytest",
+        "tests\\integration\\test_paper_boundaries.py",
+        "tests\\integration\\test_paper_broker.py",
+        "tests\\integration\\test_paper_extended.py",
+        "tests\\integration\\test_paper_revision.py",
+        "-q"
+      ],
+      "summary": [
+        "============================== warnings summary ===============================",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "148 passed, 2 warnings in 21.21s"
+      ]
+    },
+    {
+      "name": "pytest-risk-optimized",
+      "exit_code": 0,
+      "seconds": 2.748,
+      "command": [
+        "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+        "-O",
+        "-m",
+        "pytest",
+        "tests/unit/test_risk.py",
+        "tests/unit/test_risk_revision.py",
+        "-q"
+      ],
+      "summary": [
+        "============================== warnings summary ===============================",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "175 passed, 3 warnings in 1.01s"
+      ]
+    },
+    {
+      "name": "pytest-agent-optimized",
+      "exit_code": 0,
+      "seconds": 28.159,
+      "command": [
+        "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+        "-O",
+        "-m",
+        "pytest",
+        "tests\\integration\\test_agent_api_security.py",
+        "tests\\integration\\test_agent_extended.py",
+        "tests\\integration\\test_agent_lifecycle.py",
+        "tests\\integration\\test_agent_orchestration.py",
+        "tests\\integration\\test_agent_validation.py",
+        "-q"
+      ],
+      "summary": [
+        "============================== warnings summary ===============================",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "101 passed, 4 warnings in 25.70s"
+      ]
+    },
+    {
+      "name": "pytest-api-optimized",
+      "exit_code": 0,
+      "seconds": 7.424,
+      "command": [
+        "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+        "-O",
+        "-m",
+        "pytest",
+        "tests/integration/test_agent_api_security.py",
+        "tests/integration/test_security.py",
+        "tests/integration/test_security_revision.py",
+        "-q"
+      ],
+      "summary": [
+        "============================== warnings summary ===============================",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "126 passed, 2 warnings in 5.47s"
+      ]
+    },
+    {
+      "name": "ruff-check",
+      "exit_code": 0,
+      "seconds": 0.109,
+      "command": [
+        "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+        "-m",
+        "ruff",
+        "check",
+        "."
+      ],
+      "summary": [
+        "All checks passed!"
+      ]
+    },
+    {
+      "name": "ruff-format",
+      "exit_code": 0,
+      "seconds": 0.11,
+      "command": [
+        "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+        "-m",
+        "ruff",
+        "format",
+        "--check",
+        "."
+      ],
+      "summary": []
+    },
+    {
+      "name": "ruff-script",
+      "exit_code": 0,
+      "seconds": 0.097,
+      "command": [
+        "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+        "-m",
+        "ruff",
+        "check",
+        "scripts/verify-agent-015a.py"
+      ],
+      "summary": [
+        "All checks passed!"
+      ]
+    },
+    {
+      "name": "ruff-script-format",
+      "exit_code": 0,
+      "seconds": 0.099,
+      "command": [
+        "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+        "-m",
+        "ruff",
+        "format",
+        "--check",
+        "scripts/verify-agent-015a.py"
+      ],
+      "summary": []
+    },
+    {
+      "name": "pip-check",
+      "exit_code": 0,
+      "seconds": 0.665,
+      "command": [
+        "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "summary": [
+        "No broken requirements found."
+      ]
+    },
+    {
+      "name": "alembic-upgrade",
+      "exit_code": 0,
+      "seconds": 1.055,
+      "command": [
+        "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+        "-m",
+        "alembic",
+        "upgrade",
+        "head"
+      ],
+      "summary": []
+    },
+    {
+      "name": "alembic-check",
+      "exit_code": 0,
+      "seconds": 1.03,
+      "command": [
+        "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+        "-m",
+        "alembic",
+        "check"
+      ],
+      "summary": [
+        "No new upgrade operations detected."
+      ]
+    },
+    {
+      "name": "diff-check",
+      "exit_code": 0,
+      "seconds": 0.049,
+      "command": [
+        "git",
+        "-c",
+        "core.whitespace=cr-at-eol",
+        "diff",
+        "--check"
+      ],
+      "summary": [
+        "warning: in the working copy of 'docs/architecture.md', CRLF will be replaced by LF the next time Git touches it",
+        "warning: in the working copy of 'docs/data-contracts.md', CRLF will be replaced by LF the next time Git touches it",
+        "warning: in the working copy of 'docs/database-design.md', CRLF will be replaced by LF the next time Git touches it",
+        "warning: in the working copy of 'docs/decisions.md', CRLF will be replaced by LF the next time Git touches it",
+        "warning: in the working copy of 'docs/development-status.md', CRLF will be replaced by LF the next time Git touches it",
+        "warning: in the working copy of 'docs/traceability.md', CRLF will be replaced by LF the next time Git touches it"
+      ]
+    }
+  ],
+  "versions": {
+    "pytest": "9.2.0",
+    "ruff": "0.17.6",
+    "pydantic": "2.14.4",
+    "SQLAlchemy": "2.0.58",
+    "alembic": "1.20.1",
+    "torch": "2.10.0+cpu",
+    "scikit-learn": "1.6.1"
+  },
+  "sqlite": {
+    "integrity_check": [
+      [
+        "ok"
+      ]
+    ],
+    "foreign_key_check": []
+  },
+  "risk_fingerprint": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+  "lstm_hashes": {
+    "lstm1_seed_101.pt": true,
+    "lstm1_seed_202.pt": true,
+    "lstm1_seed_303.pt": true,
+    "scaler_X_TR.joblib": true,
+    "scaler_y_TR.joblib": true
+  },
+  "protected_count": 129,
+  "protected_bytes_identical_to_head": true,
+  "frozen_0117": {
+    "backend/app/llm/grounded_reasons.py": true,
+    "backend/app/llm/assessment_grounded.py": true,
+    "backend/app/llm/config.py": true,
+    "backend/app/llm/service.py": true,
+    "backend/app/llm/diagnostics.py": true,
+    "backend/tests/unit/test_llm_grounded.py": true,
+    "backend/tests/fixtures/llm_rubric_011_7.json": true,
+    "backend/tests/fixtures/llm_validation_011_1.json": true,
+    "backend/tests/fixtures/llm_validation_011_2.json": true,
+    "config/llm-qwen3-4b-2048-grounded-v1.json": true,
+    "scripts/run-llm-0117.ps1": true,
+    "docs/evidence/llm-011.7-options-preflight.json": true
+  },
+  "parity_fixture_intact": true,
+  "offline_evaluators": {
+    "compatibility": 0,
+    "known": 0,
+    "new": 0
+  },
+  "frozen_git_diff_empty": true,
+  "head": "2594e50ad552f2c14363a4cba99b78d786b242c9",
+  "backup_ref": "2baf983f32506e73fb568d701d967190dbba9085",
+  "disk_after_checks": {
+    "C:/": 3931082752,
+    "D:/": 296719917056
+  },
+  "verified_under_explicit_storage_exception": true
+}

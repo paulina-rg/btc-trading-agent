@@ -325,7 +325,7 @@ def test_gateway_private_default_and_mechanisms(setup):
         client.post(
             BASE + "/llm/propose", json={}, headers={"x-api-key": GATEWAY}
         ).status_code
-        == 404
+        == 503  # 015.A registers the boundary, without a real executor.
     )
     client.cookies.clear()
     assert (

@@ -1,5 +1,22 @@
 # Rúbrica académica comunicada — Prompt 011.8
 
+## Consolidación 015.A.2
+
+ADR-016 aprobada exclusivamente para integración autónoma controlada. La revisión
+técnica satisfactoria no otorga puntos académicos ni acredita 20 ciclos válidos,
+rentabilidad, evaluación fuera de muestra o demostración integral de nueve casos.
+Se conservan literalmente rúbricas, evaluadores y evidencia histórica. Permanecen
+pendientes dashboard 016, Historical Replay/evaluación 017, comparación de modelos
+y Buy & Hold, convención final, métricas y entrega final. 015.B requiere autorización.
+[Procedencia de pruebas y pendientes](agent-015a.2-review.md).
+
+## Actualización 015.A — integración controlada
+
+La evidencia 015.A es sintética: no acredita los 20 ciclos, rentabilidad ni puntos. CP-01..09 tienen pruebas controladas de errores, idempotencia, reinicio y STOP; demostración con dependencias reales pendiente.
+
+[Diseño, contratos y límites](agent-orchestration.md) — [Informe y verificaciones](agent-015a-review.md).
+
+
 ## Consolidación 014.2 — aprobación técnica limitada
 
 La responsable aprueba ADR-015 en simulación controlada tras revisión externa de
