@@ -120,6 +120,15 @@ def _quote_error(ctx):
 
 
 def _plan(ctx, policy):
+    return diagnostic_plan(ctx, policy, OrderPlan, PositionProtection)
+
+
+def diagnostic_plan(ctx, policy, plan_model, protection_model):
+    """Shared diagnostic arithmetic; model factories never authorize execution.
+
+    The operational caller keeps the original contracts. Historical replay uses
+    separate identity/plan models to avoid altering operational SQLite enums.
+    """
     p, rules, quote = ctx.portfolio, ctx.constraints, ctx.quote
     from app.risk.operational import verified_context
 
@@ -196,7 +205,7 @@ def _plan(ctx, policy):
     context_hash = digest(ctx.model_dump(mode="json"))
     protection = None
     if buying:
-        protection = PositionProtection(
+        protection = protection_model(
             plan_id=digest({"context": context_hash, "kind": "protection"}),
             identity=ctx.identity,
             quantity=quantity,
@@ -232,9 +241,9 @@ def _plan(ctx, policy):
         evidence_scope=ctx.evidence_scope,
     )
     # Bind every financial result as well as the entire evaluated input context.
-    provisional = OrderPlan(authorization_id="0" * 64, **fields)
+    provisional = plan_model(authorization_id="0" * 64, **fields)
     serialized = provisional.model_dump(mode="json", exclude={"authorization_id"})
-    return OrderPlan(authorization_id=digest(serialized), **fields), None
+    return plan_model(authorization_id=digest(serialized), **fields), None
 
 
 def assess(context: RiskContext, policy: RiskPolicy) -> RiskAssessment:

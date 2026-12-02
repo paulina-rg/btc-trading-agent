@@ -1,0 +1,305 @@
+{
+  "provenance": "SYNTHETIC_TEST",
+  "cases": [
+    {
+      "case": "blocked_TP_gap",
+      "scenario": "OFFICIAL",
+      "opening_protection": {
+        "reason": "TAKE_PROFIT",
+        "price": "300000",
+        "level": "64832.400000",
+        "ambiguous": false,
+        "crossing": "OPEN",
+        "target_date": "2035-01-23",
+        "position_id": "e9df64f8790d921b576038b5bc9b742e9502467f59f43114c548d81cbf5eeee7",
+        "available_at": "2035-01-22T00:00:00+00:00",
+        "exact_crossing_time": null,
+        "blocked": "EXPOSURE_LIMIT",
+        "blocking_codes": [
+          "EXPOSURE_LIMIT"
+        ],
+        "phase": "OPEN_REVEALED",
+        "entry_order": "35021b1f5c6bc739d7e08c6b05fffe5899318e4deea0b490f107414251025990",
+        "context_fingerprint": "810b823c48d5edc3d51a5aee476a2f3df1c9ebd2aae7ec8da9a7500e4980c5da",
+        "outcome": "BLOCKED"
+      },
+      "quantity_after_full_candle": "0.205760",
+      "new_sell_receipts": 0,
+      "low": "250000",
+      "high": "310000"
+    },
+    {
+      "case": "post_fill_immediate_lock",
+      "scenario": "OFFICIAL",
+      "before_equity": "49095.77327680000000",
+      "after_cash": "49090.0495037616000000",
+      "quantity": "0",
+      "daily_locked_immediately": true,
+      "receipt": {
+        "receipt_id": "198514a55c326b2caa30bc1ec04281724f9be563bafec3d0d5a816a888fc3ce8",
+        "origin": "STOP_LOSS",
+        "phase": "OPEN_REVEALED",
+        "target_date": "2035-01-23",
+        "movement": {
+          "side": "SELL",
+          "quantity": "0.205760",
+          "reference": "55635.43",
+          "price": "55607.612285",
+          "gross": "11441.822303761600",
+          "commission": "0E-16",
+          "slippage": "5.723773038400",
+          "flow": "11441.8223037616000000"
+        },
+        "decision_hash": "fd18a324cb8ac887b7f934d2fe8a7a617ac6ea7a7398e9cd94b84b43a8b8264d",
+        "position_id": "e9df64f8790d921b576038b5bc9b742e9502467f59f43114c548d81cbf5eeee7",
+        "provenance": "SYNTHETIC_TEST",
+        "authorization_kind": "HISTORICAL_INTERNAL",
+        "mode": "HISTORICAL_REPLAY",
+        "context_fingerprint": "810b823c48d5edc3d51a5aee476a2f3df1c9ebd2aae7ec8da9a7500e4980c5da",
+        "plan": null,
+        "realized_pnl": "-909.9504962384000000"
+      },
+      "post_fill_observation": {
+        "point": "POST_PROTECTIVE_FILL",
+        "reference_price": "55635.43",
+        "blocking_codes": [
+          "DAILY_LOSS_LIMIT"
+        ],
+        "control": "RUNNING",
+        "equity": "49090.0495037616000000",
+        "loss": "1006.6576962384000000",
+        "daily_locked": true,
+        "exposure": "0E+14",
+        "target_date": "2035-01-23",
+        "quantity": "0",
+        "cash": "49090.0495037616000000",
+        "availability_time": "2035-01-22T00:00:00+00:00",
+        "receipt_id": "198514a55c326b2caa30bc1ec04281724f9be563bafec3d0d5a816a888fc3ce8",
+        "realized_pnl": "-909.9504962384000000"
+      }
+    },
+    {
+      "case": "blocked_TP_gap",
+      "scenario": "SENSITIVITY",
+      "opening_protection": {
+        "reason": "TAKE_PROFIT",
+        "price": "300000",
+        "level": "64832.400000",
+        "ambiguous": false,
+        "crossing": "OPEN",
+        "target_date": "2035-01-23",
+        "position_id": "8b118d7ee388617f2941c1f3e6a4c5c21b1e273e6fd0e61f1e7c3de9e27b6400",
+        "available_at": "2035-01-22T00:00:00+00:00",
+        "exact_crossing_time": null,
+        "blocked": "EXPOSURE_LIMIT",
+        "blocking_codes": [
+          "EXPOSURE_LIMIT"
+        ],
+        "phase": "OPEN_REVEALED",
+        "entry_order": "e00d358f69d57e4dc7aec6c24dbc1c6bb4d9797168d7d2128fe15063ac0de011",
+        "context_fingerprint": "3e48f2a5bb98d9f8fbfc9e88053fbf20bf00f102faaefa6205dc790ec53000a4",
+        "outcome": "BLOCKED"
+      },
+      "quantity_after_full_candle": "0.200897",
+      "new_sell_receipts": 0,
+      "low": "250000",
+      "high": "310000"
+    },
+    {
+      "case": "post_fill_immediate_lock",
+      "scenario": "SENSITIVITY",
+      "before_equity": "49087.62326104500000",
+      "after_cash": "49076.4725493255236250",
+      "quantity": "0",
+      "daily_locked_immediately": true,
+      "receipt": {
+        "receipt_id": "e4baa0865ca6dfdc8a5c874c473e294e338b309059f47087da7102e97658ba14",
+        "origin": "STOP_LOSS",
+        "phase": "OPEN_REVEALED",
+        "target_date": "2035-01-23",
+        "movement": {
+          "side": "SELL",
+          "quantity": "0.200897",
+          "reference": "55518.50",
+          "price": "55490.740750",
+          "gross": "11147.923344452750",
+          "commission": "5.5739616722263750",
+          "slippage": "5.576750047250",
+          "flow": "11142.3493827805236250"
+        },
+        "decision_hash": "fd18a324cb8ac887b7f934d2fe8a7a617ac6ea7a7398e9cd94b84b43a8b8264d",
+        "position_id": "8b118d7ee388617f2941c1f3e6a4c5c21b1e273e6fd0e61f1e7c3de9e27b6400",
+        "provenance": "SYNTHETIC_TEST",
+        "authorization_kind": "HISTORICAL_INTERNAL",
+        "mode": "HISTORICAL_REPLAY",
+        "context_fingerprint": "3e48f2a5bb98d9f8fbfc9e88053fbf20bf00f102faaefa6205dc790ec53000a4",
+        "plan": null,
+        "realized_pnl": "-923.5274506744763750"
+      },
+      "post_fill_observation": {
+        "point": "POST_PROTECTIVE_FILL",
+        "reference_price": "55518.50",
+        "blocking_codes": [
+          "DAILY_LOSS_LIMIT"
+        ],
+        "control": "RUNNING",
+        "equity": "49076.4725493255236250",
+        "loss": "1011.9191172194763750",
+        "daily_locked": true,
+        "exposure": "0E+14",
+        "target_date": "2035-01-23",
+        "quantity": "0",
+        "cash": "49076.4725493255236250",
+        "availability_time": "2035-01-22T00:00:00+00:00",
+        "receipt_id": "e4baa0865ca6dfdc8a5c874c473e294e338b309059f47087da7102e97658ba14",
+        "realized_pnl": "-923.5274506744763750"
+      }
+    }
+  ],
+  "partial_after_fill_before_first_close": {
+    "provenance": "SYNTHETIC_TEST",
+    "scenario": "OFFICIAL",
+    "strategy": "LSTM_REFERENCE",
+    "dates": [],
+    "expected_dates": [
+      "2035-01-22",
+      "2035-01-23",
+      "2035-01-24",
+      "2035-01-25",
+      "2035-01-26",
+      "2035-01-27",
+      "2035-01-28",
+      "2035-01-29"
+    ],
+    "expected_days": 8,
+    "finalized_days": 0,
+    "complete": false,
+    "metrics": null,
+    "predictive": {
+      "ZERO_RETURN": {
+        "model": "ZERO_RETURN",
+        "provenance": "SYNTHETIC_TEST",
+        "units": "decimal_return",
+        "expected": 8,
+        "evaluated": 0,
+        "complete": false,
+        "missing": [
+          "2035-01-22",
+          "2035-01-23",
+          "2035-01-24",
+          "2035-01-25",
+          "2035-01-26",
+          "2035-01-27",
+          "2035-01-28",
+          "2035-01-29"
+        ],
+        "mae": null,
+        "rmse": null,
+        "directional_accuracy": null
+      },
+      "LINEAR_REFERENCE": {
+        "model": "LINEAR_REFERENCE",
+        "provenance": "SYNTHETIC_TEST",
+        "units": "decimal_return",
+        "expected": 8,
+        "evaluated": 0,
+        "complete": false,
+        "missing": [
+          "2035-01-22",
+          "2035-01-23",
+          "2035-01-24",
+          "2035-01-25",
+          "2035-01-26",
+          "2035-01-27",
+          "2035-01-28",
+          "2035-01-29"
+        ],
+        "mae": null,
+        "rmse": null,
+        "directional_accuracy": null
+      },
+      "LSTM_ENSEMBLE": {
+        "model": "LSTM_ENSEMBLE",
+        "provenance": "SYNTHETIC_TEST",
+        "units": "decimal_return",
+        "expected": 8,
+        "evaluated": 0,
+        "complete": false,
+        "missing": [
+          "2035-01-22",
+          "2035-01-23",
+          "2035-01-24",
+          "2035-01-25",
+          "2035-01-26",
+          "2035-01-27",
+          "2035-01-28",
+          "2035-01-29"
+        ],
+        "mae": null,
+        "rmse": null,
+        "directional_accuracy": null
+      }
+    },
+    "last_finalized_equity": null,
+    "current_financial_state_is_provisional": true,
+    "coverage": {
+      "expected_dates": [
+        "2035-01-22",
+        "2035-01-23",
+        "2035-01-24",
+        "2035-01-25",
+        "2035-01-26",
+        "2035-01-27",
+        "2035-01-28",
+        "2035-01-29"
+      ],
+      "finalized_dates": [],
+      "valid_prediction_dates": [
+        "2035-01-22"
+      ],
+      "missing_prediction_dates": [
+        "2035-01-23",
+        "2035-01-24",
+        "2035-01-25",
+        "2035-01-26",
+        "2035-01-27",
+        "2035-01-28",
+        "2035-01-29"
+      ],
+      "predictions_valid": 1,
+      "predictions_evaluated": 0
+    }
+  },
+  "causal_opening_positive": "60000",
+  "causal_negatives_rejected": {
+    "missing_identity": "Unverified or superseded causal phase",
+    "foreign_combination": "Unverified or superseded causal phase",
+    "foreign_experiment": "Unverified or superseded causal phase",
+    "foreign_dataset": "Unverified or superseded causal phase"
+  },
+  "recovery_after_committed_decision": {
+    "failure_export": [
+      {
+        "attempt": 1,
+        "code": "RuntimeError",
+        "combination": "LSTM_REFERENCE:OFFICIAL",
+        "phase": "DECISION_COMMITTED",
+        "provenance": "SYNTHETIC_TEST",
+        "recorded_at": "2026-12-02T04:16:58.198862+00:00",
+        "target": 1
+      }
+    ],
+    "recovery_export": [
+      {
+        "code": "EXPLICIT_SYNTHETIC_RESUME",
+        "failure_id": 1,
+        "provenance": "SYNTHETIC_TEST",
+        "recorded_at": "2026-12-02T04:16:58.266180+00:00",
+        "recovery_id": 1
+      }
+    ],
+    "failed_attempts": 1,
+    "recovered_attempts": 1,
+    "failed_daily_cycles": 0
+  }
+}

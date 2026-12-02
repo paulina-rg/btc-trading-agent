@@ -17,9 +17,18 @@ from app.schemas.market import MarketCandle
 
 
 def validate_protection(plan, identity, quantity, entry, effective_at, policy):
+    return diagnostic_protection(
+        plan, identity, quantity, entry, effective_at, policy, PositionProtection
+    )
+
+
+def diagnostic_protection(
+    plan, identity, quantity, entry, effective_at, policy, protection_model
+):
+    """Same frozen checks with a separate historical identity model; no permit."""
     if plan is None:
         return "PROTECTION_PLAN_MISSING"
-    plan = PositionProtection.model_validate(plan.model_dump())
+    plan = protection_model.model_validate(plan.model_dump())
     with localcontext(ARITHMETIC):
         fee = (
             policy.official_fee

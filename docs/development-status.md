@@ -1,5 +1,36 @@
 # Estado de desarrollo
 
+## 017.A.2 — infraestructura sintética aprobada; 017.B pendiente
+
+ADR-019 aprobada externamente para el alcance sintético de 017.A/017.A.1.
+Evidencia oficial Windows previa: 1814 pruebas backend en tres ejecuciones y
+47 frontend; escala de 486 fechas × diez carteras, 48600 checkpoints, SQLite
+280047616 bytes y máxima memoria de proceso 72257536 bytes. La revisión
+independiente Linux/Python 3.13.5 repitió replay: 115 passed (54.96 s) y las mismas
+115 bajo -O (57.19 s, un warning). Inspeccionó la medición Windows, sin repetirla,
+sin ejecutar full 1814 ni inspeccionar la cartera privada. Consolidación documental
+y un único commit local autorizados; no se repiten suites generales ni escala.
+017.B/017.C y la evaluación académica continúan pendientes de autorización.
+[Informe](replay-017a.2-review.md). Las entradas siguientes son antecedentes.
+
+## 017.A.1 - correcciones para revision externa
+
+Verificacion Windows completada: 1814 pruebas backend en cada una de tres ejecuciones,
+115 replay bajo -O, otros seis bloques optimizados y frontend 47 correctos.
+Escala sintetica: 486 fechas por diez carteras, 48600 checkpoints, SQLite 280047616
+bytes y pico de memoria 72257536 bytes entre ambos procesos. Cartera operativa y
+archivos congelados intactos. No equivale a aprobar ADR-019 ni evaluar TE.
+
+Correcciones 017.A.1 autorizadas: gaps, observaciones post-fill, garantias financieras, almacenamiento, trazabilidad y pruebas sinteticas a escala. Revision externa previa comunico 394 pruebas distintas en Linux/Python 3.13.5 (71 replay y 323 Paper/riesgo), sin ejecutar full 1770 o inspeccionar cartera privada. Los resultados Windows nuevos se reportan separadamente. ADR-019 pendiente; TE/017.B/017.C no autorizadas. [Informe](replay-017a.1-review.md).
+
+## 017.A - autorizada; implementacion para revision externa
+
+Verificacion final: 1770 pruebas backend en tres ejecuciones; replay -O 71,
+frontend 47, controles tecnicos y conservacion correctos. Entrega local
+completada para revision externa; no equivale a aprobar ADR-019 o evaluar TE.
+
+Prompt 017.A autoriza exclusivamente infraestructura sintetica. La responsable resolvio documentalmente las 43 exclusiones TR y aprobo observaciones en apertura/nivel protector antes de fill/cierre posterior. ADR-019 pendiente de revision externa; no se declara completada la evaluacion historica ni se aprueba automaticamente la implementacion. 017.B, 017.C, 018 y 019 pendientes. [Informe y verificaciones](replay-017a-review.md). Los apartados anteriores de 016.2 se conservan como antecedentes.
+
 ## Consolidación 016.2 — ADR-018 aprobada externamente
 
 016/016.1 aprobadas externamente para dashboard autenticado exclusivamente Live Paper

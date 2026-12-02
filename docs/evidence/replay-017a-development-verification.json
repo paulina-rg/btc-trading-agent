@@ -1,0 +1,52 @@
+{
+  "stage": "017.A",
+  "provenance": "SYNTHETIC_TEST",
+  "verified": false,
+  "recorded_at": "2026-12-02T02:15:06.558110+00:00",
+  "checks": [
+    {
+      "label": "full",
+      "returncode": 1,
+      "duration_seconds": 620.531,
+      "summaries": [
+        "    require(result.returncode == 0, \"Temporary database migration/check failed\")",
+        "condition = False, message = 'Temporary database migration/check failed'",
+        "E           app.forecasting.errors.ForecastError: Temporary database migration/check failed",
+        "============================== warnings summary ===============================",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "18 failed, 1751 passed, 5 warnings in 612.26s (0:10:12)"
+      ],
+      "log": ".cache/replay-017a-verify-e3560f040c9a471fbf47515241d4cbce/full.log"
+    },
+    {
+      "label": "invalid-env",
+      "returncode": 1,
+      "duration_seconds": 621.482,
+      "summaries": [
+        "    require(result.returncode == 0, \"Temporary database migration/check failed\")",
+        "condition = False, message = 'Temporary database migration/check failed'",
+        "E           app.forecasting.errors.ForecastError: Temporary database migration/check failed",
+        "============================== warnings summary ===============================",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "18 failed, 1751 passed, 5 warnings in 612.90s (0:10:12)"
+      ],
+      "log": ".cache/replay-017a-verify-e3560f040c9a471fbf47515241d4cbce/invalid-env.log"
+    }
+  ],
+  "resources_initial": {
+    "C_free": 5238460416,
+    "D_free": 289506484224,
+    "available_ram": 5321375744
+  },
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "operational_sha256_before": "f41cbd0c85b44cc01d63455b4decb9f9c08aa2afb7de2b78c06e5b7765777289",
+  "scope": "INTERMEDIATE FAILED VERIFICATION; third full suite cancelled to correct identified regressions"
+}

@@ -1,5 +1,13 @@
 # Paper Broker v1 — Prompt 014
 
+## 017.A.1 - correcciones para revision externa
+
+La correccion afecta solo al ledger experimental separado; PaperBroker y Live Paper conservan comportamiento y bytes de 017.A. Se comparten diagnostic_plan, movement, reference_action y diagnostic_protection, sin afirmar reutilizacion integral del broker. Store verifica que cada movimiento provenga de una fase comprometida, no de una etiqueta del llamador. [Convencion de gaps y post-fill](experimental-protocol-v1.1.md).
+
+## 017.A - proteccion del dia de entrada en frontera propia
+
+PaperBroker, stage_decision/bind_execution y LiveBroker conservan sus contratos y bytes. La nueva frontera de replay verifica checkpoints, decision comprometida, opening vinculado, posicion, recibo y proteccion previa a OHLC; admite el dia de entrada solo con esa evidencia. No relaja la desigualdad temporal operativa ni permite OHLC en Live Paper. [Diseno y contabilidad reutilizada](replay.md).
+
 ## 015.B — reutilización transaccional
 
 LiveBroker reutiliza el dispatch financiero original con controles, evidencia y frescura revalidados en la misma transacción. Se extrae la reconstrucción UTC común, se separa el tipo de autorización/lectura y se corrige la observación de inicialización fuera de medianoche usando observe_day existente. Los defaults controlados y todas las fórmulas se conservan. [Cambios y pruebas](agent-015b-review.md).

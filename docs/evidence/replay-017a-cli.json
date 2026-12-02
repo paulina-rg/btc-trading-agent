@@ -1,0 +1,65 @@
+{
+  "provenance": "SYNTHETIC_TEST",
+  "experiment_id": "2be61d1c-43fc-45e5-be8b-4fced2713b1a",
+  "protocol_fingerprint": "2fc57248cdad6478f8eae5f3f146341e0178a46fa6a6525432d980f078212b6e",
+  "commands": [
+    {
+      "command": "validate-config",
+      "returncode": 0,
+      "provenance": "SYNTHETIC_TEST",
+      "status": null,
+      "checkpoint_count": null
+    },
+    {
+      "command": "create-synthetic",
+      "returncode": 0,
+      "provenance": "SYNTHETIC_TEST",
+      "status": null,
+      "checkpoint_count": null
+    },
+    {
+      "command": "run-synthetic",
+      "returncode": 0,
+      "provenance": "SYNTHETIC_TEST",
+      "status": "COMPLETED_SYNTHETIC",
+      "checkpoint_count": 800
+    },
+    {
+      "command": "inspect",
+      "returncode": 0,
+      "provenance": "SYNTHETIC_TEST",
+      "status": "COMPLETED_SYNTHETIC",
+      "checkpoint_count": 800
+    },
+    {
+      "command": "resume-synthetic",
+      "returncode": 0,
+      "provenance": "SYNTHETIC_TEST",
+      "status": "COMPLETED_SYNTHETIC",
+      "checkpoint_count": 800
+    },
+    {
+      "command": "reconcile",
+      "returncode": 0,
+      "provenance": "SYNTHETIC_TEST",
+      "status": "COMPLETED_SYNTHETIC",
+      "checkpoint_count": 800
+    },
+    {
+      "command": "export",
+      "returncode": 0,
+      "provenance": "SYNTHETIC_TEST",
+      "status": null,
+      "checkpoint_count": null
+    },
+    {
+      "command": "export",
+      "returncode": 0,
+      "provenance": "SYNTHETIC_TEST",
+      "status": null,
+      "checkpoint_count": null
+    }
+  ],
+  "real_dataset_activation": false,
+  "external_connections": false
+}

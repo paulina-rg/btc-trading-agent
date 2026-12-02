@@ -1,5 +1,23 @@
 # Trazabilidad documental
 
+## 017.A.2 — aprobación externa trazada
+
+Prompt 017.A.2 → ZIP aprobado 017.A.1 (694 archivos; SHA-256
+2964a29dc435b9350cd950200f0a251c7e752d4454d75f7f162dcaae1ddff9c8) →
+ADR-019 aprobada exclusivamente para infraestructura sintética → comparación
+byte por byte, verificaciones reducidas y commit local de consolidación.
+Las evidencias 017.A/017.A.1 permanecen intactas; resultados oficiales Windows e
+independientes Linux se distinguen en el [informe](replay-017a.2-review.md).
+017.B requiere nueva autorización. Las entradas siguientes son antecedentes.
+
+## 017.A.1 - correcciones para revision externa
+
+Hallazgos externos 017.A -> correcciones replay/broker.py y commit.py -> esquema 2 checkpoints/history -> trazabilidad engine/export -> tests/unit/test_replay_revision.py y medicion scripts/replay-017a1-scale.py. Evidencias nuevas replay-017a.1-*; las anteriores permanecen intactas. [Informe y garantias](replay-017a.1-review.md).
+
+## 017.A - trazabilidad experimental
+
+Prompt 017.A y aclaracion posterior -> config/evaluation-v1.json -> app/replay -> tests/unit/test_replay.py -> docs/evidence/replay-017a-* y [revision](replay-017a-review.md). Causalidad, segmentacion 8/48 h, diez carteras, proteccion del dia de entrada, formulas y recuperacion se verifican solo con datos sinteticos. No acreditan resultados TE o ciclos academicos.
+
 ## Consolidación 016.2 — ADR-018 aprobada y trazabilidad preservada
 
 | Alcance aprobado | Fuente / evidencia |

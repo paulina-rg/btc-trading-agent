@@ -1,5 +1,9 @@
 # Desarrollo local
 
+## 017.A - CLI offline sin instalaciones
+
+Usar Python 3.12.10 existente desde backend: ..\.venv\Scripts\python.exe -m app.replay.cli validate-config y create-synthetic. Los comandos run-synthetic, resume-synthetic, inspect, reconcile y export aceptan un UUID experimental; nunca rutas de dataset o base operativa. Temporales y resultados permanecen en D:. [Comandos completos](replay.md).
+
 ## Consolidación 016.2 — Verificación sin activar la composición operativa
 
 ADR-018 aprobada externamente; se conservan los comandos deliberados documentados en

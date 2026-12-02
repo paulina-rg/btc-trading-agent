@@ -1,0 +1,20 @@
+{
+  "provenance": "SYNTHETIC_TEST",
+  "original_source_inspection": "reported by responsible; original files not opened in 017.A",
+  "checks": [
+    {
+      "previous": "2018-08-22T16:00:00+00:00",
+      "next": "2018-08-23T00:00:00+00:00",
+      "hours": 8.0,
+      "valid_windows": 2,
+      "first_new_segment_target": "2018-09-13T00:00:00+00:00"
+    },
+    {
+      "previous": "2019-03-19T00:00:00+00:00",
+      "next": "2019-03-21T00:00:00+00:00",
+      "hours": 48.0,
+      "valid_windows": 2,
+      "first_new_segment_target": "2019-04-11T00:00:00+00:00"
+    }
+  ]
+}

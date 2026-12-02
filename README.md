@@ -1,5 +1,19 @@
 # BTCUSDT AI Trading Agent
 
+## Consolidación 017.A.2 — ADR-019 aprobada externamente
+
+Infraestructura Historical Replay sintética y correcciones 017.A.1 aprobadas
+externamente por la responsable. Incluye protecciones y observaciones financieras,
+checkpoints compactos, recuperación, trazabilidad y cobertura parcial. Se conservan
+los protocolos v1/v1.1 y las fronteras operativas. 017.B requiere autorización nueva;
+TE sigue sin evaluarse y no se certifica rentabilidad.
+[Informe de consolidación](docs/replay-017a.2-review.md).
+Las secciones de revisión anteriores conservan su estado histórico.
+
+## 017.A - Historical Replay sintetico para revision
+
+Infraestructura experimental autorizada exclusivamente con fixtures: protocolo versionado, diez carteras independientes, fases causales, contabilidad compartida, checkpoints y recuperacion. No se ejecutan TE, MEXC/Ollama, nuevos ciclos Live Paper o evaluacion academica. ADR-019 pendiente de revision externa; 017.B/017.C y 018/019 no autorizadas. [Motor](docs/replay.md) - [Protocolo](docs/experimental-protocol-v1.md) - [Informe](docs/replay-017a-review.md).
+
 ## Consolidación 016.2 — ADR-018 aprobada externamente
 
 La responsable aprueba ADR-018 tras revisión independiente satisfactoria de 016.1 para

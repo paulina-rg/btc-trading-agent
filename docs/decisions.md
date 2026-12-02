@@ -1,5 +1,43 @@
 # Decisiones
 
+## 017.A.2 — aprobación externa y consolidación
+
+La responsable aprueba ADR-019 y 017.A.1 exclusivamente para infraestructura
+Historical Replay sintética mediante Prompt 017.A.2. Quedan aprobadas las
+correcciones financieras, persistencia compacta, recuperación, trazabilidad y
+cobertura parcial. ZIP aprobado: 694 archivos, SHA-256
+`2964a29dc435b9350cd950200f0a251c7e752d4454d75f7f162dcaae1ddff9c8`.
+Las entradas de revisión anteriores son antecedentes; 017.B sigue pendiente de
+autorización. [Consolidación y límites](replay-017a.2-review.md).
+
+## 017.A.1 - correcciones para revision externa
+
+ADR-019 permanece pendiente de aprobacion externa. Prompt 017.A.1 autoriza aclaraciones v1.1 de gaps bloqueados y observaciones posteriores a fills, con rechazo previo de BUY por costos. Se conserva v1 y su fingerprint; revision separada, esquema experimental 2 y fixtures exclusivamente sinteticas. No se aprueban resultados academicos ni se inicia 017.B. [Convenciones](experimental-protocol-v1.1.md).
+
+## ADR-019 - Protocolo y frontera Historical Replay (017.A)
+
+**Estado: aprobada externamente por la responsable en Prompt 017.A.2, exclusivamente para infraestructura Historical Replay sintética y correcciones 017.A.1.** No autoriza 017.B ni TE.
+
+Contexto: comparar estrategias posteriormente requiere causalidad, identidad,
+contabilidad reproducible y recuperacion, sin usar TE durante la implementacion.
+Decision implementada para revision: protocolo fijado por hash, composicion
+exclusivamente sintetica, proveedor por fases con checkpoint verificable,
+carteras por estrategia/escenario, ledger experimental y lease independientes.
+Se comparten reglas de referencia, sizing y contabilidad congelados; se preservan
+las fronteras operativas. TR conserva segmentos originales y excluye ventanas
+que atraviesan transiciones de 8/48 horas. La responsable autorizo observar
+apertura/nivel protector antes del fill y cierre posterior, sin bloqueo retroactivo.
+
+Justificacion: evitar futuro, ordenes duplicadas, mezcla de capitales y
+conversion de diagnosticos o benchmarks pasivos en permisos Live Paper.
+Consecuencias: esquema experimental propio, sin migraciones operativas;
+ReplayIdentity.LINEAR_REFERENCE aislada; enum operativo y esquema anteriores intactos. La configuracion no activa TE. Nuevas
+composiciones autenticas, reglas historicas de mercado y reproduccion del pipeline
+original requieren autorizacion y verificacion antes de 017.B. Sin nuevas
+inferencias Qwen3, ajustes de parametros, resultados historicos o aprobacion
+academica. [Protocolo](experimental-protocol-v1.md) - [Diseno](replay.md) -
+[Informe y evidencia](replay-017a-review.md).
+
 ## ADR-018 — Dashboard autenticado y proyección persistida pasiva (016)
 
 **Estado: aprobada externamente por la responsable en Prompt 016.2.**

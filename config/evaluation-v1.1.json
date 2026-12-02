@@ -1,0 +1,25 @@
+{
+  "protocol_id": "experimental-v1.1",
+  "version": 1,
+  "original_fingerprint": "2fc57248cdad6478f8eae5f3f146341e0178a46fa6a6525432d980f078212b6e",
+  "authorization": "Prompt 017.A.1; synthetic infrastructure only",
+  "storage_schema": 2,
+  "fixtures": {
+    "short": 8,
+    "medium": 48,
+    "long": 486,
+    "gaps": 8,
+    "postfill-official": 8,
+    "postfill-sensitivity": 8
+  },
+  "gap_convention": "Opening crossing blocked: consume that position/level for interval; never reinterpret as intrabar. Opposite level only if within OHLC and reachable after known opening; all restrictions revalidated; SL first only without known temporal priority.",
+  "observations": [
+    "OPEN",
+    "POST_SIGNAL_FILL",
+    "PROTECTIVE_LEVEL_BEFORE_FILL",
+    "POST_PROTECTIVE_FILL",
+    "CLOSE"
+  ],
+  "buy_cost_guard": "Reject before committing BUY if immediate costs cause the existing daily limit to be breached. Legitimate SELL/protection are not rolled back by a post-fill lock.",
+  "scope": "SYNTHETIC_TEST_ONLY; no real data, no authentic inference, no TE activation; original dates, strategies, costs, metrics and frozen policies unchanged"
+}

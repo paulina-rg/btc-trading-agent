@@ -1,0 +1,124 @@
+{
+  "stage": "017.A",
+  "scope": "PREFLIGHT_ONLY; implementation and experimental activation pending",
+  "recorded_at": "2026-12-02T01:57:08.952995+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "head": "9b4c9152fb1e6ccf5eb9c719ad3695abb7ed7e39",
+  "backup": "2baf983f32506e73fb568d701d967190dbba9085",
+  "resources_initial_bytes": {
+    "C_free": 5249511424,
+    "D_free": 289754796032,
+    "available_ram": 5590110208
+  },
+  "resources_final_bytes": {
+    "C_free": 5245964288,
+    "D_free": 289754796032,
+    "available_ram": 5325590528
+  },
+  "protected_paths": 129,
+  "protected_changed": [],
+  "frozen_0117": {
+    "backend/app/llm/grounded_reasons.py": true,
+    "backend/app/llm/assessment_grounded.py": true,
+    "backend/app/llm/config.py": true,
+    "backend/app/llm/service.py": true,
+    "backend/app/llm/diagnostics.py": true,
+    "backend/tests/unit/test_llm_grounded.py": true,
+    "backend/tests/fixtures/llm_rubric_011_7.json": true,
+    "backend/tests/fixtures/llm_validation_011_1.json": true,
+    "backend/tests/fixtures/llm_validation_011_2.json": true,
+    "config/llm-qwen3-4b-2048-grounded-v1.json": true,
+    "scripts/run-llm-0117.ps1": true,
+    "docs/evidence/llm-011.7-options-preflight.json": true
+  },
+  "lstm": {
+    "lstm1_seed_101.pt": true,
+    "lstm1_seed_202.pt": true,
+    "lstm1_seed_303.pt": true,
+    "scaler_X_TR.joblib": true,
+    "scaler_y_TR.joblib": true
+  },
+  "parity_fixture_sha256": "13b8e1078aff33d82ec25a41972154c9f843efe4a25031a71fd80a9289064c9d",
+  "fingerprints": {
+    "risk": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+    "agent": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789",
+    "clock": "cfd4f5ae01eb4707702d95f7dbf917e3f09d65ece4abe4e10b68644e49f920f7"
+  },
+  "operational_db": {
+    "sha256_before": "f41cbd0c85b44cc01d63455b4decb9f9c08aa2afb7de2b78c06e5b7765777289",
+    "sha256_after": "f41cbd0c85b44cc01d63455b4decb9f9c08aa2afb7de2b78c06e5b7765777289",
+    "read_only": true,
+    "integrity_check": [
+      [
+        "ok"
+      ]
+    ],
+    "foreign_key_check": [],
+    "portfolio_cash_quantity": [
+      "50000",
+      "0"
+    ],
+    "status": [
+      "STOPPED"
+    ],
+    "counts": {
+      "predictions": 1,
+      "decisions": 1,
+      "agent_runs": 1,
+      "paper_orders": 0,
+      "broker_receipts": 1
+    },
+    "runs": [
+      [
+        "COMPLETED"
+      ]
+    ],
+    "receipts": [
+      "NO_ORDER"
+    ]
+  },
+  "partition_date_arithmetic": {
+    "TR": {
+      "first": "2017-11-15",
+      "last": "2024-03-10",
+      "reported_examples": 2265,
+      "inclusive_calendar_days": 2308
+    },
+    "VA": {
+      "first": "2024-03-11",
+      "last": "2025-07-08",
+      "reported_examples": 485,
+      "inclusive_calendar_days": 485
+    },
+    "TE": {
+      "first": "2025-07-09",
+      "last": "2026-11-06",
+      "reported_examples": 486,
+      "inclusive_calendar_days": 486
+    }
+  },
+  "synthetic_temporal_example": {
+    "provenance": "SYNTHETIC_TEST; manual arithmetic only; not an executed replay",
+    "daily_reference": "50000",
+    "cash": "38000",
+    "quantity": "0.2",
+    "entry": "60000",
+    "stop": "57600",
+    "ohlc": [
+      "60000",
+      "61000",
+      "53000",
+      "54000"
+    ],
+    "equity_at_stop": "49520.0",
+    "equity_at_close": "48800.0"
+  },
+  "TE_loaded": false,
+  "MEXC_contacted": false,
+  "Ollama_contacted": false,
+  "tests_run": false,
+  "pending": [
+    "TR date/count discrepancy; preserve reported values pending provenance",
+    "Explicit intrabar financial observation convention before activation per prompt section 25"
+  ]
+}

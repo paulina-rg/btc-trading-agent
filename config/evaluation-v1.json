@@ -1,0 +1,446 @@
+{
+  "protocol_id": "experimental-v1",
+  "version": 1,
+  "authorization": "Prompt 017.A and explicit responsible clarification: segments and protective-level observation",
+  "execution_authorized": "SYNTHETIC_TEST_ONLY",
+  "real_dataset_activation": "REQUIRES_EXPLICIT_017.B_CODE_EXTENSION",
+  "partitions": {
+    "TR": {
+      "first_target": "2017-11-15",
+      "last_target": "2024-03-10",
+      "examples": 2265,
+      "calendar_days": 2308,
+      "segments": [
+        [
+          "2017-11-15",
+          "2018-08-22",
+          281
+        ],
+        [
+          "2018-09-13",
+          "2019-03-19",
+          188
+        ],
+        [
+          "2019-04-11",
+          "2024-03-10",
+          1796
+        ]
+      ],
+      "excluded_targets": [
+        [
+          "2018-08-23",
+          "2018-09-12",
+          21
+        ],
+        [
+          "2019-03-20",
+          "2019-04-10",
+          22
+        ]
+      ]
+    },
+    "VA": {
+      "first_target": "2024-03-11",
+      "last_target": "2025-07-08",
+      "examples": 485
+    },
+    "TE": {
+      "first_target": "2025-07-09",
+      "last_target": "2026-11-06",
+      "examples": 486
+    },
+    "total_examples": 3236
+  },
+  "original_pipeline": {
+    "source": "Avance_1_Capitulo_7.zip",
+    "notebook": "Avance_1_Capitulo_7_BTCUSDT_MEXC.ipynb",
+    "partitions": "data/processed/ejemplos_y_particiones.csv",
+    "partitions_sha256": "105b219b2532f2a5b5dcbd12973fb6fe07ef370ca531e606b3ec842cfcb9bb79",
+    "processed": "data/processed/BTCUSDT_daily_processed.csv",
+    "verification": "Direct inspection reported by responsible; local pipeline reproduction required before 017.B",
+    "segment_rule": "exact 24h between original openings; invalidate transition return; 20 return windows within segment only; target transition also 24h; never normalize timestamps or fill"
+  },
+  "expected_dataset": {
+    "symbol": "BTCUSDT",
+    "market": "SPOT",
+    "interval": "1d",
+    "timezone": "UTC",
+    "name": "BTCUSDT_daily_processed_extended.csv",
+    "rows_reported": 3311,
+    "sha256": "1525d16639e91cc5fae79e9ba3f0d38268679e3faa7bd0088f4844690323751d"
+  },
+  "strategies": [
+    "LSTM_REFERENCE",
+    "LLM_AGENT",
+    "BUY_AND_HOLD",
+    "LINEAR_REFERENCE",
+    "CASH"
+  ],
+  "scenarios": {
+    "OFFICIAL": {
+      "capital": "50000",
+      "fee": "0",
+      "slippage": "0.0005"
+    },
+    "SENSITIVITY": {
+      "capital": "50000",
+      "fee": "0.0005",
+      "slippage": "0.0005"
+    }
+  },
+  "risk": {
+    "risk_fraction": "0.01",
+    "stop": "0.04",
+    "target": "0.08",
+    "exposure": "0.50",
+    "daily_loss": "0.02",
+    "step": "0.000001",
+    "rebuy": false,
+    "leverage": false,
+    "shorts": false,
+    "positions": 1,
+    "partial_fills": false,
+    "protective_block_exceptions": false
+  },
+  "fingerprints": {
+    "risk": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+    "agent": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789",
+    "clock": "cfd4f5ae01eb4707702d95f7dbf917e3f09d65ece4abe4e10b68644e49f920f7"
+  },
+  "models": {
+    "LSTM_ENSEMBLE": {
+      "model_id": "lstm-v1",
+      "provenance": "Original Avance 5 LSTM base; recovered and approved by responsible in Prompt 010; independently reproduced before integration. No training/refit.",
+      "source_package": {
+        "name": "insumos_lstm_prompt_010.zip",
+        "sha256": "ea7477eee553075d73e5f7b9150f99418bdba1849e8d38e520e4a3313ef529f2",
+        "zip_hash_status": "Computed locally; no prior approved ZIP hash supplied; members match approved hashes."
+      },
+      "source_dataset": {
+        "name": "BTCUSDT_daily_processed_extended.csv",
+        "sha256": "1525d16639e91cc5fae79e9ba3f0d38268679e3faa7bd0088f4844690323751d",
+        "status": "Recovery/hash match reported by responsible; full CSV not inspected locally or included."
+      },
+      "architecture": {
+        "lookback": 20,
+        "input_size": 1,
+        "hidden_size": 32,
+        "num_layers": 1,
+        "batch_first": true,
+        "output": "Linear(32,1) on final timestep",
+        "seeds": [
+          101,
+          202,
+          303
+        ],
+        "aggregation": "Arithmetic mean after individual inverse transform"
+      },
+      "original_versions": {
+        "scikit-learn": "1.6.1",
+        "torch": null,
+        "numpy": null,
+        "joblib": null
+      },
+      "selected_runtime": {
+        "python": "3.12.10",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "scikit-learn": "1.6.1",
+        "joblib": "1.5.3",
+        "scipy": "1.18.1",
+        "threadpoolctl": "3.8.0"
+      },
+      "files": [
+        {
+          "name": "lstm1_seed_101.pt",
+          "sha256": "faefd4282417f88a6296d62b0986b9c78b7d75213ad1e559d465529661c33d5c",
+          "size_bytes": 20768,
+          "verified_metadata": {
+            "seed": 101,
+            "epochs": 21,
+            "hidden_size": 32,
+            "learning_rate": 0.001,
+            "lookback": 20,
+            "gpu": "Tesla T4"
+          },
+          "state_dict": {
+            "lstm.weight_ih_l0": {
+              "shape": [
+                128,
+                1
+              ],
+              "dtype": "torch.float32"
+            },
+            "lstm.weight_hh_l0": {
+              "shape": [
+                128,
+                32
+              ],
+              "dtype": "torch.float32"
+            },
+            "lstm.bias_ih_l0": {
+              "shape": [
+                128
+              ],
+              "dtype": "torch.float32"
+            },
+            "lstm.bias_hh_l0": {
+              "shape": [
+                128
+              ],
+              "dtype": "torch.float32"
+            },
+            "output.weight": {
+              "shape": [
+                1,
+                32
+              ],
+              "dtype": "torch.float32"
+            },
+            "output.bias": {
+              "shape": [
+                1
+              ],
+              "dtype": "torch.float32"
+            }
+          }
+        },
+        {
+          "name": "lstm1_seed_202.pt",
+          "sha256": "cfa71c008febf3523b21334f136059bbd0610861bccaf162a040875db1df1363",
+          "size_bytes": 20768,
+          "verified_metadata": {
+            "seed": 202,
+            "epochs": 8,
+            "hidden_size": 32,
+            "learning_rate": 0.001,
+            "lookback": 20,
+            "gpu": "Tesla T4"
+          },
+          "state_dict": {
+            "lstm.weight_ih_l0": {
+              "shape": [
+                128,
+                1
+              ],
+              "dtype": "torch.float32"
+            },
+            "lstm.weight_hh_l0": {
+              "shape": [
+                128,
+                32
+              ],
+              "dtype": "torch.float32"
+            },
+            "lstm.bias_ih_l0": {
+              "shape": [
+                128
+              ],
+              "dtype": "torch.float32"
+            },
+            "lstm.bias_hh_l0": {
+              "shape": [
+                128
+              ],
+              "dtype": "torch.float32"
+            },
+            "output.weight": {
+              "shape": [
+                1,
+                32
+              ],
+              "dtype": "torch.float32"
+            },
+            "output.bias": {
+              "shape": [
+                1
+              ],
+              "dtype": "torch.float32"
+            }
+          }
+        },
+        {
+          "name": "lstm1_seed_303.pt",
+          "sha256": "3afd98c1701b0965de2056c54809a6bd7af1a8e2c9daf0d55c3a41c7f52fd986",
+          "size_bytes": 20768,
+          "verified_metadata": {
+            "seed": 303,
+            "epochs": 4,
+            "hidden_size": 32,
+            "learning_rate": 0.001,
+            "lookback": 20,
+            "gpu": "Tesla T4"
+          },
+          "state_dict": {
+            "lstm.weight_ih_l0": {
+              "shape": [
+                128,
+                1
+              ],
+              "dtype": "torch.float32"
+            },
+            "lstm.weight_hh_l0": {
+              "shape": [
+                128,
+                32
+              ],
+              "dtype": "torch.float32"
+            },
+            "lstm.bias_ih_l0": {
+              "shape": [
+                128
+              ],
+              "dtype": "torch.float32"
+            },
+            "lstm.bias_hh_l0": {
+              "shape": [
+                128
+              ],
+              "dtype": "torch.float32"
+            },
+            "output.weight": {
+              "shape": [
+                1,
+                32
+              ],
+              "dtype": "torch.float32"
+            },
+            "output.bias": {
+              "shape": [
+                1
+              ],
+              "dtype": "torch.float32"
+            }
+          }
+        },
+        {
+          "name": "scaler_X_TR.joblib",
+          "sha256": "776822c6ce005d25ea2d62c1e4931a80f3e6cfb542bfa642cd98ddc7e18f220d",
+          "size_bytes": 623,
+          "verified_metadata": {
+            "type": "sklearn.preprocessing.StandardScaler",
+            "with_mean": true,
+            "with_std": true,
+            "n_features_in": 1,
+            "n_samples_seen": 45300,
+            "mean": [
+              0.0016694318524739045
+            ],
+            "variance": [
+              0.0015258069950749985
+            ],
+            "scale": [
+              0.0390615795261149
+            ]
+          }
+        },
+        {
+          "name": "scaler_y_TR.joblib",
+          "sha256": "864365c4e8083e1dbd8ed6fdf7a6bae982ddeed2abb1cd7292cee46f595bd5a7",
+          "size_bytes": 623,
+          "verified_metadata": {
+            "type": "sklearn.preprocessing.StandardScaler",
+            "with_mean": true,
+            "with_std": true,
+            "n_features_in": 1,
+            "n_samples_seen": 2265,
+            "mean": [
+              0.0016396414805148454
+            ],
+            "variance": [
+              0.0015060023646789086
+            ],
+            "scale": [
+              0.038807246290852804
+            ]
+          }
+        }
+      ]
+    },
+    "LINEAR_REFERENCE": {
+      "algorithm": "LinearRegression()",
+      "lookback": 20,
+      "fit": "TR_ONLY; original pipeline verification required in 017.B",
+      "017A": "controlled predictions; synthetic fit adapter permitted"
+    },
+    "ZERO_RETURN": "exact zero",
+    "QWEN3": {
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "profile": "config/llm-qwen3-4b-2048-grounded-v1.json",
+      "profile_sha256": "6e42b8d7ec4e07a903bedb6af775f8eee0205f2e4966cdbf0b6c499725364b14",
+      "017A": "fixture only; no client composed"
+    }
+  },
+  "reference_rule": "predicted_return > 0.0005 AND close > sma20; strict; native action; no fabricated LLM response",
+  "clock": {
+    "decision": "closed data through t; 21 closes -> 20 simple returns",
+    "execution": "open t+1 revealed only after committed decision",
+    "close": "full t+1 revealed only after resolved opening",
+    "processing": "generated_at and recorded_at real UTC; latency monotonic; historical availability distinct",
+    "daily_reference": "cash + previous quantity * close t; immutable for target UTC day",
+    "financial_observations": [
+      "OPEN",
+      "PROTECTIVE_LEVEL_BEFORE_FILL",
+      "CLOSE_AFTER_PROTECTION"
+    ],
+    "intrabar_timestamp": null,
+    "midnight_close": "close belongs to target financial interval; availability is next UTC midnight; no clock reversal"
+  },
+  "protection": {
+    "opening_gap": "opening price first; costs; invalidates incompatible signal; no same-day reentry",
+    "intrabar": "SL only => SL; TP only => TP; both => SL first",
+    "eligibility": "persisted position and opening receipt, committed decision and bound opening, SL/TP before OHLC reveal; single interval consumption",
+    "controls": "human, integrity, financial limits, permitted protection, strategy",
+    "daily_lock": "monotonic within target day; no retroactive close-based blocking"
+  },
+  "benchmarks": {
+    "BUY_AND_HOLD": "one buy first target open; floor cash/(execution*(1+fee)) to step; no active risk policy, no rebalance; no negative cash",
+    "CASH": "50000 constant; no orders, predictions or fabricated cycles; no interest"
+  },
+  "final_positions": {
+    "principal": "cash + quantity * last_close",
+    "theoretical_liquidation": "cash + quantity * last_close * (1-slippage) * (1-fee)",
+    "ledger_mutation": false,
+    "professor_approval": "not attributed"
+  },
+  "metrics": {
+    "MAE": "mean(abs(actual-predicted))",
+    "RMSE": "sqrt(mean((actual-predicted)^2))",
+    "directional_accuracy": "sign equality; zero separate category",
+    "missing": "no imputation; complete metrics undefined without full coverage",
+    "return": "final/initial-1",
+    "maximum_drawdown": "max(1-equity/running_peak); positive; initial equity included; daily close curve",
+    "win_rate": "positive closed net PnLs / all closed positions; zeros included; no positions => null",
+    "exposure": "mean position market value/equity at daily closes",
+    "time_in_market": "fraction of daily closes with BTC>0",
+    "paired": "LLM minus reference same scenario and dates; descriptive; no causal or significance claim"
+  },
+  "failures": {
+    "policy": "persist phase and cause; stop affected experiment; explicit recovery; no fallback, artificial HOLD, strategy change or search for alternative actions",
+    "valid_inference": "same exact context identity only; no rerun after persistence",
+    "uncertain_inference": "retain interrupted attempt; no claim response persisted; real retry rules require approval before 017.B",
+    "synthetic_recovery": "explicit resume retains failures and deterministic fixture attempt identity"
+  },
+  "synthetic_market_constraints": {
+    "minimum_quantity": "0",
+    "minimum_notional": "0",
+    "maximum_quantity": null,
+    "maximum_notional": null,
+    "quantity_precision": 6,
+    "money_precision": 18,
+    "status": "fixture-only convention; real historical constraints unverified; must resolve before 017.B"
+  },
+  "limitations": [
+    "TE held out from original training but prior academic evaluation documented; never claim untouched TE",
+    "retrospective frozen evaluation, not independent prospective test",
+    "causal tool access cannot erase Qwen3 pretraining knowledge",
+    "open fill is historical convention, not demonstrated latency",
+    "OHLC cannot reconstruct intraday sequence",
+    "slippage is modeled",
+    "historical simulator constraints do not certify exchange rules",
+    "academic approval belongs to professor",
+    "no superiority, profit, significance or twenty academic cycles established by synthetic tests"
+  ]
+}

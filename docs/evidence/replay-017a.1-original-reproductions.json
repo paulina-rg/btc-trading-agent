@@ -1,0 +1,74 @@
+{
+  "provenance": "SYNTHETIC_TEST",
+  "source": "017.A before correction; direct functions; no real operations",
+  "cases": [
+    {
+      "case": "blocked_TP_gap",
+      "scenario": "OFFICIAL",
+      "opening": {
+        "outcome": "REJECTED",
+        "quantity": "0.205760",
+        "protections": [
+          {
+            "reason": "TAKE_PROFIT",
+            "price": "300000",
+            "level": "64832.400000",
+            "ambiguous": false,
+            "crossing": "OPEN",
+            "target_date": "2035-01-23",
+            "position_id": "32533e9cdccca8be02a77c0a9d119b3b7cfdfb10473f5e1f1557cb6eea6e2a54",
+            "available_at": "2035-01-22T00:00:00+00:00",
+            "exact_crossing_time": null,
+            "blocked": "EXPOSURE_LIMIT"
+          }
+        ]
+      },
+      "after_full_candle_quantity": "0",
+      "last_reference": "64832.400000",
+      "low": "250000",
+      "high": "310000"
+    },
+    {
+      "case": "missing_post_fill_observation",
+      "scenario": "OFFICIAL",
+      "before_equity": "49095.77327680000000",
+      "after_cash": "49090.0495037616000000",
+      "quantity": "0",
+      "daily_locked_immediately": false
+    },
+    {
+      "case": "blocked_TP_gap",
+      "scenario": "SENSITIVITY",
+      "opening": {
+        "outcome": "REJECTED",
+        "quantity": "0.200897",
+        "protections": [
+          {
+            "reason": "TAKE_PROFIT",
+            "price": "300000",
+            "level": "64832.400000",
+            "ambiguous": false,
+            "crossing": "OPEN",
+            "target_date": "2035-01-23",
+            "position_id": "35e61f7b4900397b40bfa8573ac26dd580589908cd598e1e67b272c0df748214",
+            "available_at": "2035-01-22T00:00:00+00:00",
+            "exact_crossing_time": null,
+            "blocked": "EXPOSURE_LIMIT"
+          }
+        ]
+      },
+      "after_full_candle_quantity": "0",
+      "last_reference": "64832.400000",
+      "low": "250000",
+      "high": "310000"
+    },
+    {
+      "case": "missing_post_fill_observation",
+      "scenario": "SENSITIVITY",
+      "before_equity": "49087.62326104500000",
+      "after_cash": "49076.4725493255236250",
+      "quantity": "0",
+      "daily_locked_immediately": false
+    }
+  ]
+}

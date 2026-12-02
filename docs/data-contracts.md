@@ -1,5 +1,9 @@
 # Contratos de datos — Prompt 007
 
+## 017.A - contratos historicos internos
+
+ReplayIdentity incorpora LINEAR_REFERENCE exclusivamente en contratos historicos; Strategy operativo conserva sus tres valores originales. OriginalClose preserva timestamps originales, incluido el de 16:00 UTC; no cambia MarketCandle operativo. Manifest, DecisionView, PhaseProof y recibos historicos son internos, sin rutas HTTP o credenciales Live Paper. CASH es un benchmark separado sin orden/decision ficticia. [Protocolo](experimental-protocol-v1.md).
+
 ## 015.B — autorización interna separada
 
 LiveAuthorization distingue el recibo interno operativo por runtime, generación y evidencias persistidas; no es un contrato HTTP consumible. ObservationRequest admite REAL_MARKET como dato, que no confiere permisos. Quote, reglas, propuesta y contexto se contrastan con evidencia propia antes de mover fondos. OrderPlan, RiskAssessment, ProtectiveExitAssessment y ProposalResult conservan su semántica diagnóstica. [Frontera](agent-live-paper.md).

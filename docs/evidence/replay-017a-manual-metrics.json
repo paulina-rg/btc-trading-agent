@@ -1,0 +1,41 @@
+{
+  "provenance": "SYNTHETIC_TEST",
+  "manual_curve": [
+    50000,
+    55000,
+    44000,
+    52800
+  ],
+  "closed_pnls": [
+    100,
+    -50,
+    0
+  ],
+  "financial": {
+    "initial_equity": "50000",
+    "observed_equity": "52800",
+    "theoretical_liquidation_equity": "52800",
+    "observed_return": "0.056",
+    "theoretical_liquidation_return": "0.056",
+    "total_pnl": "2800",
+    "realized_pnl": "50",
+    "maximum_drawdown": "0.2",
+    "closed_positions": 3,
+    "winning": 1,
+    "losing": 1,
+    "breakeven": 1,
+    "win_rate": "0.3333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333"
+  },
+  "predictive": {
+    "model": "CONTROLLED_MANUAL",
+    "provenance": "SYNTHETIC_TEST",
+    "units": "decimal_return",
+    "expected": 3,
+    "evaluated": 3,
+    "complete": true,
+    "missing": [],
+    "mae": "0.3333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333",
+    "rmse": "0.5773502691896257645091487805019574556476017512701268760186023264839776723029333456937153955857495252",
+    "directional_accuracy": "0.6666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666667"
+  }
+}

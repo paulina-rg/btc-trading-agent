@@ -1,0 +1,15 @@
+{
+  "recorded_at": "2026-12-02T03:03:29.901937+00:00",
+  "provenance": "SYNTHETIC_TEST",
+  "head": "9b4c9152fb1e6ccf5eb9c719ad3695abb7ed7e39",
+  "backup": "2baf983f32506e73fb568d701d967190dbba9085",
+  "staged_paths": [],
+  "node": "v24.22.1",
+  "git_diff_check_returncode": 0,
+  "git_diff_check_warning": "warning: in the working copy of 'backend/app/schemas/common.py', CRLF will be replaced by LF the next time Git touches it",
+  "operational_database_sha256": "f41cbd0c85b44cc01d63455b4decb9f9c08aa2afb7de2b78c06e5b7765777289",
+  "no_git_add_commit_push": true,
+  "TE_evaluation": false,
+  "external_inference": false,
+  "services_started": false
+}

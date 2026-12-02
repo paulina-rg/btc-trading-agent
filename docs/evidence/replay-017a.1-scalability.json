@@ -1,0 +1,466 @@
+{
+  "provenance": "SYNTHETIC_TEST",
+  "purpose": "Scale, not TE evaluation",
+  "verified": true,
+  "recorded_at": "2026-12-02T03:54:02.244726+00:00",
+  "resources_initial": {
+    "C_free": 4757377024,
+    "D_free": 287714181120,
+    "available_ram": 5751009280
+  },
+  "measurements": [
+    {
+      "first_process": {
+        "mode": "first",
+        "fixture": "short",
+        "pid": 21628,
+        "provenance": "SYNTHETIC_TEST",
+        "resources_initial": {
+          "C_free": 4757262336,
+          "D_free": 287714181120,
+          "available_ram": 5728256000
+        },
+        "memory_initial": {
+          "rss_bytes": 33107968,
+          "peak_rss_bytes": 33107968,
+          "private_bytes": 24743936
+        },
+        "experiment_id": "fee84592-479b-4bcb-8240-f0d4b8bfef81",
+        "days": 8,
+        "combinations": 10,
+        "runtime_source_fingerprint": "3247589ad1f9c9e48bbc517c42ca0c58348fb477b515f5ae889088153636e216",
+        "first_run_seconds": 3.0355938002467155,
+        "records_by_kind": {
+          "attempts": 96,
+          "closed_pnls": 8,
+          "contexts": 41,
+          "daily_history": 40,
+          "decisions_history": 32,
+          "equity_curve": 46,
+          "inferences": 16,
+          "predictions_history": 32,
+          "protections": 4,
+          "receipts": 18,
+          "risk_observations": 86,
+          "tools": 48
+        },
+        "checkpoints": 407,
+        "historical_records": 467,
+        "evidence_blobs": 179,
+        "checkpoint_payload_bytes": 1571633,
+        "max_checkpoint_bytes": 5197,
+        "integrity": "ok",
+        "foreign_key_errors": 0,
+        "status": "PARTIAL",
+        "sqlite_bytes": 2727936,
+        "memory_final": {
+          "rss_bytes": 62861312,
+          "peak_rss_bytes": 67203072,
+          "private_bytes": 48877568
+        },
+        "resources_final": {
+          "C_free": 4757262336,
+          "D_free": 287711420416,
+          "available_ram": 5701382144
+        }
+      },
+      "second_process": {
+        "mode": "resume",
+        "fixture": "short",
+        "pid": 20528,
+        "provenance": "SYNTHETIC_TEST",
+        "resources_initial": {
+          "C_free": 4757262336,
+          "D_free": 287711412224,
+          "available_ram": 5720338432
+        },
+        "memory_initial": {
+          "rss_bytes": 33189888,
+          "peak_rss_bytes": 33189888,
+          "private_bytes": 24928256
+        },
+        "experiment_id": "fee84592-479b-4bcb-8240-f0d4b8bfef81",
+        "days": 8,
+        "combinations": 10,
+        "runtime_source_fingerprint": "3247589ad1f9c9e48bbc517c42ca0c58348fb477b515f5ae889088153636e216",
+        "memory_before_inspect": {
+          "rss_bytes": 58376192,
+          "peak_rss_bytes": 58376192,
+          "private_bytes": 45072384
+        },
+        "recovery_inspection_seconds": 0.1208907999098301,
+        "memory_after_inspect": {
+          "rss_bytes": 60444672,
+          "peak_rss_bytes": 62930944,
+          "private_bytes": 46239744
+        },
+        "resumed_from_checkpoints": 407,
+        "resume_run_seconds": 2.969346099998802,
+        "completed_inspection_seconds": 0.17705110041424632,
+        "export_seconds": 0.4969772999174893,
+        "export_bytes": 1012914,
+        "export_files": {
+          "attempts.jsonl": 85904,
+          "comparison.json": 1740,
+          "contexts.jsonl": 128688,
+          "daily-equity.jsonl": 68710,
+          "decisions.jsonl": 38173,
+          "events.jsonl": 267732,
+          "failures.jsonl": 0,
+          "financial-executions.jsonl": 54410,
+          "inferences.jsonl": 58669,
+          "inventory.json": 1917,
+          "manifest.json": 30985,
+          "metrics.json": 34243,
+          "predictions.jsonl": 38837,
+          "protections.jsonl": 5238,
+          "recoveries.jsonl": 0,
+          "risk-observations.jsonl": 92794,
+          "snapshots.jsonl": 68710,
+          "tools.jsonl": 36164
+        },
+        "records_by_kind": {
+          "attempts": 128,
+          "closed_pnls": 12,
+          "contexts": 80,
+          "daily_history": 80,
+          "decisions_history": 48,
+          "equity_curve": 90,
+          "inferences": 16,
+          "predictions_history": 48,
+          "protections": 6,
+          "receipts": 26,
+          "risk_observations": 128,
+          "tools": 48
+        },
+        "checkpoints": 800,
+        "historical_records": 710,
+        "evidence_blobs": 312,
+        "checkpoint_payload_bytes": 2885685,
+        "max_checkpoint_bytes": 5197,
+        "integrity": "ok",
+        "foreign_key_errors": 0,
+        "status": "COMPLETED_SYNTHETIC",
+        "sqlite_bytes": 4816896,
+        "memory_final": {
+          "rss_bytes": 64135168,
+          "peak_rss_bytes": 66093056,
+          "private_bytes": 50393088
+        },
+        "resources_final": {
+          "C_free": 4757262336,
+          "D_free": 287708274688,
+          "available_ram": 5718822912
+        }
+      },
+      "total_run_seconds": 6.0049399002455175,
+      "bytes_per_checkpoint": 6021.12
+    },
+    {
+      "first_process": {
+        "mode": "first",
+        "fixture": "medium",
+        "pid": 24116,
+        "provenance": "SYNTHETIC_TEST",
+        "resources_initial": {
+          "C_free": 4757262336,
+          "D_free": 287708270592,
+          "available_ram": 5741072384
+        },
+        "memory_initial": {
+          "rss_bytes": 33067008,
+          "peak_rss_bytes": 33239040,
+          "private_bytes": 24965120
+        },
+        "experiment_id": "37b37581-c1be-41c2-b44b-0cf30c5480a5",
+        "days": 48,
+        "combinations": 10,
+        "runtime_source_fingerprint": "3247589ad1f9c9e48bbc517c42ca0c58348fb477b515f5ae889088153636e216",
+        "first_run_seconds": 40.79943949962035,
+        "records_by_kind": {
+          "attempts": 576,
+          "closed_pnls": 60,
+          "contexts": 241,
+          "daily_history": 240,
+          "decisions_history": 192,
+          "equity_curve": 246,
+          "inferences": 96,
+          "predictions_history": 192,
+          "protections": 40,
+          "receipts": 122,
+          "risk_observations": 546,
+          "tools": 288
+        },
+        "checkpoints": 2407,
+        "historical_records": 2839,
+        "evidence_blobs": 1059,
+        "checkpoint_payload_bytes": 8941195,
+        "max_checkpoint_bytes": 5211,
+        "integrity": "ok",
+        "foreign_key_errors": 0,
+        "status": "PARTIAL",
+        "sqlite_bytes": 15441920,
+        "memory_final": {
+          "rss_bytes": 63496192,
+          "peak_rss_bytes": 67624960,
+          "private_bytes": 48934912
+        },
+        "resources_final": {
+          "C_free": 4756664320,
+          "D_free": 287663484928,
+          "available_ram": 4959170560
+        }
+      },
+      "second_process": {
+        "mode": "resume",
+        "fixture": "medium",
+        "pid": 32916,
+        "provenance": "SYNTHETIC_TEST",
+        "resources_initial": {
+          "C_free": 4756664320,
+          "D_free": 287662542848,
+          "available_ram": 4990390272
+        },
+        "memory_initial": {
+          "rss_bytes": 33165312,
+          "peak_rss_bytes": 33165312,
+          "private_bytes": 24788992
+        },
+        "experiment_id": "37b37581-c1be-41c2-b44b-0cf30c5480a5",
+        "days": 48,
+        "combinations": 10,
+        "runtime_source_fingerprint": "3247589ad1f9c9e48bbc517c42ca0c58348fb477b515f5ae889088153636e216",
+        "memory_before_inspect": {
+          "rss_bytes": 58408960,
+          "peak_rss_bytes": 58408960,
+          "private_bytes": 44912640
+        },
+        "recovery_inspection_seconds": 0.47625780012458563,
+        "memory_after_inspect": {
+          "rss_bytes": 60928000,
+          "peak_rss_bytes": 63537152,
+          "private_bytes": 46571520
+        },
+        "resumed_from_checkpoints": 2407,
+        "resume_run_seconds": 18.010244000237435,
+        "completed_inspection_seconds": 0.868896400090307,
+        "export_seconds": 2.136176399886608,
+        "export_bytes": 5888822,
+        "export_files": {
+          "attempts.jsonl": 515424,
+          "comparison.json": 1768,
+          "contexts.jsonl": 751834,
+          "daily-equity.jsonl": 396618,
+          "decisions.jsonl": 227964,
+          "events.jsonl": 1614633,
+          "failures.jsonl": 0,
+          "financial-executions.jsonl": 421842,
+          "inferences.jsonl": 344583,
+          "inventory.json": 1928,
+          "manifest.json": 30987,
+          "metrics.json": 87558,
+          "predictions.jsonl": 233047,
+          "protections.jsonl": 55988,
+          "recoveries.jsonl": 0,
+          "risk-observations.jsonl": 594210,
+          "snapshots.jsonl": 396618,
+          "tools.jsonl": 213820
+        },
+        "records_by_kind": {
+          "attempts": 768,
+          "closed_pnls": 96,
+          "contexts": 480,
+          "daily_history": 480,
+          "decisions_history": 288,
+          "equity_curve": 490,
+          "inferences": 96,
+          "predictions_history": 288,
+          "protections": 64,
+          "receipts": 194,
+          "risk_observations": 834,
+          "tools": 288
+        },
+        "checkpoints": 4800,
+        "historical_records": 4366,
+        "evidence_blobs": 1872,
+        "checkpoint_payload_bytes": 16686670,
+        "max_checkpoint_bytes": 5211,
+        "integrity": "ok",
+        "foreign_key_errors": 0,
+        "status": "COMPLETED_SYNTHETIC",
+        "sqlite_bytes": 27865088,
+        "memory_final": {
+          "rss_bytes": 64294912,
+          "peak_rss_bytes": 66715648,
+          "private_bytes": 50446336
+        },
+        "resources_final": {
+          "C_free": 4756729856,
+          "D_free": 287618818048,
+          "available_ram": 4942942208
+        }
+      },
+      "total_run_seconds": 58.80968349985778,
+      "bytes_per_checkpoint": 5805.2266666666665
+    },
+    {
+      "first_process": {
+        "mode": "first",
+        "fixture": "long",
+        "pid": 22240,
+        "provenance": "SYNTHETIC_TEST",
+        "resources_initial": {
+          "C_free": 4756729856,
+          "D_free": 287617474560,
+          "available_ram": 4976078848
+        },
+        "memory_initial": {
+          "rss_bytes": 33091584,
+          "peak_rss_bytes": 33091584,
+          "private_bytes": 24514560
+        },
+        "experiment_id": "bb7faa04-ebdb-4bd4-918a-a60ddf26be93",
+        "days": 486,
+        "combinations": 10,
+        "runtime_source_fingerprint": "3247589ad1f9c9e48bbc517c42ca0c58348fb477b515f5ae889088153636e216",
+        "first_run_seconds": 258.66889329999685,
+        "records_by_kind": {
+          "attempts": 5832,
+          "closed_pnls": 570,
+          "contexts": 2431,
+          "daily_history": 2430,
+          "decisions_history": 1944,
+          "equity_curve": 2436,
+          "inferences": 972,
+          "predictions_history": 1944,
+          "protections": 366,
+          "receipts": 1142,
+          "risk_observations": 5396,
+          "tools": 2916
+        },
+        "checkpoints": 24307,
+        "historical_records": 28379,
+        "evidence_blobs": 10695,
+        "checkpoint_payload_bytes": 89449346,
+        "max_checkpoint_bytes": 5228,
+        "integrity": "ok",
+        "foreign_key_errors": 0,
+        "status": "PARTIAL",
+        "sqlite_bytes": 153944064,
+        "memory_final": {
+          "rss_bytes": 65724416,
+          "peak_rss_bytes": 72257536,
+          "private_bytes": 50843648
+        },
+        "resources_final": {
+          "C_free": 4751613952,
+          "D_free": 287363334144,
+          "available_ram": 5126373376
+        }
+      },
+      "second_process": {
+        "mode": "resume",
+        "fixture": "long",
+        "pid": 21252,
+        "provenance": "SYNTHETIC_TEST",
+        "resources_initial": {
+          "C_free": 4751613952,
+          "D_free": 287363330048,
+          "available_ram": 5145980928
+        },
+        "memory_initial": {
+          "rss_bytes": 33308672,
+          "peak_rss_bytes": 33308672,
+          "private_bytes": 24997888
+        },
+        "experiment_id": "bb7faa04-ebdb-4bd4-918a-a60ddf26be93",
+        "days": 486,
+        "combinations": 10,
+        "runtime_source_fingerprint": "3247589ad1f9c9e48bbc517c42ca0c58348fb477b515f5ae889088153636e216",
+        "memory_before_inspect": {
+          "rss_bytes": 59817984,
+          "peak_rss_bytes": 59817984,
+          "private_bytes": 46141440
+        },
+        "recovery_inspection_seconds": 3.648951600305736,
+        "memory_after_inspect": {
+          "rss_bytes": 61898752,
+          "peak_rss_bytes": 65454080,
+          "private_bytes": 47968256
+        },
+        "resumed_from_checkpoints": 24307,
+        "resume_run_seconds": 202.1506854002364,
+        "completed_inspection_seconds": 8.621870999690145,
+        "export_seconds": 20.279814600013196,
+        "export_bytes": 58609952,
+        "export_files": {
+          "attempts.jsonl": 5218668,
+          "comparison.json": 1784,
+          "contexts.jsonl": 7543762,
+          "daily-equity.jsonl": 3979164,
+          "decisions.jsonl": 2306502,
+          "events.jsonl": 16443774,
+          "failures.jsonl": 0,
+          "financial-executions.jsonl": 4080574,
+          "inferences.jsonl": 3464016,
+          "inventory.json": 1941,
+          "manifest.json": 30986,
+          "metrics.json": 651205,
+          "predictions.jsonl": 2360712,
+          "protections.jsonl": 532324,
+          "recoveries.jsonl": 0,
+          "risk-observations.jsonl": 5861622,
+          "snapshots.jsonl": 3979164,
+          "tools.jsonl": 2153754
+        },
+        "records_by_kind": {
+          "attempts": 7776,
+          "closed_pnls": 934,
+          "contexts": 4860,
+          "daily_history": 4860,
+          "decisions_history": 2916,
+          "equity_curve": 4870,
+          "inferences": 972,
+          "predictions_history": 2916,
+          "protections": 608,
+          "receipts": 1870,
+          "risk_observations": 8310,
+          "tools": 2916
+        },
+        "checkpoints": 48600,
+        "historical_records": 43808,
+        "evidence_blobs": 18954,
+        "checkpoint_payload_bytes": 167497360,
+        "max_checkpoint_bytes": 5228,
+        "integrity": "ok",
+        "foreign_key_errors": 0,
+        "status": "COMPLETED_SYNTHETIC",
+        "sqlite_bytes": 280047616,
+        "memory_final": {
+          "rss_bytes": 66199552,
+          "peak_rss_bytes": 69599232,
+          "private_bytes": 51294208
+        },
+        "resources_final": {
+          "C_free": 4751048704,
+          "D_free": 286968389632,
+          "available_ram": 5006422016
+        }
+      },
+      "total_run_seconds": 460.81957870023325,
+      "bytes_per_checkpoint": 5762.296625514403
+    }
+  ],
+  "growth": {
+    "day_ratio": 60.75,
+    "database_ratio": 58.13860544217687,
+    "record_ratio": 61.70140845070423,
+    "payload_ratio": 58.044228666677064,
+    "peak_rss_ratio": 1.053049082796232
+  },
+  "resources_final": {
+    "C_free": 4751048704,
+    "D_free": 286968225792,
+    "available_ram": 5060079616
+  }
+}

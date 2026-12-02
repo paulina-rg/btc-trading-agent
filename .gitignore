@@ -21,6 +21,7 @@ htmlcov/
 *-wal
 *-shm
 data/runtime/
+data/experiments/
 *.log
 *.tmp
 *.temp

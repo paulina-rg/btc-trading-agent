@@ -1,5 +1,9 @@
 # Requisitos reportados
 
+## 017.A - alcance experimental
+
+RF y criterios academicos de evaluacion se preparan con fixtures, sin declararlos cumplidos por rentabilidad o veinte ciclos. TR conserva 2265 ejemplos mediante segmentacion exacta de 24 horas y exclusiones originales; no se exige continuidad absoluta del calendario TR. [Protocolo aprobado](experimental-protocol-v1.md).
+
 ## Consolidación 016.2 — Aprobación técnica acotada de interfaz
 
 ADR-018 aprobada externamente: cinco vistas, datos financieros persistidos, Decimal y

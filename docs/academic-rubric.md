@@ -1,5 +1,9 @@
 # Rúbrica académica comunicada — Prompt 011.8
 
+## 017.A - evidencia de infraestructura
+
+Las fixtures de replay no son los veinte ciclos academicos ni demuestran rentabilidad, superioridad, significancia o aprobacion del profesor. Se preparan formulas, cobertura y comparaciones bajo el [protocolo](experimental-protocol-v1.md); evaluacion real y nota siguen pendientes. La convencion de liquidacion teorica fue aprobada por la responsable, no atribuida al profesor.
+
 ## Consolidación 016.2 — Dashboard aprobado sin calificación atribuida
 
 La aprobación externa de ADR-018 acredita el alcance técnico de la interfaz Live Paper,

@@ -1,5 +1,23 @@
 # Evaluación prevista
 
+## 017.A.2 — aprobación técnica sintética acotada
+
+ADR-019 aprobada externamente para infraestructura Historical Replay sintética y
+correcciones 017.A.1. Protocolos v1/v1.1 congelados; fechas, particiones,
+estrategias, costos y métricas no cambian. La aprobación no acredita rentabilidad,
+evaluación TE ni cumplimiento académico por resultados financieros. Se mantienen
+las limitaciones metodológicas y la verificación efectiva del pipeline original
+y sus particiones antes de 017.B, que requiere autorización nueva.
+[Aprobación y verificaciones](replay-017a.2-review.md).
+
+## 017.A.1 - correcciones para revision externa
+
+Se conserva integramente v1. Nueva revision explicita [v1.1](experimental-protocol-v1.1.md), autorizada en 017.A.1, aclara gaps bloqueados y observacion posterior inmediata a cada fill. No cambia escenarios, particiones, estrategias o formulas. Cobertura predictiva siempre usa todas las fechas esperadas, no solo el subconjunto finalizado; metricas financieras definitivas quedan no disponibles en parciales. Long de 486 fechas es una prueba sintetica, no TE.
+
+## 017.A - Protocolo Experimental v1 aprobado
+
+La responsable aprueba el protocolo y su implementacion exclusivamente sintetica, con aclaracion de segmentos TR y orden de observaciones financieras. [Protocolo normativo](experimental-protocol-v1.md) y [motor](replay.md). Sustituye los pendientes metodologicos anteriores solo en los puntos expresamente resueltos; no habilita TE. 017.B/017.C requieren autorizacion nueva.
+
 ## Consolidación 016.2 — ADR-018 no autoriza evaluación histórica
 
 Dashboard Live Paper aprobado para observar evidencia, no para evaluar estrategias.

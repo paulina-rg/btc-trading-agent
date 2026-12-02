@@ -1,0 +1,377 @@
+{
+  "provenance": "SYNTHETIC_TEST",
+  "purpose": "Scale, not TE evaluation",
+  "verified": true,
+  "recorded_at": "2026-12-02T03:38:23.496909+00:00",
+  "resources_initial": {
+    "C_free": 4760936448,
+    "D_free": 288143896576,
+    "available_ram": 5661650944
+  },
+  "measurements": [
+    {
+      "first_process": {
+        "mode": "first",
+        "fixture": "short",
+        "pid": 16592,
+        "provenance": "SYNTHETIC_TEST",
+        "resources_initial": {
+          "C_free": 4760936448,
+          "D_free": 288143634432,
+          "available_ram": 5657456640
+        },
+        "memory_initial": {
+          "rss_bytes": 33140736,
+          "peak_rss_bytes": 33140736,
+          "private_bytes": 24625152
+        },
+        "experiment_id": "04831ad5-6d64-4f6f-8446-4849002dcba6",
+        "days": 8,
+        "combinations": 10,
+        "first_run_seconds": 3.13513380009681,
+        "checkpoints": 407,
+        "historical_records": 485,
+        "evidence_blobs": 179,
+        "checkpoint_payload_bytes": 1577778,
+        "max_checkpoint_bytes": 5199,
+        "integrity": "ok",
+        "foreign_key_errors": 0,
+        "status": "PARTIAL",
+        "sqlite_bytes": 2740224,
+        "memory_final": {
+          "rss_bytes": 63000576,
+          "peak_rss_bytes": 67354624,
+          "private_bytes": 48861184
+        },
+        "resources_final": {
+          "C_free": 4760674304,
+          "D_free": 288140865536,
+          "available_ram": 5783740416
+        }
+      },
+      "second_process": {
+        "mode": "resume",
+        "fixture": "short",
+        "pid": 8504,
+        "provenance": "SYNTHETIC_TEST",
+        "resources_initial": {
+          "C_free": 4760674304,
+          "D_free": 288140857344,
+          "available_ram": 5810028544
+        },
+        "memory_initial": {
+          "rss_bytes": 33091584,
+          "peak_rss_bytes": 33091584,
+          "private_bytes": 24911872
+        },
+        "experiment_id": "04831ad5-6d64-4f6f-8446-4849002dcba6",
+        "days": 8,
+        "combinations": 10,
+        "memory_before_inspect": {
+          "rss_bytes": 58388480,
+          "peak_rss_bytes": 58388480,
+          "private_bytes": 45105152
+        },
+        "recovery_inspection_seconds": 0.11389360018074512,
+        "memory_after_inspect": {
+          "rss_bytes": 60477440,
+          "peak_rss_bytes": 62779392,
+          "private_bytes": 46637056
+        },
+        "resumed_from_checkpoints": 407,
+        "resume_run_seconds": 2.8211063998751342,
+        "completed_inspection_seconds": 0.17991419974714518,
+        "export_seconds": 0.48835609992966056,
+        "export_bytes": 1050794,
+        "export_files": {
+          "attempts.jsonl": 128464,
+          "comparison.json": 1740,
+          "contexts.jsonl": 128688,
+          "daily-equity.jsonl": 68710,
+          "decisions.jsonl": 38170,
+          "events.jsonl": 267732,
+          "failures.jsonl": 0,
+          "financial-executions.jsonl": 54410,
+          "inferences.jsonl": 58670,
+          "inventory.json": 1918,
+          "manifest.json": 30985,
+          "metrics.json": 29557,
+          "predictions.jsonl": 38844,
+          "protections.jsonl": 5238,
+          "recoveries.jsonl": 0,
+          "risk-observations.jsonl": 92794,
+          "snapshots.jsonl": 68710,
+          "tools.jsonl": 36164
+        },
+        "checkpoints": 800,
+        "historical_records": 774,
+        "evidence_blobs": 312,
+        "checkpoint_payload_bytes": 2908946,
+        "max_checkpoint_bytes": 5199,
+        "integrity": "ok",
+        "foreign_key_errors": 0,
+        "status": "COMPLETED_SYNTHETIC",
+        "sqlite_bytes": 4870144,
+        "memory_final": {
+          "rss_bytes": 64212992,
+          "peak_rss_bytes": 65855488,
+          "private_bytes": 50466816
+        },
+        "resources_final": {
+          "C_free": 4760674304,
+          "D_free": 288137113600,
+          "available_ram": 5783359488
+        }
+      },
+      "total_run_seconds": 5.956240199971944,
+      "bytes_per_checkpoint": 6087.68
+    },
+    {
+      "first_process": {
+        "mode": "first",
+        "fixture": "medium",
+        "pid": 11752,
+        "provenance": "SYNTHETIC_TEST",
+        "resources_initial": {
+          "C_free": 4760674304,
+          "D_free": 288137097216,
+          "available_ram": 5807296512
+        },
+        "memory_initial": {
+          "rss_bytes": 33034240,
+          "peak_rss_bytes": 33034240,
+          "private_bytes": 24657920
+        },
+        "experiment_id": "cf80ca2d-9d1b-468a-907e-56dce4cc6785",
+        "days": 48,
+        "combinations": 10,
+        "first_run_seconds": 17.04939110018313,
+        "checkpoints": 2407,
+        "historical_records": 2937,
+        "evidence_blobs": 1059,
+        "checkpoint_payload_bytes": 8979376,
+        "max_checkpoint_bytes": 5212,
+        "integrity": "ok",
+        "foreign_key_errors": 0,
+        "status": "PARTIAL",
+        "sqlite_bytes": 15523840,
+        "memory_final": {
+          "rss_bytes": 63451136,
+          "peak_rss_bytes": 67706880,
+          "private_bytes": 49061888
+        },
+        "resources_final": {
+          "C_free": 4760473600,
+          "D_free": 288120492032,
+          "available_ram": 5795454976
+        }
+      },
+      "second_process": {
+        "mode": "resume",
+        "fixture": "medium",
+        "pid": 8980,
+        "provenance": "SYNTHETIC_TEST",
+        "resources_initial": {
+          "C_free": 4760473600,
+          "D_free": 288120479744,
+          "available_ram": 5816967168
+        },
+        "memory_initial": {
+          "rss_bytes": 33005568,
+          "peak_rss_bytes": 33005568,
+          "private_bytes": 24686592
+        },
+        "experiment_id": "cf80ca2d-9d1b-468a-907e-56dce4cc6785",
+        "days": 48,
+        "combinations": 10,
+        "memory_before_inspect": {
+          "rss_bytes": 58224640,
+          "peak_rss_bytes": 58224640,
+          "private_bytes": 44851200
+        },
+        "recovery_inspection_seconds": 0.38691100012511015,
+        "memory_after_inspect": {
+          "rss_bytes": 60502016,
+          "peak_rss_bytes": 63045632,
+          "private_bytes": 46219264
+        },
+        "resumed_from_checkpoints": 2407,
+        "resume_run_seconds": 14.825359100010246,
+        "completed_inspection_seconds": 0.6875788001343608,
+        "export_seconds": 1.6389119001105428,
+        "export_bytes": 6123989,
+        "export_files": {
+          "attempts.jsonl": 770784,
+          "comparison.json": 1767,
+          "contexts.jsonl": 751834,
+          "daily-equity.jsonl": 396604,
+          "decisions.jsonl": 227974,
+          "events.jsonl": 1614633,
+          "failures.jsonl": 0,
+          "financial-executions.jsonl": 421842,
+          "inferences.jsonl": 344583,
+          "inventory.json": 1928,
+          "manifest.json": 30987,
+          "metrics.json": 67318,
+          "predictions.jsonl": 233113,
+          "protections.jsonl": 55988,
+          "recoveries.jsonl": 0,
+          "risk-observations.jsonl": 594210,
+          "snapshots.jsonl": 396604,
+          "tools.jsonl": 213820
+        },
+        "checkpoints": 4800,
+        "historical_records": 4750,
+        "evidence_blobs": 1872,
+        "checkpoint_payload_bytes": 16831654,
+        "max_checkpoint_bytes": 5212,
+        "integrity": "ok",
+        "foreign_key_errors": 0,
+        "status": "COMPLETED_SYNTHETIC",
+        "sqlite_bytes": 28192768,
+        "memory_final": {
+          "rss_bytes": 64147456,
+          "peak_rss_bytes": 66887680,
+          "private_bytes": 50061312
+        },
+        "resources_final": {
+          "C_free": 4760276992,
+          "D_free": 288100077568,
+          "available_ram": 5772169216
+        }
+      },
+      "total_run_seconds": 31.874750200193375,
+      "bytes_per_checkpoint": 5873.493333333333
+    },
+    {
+      "first_process": {
+        "mode": "first",
+        "fixture": "long",
+        "pid": 3716,
+        "provenance": "SYNTHETIC_TEST",
+        "resources_initial": {
+          "C_free": 4760276992,
+          "D_free": 288100069376,
+          "available_ram": 5797412864
+        },
+        "memory_initial": {
+          "rss_bytes": 33095680,
+          "peak_rss_bytes": 33095680,
+          "private_bytes": 24887296
+        },
+        "experiment_id": "61a0b43b-92f3-4230-b47d-3c657c2e1267",
+        "days": 486,
+        "combinations": 10,
+        "first_run_seconds": 180.12152529973537,
+        "checkpoints": 24307,
+        "historical_records": 29353,
+        "evidence_blobs": 10695,
+        "checkpoint_payload_bytes": 89826167,
+        "max_checkpoint_bytes": 5228,
+        "integrity": "ok",
+        "foreign_key_errors": 0,
+        "status": "PARTIAL",
+        "sqlite_bytes": 154705920,
+        "memory_final": {
+          "rss_bytes": 65748992,
+          "peak_rss_bytes": 71962624,
+          "private_bytes": 50913280
+        },
+        "resources_final": {
+          "C_free": 4759121920,
+          "D_free": 287949496320,
+          "available_ram": 5766672384
+        }
+      },
+      "second_process": {
+        "mode": "resume",
+        "fixture": "long",
+        "pid": 26468,
+        "provenance": "SYNTHETIC_TEST",
+        "resources_initial": {
+          "C_free": 4759121920,
+          "D_free": 287949492224,
+          "available_ram": 5793951744
+        },
+        "memory_initial": {
+          "rss_bytes": 33185792,
+          "peak_rss_bytes": 33185792,
+          "private_bytes": 24788992
+        },
+        "experiment_id": "61a0b43b-92f3-4230-b47d-3c657c2e1267",
+        "days": 486,
+        "combinations": 10,
+        "memory_before_inspect": {
+          "rss_bytes": 59727872,
+          "peak_rss_bytes": 59727872,
+          "private_bytes": 45920256
+        },
+        "recovery_inspection_seconds": 3.2908159997314215,
+        "memory_after_inspect": {
+          "rss_bytes": 61923328,
+          "peak_rss_bytes": 65609728,
+          "private_bytes": 47714304
+        },
+        "resumed_from_checkpoints": 24307,
+        "resume_run_seconds": 206.4161422001198,
+        "completed_inspection_seconds": 19.18946689972654,
+        "export_seconds": 50.50119630014524,
+        "export_bytes": 61004747,
+        "export_files": {
+          "attempts.jsonl": 7804188,
+          "comparison.json": 1785,
+          "contexts.jsonl": 7543762,
+          "daily-equity.jsonl": 3979062,
+          "decisions.jsonl": 2306612,
+          "events.jsonl": 16443774,
+          "failures.jsonl": 0,
+          "financial-executions.jsonl": 4080574,
+          "inferences.jsonl": 3464028,
+          "inventory.json": 1941,
+          "manifest.json": 30986,
+          "metrics.json": 460320,
+          "predictions.jsonl": 2360953,
+          "protections.jsonl": 532324,
+          "recoveries.jsonl": 0,
+          "risk-observations.jsonl": 5861622,
+          "snapshots.jsonl": 3979062,
+          "tools.jsonl": 2153754
+        },
+        "checkpoints": 48600,
+        "historical_records": 47696,
+        "evidence_blobs": 18954,
+        "checkpoint_payload_bytes": 168974570,
+        "max_checkpoint_bytes": 5228,
+        "integrity": "ok",
+        "foreign_key_errors": 0,
+        "status": "COMPLETED_SYNTHETIC",
+        "sqlite_bytes": 283377664,
+        "memory_final": {
+          "rss_bytes": 65753088,
+          "peak_rss_bytes": 70832128,
+          "private_bytes": 51519488
+        },
+        "resources_final": {
+          "C_free": 4758396928,
+          "D_free": 287755038720,
+          "available_ram": 5556436992
+        }
+      },
+      "total_run_seconds": 386.53766749985516,
+      "bytes_per_checkpoint": 5830.816131687243
+    }
+  ],
+  "growth": {
+    "day_ratio": 60.75,
+    "database_ratio": 58.18671152228764,
+    "record_ratio": 61.622739018087856,
+    "payload_ratio": 58.08790194111544,
+    "peak_rss_ratio": 1.0755691006344072
+  },
+  "resources_final": {
+    "C_free": 4758396928,
+    "D_free": 287755030528,
+    "available_ram": 5606846464
+  },
+  "scope": "Development measurement before final validation-only guards and removal of passive inference markers; not final-source performance"
+}

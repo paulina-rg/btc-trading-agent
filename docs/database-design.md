@@ -1,5 +1,13 @@
 # Persistencia SQLite — Prompt 008
 
+## 017.A.1 - correcciones para revision externa
+
+Esquema experimental 2 (application_id 170101): identity, journal compacto, blobs por hash, records append-only con ordinals y hashes, failures y recoveries inmutables. Indices por combinacion/cabeza, stream y fecha/checkpoint; FK de registros a su checkpoint. Una transaccion confirma datos financieros y observacion posterior; lease OS excluye escritores. Inspeccion y exportacion leen incrementalmente. Schema 1 preservado y rechazado explicitamente; ninguna tabla o migracion operativa cambia. [Informe](replay-017a.1-review.md).
+
+## 017.A - persistencia experimental separada
+
+data/experiments/<uuid>/replay.sqlite3 usa application_id 170001 y esquema propio version 1: identity, journal y failures. Checkpoints de fase unicos e inmutables, hash encadenado, transacciones FULL/BEGIN IMMEDIATE y lease OS entre procesos. No hay migracion operativa nueva ni cambio de tablas/ledger previos. La base operativa solo se verifica en modo lectura. [Recuperacion](replay.md).
+
 ## Continuación 015.B.1
 
 La referencia diaria se guarda con snapshot histórico reconstruido desde los

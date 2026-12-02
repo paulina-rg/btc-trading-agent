@@ -1,5 +1,13 @@
 # Motor determinista de riesgo — Prompt 013
 
+## 017.A.1 - correcciones para revision externa
+
+No cambian wrappers ni helpers matematicos compartidos respecto a 017.A. La frontera historica valida proteccion antes de consumirla, control, referencia, bloqueo y exposicion antes del fill, y actualiza el bloqueo inmediatamente despues. BUY rechaza de antemano una infraccion causada por costos; SELL/proteccion permitidos conservan su fill aunque costos activen bloqueo. Contratos tipados sustituyen SimpleNamespace en la entrada financiera nativa. [Equivalencia y regresiones](replay-017a.1-review.md).
+
+## 017.A - matematicas compartidas, autorizacion separada
+
+La frontera historica comparte diagnostic_plan y diagnostic_protection; _plan y validate_protection conservan sus contratos y modelos por defecto. Se adaptaron exclusivamente los constructores internos de resultados, sin cambiar las formulas o risk-v1. NativePlanInput representa acciones nativas, sin fabricar una respuesta LLM. Los planes conservan diagnostic_only=true; no se otorga operational_authorization a diagnosticos anteriores. Observaciones historicas: apertura, nivel protector modelado antes del fill y cierre posterior; bloqueos previos persisten. [Detalles](replay.md).
+
 ## 015.B — procedencia operativa verificada
 
 Se añade un scope interno acotado a la transacción Live Paper para validar las observaciones exactas verificadas por el broker. Fuera de ese scope, assess y observación diagnósticos continúan rechazando MEXC_TICKER. No cambian política, sizing, costos, protección o campos de autorización diagnósticos. [Diseño y regresiones](agent-live-paper.md).

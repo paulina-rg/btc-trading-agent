@@ -1,5 +1,21 @@
 # Arquitectura objetivo
 
+## 017.A.2 — frontera sintética aprobada
+
+ADR-019 aprobada externamente para el motor sintético y sus correcciones
+financieras, checkpoints compactos, recuperación y trazabilidad. La consolidación
+conserva todos los bytes funcionales del ZIP 017.A.1 aprobado: no cambia Live Paper,
+riesgo, modelos, migraciones ni frontend. La aprobación no habilita datasets reales
+o TE. [Alcance y verificación reducida](replay-017a.2-review.md).
+
+## 017.A.1 - correcciones para revision externa
+
+La frontera historica mantiene ledger propio y comparte funciones puras; no reutiliza integramente PaperBroker. NativeContext valida contratos financieros tipados; el commit verifica predecesor persistido, dataset, cartera, decision, precio, costos, proteccion y observacion posterior. Persistencia compacta por streams/objetos, sin listas acumulativas por checkpoint. Operacion Live Paper y migraciones intactas. [Detalle](replay-017a.1-review.md).
+
+## 017.A - frontera historica aislada
+
+app/replay separa proveedor causal, estrategias/predicciones controladas, autorizacion historica, diario SQLite propio y evaluadores. Comparte reference_action, _plan y movement sin modificar broker Live Paper o sus autorizaciones. ReplayIdentity incorpora LINEAR_REFERENCE sin ampliar el enum operativo o el esquema SQLite. [Diseno y limitaciones](replay.md).
+
 ## Consolidación 016.2 — Arquitectura de dashboard aprobada
 
 ADR-018 aprobada externamente para React/TypeScript modular, cinco vistas, contratos
