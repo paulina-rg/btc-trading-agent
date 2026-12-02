@@ -1,5 +1,41 @@
 # Seguridad local — Prompt 012
 
+## Consolidación 016.2 — Seguridad del dashboard aprobada
+
+ADR-018 aprobada externamente solo para Live Paper virtual. Se conservan cookie HttpOnly/
+SameSite Strict, CSRF en memoria, autenticación administrativa y revocación, limpieza de
+finanzas ante 401, descarte de respuestas de otra sesión y verificación al recuperar foco/
+visibilidad. Backend loopback, Host/Origin aprobados y proxy Vite allowlist permanecen.
+/api/v1/llm/propose y /api/v1/llm/diagnostic/propose están fuera del proxy frontend.
+Sin secretos/tokens en almacenamiento persistente. Una lectura financiera no confirma
+un control incierto; generación mayor no resuelve por sí sola un incidente posterior.
+STOP permanece con stale/unknown/preparación y sesión verificada, salvo STOP pendiente.
+Cancelar fetch, logout o cerrar pestaña no detiene necesariamente trabajo remoto.
+Carreras de transporte y recuperación integral permanecen dentro del alcance futuro 018;
+no se certifica ordenamiento distribuido global de solicitudes todavía no admitidas.
+
+[Informe de consolidación](dashboard-016.2-review.md). Las entradas siguientes conservan antecedentes históricos; sus estados pendientes no sustituyen esta aprobación.
+
+
+## 016.1 — Incertidumbre administrativa y límites de sesión
+
+Cada POST y lectura captura identidad, ámbito de sesión y secuencia causal al iniciar.
+Una respuesta antigua, incluso con generación superior, no resuelve un control posterior
+sin confirmar. Logout/401 limpian el coordinador y abortan solicitudes; sus respuestas no
+pueden incorporarse a otra sesión. La revalidación temporal de la misma sesión conserva
+la incertidumbre aunque se desmonte AppShell. CSRF permanece exclusivamente en memoria.
+La reconciliación explícita revalida auth/session y consulta agent/status; no es polling
+ni reintento de POST. Una lectura fallida no impide STOP manual con sesión verificada.
+El aviso global distingue observación e incertidumbre. Abortar fetch no cancela trabajo
+remoto; solo STOP confirmado utiliza la garantía existente de generaciones. Backend,
+Origin/Host/CSRF, cookies, gateway y plazos permanecen intactos. [Informe](dashboard-016.1-review.md).
+
+
+## 016 — Sesión compartida y polling pasivo
+
+Los nuevos GET /dashboard, /dashboard/decisions/{id} y /dashboard/history/{resource} omiten renew_admin_activity. Mantienen SensitiveBoundary, Host local, autenticación previa, verificación final y headers de seguridad; AUTH_ENABLED=false bloquea con 503. Las rutas anteriores conservan semántica. HTTP 401 elimina sesión/CSRF y desmonta datos financieros, abortando consultas e invalidando respuestas tardías. No hay almacenamiento persistente o secretos VITE. Proxy Vite explícito excluye ambos gateways LLM. [Diseño, amenazas cubiertas y pruebas](dashboard.md).
+
+
 ## Consolidación 015.B.3 — ADR-017 aprobada externamente
 
 ADR-017 aprobada externamente solo para composición local Live Paper y ejecución virtual. Autoridad ligada a procedencia, recursos, generación, sesión y transacción de riesgo; las etiquetas o indicadores diagnósticos no conceden permisos. No se cambia autenticación, secretos, políticas o gateway. La consolidación no inicia servicios o conexiones reales; se mantiene STOPPED. No se autoriza despliegue público ni dinero real.

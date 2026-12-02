@@ -1,5 +1,24 @@
 # Evaluación prevista
 
+## Consolidación 016.2 — ADR-018 no autoriza evaluación histórica
+
+Dashboard Live Paper aprobado para observar evidencia, no para evaluar estrategias.
+La aprobación conserva un único ciclo real previo HOLD_CASH/NO_ORDER y no permite
+repetirlo. No se ejecutan Historical Replay, TE o inferencias operativas en 016.2.
+Pendientes: protocolo definitivo de replay; TE fuera de muestra; comparación LSTM_REFERENCE,
+LLM_AGENT y BUY_AND_HOLD; escenarios OFFICIAL/SENSITIVITY; valoración o liquidación final;
+OHLC durante apertura; rentabilidad y drawdown; valor añadido del LLM; 20 ciclos válidos;
+nueve escenarios de fallo; entrega. Bloqueos continúan sin excepciones protectoras.
+016 se completa con el commit autorizado; 017 requiere nueva autorización, 018/019 pendientes.
+
+[Informe de consolidación](dashboard-016.2-review.md). Las entradas siguientes conservan antecedentes históricos; sus estados pendientes no sustituyen esta aprobación.
+
+
+## 016 — Visualización sin evaluación
+
+Dashboard visualiza evidencia existente y pruebas CONTROLLED_015A. No inicia Historical Replay, backtesting, comparación de estrategias, TE o nuevos ciclos reales. PnL y curvas controladas prueban lectura/presentación, no rentabilidad ni mérito académico. Los pendientes de diseño de 017 se conservan, sin aprobación automática. [Límites y procedencia](dashboard-016-review.md).
+
+
 ## Consolidación 015.B.3 — ADR-017 aprobada externamente
 
 Se acepta el ciclo real de 015.B.1 como evidencia funcional: LSTM 7 ms, retorno predicho +0.0647989145363681%, Qwen3 HOLD_CASH, NO_ORDER y riesgo NOT_APPLICABLE. Gateway interno, no HTTP al gateway. Recuperación en otro Python con TestClient, sin segundo TCP. Sin BTC, monitor real NO_POSITION, sin venta protectora real. START corregido y posiciones/protección se comprobaron offline. Se mantienen todos los pendientes académicos; sin TE/backtesting, comparación de rentabilidad o nuevos ciclos en esta consolidación.

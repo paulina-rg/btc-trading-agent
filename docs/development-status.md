@@ -1,5 +1,42 @@
 # Estado de desarrollo
 
+## Consolidación 016.2 — ADR-018 aprobada externamente
+
+016/016.1 aprobadas externamente para dashboard autenticado exclusivamente Live Paper
+virtual. 016 se completa al registrar el único commit local autorizado de 016.2.
+Sin nuevas funcionalidades, cambios de pruebas, dependencias o ciclos reales.
+
+| Etapa | Estado vigente |
+| --- | --- |
+| 016 Dashboard | Aprobada; completada con el commit de consolidación 016.2 |
+| 017 Historical Replay/evaluación | Siguiente etapa pendiente de autorización; no iniciada |
+| 018 Pruebas integrales/fallos/recuperación | Pendiente |
+| 019 Entrega final | Pendiente |
+
+Revisión independiente comunicada de 016.1: 60 pruebas distintas, Linux/Python 3.13.5,
+Node 22.16.0, sin instalar paquetes ni modificar fuentes. No repitió full de 1699, frontend de 47,
+build o CDP completos ni inspeccionó la base privada. Las verificaciones Windows actuales
+y la evidencia anterior se distinguen en el informe; no se atribuyen a esa revisión.
+
+[Informe de consolidación](dashboard-016.2-review.md). Las entradas siguientes conservan antecedentes históricos; sus estados pendientes no sustituyen esta aprobación.
+
+
+## 016.1 — Corrección administrativa bajo revisión externa
+
+Se conserva el diseño de 016 considerado satisfactorio por la revisión independiente
+comunicada. La corrección limita cambios a causalidad, incertidumbre persistente,
+disponibilidad diferenciada y STOP global. Backend y cartera se conservan byte por byte.
+Ver [informe 016.1](dashboard-016.1-review.md) y evidencias dashboard-016.1. ADR-018 continúa
+pendiente de revisión externa; no se aprueba automáticamente ni se inicia 017.
+Los resultados independientes comunicados (164 pruebas distintas, Linux/Python 3.13.5,
+Node 22.16.0) corresponden a 016; no sustituyen las verificaciones Windows de esta entrega.
+
+
+## 016 — Implementación bajo revisión externa
+
+Dashboard autorizado e implementado para revisión: cinco vistas, proyección persistida, sesiones compartidas, polling pasivo, gráficas SVG, controles autenticados y preparación concurrente. Resultados y limitaciones de verificaciones en [informe 016](dashboard-016-review.md). ADR-018 pendiente; no se aprueba automáticamente. Sin nuevas dependencias o ciclos reales, TE, backtesting, commit/push o inicio de 017. La cartera debe conservar su hash y STOPPED. Las entradas siguientes son antecedentes históricos.
+
+
 ## Consolidación 015.B.3 — ADR-017 aprobada externamente
 
 015.A consolidada. 015.B aprobada externamente y consolidada bajo ADR-017. 015 se considera completada al materializar el único commit local autorizado de esta consolidación. 016 siguiente etapa pendiente de autorización; no se inicia. Se conserva cartera STOPPED, 50000 USDT virtuales, BTC 0, un ciclo real COMPLETED / NO_ORDER y cero órdenes. Esta etapa solo actualiza documentos/evidencia y verifica offline, sin cambiar código o repetir operación real.

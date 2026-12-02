@@ -1,0 +1,68 @@
+{
+  "stage": "016.1",
+  "verification_artifact": "dashboard-016.1-verification-20261202T005826.json",
+  "native_summary": [
+    "ℹ tests 47",
+    "ℹ suites 0",
+    "ℹ pass 47",
+    "ℹ fail 0",
+    "ℹ cancelled 0",
+    "ℹ skipped 0",
+    "ℹ todo 0",
+    "ℹ duration_ms 851.0174"
+  ],
+  "original_tests": 25,
+  "new_tests": 22,
+  "total": 47,
+  "frontend_checks": [
+    {
+      "name": "frontend-typecheck",
+      "exit_code": 0,
+      "seconds": 2.305,
+      "resources_before": {
+        "C:/": 5249650688,
+        "D:/": 290031579136
+      },
+      "summary": [],
+      "local_log": ".cache\\dashboard-016.1-verification-20261202T005826\\frontend-typecheck.txt"
+    },
+    {
+      "name": "frontend-lint",
+      "exit_code": 0,
+      "seconds": 5.507,
+      "resources_before": {
+        "C:/": 5249675264,
+        "D:/": 290029666304
+      },
+      "summary": [],
+      "local_log": ".cache\\dashboard-016.1-verification-20261202T005826\\frontend-lint.txt"
+    },
+    {
+      "name": "frontend-build",
+      "exit_code": 0,
+      "seconds": 3.121,
+      "resources_before": {
+        "C:/": 5249609728,
+        "D:/": 290018865152
+      },
+      "summary": [],
+      "local_log": ".cache\\dashboard-016.1-verification-20261202T005826\\frontend-build.txt"
+    },
+    {
+      "name": "frontend-tests",
+      "exit_code": 0,
+      "seconds": 0.921,
+      "resources_before": {
+        "C:/": 5249609728,
+        "D:/": 290015842304
+      },
+      "summary": [
+        "✔ View changes preserve warning and pending request identities (0.093ms)",
+        "✔ Failed read keeps persistent warning and safety controls (0.0661ms)"
+      ],
+      "local_log": ".cache\\dashboard-016.1-verification-20261202T005826\\frontend-tests.txt"
+    }
+  ],
+  "browser_scenarios": "A-H; 15 checks, 11 screenshots; see browser evidence",
+  "secrets_scope": "Memory-only controlled credentials, storage empty, no login screenshots; bounded Vite allowlist; known-environment-secret scan and exclusions at packaging."
+}

@@ -9,7 +9,7 @@ export default defineConfig({
     allowedHosts: ['localhost'],
     headers: { 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'no-referrer', 'X-Frame-Options': 'DENY' },
     proxy: {
-      '^/api/v1/(health|auth/(login|session|logout))$': {
+      '^/api/v1/(health|auth/(login|session|logout)|dashboard(?:/decisions/[a-fA-F0-9-]{36}|/history/(decisions|orders|equity|events))?|agent/(status|start|pause|stop)|market/snapshot|portfolio|decisions|orders|equity|events)(?:\\?.*)?$': {
         target: 'http://127.0.0.1:8000', changeOrigin: false,
       },
     },

@@ -1,5 +1,48 @@
 # Decisiones
 
+## ADR-018 — Dashboard autenticado y proyección persistida pasiva (016)
+
+**Estado: aprobada externamente por la responsable en Prompt 016.2.**
+Alcance: dashboard financiero autenticado exclusivamente Live Paper virtual, incluidas
+las correcciones de causalidad/uncertidumbre de 016.1. ZIP aprobado de 606 entradas, SHA-256
+`8d191d68139654321cbff455ff3591961449cf596a84d34639f347ed68269085`.
+Revisión independiente comunicada: 60 pruebas distintas, sin repetir íntegros full/build/
+CDP ni inspeccionar base privada. Sin cambios de código/pruebas/políticas en 016.2.
+La garantía de generaciones cubre trabajo admitido; no acredita ordenamiento distribuido
+global de solicitudes aún no admitidas. 016 completada con el único commit local autorizado;
+017 siguiente etapa sin autorización, 018/019 pendientes. ADR-017 y anteriores conservados.
+[Consolidación, resultados y límites](dashboard-016.2-review.md).
+
+Antecedente 016/016.1 (se conserva su contexto histórico):
+Actualización 016.1 para revisión: el diseño visual de 016 fue considerado satisfactorio
+por revisión independiente comunicada. La corrección administrativa distingue última
+observación e incertidumbre posterior; una generación mayor no la elimina por sí sola.
+STOP global y local usan una autoridad por sesión, disponible ante fallo financiero o
+control incierto, salvo STOP pendiente. Lecturas causales y STOP confirmado permiten
+reconciliar conforme a garantías existentes, sin modificar backend. Las lecturas no
+prueban que una preparación remota ya terminó. [Informe 016.1](dashboard-016.1-review.md).
+En la entrega 016.1 ADR-018 permanecía pendiente; esa condición quedó superada por la aprobación expresa de 016.2.
+
+Contexto: Prompt 016 autoriza una interfaz financiera definitiva sobre Live Paper
+aprobado, conservando la cartera y todas las políticas/artefactos congelados.
+Decisión aprobada: React modular con sesión compartida, navegación interna,
+SVG nativo, decodificación de API desde unknown, polling cancelable 5 s/2 s y
+controles correlacionados por sesión, solicitud, intención y generación. El backend agrega GET
+/dashboard, /dashboard/decisions/{id} y /dashboard/history/{resource}, de lectura consistente y sin renovar
+actividad de sesión. Las rutas anteriores y su semántica se conservan.
+
+Justificación: recuperar evidencia tras reiniciar, evitar asociación por simple
+recencia entre predicción/decisión y permitir expiración de una sesión inactiva
+pese al polling. Una FK ausente solo admite referencia exacta del contexto
+persistido del mismo run/cartera y comparación completa; se expone su procedencia.
+Consecuencias: lecturas breves sin dependencias externas o mutación, históricos
+paginados cronológicamente, datos faltantes explícitos, sin autorización financiera
+en React. Las pruebas/capturas controladas no son operación real ni evaluación.
+No instala paquetes, modifica política/modelos, repite el ciclo real, inicia 017,
+aprueba evaluación o declara completado el proyecto. [Diseño](dashboard.md),
+[informe y límites](dashboard-016-review.md). Antecedentes siguientes conservados.
+
+
 ## Consolidación 015.B.3 — ADR-017 aprobada externamente
 
 ADR-017 aprobada externamente por autorización expresa de Prompt 015.B.3 tras revisión satisfactoria de 015.B.2. Incluye las cinco correcciones acumuladas y la integración operativa exclusivamente Paper con datos públicos e inferencias auténticas. No modifica ADR-014/015/016, sus alcances, políticas, perfiles o indicadores diagnósticos históricos. No autoriza dinero real, evaluación TE, dashboard o nuevos ciclos en esta consolidación.

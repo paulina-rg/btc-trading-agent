@@ -1,5 +1,26 @@
 # Requisitos reportados
 
+## Consolidación 016.2 — Aprobación técnica acotada de interfaz
+
+ADR-018 aprobada externamente: cinco vistas, datos financieros persistidos, Decimal y
+porcentajes correctos, UTC, procedencia, paginación, vacíos, stale, historiales de señales
+y salidas protectoras, configuración financiera de solo lectura y riesgo efectivo.
+Contratos tipados y validación de respuestas, sesión compartida, controles globales y
+persistencia de incertidumbre satisfacen el alcance técnico de 016/016.1. No conceden
+puntaje ni cumplimiento académico integral. La predicción sin FK solo se recupera por
+CONTEXT_PREPARED del mismo ciclo/cartera con vínculos verificados; no por última recencia.
+Siguen pendientes protocolo de replay, TE, comparación LSTM_REFERENCE/LLM_AGENT/
+BUY_AND_HOLD, OFFICIAL/SENSITIVITY, convención final, OHLC de apertura, rentabilidad,
+drawdown, valor añadido del LLM, 20 ciclos válidos, nueve fallos y entrega final.
+
+[Informe de consolidación](dashboard-016.2-review.md). Las entradas siguientes conservan antecedentes históricos; sus estados pendientes no sustituyen esta aprobación.
+
+
+## 016 — Implementación de interfaz
+
+Las vistas cubren observación financiera, mercado/predicción, decisiones, ejecuciones/riesgo y sistema/eventos mediante contratos backend reales. No sustituyen evaluación ni acreditan rentabilidad o ciclos académicos. Se distingue NO_ORDER de ejecución, dato ausente de cero y observación de inferencia/valoración. [Diseño y alcance verificable](dashboard.md), [pruebas y pendientes](dashboard-016-review.md). ADR-018 pendiente.
+
+
 ## Consolidación 015.B.3 — ADR-017 aprobada externamente
 
 La integración Live Paper de ADR-017 queda aprobada externamente: datos públicos, pronóstico original, propuesta local, riesgo, simulación, control, persistencia y consulta autenticada. El ciclo funcional real conserva HOLD_CASH y no acredita veinte ciclos, nueve escenarios integrales, rentabilidad o todos los requisitos académicos. La aceptación técnica no concede puntos ni sustituye evaluación TE/comparativa o entrega final.

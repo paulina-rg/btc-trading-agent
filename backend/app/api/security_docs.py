@@ -226,6 +226,39 @@ def install_security_openapi(application):
                             ("offset", 0, 10000, 0),
                         )
                     ]
+        for path in (
+            "/dashboard",
+            "/dashboard/decisions/{decision_id}",
+            "/dashboard/history/{resource}",
+        ):
+            operation = schema["paths"][prefix + path]["get"]
+            operation["security"] = [{COOKIE_SCHEME: []}]
+            operation["description"] = (
+                "Passive persisted evidence only. Does not renew idle activity; "
+                "no network, inference or financial mutations. "
+                "Exact financial decimals are strings."
+            )
+            for status in (401, 403, 422, 503):
+                operation["responses"][str(status)] = {"description": common[status]}
+            if path.endswith("{resource}"):
+                operation.setdefault("parameters", []).extend(
+                    [
+                        {
+                            "name": name,
+                            "in": "query",
+                            "schema": {
+                                "type": "integer",
+                                "minimum": low,
+                                "maximum": high,
+                                "default": default,
+                            },
+                        }
+                        for name, low, high, default in (
+                            ("limit", 1, 100, 50),
+                            ("offset", 0, 10000, 0),
+                        )
+                    ]
+                )
         application.openapi_schema = schema
         return schema
 

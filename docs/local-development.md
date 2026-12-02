@@ -1,5 +1,25 @@
 # Desarrollo local
 
+## Consolidación 016.2 — Verificación sin activar la composición operativa
+
+ADR-018 aprobada externamente; se conservan los comandos deliberados documentados en
+[dashboard](dashboard.md). En 016.2 no se ejecuta start-live-paper-backend.ps1, LiveDatabase,
+MEXC, Ollama ni otro ciclo contra la cartera privada. Python 3.12.10 de .venv y npm.cmd
+existentes, sin instalaciones; temporales y SQLite aislado en D:, C mínimo 4 GiB.
+Se repiten full de 1699, seis bloques -O, frontend de 47/typecheck/lint/build, Ruff/pip/Alembic y
+congelados. Los recorridos CDP previos se conservan por igualdad de fuentes, pruebas y
+capturas con el ZIP aprobado; no se vuelven a declarar como ejecución nueva.
+La utilidad existente scripts/verify-llm-git-reproducibility.py certifica una copia aislada
+del índice bajo .cache en D:, sin iniciar Ollama ni modificar el índice. No realizar push.
+
+[Informe de consolidación](dashboard-016.2-review.md). Las entradas siguientes conservan antecedentes históricos; sus estados pendientes no sustituyen esta aprobación.
+
+
+## 016 — Inicio completo y pruebas controladas
+
+Sin instalar paquetes: Ollama mediante scripts/start-ollama.ps1, backend deliberado mediante scripts/start-live-paper-backend.ps1, frontend con npm.cmd run dev en frontend. El launcher nuevo usa create_live_app --factory, loopback, un worker, sin reload/proxy headers/access logs, y solicita secretos de forma segura. Arranca STOPPED; START es una acción humana autenticada. No se ejecuta este launcher operativo durante 016. [Comandos, cierre y reproducción controlada](dashboard.md). El launcher diagnóstico 012 permanece intacto.
+
+
 ## Consolidación 015.B.3 — ADR-017 aprobada externamente
 
 Consolidación aprobada de 015.B: la composición específica y verificaciones habilitan Live Paper sin alterar flags diagnósticos históricos. La línea base administrativa usa START con renovación, cookie/CSRF y modelo local previamente gestionado por mecanismos aprobados. En 015.B.3 no se inicia ningún servicio ni se repite el ciclo. Siguiente etapa 016 pendiente de autorización; no hay cambios de frontend, proxy, dependencias o configuración global.

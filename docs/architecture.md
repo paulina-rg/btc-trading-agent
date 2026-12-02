@@ -1,5 +1,37 @@
 # Arquitectura objetivo
 
+## Consolidación 016.2 — Arquitectura de dashboard aprobada
+
+ADR-018 aprobada externamente para React/TypeScript modular, cinco vistas, contratos
+validados, proyección SQLite persistida pasiva y coordinador administrativo por sesión.
+SVG sin dependencias nuevas, identidad oscura/dorada y diseño responsivo. El backend
+permanece modular en el monorepositorio y conserva riesgo/broker como autoridades.
+SessionManager posee ControlCoordinator; ControlState distingue observación, generación,
+solicitud, ámbito, intención, incidentes y tickets causales. Las vistas y encabezado se
+suscriben a la misma autoridad y deduplican controles equivalentes. Código y pruebas
+permanecen idénticos al ZIP 016.1 aprobado en el directorio de trabajo.
+No se certifica ordenamiento global de solicitudes todavía no admitidas por el servidor;
+la generación invalida trabajo ya admitido bajo una generación anterior.
+
+[Informe de consolidación](dashboard-016.2-review.md). Las entradas siguientes conservan antecedentes históricos; sus estados pendientes no sustituyen esta aprobación.
+
+
+## 016.1 — Coordinador administrativo por sesión
+
+SessionManager posee un único ControlCoordinator que sobrevive al cambio de vista y
+al desmontaje temporal de AppShell durante revalidación. ControlState separa última
+observación, generación, identificadores, secuencias de intención, pendientes e incidentes.
+Las lecturas tienen tickets inmutables desde su inicio; las vistas solo se suscriben.
+El encabezado y Resumen comparten STOP y bloqueo síncrono contra duplicados. Los efectos
+HTTP pertenecen al coordinador, no a componentes desmontables. No hay nueva autoridad
+administrativa ni cambios del backend. [Modelo y evidencia](dashboard-016.1-review.md).
+
+
+## 016 — UI y proyección pasiva
+
+AppShell y proveedor único de sesión separan autenticación, API tipada validada, polling, controles y vistas. Un módulo backend dashboard construye una lectura SQLite consistente y acotada; no inicia dependencias ni modifica riesgo/broker. Tres formas de lectura GET nuevas, autenticadas y sin renovación de inactividad. [Arquitectura detallada](dashboard.md). ADR-018 pendiente de revisión externa.
+
+
 ## Consolidación 015.B.3 — ADR-017 aprobada externamente
 
 ADR-017 aprobada externamente para la composición operativa Live Paper: cliente público compartido y restricciones, datos/tiempo/recibos verificados, LSTM original y Qwen3 local, herramientas de lectura, riesgo/Paper Broker, persistencia y API autenticada. Se preserva monorepositorio modular y todos los bytes funcionales del ZIP aprobado. No se amplía el backend normal, el proxy Vite ni la exposición del gateway a React.

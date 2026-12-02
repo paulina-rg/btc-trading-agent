@@ -1,5 +1,24 @@
 # BTCUSDT AI Trading Agent
 
+## Consolidación 016.2 — ADR-018 aprobada externamente
+
+La responsable aprueba ADR-018 tras revisión independiente satisfactoria de 016.1 para
+el dashboard financiero autenticado, exclusivamente Live Paper virtual. Cinco vistas:
+Resumen financiero, Mercado y predicción, Inteligencia y decisiones, Operaciones y riesgo,
+Sistema y eventos. Incluye lectura persistida, contratos tipados, autenticación compartida,
+SVG responsivo y controles administrativos globales con causalidad e incertidumbre explícitas.
+016 se completa con el único commit local autorizado de esta consolidación. 017 es la
+siguiente etapa pendiente de autorización; 018 y 019 pendientes. El proyecto no está finalizado.
+No se repite el ciclo operativo ni se cambia código, pruebas, políticas o cartera.
+[Dashboard](docs/dashboard.md) · [Aprobación, verificaciones y límites](docs/dashboard-016.2-review.md).
+Las entradas siguientes conservan antecedentes históricos.
+
+
+## 016 — Dashboard financiero para revisión externa
+
+Implementación autorizada por Prompt 016: cinco vistas React/TypeScript, autenticación compartida, lectura persistida pasiva y controles START/PAUSE/STOP. Exclusivamente dinero virtual; ADR-018 pendiente, sin iniciar 017. No se repite el ciclo real ni se modifica la cartera. [Dashboard](docs/dashboard.md) · [Informe y evidencia](docs/dashboard-016-review.md). Los apartados anteriores de etapas previas conservan su contexto histórico.
+
+
 ## Consolidación 015.B.3 — ADR-017 aprobada externamente
 
 ADR-017 aprobada externamente para integración Live Paper exclusivamente virtual. 015.A consolidada; 015.B aprobada y consolidada; 015 se completa al registrar el commit local de esta consolidación. 016 es siguiente etapa pendiente de autorización. Código/pruebas/configuraciones conservan los bytes del ZIP 015.B.2 aprobado. No se repite el ciclo real ni se inicia servicio. El proyecto y su evaluación académica no se declaran completados.

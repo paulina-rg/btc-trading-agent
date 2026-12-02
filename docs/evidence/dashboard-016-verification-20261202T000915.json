@@ -1,0 +1,712 @@
+{
+  "stage": "016",
+  "kind": "OFFLINE_VERIFICATION",
+  "started_at": "2026-12-02T00:09:15.193807+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "checks": [
+    {
+      "name": "pytest-full",
+      "exit_code": 0,
+      "seconds": 371.307,
+      "resources_before": {
+        "C:/": 5280620544,
+        "D:/": 291425034240
+      },
+      "summary": [
+        "============================== warnings summary ===============================",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "1699 passed, 5 warnings in 365.02s (0:06:05)"
+      ],
+      "local_log": ".cache\\dashboard-016-verification-20261202T000915\\pytest-full.txt"
+    },
+    {
+      "name": "pytest-invalid-env",
+      "exit_code": 0,
+      "seconds": 371.576,
+      "resources_before": {
+        "C:/": 5280620544,
+        "D:/": 291425034240
+      },
+      "summary": [
+        "============================== warnings summary ===============================",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "1699 passed, 5 warnings in 365.28s (0:06:05)"
+      ],
+      "local_log": ".cache\\dashboard-016-verification-20261202T000915\\pytest-invalid-env.txt"
+    },
+    {
+      "name": "pytest-invalid-prefix",
+      "exit_code": 0,
+      "seconds": 356.554,
+      "resources_before": {
+        "C:/": 5277343744,
+        "D:/": 291101995008
+      },
+      "summary": [
+        "============================== warnings summary ===============================",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "1699 passed, 5 warnings in 350.88s (0:05:50)"
+      ],
+      "local_log": ".cache\\dashboard-016-verification-20261202T000915\\pytest-invalid-prefix.txt"
+    },
+    {
+      "name": "pytest-dashboard-optimized",
+      "exit_code": 0,
+      "seconds": 12.094,
+      "resources_before": {
+        "C:/": 5278638080,
+        "D:/": 290975621120
+      },
+      "summary": [
+        "============================== warnings summary ===============================",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "38 passed, 2 warnings in 9.83s"
+      ],
+      "local_log": ".cache\\dashboard-016-verification-20261202T000915\\pytest-dashboard-optimized.txt"
+    },
+    {
+      "name": "pytest-agent-optimized",
+      "exit_code": 0,
+      "seconds": 61.403,
+      "resources_before": {
+        "C:/": 5278625792,
+        "D:/": 290963345408
+      },
+      "summary": [
+        "============================== warnings summary ===============================",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "165 passed, 4 warnings in 58.21s"
+      ],
+      "local_log": ".cache\\dashboard-016-verification-20261202T000915\\pytest-agent-optimized.txt"
+    },
+    {
+      "name": "pytest-api-optimized",
+      "exit_code": 0,
+      "seconds": 38.769,
+      "resources_before": {
+        "C:/": 5277487104,
+        "D:/": 290914869248
+      },
+      "summary": [
+        "============================== warnings summary ===============================",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "188 passed, 2 warnings in 36.25s"
+      ],
+      "local_log": ".cache\\dashboard-016-verification-20261202T000915\\pytest-api-optimized.txt"
+    },
+    {
+      "name": "pytest-paper-optimized",
+      "exit_code": 0,
+      "seconds": 27.518,
+      "resources_before": {
+        "C:/": 5277462528,
+        "D:/": 290885804032
+      },
+      "summary": [
+        "============================== warnings summary ===============================",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "148 passed, 2 warnings in 24.24s"
+      ],
+      "local_log": ".cache\\dashboard-016-verification-20261202T000915\\pytest-paper-optimized.txt"
+    },
+    {
+      "name": "pytest-risk-optimized",
+      "exit_code": 0,
+      "seconds": 2.826,
+      "resources_before": {
+        "C:/": 5278711808,
+        "D:/": 290883784704
+      },
+      "summary": [
+        "============================== warnings summary ===============================",
+        "  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\pydantic\\main.py:520: UserWarning: Pydantic serializer warnings:",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "175 passed, 3 warnings in 1.04s"
+      ],
+      "local_log": ".cache\\dashboard-016-verification-20261202T000915\\pytest-risk-optimized.txt"
+    },
+    {
+      "name": "pytest-live-optimized",
+      "exit_code": 0,
+      "seconds": 217.234,
+      "resources_before": {
+        "C:/": 5278638080,
+        "D:/": 290975621120
+      },
+      "summary": [
+        "============================== warnings summary ===============================",
+        "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+        "147 passed, 2 warnings in 214.10s (0:03:34)"
+      ],
+      "local_log": ".cache\\dashboard-016-verification-20261202T000915\\pytest-live-optimized.txt"
+    },
+    {
+      "name": "ruff-check",
+      "exit_code": 0,
+      "seconds": 0.122,
+      "resources_before": {
+        "C:/": 5277466624,
+        "D:/": 290877325312
+      },
+      "summary": [
+        "All checks passed!"
+      ],
+      "local_log": ".cache\\dashboard-016-verification-20261202T000915\\ruff-check.txt"
+    },
+    {
+      "name": "ruff-format",
+      "exit_code": 0,
+      "seconds": 0.131,
+      "resources_before": {
+        "C:/": 5277466624,
+        "D:/": 290877325312
+      },
+      "summary": [],
+      "local_log": ".cache\\dashboard-016-verification-20261202T000915\\ruff-format.txt"
+    },
+    {
+      "name": "ruff-scripts",
+      "exit_code": 0,
+      "seconds": 0.12,
+      "resources_before": {
+        "C:/": 5277466624,
+        "D:/": 290877325312
+      },
+      "summary": [
+        "All checks passed!"
+      ],
+      "local_log": ".cache\\dashboard-016-verification-20261202T000915\\ruff-scripts.txt"
+    },
+    {
+      "name": "ruff-scripts-format",
+      "exit_code": 0,
+      "seconds": 0.107,
+      "resources_before": {
+        "C:/": 5277466624,
+        "D:/": 290877325312
+      },
+      "summary": [],
+      "local_log": ".cache\\dashboard-016-verification-20261202T000915\\ruff-scripts-format.txt"
+    },
+    {
+      "name": "frontend-typecheck",
+      "exit_code": 0,
+      "seconds": 2.303,
+      "resources_before": {
+        "C:/": 5277466624,
+        "D:/": 290877325312
+      },
+      "summary": [],
+      "local_log": ".cache\\dashboard-016-verification-20261202T000915\\frontend-typecheck.txt"
+    },
+    {
+      "name": "frontend-lint",
+      "exit_code": 0,
+      "seconds": 5.221,
+      "resources_before": {
+        "C:/": 5277466624,
+        "D:/": 290875412480
+      },
+      "summary": [],
+      "local_log": ".cache\\dashboard-016-verification-20261202T000915\\frontend-lint.txt"
+    },
+    {
+      "name": "frontend-build",
+      "exit_code": 0,
+      "seconds": 3.06,
+      "resources_before": {
+        "C:/": 5277462528,
+        "D:/": 290864087040
+      },
+      "summary": [],
+      "local_log": ".cache\\dashboard-016-verification-20261202T000915\\frontend-build.txt"
+    },
+    {
+      "name": "frontend-tests",
+      "exit_code": 0,
+      "seconds": 0.819,
+      "resources_before": {
+        "C:/": 5277462528,
+        "D:/": 290861072384
+      },
+      "summary": [],
+      "local_log": ".cache\\dashboard-016-verification-20261202T000915\\frontend-tests.txt"
+    },
+    {
+      "name": "pip-check",
+      "exit_code": 0,
+      "seconds": 0.845,
+      "resources_before": {
+        "C:/": 5277462528,
+        "D:/": 290861064192
+      },
+      "summary": [
+        "No broken requirements found."
+      ],
+      "local_log": ".cache\\dashboard-016-verification-20261202T000915\\pip-check.txt"
+    },
+    {
+      "name": "alembic-upgrade",
+      "exit_code": 0,
+      "seconds": 1.198,
+      "resources_before": {
+        "C:/": 5277462528,
+        "D:/": 290861064192
+      },
+      "summary": [],
+      "local_log": ".cache\\dashboard-016-verification-20261202T000915\\alembic-upgrade.txt"
+    },
+    {
+      "name": "alembic-check",
+      "exit_code": 0,
+      "seconds": 1.18,
+      "resources_before": {
+        "C:/": 5277462528,
+        "D:/": 290860785664
+      },
+      "summary": [
+        "No new upgrade operations detected."
+      ],
+      "local_log": ".cache\\dashboard-016-verification-20261202T000915\\alembic-check.txt"
+    },
+    {
+      "name": "diff-check",
+      "exit_code": 0,
+      "seconds": 0.089,
+      "resources_before": {
+        "C:/": 5277200384,
+        "D:/": 290860785664
+      },
+      "summary": [
+        "warning: in the working copy of 'docs/local-development.md', CRLF will be replaced by LF the next time Git touches it",
+        "warning: in the working copy of 'docs/requirements.md', CRLF will be replaced by LF the next time Git touches it",
+        "warning: in the working copy of 'docs/security.md', CRLF will be replaced by LF the next time Git touches it",
+        "warning: in the working copy of 'docs/traceability.md', CRLF will be replaced by LF the next time Git touches it",
+        "warning: in the working copy of 'frontend/src/components/PlannedComponents.tsx', CRLF will be replaced by LF the next time Git touches it",
+        "warning: in the working copy of 'frontend/src/features/auth/AuthPanel.tsx', CRLF will be replaced by LF the next time Git touches it",
+        "warning: in the working copy of 'frontend/src/main.tsx', CRLF will be replaced by LF the next time Git touches it",
+        "warning: in the working copy of 'frontend/vite.config.ts', CRLF will be replaced by LF the next time Git touches it"
+      ],
+      "local_log": ".cache\\dashboard-016-verification-20261202T000915\\diff-check.txt"
+    }
+  ],
+  "verified": true,
+  "source_sha256": {
+    "backend\\app\\__init__.py": "295a17579d40150e7775d87fd0d4a86177aec30679f01efe58a66e351cc0071b",
+    "backend\\app\\agent\\__init__.py": "defe204a9a9102726bc15f7cf043a60c6bf826dc5cb19f2885a93b0058806b6e",
+    "backend\\app\\agent\\api_contracts.py": "908831754029facd00c2e4461b84ed0f95c22385e91cafeb9bf863632f763b4a",
+    "backend\\app\\agent\\boundary.py": "49656495d0bb2067f1a511e8020100f1600d3bf15840280a102dfb538b14c848",
+    "backend\\app\\agent\\broker.py": "76dd722b8ecfbe46c4c7dd2ecc66c5fd6d96af3a3a6f57d6dba1ccbf97d8a83f",
+    "backend\\app\\agent\\config.py": "fa12212baed16772864deaf5e2e6766e19c607f0b3cf5bb29954c749d8d75a6d",
+    "backend\\app\\agent\\context.py": "146f6eaa19940b39e3ca95de31a3cc77da2d8501b86351328a1f3a452bef7967",
+    "backend\\app\\agent\\controls.py": "e288facc83bf42352216d0c17ea65e35de9ad988c4e1a5ad5af5ebbdcf748490",
+    "backend\\app\\agent\\dependencies.py": "aa0c9b0352ef6d352ceda71f78f58430c8f6c438ee8072d352050ae7e0e00bab",
+    "backend\\app\\agent\\errors.py": "bab4d13813b658ad5eda47a61a31b42af5ae8dd5b924c45b06997f1dd9b56839",
+    "backend\\app\\agent\\executions.py": "64cf40e8d6148d7e81b86d2bfead760a6a58c496c7b09bba1d33346df0456281",
+    "backend\\app\\agent\\failures.py": "823a4ea1f45729a6bdb59325506992bf9079373940a461b46789a7fce7ef4df3",
+    "backend\\app\\agent\\live\\__init__.py": "e7770a9a7cd112fcc5e6a12e83703f90319752a4d793ce40bec644359786657f",
+    "backend\\app\\agent\\live\\acquisition.py": "d7558d10d8af405e39b65de1be1066c99f20619a203083df674a5652f8a73b33",
+    "backend\\app\\agent\\live\\activation.py": "cc053e925ec0d0ab116eca4f6334c08a20bf47ab0772fcaca6c1a6b914d7c562",
+    "backend\\app\\agent\\live\\assembly.py": "d0894318dfd6915098ab7a3482c5abba1523e95de9ff6a3b983c39b853387826",
+    "backend\\app\\agent\\live\\broker.py": "9d0778e0e4c663034ad4ec489ed3eba8120826c1f2e6955dded37fbd00c29817",
+    "backend\\app\\agent\\live\\clock.py": "44d7fa4c826c8dbcfddb6eca3b19e22c97c8ce494bbb0725724ea59a5b5b88a1",
+    "backend\\app\\agent\\live\\daily.py": "5312eec54c813a096a3b93523a7b1797917751346e83eb93a5e1e3a7032d0e5d",
+    "backend\\app\\agent\\live\\database.py": "5fa7ddbbe02eba21b3caa8ede6a81a79634ef9ec1573f16e8ccdee237eb03baf",
+    "backend\\app\\agent\\live\\evidence.py": "3496bf8aa35e0db8a5cf80bc2c35427c24e8fe241fb70286efb77408ebe237ea",
+    "backend\\app\\agent\\live\\llm.py": "0cebde95a1fc1af9fcd87a2efcbea7243fd3fa176e20fa8cf06d35f2d43c8c9f",
+    "backend\\app\\agent\\live\\market.py": "2349b1b4f4b9df53ecea5939fff33382bdbed2177c8e3c96f73b1844b9d5e135",
+    "backend\\app\\agent\\live\\processes.py": "dab8145feb58e254b6c8ff673f5099075d6d921d73286176680fa923af015b97",
+    "backend\\app\\agent\\live\\runtime.py": "51142af9a3270966a9c3fcb7658262b4250f10faaf6ca348fbe2bee8dd42f2a4",
+    "backend\\app\\agent\\monitor.py": "2779fb53e20d0de97c17da93c200ae36b4fca1bd04c91197c73e8013bffd6a9a",
+    "backend\\app\\agent\\orchestrator.py": "4a8116dfd53f4c01409434de2758427dde9fa28733ef7bee9ca154d9f0f0e7ef",
+    "backend\\app\\agent\\recovery.py": "de39fda4c1e692c12c5c49f1ad8a234fcdb482e422999a2d7444584471b7fd94",
+    "backend\\app\\agent\\scheduler.py": "2148bbbe2a73ca31a34765c7a806ca7feb59536ed7a0ded7f5c2de9b35486fea",
+    "backend\\app\\api\\__init__.py": "ab555acc3c8fdb3718b600f6f9fb22a27e52bbb568598ce9fcf1587cd2c56b0b",
+    "backend\\app\\api\\router.py": "9f4ffdde394cb50ba42f52c33d7774de47fa2bfac9b14130e077d45adacac19f",
+    "backend\\app\\api\\routes\\__init__.py": "4e974a6aaf81b0730d31e65941140a98ce492f90b6fd0e1ece99b3f57e062eb1",
+    "backend\\app\\api\\routes\\agent.py": "2754f23c26e372ea3423c520ca1317af0e5130098a3ac511ea07fb36448fcadc",
+    "backend\\app\\api\\routes\\auth.py": "37844cc7239d54faee3017084e0af83bd3b67bc743f31e020152d94d595f6141",
+    "backend\\app\\api\\routes\\dashboard.py": "972ba1c5c2c475b87328d3ea15dcca42d61e0e4b4a532b177656df965ab9ab81",
+    "backend\\app\\api\\routes\\diagnostic.py": "6801de3672b626f25fedabc5a6c503327a67e4c66a172d1daff7e8213f1112b4",
+    "backend\\app\\api\\routes\\health.py": "3a0289aae8eae0591885dc0914d926a7cd3dd4353283b38a11803e2166d03b68",
+    "backend\\app\\api\\security_docs.py": "a8f37ea5d56e854300b5b9995fe82b4221a6997b8af8e63dec63a9f3b3334573",
+    "backend\\app\\core\\__init__.py": "ceb46638ed5442eaea4a146c5888570711802b9ee384eff4ab2c8ce691e2dbc1",
+    "backend\\app\\core\\config.py": "f94378a344c227ae067041661714e1dae5eeeac6bd3bf0bf98448f787e7fb6a8",
+    "backend\\app\\core\\security.py": "3d7ad4f16a9f054dea8ea68ed692e17b83aa75c70ff281e9522d1c5165e0fd02",
+    "backend\\app\\core\\security_config.py": "753ac6d76532139f2775f0c889a0b8f36aa4d85ea23e494ef2fd66d4b5f4aa3f",
+    "backend\\app\\core\\sessions.py": "7e9759389ece73fa1197598020144d88713d6cd47d303201262fad09c9f3392d",
+    "backend\\app\\dashboard\\__init__.py": "af3c0687c41e91f89a11d8188e5e5c55c8e177a120f563ab8a1a2363bff442e0",
+    "backend\\app\\dashboard\\contracts.py": "84888f000c51c3a9f03dd9604e530097b369d8f3e20b6a941a8f9aea2809b556",
+    "backend\\app\\dashboard\\history.py": "e2a1a01f58cfe8a788d9b9113e5ee85621d933daba1d423691db81d80a7b2d34",
+    "backend\\app\\dashboard\\projection.py": "b57d05abbc569593b0b4e1fe1893094b7869f7cdb35d57aff41562ebbbff36bf",
+    "backend\\app\\db\\__init__.py": "6015de8db7fd7613a3933bcda22be49324dd02410eb6875c81cfd5a0a2fbcd83",
+    "backend\\app\\db\\agent.py": "cdab0a7a31850512fede956201ce93d5c38eb95a65f68fe90b3851b299ae2942",
+    "backend\\app\\db\\base.py": "46ff2e94b7956dbdccbd030e6c737de89dc60f5ae27a720e173acdc8e080c435",
+    "backend\\app\\db\\finalization.py": "66c09d17a16ad2281d0f9f8de5d7b362de82d073f909faa541f75c7113f0cb79",
+    "backend\\app\\db\\financial.py": "87b616e22e84fa336299057e8d56a9cf3d57847e37497c2bb5130cd476c9b236",
+    "backend\\app\\db\\models.py": "78524427bfa4f43fc3cc368356ab36daa2f6b69fe97f00c8fcda297ce45e50bd",
+    "backend\\app\\db\\repositories.py": "9296cee4513395478e9886dfb66f8e29ff04e3d173765fd2ceb0665d879c5081",
+    "backend\\app\\db\\session.py": "a1affe84087559331ae9eb67f72095ac8aa26b5348426ec534a3b42484a3dfdb",
+    "backend\\app\\db\\types.py": "19af08c5aa314c424844469dbf354125b1829235a61439bf2f260d7897b698b6",
+    "backend\\app\\forecasting\\__init__.py": "0b803f9c95c8d6f2436a07d231140e2a6bdcd063429ba9dfdf3be2bca9a2da35",
+    "backend\\app\\forecasting\\artifacts.py": "ab512295721ae0c2be157141ccbe37babd6e52ba73821e8ec338dfc460129647",
+    "backend\\app\\forecasting\\config.py": "4babd1a47bd6f7176c0eba488ac9a1e72c6ca9417281da0f0241e0acae63d975",
+    "backend\\app\\forecasting\\diagnostics.py": "6133f11ff96776b29fdc86ae65c9d45edec5db3bd97f2f072e1361b70b0b988b",
+    "backend\\app\\forecasting\\errors.py": "3d688f7214a2c344c14fbe87d5b98348bac3846064f3353097a820c861c691e6",
+    "backend\\app\\forecasting\\inference.py": "1731c15eeefe5846a5a63a165463aa888bc9750d48cfd3cbcc74d5a70944aee9",
+    "backend\\app\\forecasting\\model.py": "f6565ab8caa09627846cbc6e5c5fecbb810e9327ac97185d97d070aefac321e9",
+    "backend\\app\\forecasting\\service.py": "61d1ae5272507b03efaac3eafd6f24e89708a457d06d3cbe78ddd66947a83122",
+    "backend\\app\\llm\\__init__.py": "d9b6b4fe6a6248e111f0d2ae52e4f1a971ec78753724dfe7f2df55fbd109db9c",
+    "backend\\app\\llm\\assessment_0116.py": "22750e6af26cc608e65a412d31b1fffd11ad64997c2ebafd8fb474ac00a38f00",
+    "backend\\app\\llm\\assessment_grounded.py": "57982b1c434b1a31a09d83e15224eb75165985c63d964f7bbbd97ae3d7d1cb04",
+    "backend\\app\\llm\\client.py": "b00303cfe2720ed9a8ac88237a39ede5f0e90e5f507377a50b4666aac64815c5",
+    "backend\\app\\llm\\config.py": "e724ec95e349dd40a423396a8aaf937bf40f089cdbdf5b681a138c85129a3cc2",
+    "backend\\app\\llm\\context.py": "d328a4e7e31807d4083e6602f2b11609b18129e2bd06abec4aa3df5d59f8e614",
+    "backend\\app\\llm\\diagnostics.py": "15472fe0c767ef43cf7225b47ea8f52a2eca106499d4452d782e1addfc16fbcc",
+    "backend\\app\\llm\\errors.py": "9fc7aec17c46132e101ccfe355bc289766a4dfd376221bf7f5d63f086a7ed76f",
+    "backend\\app\\llm\\generation.py": "a133dea782278717206d2bfd62b66077962ad4969ebdbdea9227e8c9ae81568c",
+    "backend\\app\\llm\\generation_v5.py": "c9c0f28fbd7671e211187860ec72201ae243c2f5dc929d73dd9e7681916bc0ba",
+    "backend\\app\\llm\\grounded_reasons.py": "ee55e357fa48ef78fd5a52cb548f16d776e9e778b38c4efc605722ca12373ef8",
+    "backend\\app\\llm\\prompts.py": "6313818fb5b8955b22f825d1ba4a4b3e8cff7850c92be862ad13dfb026b4847a",
+    "backend\\app\\llm\\prompts_v5.py": "dc1f2f67dc0d3c2c3d27f0a8985c2d37492166e0741d514f9a2b6247b32aa496",
+    "backend\\app\\llm\\resources.py": "d6e6b03a7b0c836278dbf190ce8c7728ac284dc48c5c0c66565cf46ce224d967",
+    "backend\\app\\llm\\service.py": "cc1d900c15b290cf3327e72da32ec6d58243fdecf04c8df37834db282143c174",
+    "backend\\app\\llm\\tools.py": "7eec8c4fab7b8134e9a81e4295cf4baada07092fa01e5d0c9270e24e9c6b2561",
+    "backend\\app\\llm\\validation.py": "0844a15b977179f312cc90c549111adc51382ac8627cbbcf85afbc42122fb747",
+    "backend\\app\\main.py": "5158aeec2688aa4c52e4b3af53a0a2f6d229a14066eb936ca873a1a72d8b7c79",
+    "backend\\app\\market\\__init__.py": "05f7328556fbd942e4153ff8f16c740ac0f06d6750925dfab8b9aad460e1c776",
+    "backend\\app\\market\\client.py": "c97666d6660020669066067f55bf8f85f0c0211caa2d77f709a632bf3de3e25b",
+    "backend\\app\\market\\config.py": "06ca1fe914d2d7663e19425d14f2c632dcf3853ac0f8ac8282db01bc0ca9f79f",
+    "backend\\app\\market\\diagnostics.py": "d2c7032923572d083e0861a3d873f3cf6016ab2ff9de7125e7efe4292909e609",
+    "backend\\app\\market\\errors.py": "ab8b9b8e4cff3321ecd126a5eb77379f655493a75c98606ba377b266c10eca34",
+    "backend\\app\\market\\indicators.py": "53828d60a3dab97479e52f4e7f586b6b2f4079e8ff9412d9eedc6cff4e75063c",
+    "backend\\app\\market\\normalization.py": "5cd973454d70a3b26d84cbb7b382e56cafad318dbbd37ccb7992e42c2362abe1",
+    "backend\\app\\market\\receipt.py": "53fcc21edb797109ac450f0536706687858223d9969600432716ade3002e51e1",
+    "backend\\app\\market\\service.py": "325c27b225e3c2ba9031d685c04dfeaf50828e0914d6b6eacf0fe72581496c5c",
+    "backend\\app\\market\\timing.py": "07f9efb782341b037ea0f0fbb1fdedcdc574d1f0894798b2b7d0af7290778784",
+    "backend\\app\\market\\types.py": "2a01696547c06f6f7510a991b957c009e8a19fc255896af44240d981c197f714",
+    "backend\\app\\risk\\__init__.py": "4801c2e7fc1bb1bfa30d75f915e2ccd41c40b025b968140dc7c328c8badb9db6",
+    "backend\\app\\risk\\config.py": "8a94d3554cc063c2f290f4346487419080bbd2eccae0a5daabf3e2e411fcc039",
+    "backend\\app\\risk\\daily.py": "6ac48597c64d5fdc019cf16969b98366e0f4021f9aabf75baeb2dac20071e0c7",
+    "backend\\app\\risk\\engine.py": "f39931c36e8a56d9cb52f4325fc6c7fab117c71691b2a70d602a40b5a93ad87b",
+    "backend\\app\\risk\\market.py": "5e00b45b46053eff6517146bb74c8df3d77d2c49d1a1f4be4ce0e3b61a5b2c1d",
+    "backend\\app\\risk\\observation.py": "933719f616ba35d7f4e9240b2dcf66b9201a7c2c8455b1fd9737c3d587cc2177",
+    "backend\\app\\risk\\operational.py": "f6f227759d7636b59011f2f9cbc4599e48727ffc2bf0341f61a5e19da1d6e1ba",
+    "backend\\app\\risk\\protection.py": "6f5721a8547aa75995ee39154f9ec9a3b9490ff83a43d6339f229d2bc69b407b",
+    "backend\\app\\risk\\types.py": "76183cf8215a3e48c6e8701550487f77c5a6cf29aa4df6ceef58f356ca314da9",
+    "backend\\app\\schemas\\__init__.py": "173720a39298eca94ed9e8a8f3a83936bcc81a666a6cca48aff8db6743ee2d6c",
+    "backend\\app\\schemas\\agent.py": "16a97d6c79314a029c30ff8c2fe2e958ca586f728bbc58475eaa454b6fa56454",
+    "backend\\app\\schemas\\auth.py": "229b58874a42c47001a00ac3d40c745fc4090b1e71f0178eafea58842f17aab0",
+    "backend\\app\\schemas\\common.py": "c945f8b38d464ec0ee286489d3d78ed81c509ba6cde8b876b856949595045763",
+    "backend\\app\\schemas\\decision.py": "68efca732deb7ff55f6a650f5989713324bb790473b9d9ea82720837a560de1c",
+    "backend\\app\\schemas\\events.py": "ec024b16bbeead88e467a1e929deebd56779177154a78f8232b1dc388f6e3d61",
+    "backend\\app\\schemas\\health.py": "07e55c6f9a701dc3620f3e7d7a8b7501786ab5cd50a550182ea7c549c4eeda7c",
+    "backend\\app\\schemas\\market.py": "8b20b652e0673bf96bcbfb2d2d05c1753ba639b522da5f5df6068fdfb88cf2a7",
+    "backend\\app\\schemas\\portfolio.py": "82d56f3202ef506664a4789fe9096a8c0912eb35ebff7ea209f367495eedf1c0",
+    "backend\\app\\schemas\\prediction.py": "bd639b07866cf03a81f585151c2d719b0303a3894e16c38fee043c1ebe95a30f",
+    "backend\\app\\schemas\\trading.py": "c65caf1e256c9a0f90e8914759d45fea137851bccb9c07f6838ce2fdf2040d0d",
+    "backend\\app\\trading\\__init__.py": "d085bbc985456df8c398a00b2b3d653af696242d3ce109d09b9f219954741b0c",
+    "backend\\app\\trading\\accounting.py": "9795b631a3456c9c9a16b8613c1a87fa6bf06671ff35df41d253736749398071",
+    "backend\\app\\trading\\boundary.py": "23e9d7ff635aff1cfc0b5a8a4f0a0b6e8a1b626d5bf29c130f332078863a45a2",
+    "backend\\app\\trading\\contracts.py": "1116a314aa5dd400d155e2bc1d553925091bc5ff53bab2b6d15e08a46442f672",
+    "backend\\app\\trading\\errors.py": "990f1b322e95eac81cb1557f5c706f43c14ca7b8b108cd8afae93daa7f2dad2f",
+    "backend\\app\\trading\\reconciliation.py": "f162f46df9bbdd0140b29ca71b09cd91cbc47f22bc57c087a3e3f448b413060a",
+    "backend\\app\\trading\\service.py": "6647d428f78c82246b4a33dde17f84a5109a3357105a3e68a88ba0b7c17cd344",
+    "backend\\app\\trading\\signals.py": "cccf16dfdc20e8bd3463422200ab4a40a478ae624bb6acd5241d92b998335590",
+    "backend\\app\\trading\\temporal.py": "3582f0662f9dfa38ea8a6add05e71df498e03f5148c6cc1426aa6ecc0fcb4c23",
+    "backend\\tests\\agent_fixtures.py": "e2fae224695ab891a2eaa602597fd09666f660da496b40c66c3fff7df829abbb",
+    "backend\\tests\\agent_process_worker.py": "57245764d06f415985c748f57770bae62dd6809b843076fefcff4140260c0433",
+    "backend\\tests\\agent_revision_process.py": "1dc462a47ae8fde99af2f1245924981358401ccaaca0d7665da602443f7f4cdd",
+    "backend\\tests\\conftest.py": "c2fa44af18ea81e78d4856517ebe816f60758c687039ab1eb0e071198eff22a4",
+    "backend\\tests\\integration\\test_agent_api_security.py": "4e51d6e02b09ab490fa5f919dde51e7b1cc78818778fcca4f4b32b618c048bb5",
+    "backend\\tests\\integration\\test_agent_execution_history.py": "c60ce7ffe720b1e4718b44ec3600bcacf2a72ba66fe201810c1e1f6857c55b18",
+    "backend\\tests\\integration\\test_agent_extended.py": "136c17ca9585284f3f3efc00b5ed6d20b102be3ac17cc98f1047cd5baa89c3a8",
+    "backend\\tests\\integration\\test_agent_failure_revision.py": "5ddbc108898cad91709f68626d2ed95bf18fd59c7d10dbabadb7f4f8f1d7a0d9",
+    "backend\\tests\\integration\\test_agent_lifecycle.py": "4de797feade73eee10f40c983f070247faf5841a6aae98e97d465455a193c592",
+    "backend\\tests\\integration\\test_agent_orchestration.py": "b85d1026571543446575238d38e93c087f64be3e9098e154de7bb1259695d95b",
+    "backend\\tests\\integration\\test_agent_validation.py": "f185cbf760e886626381e73f47b1ef7a3c6d45b6efd6413f3051f1a2b07b5aa9",
+    "backend\\tests\\integration\\test_dashboard.py": "8559c54f01063b8797f5c77137e53a6a543e7cbfc17da918a66b20de7f912b0d",
+    "backend\\tests\\integration\\test_forecasting_diagnostic_certification.py": "603227def1a9826d46c95855702a23a7f33499c49268d48205c6539b67a76b06",
+    "backend\\tests\\integration\\test_forecasting_persistence.py": "1952e52eab7a7fe6f561ffdc92d4fefabe77e079e8c3557c5d79148547a8a870",
+    "backend\\tests\\integration\\test_health.py": "e3aec899d91a58f2b2b60abe281d1768d4aec70b13eb5a20903443e7e4903d97",
+    "backend\\tests\\integration\\test_live_acquisition_controls.py": "79219f79cf455e591811d7f015f26e683ec6439355c9a4001867141417988ebc",
+    "backend\\tests\\integration\\test_live_api.py": "bd6199e50e1431e2eb765adf7c94abeeb6deac5ddb0c03e92d1dbf5e81aaac6e",
+    "backend\\tests\\integration\\test_live_authorization.py": "062f333409b5a45c4108607efcd7fbd896c1676a215901776f78118d9bf1d7e4",
+    "backend\\tests\\integration\\test_live_database.py": "3db37c5e5680a8f35eecf2d519ff7266d8c3d33b1bcc1e354ff91a3e1646d911",
+    "backend\\tests\\integration\\test_live_monitor_recovery.py": "91fee985f4ee6a74e464f893a74bcaf809bba7bc2eba635ed4b9b1d0496f51bb",
+    "backend\\tests\\integration\\test_live_preparation.py": "52ad839c248a61f2d54f022179e9b0938797213773aec05a2720caab396547b5",
+    "backend\\tests\\integration\\test_live_process_recovery.py": "fe58f9a81c828be59d05025a80ae1e8581aea51404c334dc5ee11c9fdd5fa83f",
+    "backend\\tests\\integration\\test_live_runtime.py": "df3e81aafe39d5ff21f2ce32c4a7d5fdbb0c84c523137ba471c0fa33c1140442",
+    "backend\\tests\\integration\\test_live_signal_position.py": "8c881d9128209b631f94e7858eeb0636eb308f1a3af5e6fcc456e8fc0c234abd",
+    "backend\\tests\\integration\\test_market_diagnostic_integrity.py": "e0d678786964c806cd25683e8eb1984480ea0c5bb496e38f9774162847068ad6",
+    "backend\\tests\\integration\\test_market_service.py": "0e56568741b13a249329de4bbb89208a9b31011f483b2a6ffe88c8c14b51536e",
+    "backend\\tests\\integration\\test_paper_boundaries.py": "f35f0b2b732c3747a496db8fa41efd2b4c0688353ed01616ea02847fc31f2816",
+    "backend\\tests\\integration\\test_paper_broker.py": "39a917fb773bad0a3c3c86e515b25863ae39d253d86f780a88459b6cc3490408",
+    "backend\\tests\\integration\\test_paper_extended.py": "54f4eec9733305570bad6df5234d3d63f56f67a07012a463d57a75c7f0598e2d",
+    "backend\\tests\\integration\\test_paper_revision.py": "b8a9a6491016ffb47b46e03e7298b27647462235ec6730638043e5df2f919227",
+    "backend\\tests\\integration\\test_persistence.py": "9986f65911a95f59c39bbead2be52d0aefd9669459068260b9c5976a9b65d43b",
+    "backend\\tests\\integration\\test_security.py": "cadfd8a4959892f88b2cfc870a1bfeb187d6af8325e8cfde442aff28da21781a",
+    "backend\\tests\\integration\\test_security_revision.py": "43b2c2e1e973bce093e1811f61197cd76ed7f4c513a4e507c8bb6fe66b62c1d6",
+    "backend\\tests\\live_fixtures.py": "3d3bee11250446c2e55c2bf931edebc0d7edbc0053ab73ecbc3810b102d47de6",
+    "backend\\tests\\paper_fixtures.py": "c3d8725214d1f414fc196469a1841b07ce21ac50fdd5c8145221d6db75598d9d",
+    "backend\\tests\\unit\\test_config.py": "30ba52ac2c31708281dfc2fbbf14ced48f11f273e31738336a259161e6b8b543",
+    "backend\\tests\\unit\\test_contracts.py": "64244daec9436cf8d102b05ceb47014ec449f5f39d18a47b58890eb39383b40e",
+    "backend\\tests\\unit\\test_forecasting.py": "0240b444b30eaea6cf7bec2157fa945c7bc3d601b61f4c456ecfeab567f848f9",
+    "backend\\tests\\unit\\test_live_acquisition.py": "b864ff3dbe1894eeddcfa0318bb19655a4bcdc11a602d7193cb94df189fb25d1",
+    "backend\\tests\\unit\\test_live_clock.py": "340a248dd972e2703901d4eb50f4807b3d4271471a9bbe736759b094a750db57",
+    "backend\\tests\\unit\\test_live_clock_portability.py": "c56798f79442fe083cdc60ddbde8fb95204355669a8573ac04b3692d6f49b58c",
+    "backend\\tests\\unit\\test_live_launcher.py": "095994171b618a23703a4e61a59afe4ff63ed055f635b0fc1d6ec95f702273b4",
+    "backend\\tests\\unit\\test_live_market.py": "20cafd46b4e4fc38fec1ebbd50606b41e62b8de053eba3458dca9db0f63f0cfa",
+    "backend\\tests\\unit\\test_live_processes.py": "792751aefd6e50689204d77f8be38ab53f4d70d7fafb085b210dfd378cb091c2",
+    "backend\\tests\\unit\\test_live_request_correlation.py": "8816fb546ec131b4bb925b71e84d5f8fc6f801c43642d6782e8823cc921ffb37",
+    "backend\\tests\\unit\\test_llm.py": "b6a558a7827c918076cbd65cd77eb91a9d9cb06286cc56b27c6a2c68d07ab8d8",
+    "backend\\tests\\unit\\test_llm_contextual.py": "ac9ad890b93a03c105b70dc02b17496e1328f22b7edea8e0d3a7eb733ed57c3c",
+    "backend\\tests\\unit\\test_llm_grounded.py": "fd25e1c0928bf870af51bf39007647c35fdde2b7fc876fdc7b37e076cf974630",
+    "backend\\tests\\unit\\test_llm_methodology.py": "32c05024d9d627f58edfd750adebf0902ade5d924b9c8aa9479a433b9dff946d",
+    "backend\\tests\\unit\\test_llm_qwen3.py": "d05d762be05ac71a90ad684b3b77adc62f3a252d7f19c2dd954ae7684f223522",
+    "backend\\tests\\unit\\test_llm_reduced.py": "14146aa08268271eefd8b9d9effd9763ee101103da32ae154295dc0e39e47544",
+    "backend\\tests\\unit\\test_llm_v5.py": "cd9e3e48a7863d6c7c1b6f896604b9681faa49390bb21123c8a2fc1133e62f01",
+    "backend\\tests\\unit\\test_market.py": "54b03ad2bfaa8a8a87d3a3ca4a7db6df690d09e0f7aeb15adb334fdf6353ed15",
+    "backend\\tests\\unit\\test_risk.py": "e858d0884d9972449841d1eb751bfd237a6feea14898b5a805fdcf36a4f2ddc1",
+    "backend\\tests\\unit\\test_risk_revision.py": "cfc21e3caf617c0020a7ae1850e6d8584b3a2b6e7a53d7dd1738157c0ad670e0",
+    "scripts\\check-agent-015b1.py": "95c70fd1319813556e1277287d43e9a5454d5cf4bc28eb9b1264391ca2681e53",
+    "scripts\\real-agent-015b1.py": "2ca005d4b7794029e4ee4bd41965fe81b56e652ef153174a0ca37dfa1030b19f",
+    "scripts\\recover-agent-015b1.py": "882ea446ab5705a9190f8429af06a9fbbf72194f713d976439a494912a67e68d",
+    "scripts\\verify-dashboard-016.py": "3e4ee1bbb41eb51df1ceb7f43d0bb1a1f16d7a67df50c3220af50dfd1878b986",
+    "config\\agent-clock-v1.json": "49395798976e4352feea756c2bf901d7ba910749f555461fd146805a42b1786c",
+    "config\\agent-live-paper-v1.json": "90530c1bc9948a72fd0fdd393fac39f191f9f90b9fb79511b107ad6474e888c1",
+    "config\\agent.json": "323a82e56de2d5184dd2c50f5b33d3ffb6744c4031cdfc54090c4a3efeb67ff8",
+    "config\\llm-qwen3-4b-2048-diagnostic.json": "e00dc3cd3b33e2347b98383cdcd87c73d64975f47961c5fe2939d2ce9a3fc782",
+    "config\\llm-qwen3-4b-2048-grounded-v1.json": "6e42b8d7ec4e07a903bedb6af775f8eee0205f2e4966cdbf0b6c499725364b14",
+    "config\\llm-qwen3-4b-2048-v5-diagnostic.json": "11e0b43628d298573f257b7d3d923819037e383b9009623812f27b9f07aac85e",
+    "config\\llm-qwen3-4b-diagnostic.json": "0af4a5dba5d2be885f6fe338e327c88a368705a28db294cb3cba787dd47cb63c",
+    "config\\llm.json": "40c616917cb088b83c85cda89bbbd43bb511aa02fd6f4610155d5e6041591824",
+    "config\\risk.json": "bb183d62f1dda2ee1efd62fe19ae3ac8327e2b618f16acb5e153a293253e1b0c",
+    "frontend\\src\\App.css": "a6608dd4fe727921774246482c1089ba9a3eb47b0e6fbf4b727f177565f331a1",
+    "frontend\\src\\App.tsx": "d426709738837ca89b59e7bd5cd1b4fddc2cbbb4d3b9bad65b0ffd1cb4b496c3",
+    "frontend\\src\\index.css": "4a88e48f7f2ae634bbf561fc3732d7437f0be00b4596d717a219e8e990ec6d43",
+    "frontend\\src\\main.tsx": "484f93f3048565a86a47e308f5a12ee27aa12f5291f3b52a4bb5dc03d887dbc7",
+    "frontend\\src\\api\\auth.ts": "118d5e2f79e381b2d47ccb072f7626bebf4ecf4faa9009194c3da11a0edfe194",
+    "frontend\\src\\api\\contracts.ts": "508498485c919b686163c5140fde43f9f88565bd1869c12a6fe911c3f98f3be2",
+    "frontend\\src\\api\\decode.ts": "b1c038ebb7dfeef44633fff8f282954c0403458246780484796af23f12b7331a",
+    "frontend\\src\\app\\AppShell.tsx": "b19696d6efb77928bac78bdf54c34a4506214aaf622671b41d0136df79f67c4a",
+    "frontend\\src\\components\\Charts.tsx": "5d11526826c74a5b7844dcf794daf20438cf2c410f9384a141f06177aa842317",
+    "frontend\\src\\components\\common.tsx": "a892237f1dbce9bbf1120d07df58160abd8c1cdf61f051de4dbcfffb2e4247f1",
+    "frontend\\src\\components\\PlannedComponents.tsx": "383a1df1a202e2941fdd0622916804dd60143604156264db8d44db8e8dedb69f",
+    "frontend\\src\\hooks\\polling.ts": "c0a4f0ddac8f13dd5dcab8dbc7d23ae647ea24986a7cede547b618374e5a35c7",
+    "frontend\\src\\hooks\\useDashboard.ts": "1691f811061cacf883a6e4c7c298334041bfe643e9ea6c5d1d4c020a2f270ce4",
+    "frontend\\src\\hooks\\useHistory.ts": "32c1345dc9b4a7d0494466b172f947cba8277638d03c904a525eb53045aa17fb",
+    "frontend\\src\\types\\auth.ts": "3d9b0c2c63cff60a78807189c0b4a7411f0676dc095b212a6d7cbed692f65112",
+    "frontend\\src\\utils\\format.ts": "f8771f3a57bfa881b5e94e986bc5ca975c1814cb601f2191125063e76e1994f9",
+    "frontend\\src\\features\\auth\\AuthPanel.tsx": "7aefc5289ac11a5bd1d8febe53c47306339e7f5fe00305b4c65ce2b8a7fb06bc",
+    "frontend\\src\\features\\auth\\AuthProvider.tsx": "5fdd8150972be068921249fc0ecfafdfd826237e1b9836542dc8bf2ea8612bd1",
+    "frontend\\src\\features\\auth\\context.ts": "9d2591a6f097b0e9a03233d6dfee5bfca117217ed2662d66b9a1f1fa461342dd",
+    "frontend\\src\\features\\auth\\session.ts": "cf17011e1bef7a6a004bd6e6fcce41c473489a06846dcf306d8d7da5d38d2bc9",
+    "frontend\\src\\features\\dashboard\\Overview.tsx": "c2a99a244407db855569a2332ff61906cd46e96e77e0e3bab0aca96ad793b657",
+    "frontend\\src\\features\\decisions\\DecisionDetail.tsx": "709998dd8fdaa343b3affcca94a96a7e84e36d999ce2c7a01b03fae0f6b50f0d",
+    "frontend\\src\\features\\decisions\\DecisionsView.tsx": "bf553bb196e6798c976bcdbe71470e8feb78b17cd590dbc5e9820a2892c54718",
+    "frontend\\src\\features\\market\\MarketView.tsx": "ecd2a0050f7dead4412e63e7fe738971f098447690821dd9194cf1c9ffb73f8b",
+    "frontend\\src\\features\\system\\AgentControls.tsx": "85c6da52de652fc39250b79e979e7d4d094ca6233807a9c0ee9931c9bc65a8e7",
+    "frontend\\src\\features\\system\\controlState.ts": "d1da53d3b4403495068cd5032b5b51028b6c84b30c83be345579db66402d58da",
+    "frontend\\src\\features\\system\\SystemView.tsx": "bd1f645074d36314f757726743919a31f85b678554594625e555c03eb027a008",
+    "frontend\\src\\features\\trading\\RiskPanel.tsx": "f357eb4779e4ef495ed4c0d377949b584ebc9fa1f6d98c7e8061710bf0341c79",
+    "frontend\\src\\features\\trading\\TradingView.tsx": "b8bcb61206f3b8da96ccbfc9bae06a7f24fc05265bedd1734837f2600b62c3da",
+    "frontend\\tests\\dashboard.test.mjs": "fb1862bb133d7a5bf4ebdfe46e732280ce43aa8f041980dc56a16fcfefeb3837",
+    "frontend\\tests\\register.mjs": "078a13e74940c12da4047b91eb7bc402d7ff0508f363aae4c650c22ecfde2d4c",
+    "frontend\\vite.config.ts": "58bb752b59a4700940083f7f17103b9537534c14c86ecd8f4cbe6015c3477da4",
+    "scripts\\dashboard-016-controlled.py": "9fcf6bd9bd67ce6b237a1cf0889a282f9677315b18341276705bbd34ec0cb38a"
+  },
+  "ram_initial": {
+    "total": 16934232064,
+    "available": 5563518976
+  },
+  "resources_initial": {
+    "C:/": 5280620544,
+    "D:/": 291425034240
+  },
+  "sqlite": {
+    "integrity_check": [
+      [
+        "ok"
+      ]
+    ],
+    "foreign_key_check": []
+  },
+  "activation": {
+    "activation_id": "live-paper-v1",
+    "mode": "LIVE_PAPER",
+    "strategy": "LLM_AGENT",
+    "scenario": "OFFICIAL",
+    "risk_fingerprint": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+    "agent_fingerprint": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789",
+    "llm_profile": "qwen3-4b-2048-grounded-v1",
+    "llm_tag": "qwen3:4b-instruct-2507-q4_K_M",
+    "llm_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+    "database": "data/runtime/agent.sqlite3",
+    "execution": "PAPER_ONLY"
+  },
+  "protected_count": 129,
+  "protected_bytes_unchanged": true,
+  "frozen_0117": {
+    "backend/app/llm/grounded_reasons.py": true,
+    "backend/app/llm/assessment_grounded.py": true,
+    "backend/app/llm/config.py": true,
+    "backend/app/llm/service.py": true,
+    "backend/app/llm/diagnostics.py": true,
+    "backend/tests/unit/test_llm_grounded.py": true,
+    "backend/tests/fixtures/llm_rubric_011_7.json": true,
+    "backend/tests/fixtures/llm_validation_011_1.json": true,
+    "backend/tests/fixtures/llm_validation_011_2.json": true,
+    "config/llm-qwen3-4b-2048-grounded-v1.json": true,
+    "scripts/run-llm-0117.ps1": true,
+    "docs/evidence/llm-011.7-options-preflight.json": true
+  },
+  "lstm_hashes": {
+    "lstm1_seed_101.pt": true,
+    "lstm1_seed_202.pt": true,
+    "lstm1_seed_303.pt": true,
+    "scaler_X_TR.joblib": true,
+    "scaler_y_TR.joblib": true
+  },
+  "frozen_diff_empty": true,
+  "preservation_016": {
+    "artifacts/README.md": true,
+    "artifacts/lstm-v1/lstm1_seed_101.pt": true,
+    "artifacts/lstm-v1/lstm1_seed_202.pt": true,
+    "artifacts/lstm-v1/lstm1_seed_303.pt": true,
+    "artifacts/lstm-v1/manifest.json": true,
+    "artifacts/lstm-v1/scaler_X_TR.joblib": true,
+    "artifacts/lstm-v1/scaler_y_TR.joblib": true,
+    "backend/app/forecasting/__init__.py": true,
+    "backend/app/forecasting/artifacts.py": true,
+    "backend/app/forecasting/config.py": true,
+    "backend/app/forecasting/diagnostics.py": true,
+    "backend/app/forecasting/errors.py": true,
+    "backend/app/forecasting/inference.py": true,
+    "backend/app/forecasting/model.py": true,
+    "backend/app/forecasting/service.py": true,
+    "backend/app/llm/__init__.py": true,
+    "backend/app/llm/assessment_0116.py": true,
+    "backend/app/llm/assessment_grounded.py": true,
+    "backend/app/llm/client.py": true,
+    "backend/app/llm/config.py": true,
+    "backend/app/llm/context.py": true,
+    "backend/app/llm/diagnostics.py": true,
+    "backend/app/llm/errors.py": true,
+    "backend/app/llm/generation.py": true,
+    "backend/app/llm/generation_v5.py": true,
+    "backend/app/llm/grounded_reasons.py": true,
+    "backend/app/llm/prompts.py": true,
+    "backend/app/llm/prompts_v5.py": true,
+    "backend/app/llm/resources.py": true,
+    "backend/app/llm/service.py": true,
+    "backend/app/llm/tools.py": true,
+    "backend/app/llm/validation.py": true,
+    "backend/app/risk/__init__.py": true,
+    "backend/app/risk/config.py": true,
+    "backend/app/risk/daily.py": true,
+    "backend/app/risk/engine.py": true,
+    "backend/app/risk/market.py": true,
+    "backend/app/risk/observation.py": true,
+    "backend/app/risk/operational.py": true,
+    "backend/app/risk/protection.py": true,
+    "backend/app/risk/types.py": true,
+    "backend/app/schemas/__init__.py": true,
+    "backend/app/schemas/agent.py": true,
+    "backend/app/schemas/auth.py": true,
+    "backend/app/schemas/common.py": true,
+    "backend/app/schemas/decision.py": true,
+    "backend/app/schemas/events.py": true,
+    "backend/app/schemas/health.py": true,
+    "backend/app/schemas/market.py": true,
+    "backend/app/schemas/portfolio.py": true,
+    "backend/app/schemas/prediction.py": true,
+    "backend/app/schemas/trading.py": true,
+    "backend/app/trading/__init__.py": true,
+    "backend/app/trading/accounting.py": true,
+    "backend/app/trading/boundary.py": true,
+    "backend/app/trading/contracts.py": true,
+    "backend/app/trading/errors.py": true,
+    "backend/app/trading/reconciliation.py": true,
+    "backend/app/trading/service.py": true,
+    "backend/app/trading/signals.py": true,
+    "backend/app/trading/temporal.py": true,
+    "backend/migrations/README": true,
+    "backend/migrations/env.py": true,
+    "backend/migrations/script.py.mako": true,
+    "backend/migrations/versions/b01400000001_controlled_paper_ledger.py": true,
+    "backend/migrations/versions/b01410000001_causal_paper_clock.py": true,
+    "backend/migrations/versions/b015a0000001_agent_control.py": true,
+    "backend/migrations/versions/e958db89272a_initial_persistence_schema.py": true,
+    "backend/requirements-dev.txt": true,
+    "backend/requirements.txt": true,
+    "backend/tests/fixtures/lstm_parity_2026-11-18.json": true,
+    "config/agent-clock-v1.json": true,
+    "config/agent.json": true,
+    "config/risk.json": true,
+    "docs/agent-015b-review.md": true,
+    "docs/agent-015b.1-review.md": true,
+    "docs/evidence/agent-015b-clock.json": true,
+    "docs/evidence/agent-015b-final-resources-194106.json": true,
+    "docs/evidence/agent-015b-final-resources.json": true,
+    "docs/evidence/agent-015b-market-acquisition.json": true,
+    "docs/evidence/agent-015b-market-rules-final.json": true,
+    "docs/evidence/agent-015b-market-rules.json": true,
+    "docs/evidence/agent-015b-percent-price-analysis.json": true,
+    "docs/evidence/agent-015b-preflight.json": true,
+    "docs/evidence/agent-015b-real-check-20261201T180722.json": true,
+    "docs/evidence/agent-015b-real-check-20261201T194106.json": true,
+    "docs/evidence/agent-015b-stage-outcomes.json": true,
+    "docs/evidence/agent-015b-ticker.json": true,
+    "docs/evidence/agent-015b-verification-20261201T172227.json": true,
+    "docs/evidence/agent-015b-verification-20261201T174616.json": true,
+    "docs/evidence/agent-015b-verification-20261201T182530.json": true,
+    "docs/evidence/agent-015b.1-cleanup.json": true,
+    "docs/evidence/agent-015b.1-correlation-reproduction.json": true,
+    "docs/evidence/agent-015b.1-initial.json": true,
+    "docs/evidence/agent-015b.1-launcher-diagnosis.json": true,
+    "docs/evidence/agent-015b.1-original-reproduction-setup.json": true,
+    "docs/evidence/agent-015b.1-original-reproduction.json": true,
+    "docs/evidence/agent-015b.1-preservation.json": true,
+    "docs/evidence/agent-015b.1-process-recovery-20261201T204811.json": true,
+    "docs/evidence/agent-015b.1-process-recovery-20261201T214202.json": true,
+    "docs/evidence/agent-015b.1-real-check-20261201T204432.json": true,
+    "docs/evidence/agent-015b.1-real-check-20261201T214043.json": true,
+    "docs/evidence/agent-015b.1-scripts-final.json": true,
+    "docs/evidence/agent-015b.1-scripts.json": true,
+    "docs/evidence/agent-015b.1-stage-outcomes.json": true,
+    "docs/evidence/agent-015b.1-verification-20261201T202145.json": true,
+    "docs/evidence/agent-015b.1-verification-20261201T211805.json": true
+  },
+  "operational_database_unchanged": true,
+  "policy_fingerprints": {
+    "risk": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+    "agent": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789",
+    "clock": "cfd4f5ae01eb4707702d95f7dbf917e3f09d65ece4abe4e10b68644e49f920f7"
+  },
+  "offline_evaluators": {
+    "compatibility": 0,
+    "known": 0,
+    "new": 0
+  },
+  "sources_unchanged_during_checks": true,
+  "resources_final": {
+    "C:/": 5277200384,
+    "D:/": 290860781568
+  },
+  "finished_at": "2026-12-02T00:25:21.037007+00:00"
+}

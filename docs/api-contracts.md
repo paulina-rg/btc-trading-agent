@@ -1,5 +1,45 @@
 # Diseño de API — Prompt 007
 
+## Consolidación 016.2 — Contratos de dashboard aprobados (ADR-018)
+
+Contratos inspeccionados en api/routes/dashboard.py, dashboard/contracts.py y Page:
+
+| Ruta GET | Parámetros y contrato real |
+| --- | --- |
+| /api/v1/dashboard | Sin query; Dashboard con identidad, estado/generación, cartera/políticas/riesgo, ciclos separados, decisión/predicción vinculadas, observación, hasta 60 velas y 100 valoraciones |
+| /api/v1/dashboard/decisions/{decision_id} | UUID, sin query; DecisionDetail filtrado por cartera; ausente/ajeno 404 |
+| /api/v1/dashboard/history/{resource} | decisions/orders/equity/events; limit entero ASCII 1–100, default 50; offset 0–10000, default 0; sin claves extra o repetidas; envolturas históricas tipadas |
+
+Las tres rutas exigen autenticación antes de parámetros y vigencia al finalizar,
+conservan las rutas originales, dinero string/UTC y no renuevan inactividad. Events omite
+payloads internos. Son proyecciones de solo lectura, sin inferencias o mercado. Polling
+pasivo 5 s/2 s observado, suspendido en oculto y sin solapar consultas periódicas.
+La ruta concreta usa decision_id aunque el identificador genérico se denote {id}.
+ControlResponse y POST administrativos `{}` no cambian. No hay ordenamiento global
+certificado de peticiones todavía no admitidas, ni confirmación de POST perdido por GET.
+
+[Informe de consolidación](dashboard-016.2-review.md). Las entradas siguientes conservan antecedentes históricos; sus estados pendientes no sustituyen esta aprobación.
+
+
+## 016.1 — Correlación cliente sin cambios HTTP
+
+Se conservan rutas, cuerpos `{}`, ControlResponse status/generation y garantías del
+servidor de 016. La identidad y secuencia son metadatos locales capturados antes del
+fetch; no se agregan parámetros, headers de autoridad o endpoints. Una generación
+mayor informa observación, no prueba el resultado de un POST posterior perdido.
+La reconciliación revalida auth/session y lee agent/status; requiere correlación vigente,
+generación compatible, preparación explícitamente inactiva y ausencia de solicitudes
+anteriores aún pendientes. Falta de preparing no equivale a false. START perdido se
+mantiene conservadoramente incierto hasta STOP confirmado. STOP manual no espera una
+lectura fallida; ningún POST se reintenta automáticamente. Polling /dashboard continúa
+pasivo, 5 s/2 s, sin keepalive. [Detalles y límites](dashboard-016.1-review.md).
+
+
+## 016 — Proyección autenticada de lectura pasiva
+
+GET /api/v1/dashboard y GET /api/v1/dashboard/decisions/{decision_id}, sin query, agregan lectura consistente y detalle por cartera. GET /api/v1/dashboard/history/{resource} conserva paginación acotada y orden cronológico con lecturas pasivas; events excluye payloads internos. Exigen cookie válida antes de parámetros y revalidan al finalizar; no renuevan actividad. Los contratos históricos, body {} de controles y paginación limit 1–100 / offset 0–10000 permanecen intactos. prediction_link identifica FK o CONTEXT_PREPARED del run exacto; nunca la última predicción global. Decimal permanece string. [Contrato y justificación](dashboard.md).
+
+
 ## Consolidación 015.B.3 — ADR-017 aprobada externamente
 
 Línea base aprobada para futura 016: GET /api/v1/agent/status; POST /api/v1/agent/start, /agent/pause, /agent/stop; GET /api/v1/market/snapshot, /portfolio, /decisions, /orders, /equity, /events. Body administrativo {} y ControlResponse status/generation. START prepara cuando corresponde. dependency_status incluye ready, preparing, market_ready_at, models_verified, last_failure. 503 PREPARATION_ACTIVE, CONTROL_INVALIDATED o indisponibilidad/restricciones; 401 ADMIN_SESSION_INVALIDATED. Disponibilidad registrada no garantiza continuidad. Sin nuevos endpoints, proxy Vite ampliado o gateway en React.

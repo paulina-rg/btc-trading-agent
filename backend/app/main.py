@@ -83,12 +83,14 @@ def create_app(
     if security.auth_enabled:
         from app.api.routes.agent import router as agent_router
         from app.api.routes.auth import router as auth_router
+        from app.api.routes.dashboard import router as dashboard_router
         from app.api.routes.diagnostic import router as diagnostic_router
         from app.api.security_docs import install_security_openapi
 
         application.include_router(auth_router, prefix=config.api_prefix)
         application.include_router(diagnostic_router, prefix=config.api_prefix)
         application.include_router(agent_router, prefix=config.api_prefix)
+        application.include_router(dashboard_router, prefix=config.api_prefix)
         install_security_openapi(application)
     application.add_middleware(
         SensitiveBoundary, application=application, prefix=config.api_prefix

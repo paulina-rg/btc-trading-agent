@@ -1,0 +1,428 @@
+{
+  "stage": "016",
+  "head": "bfca5ab95eb5e014dbb1acba4b7a47cc0357db80",
+  "branch": "main",
+  "note": "Inventory of review inputs; this inventory has no self-hash. Exact archive member hashes are in the detached ZIP inventory.",
+  "files": [
+    {
+      "status": " M",
+      "path": "README.md",
+      "sha256": "617b293a9267cfe7e55c24be50ade90476259aa6ff1d3356ee3a7ca023e3719a"
+    },
+    {
+      "status": " M",
+      "path": "backend/app/api/security_docs.py",
+      "sha256": "a8f37ea5d56e854300b5b9995fe82b4221a6997b8af8e63dec63a9f3b3334573"
+    },
+    {
+      "status": " M",
+      "path": "backend/app/core/security.py",
+      "sha256": "3d7ad4f16a9f054dea8ea68ed692e17b83aa75c70ff281e9522d1c5165e0fd02"
+    },
+    {
+      "status": " M",
+      "path": "backend/app/main.py",
+      "sha256": "5158aeec2688aa4c52e4b3af53a0a2f6d229a14066eb936ca873a1a72d8b7c79"
+    },
+    {
+      "status": " M",
+      "path": "docs/academic-rubric.md",
+      "sha256": "297603a1ad197c6ffdbe976d9d0b97b8fe4b4f0413e079eb0a3eec59fbf20bde"
+    },
+    {
+      "status": " M",
+      "path": "docs/api-contracts.md",
+      "sha256": "51f6db7a34608a88c668ba06d06250618ffa6e9cfd3fb3cb3badce164d8d145b"
+    },
+    {
+      "status": " M",
+      "path": "docs/architecture.md",
+      "sha256": "3f59a743d53f9d376f294b328d3fa31debaf2cdf7ae00a3ad729169d3e5e253d"
+    },
+    {
+      "status": " M",
+      "path": "docs/decisions.md",
+      "sha256": "6a199bd7488d3f8efce5e22569556c024f14db8727f22f41739678d9595bd43a"
+    },
+    {
+      "status": " M",
+      "path": "docs/development-status.md",
+      "sha256": "075c21e08f62d5d40e0fb9908693188cf003a4584e5425fc9980275bd429cb92"
+    },
+    {
+      "status": " M",
+      "path": "docs/evaluation-protocol.md",
+      "sha256": "d3c5c4bbb8450e3565a1aad863e4a728e8ab5598f6fe1a085e4dcba53707f83a"
+    },
+    {
+      "status": " M",
+      "path": "docs/local-development.md",
+      "sha256": "4af8799595218f05b61f759f7397f2feb833838ddc0bb91d0ef0a70e4bff96cc"
+    },
+    {
+      "status": " M",
+      "path": "docs/requirements.md",
+      "sha256": "f26269afa74ca4a1f3f1d242b73541ee143c10b5a84aa8f889e3a6292903027a"
+    },
+    {
+      "status": " M",
+      "path": "docs/security.md",
+      "sha256": "ccbaab06d71d1b6f0833de3d3fce6ae25d54ff32cc9e5fd37af72ac3c49dbca5"
+    },
+    {
+      "status": " M",
+      "path": "docs/traceability.md",
+      "sha256": "dd3f45c382274c9c54feea83281d9c690733d11ff07f1197dfe0cf76559bbc96"
+    },
+    {
+      "status": " M",
+      "path": "frontend/index.html",
+      "sha256": "7719dc67f1c08cc716d0a3258a590608ea125c080452bcae6be139b3b01a0d9e"
+    },
+    {
+      "status": " M",
+      "path": "frontend/src/App.css",
+      "sha256": "4f05ec2c719b392e6cdcf26fc38e160e5f134df832be363f533fceb89d32b26f"
+    },
+    {
+      "status": " M",
+      "path": "frontend/src/App.tsx",
+      "sha256": "d426709738837ca89b59e7bd5cd1b4fddc2cbbb4d3b9bad65b0ffd1cb4b496c3"
+    },
+    {
+      "status": " M",
+      "path": "frontend/src/api/auth.ts",
+      "sha256": "118d5e2f79e381b2d47ccb072f7626bebf4ecf4faa9009194c3da11a0edfe194"
+    },
+    {
+      "status": " M",
+      "path": "frontend/src/components/PlannedComponents.tsx",
+      "sha256": "383a1df1a202e2941fdd0622916804dd60143604156264db8d44db8e8dedb69f"
+    },
+    {
+      "status": " M",
+      "path": "frontend/src/features/auth/AuthPanel.tsx",
+      "sha256": "7aefc5289ac11a5bd1d8febe53c47306339e7f5fe00305b4c65ce2b8a7fb06bc"
+    },
+    {
+      "status": " M",
+      "path": "frontend/src/index.css",
+      "sha256": "4a88e48f7f2ae634bbf561fc3732d7437f0be00b4596d717a219e8e990ec6d43"
+    },
+    {
+      "status": " M",
+      "path": "frontend/src/main.tsx",
+      "sha256": "484f93f3048565a86a47e308f5a12ee27aa12f5291f3b52a4bb5dc03d887dbc7"
+    },
+    {
+      "status": " M",
+      "path": "frontend/src/types/auth.ts",
+      "sha256": "3d9b0c2c63cff60a78807189c0b4a7411f0676dc095b212a6d7cbed692f65112"
+    },
+    {
+      "status": " M",
+      "path": "frontend/vite.config.ts",
+      "sha256": "58bb752b59a4700940083f7f17103b9537534c14c86ecd8f4cbe6015c3477da4"
+    },
+    {
+      "status": "??",
+      "path": "backend/app/api/routes/dashboard.py",
+      "sha256": "972ba1c5c2c475b87328d3ea15dcca42d61e0e4b4a532b177656df965ab9ab81"
+    },
+    {
+      "status": "??",
+      "path": "backend/app/dashboard/__init__.py",
+      "sha256": "af3c0687c41e91f89a11d8188e5e5c55c8e177a120f563ab8a1a2363bff442e0"
+    },
+    {
+      "status": "??",
+      "path": "backend/app/dashboard/contracts.py",
+      "sha256": "84888f000c51c3a9f03dd9604e530097b369d8f3e20b6a941a8f9aea2809b556"
+    },
+    {
+      "status": "??",
+      "path": "backend/app/dashboard/history.py",
+      "sha256": "e2a1a01f58cfe8a788d9b9113e5ee85621d933daba1d423691db81d80a7b2d34"
+    },
+    {
+      "status": "??",
+      "path": "backend/app/dashboard/projection.py",
+      "sha256": "b57d05abbc569593b0b4e1fe1893094b7869f7cdb35d57aff41562ebbbff36bf"
+    },
+    {
+      "status": "??",
+      "path": "backend/tests/integration/test_dashboard.py",
+      "sha256": "8559c54f01063b8797f5c77137e53a6a543e7cbfc17da918a66b20de7f912b0d"
+    },
+    {
+      "status": "??",
+      "path": "docs/dashboard-016-review.md",
+      "sha256": "c9194a4c766fd746871f49dd2ffbaa0a0d3036415ec0b87bacbb1e001f4b1be1"
+    },
+    {
+      "status": "??",
+      "path": "docs/dashboard.md",
+      "sha256": "6f3b39faeb53ee9af7ecf6c9b4716161204f5a116fa6ed170cdea6bc65a3438d"
+    },
+    {
+      "status": "??",
+      "path": "docs/evidence/dashboard-016-backend-no-disponible.png",
+      "sha256": "bee1247d33956e68815532302720f1658a89453df6bc2a75edc62f0d224e0082"
+    },
+    {
+      "status": "??",
+      "path": "docs/evidence/dashboard-016-baseline.json",
+      "sha256": "78fb28f9231caea31f14e660cf0725faddd6c7af38c54cdd9a63df5a6769f6e2"
+    },
+    {
+      "status": "??",
+      "path": "docs/evidence/dashboard-016-browser.json",
+      "sha256": "ab3c43dce00bc034a0f018d99409ba09e4c28db5dba77fd4c45991690063813d"
+    },
+    {
+      "status": "??",
+      "path": "docs/evidence/dashboard-016-contract-controlled.json",
+      "sha256": "aabf56d95fba27a507841f6c9dc609fff776ec14ffbbaa7e2847c37b08fb1c84"
+    },
+    {
+      "status": "??",
+      "path": "docs/evidence/dashboard-016-decisiones-mobile.png",
+      "sha256": "ac226b22a1f8754579ae7055f21becd5562dc8c0e2895375a5a59cf2a4d83e53"
+    },
+    {
+      "status": "??",
+      "path": "docs/evidence/dashboard-016-decisiones.png",
+      "sha256": "16881588133d5c2f342a9e89f944fdd267cf8e34f0171a4d3b357b92352f75b3"
+    },
+    {
+      "status": "??",
+      "path": "docs/evidence/dashboard-016-error-historial.png",
+      "sha256": "171a8b23bdb27e0e043054d0f487ae701847ece39b568a31160eccf4960bec21"
+    },
+    {
+      "status": "??",
+      "path": "docs/evidence/dashboard-016-final.json",
+      "sha256": "18f0c7594f5b0ce1df995f202ad91a89869336e192898ff1be1410a369d72868"
+    },
+    {
+      "status": "??",
+      "path": "docs/evidence/dashboard-016-git-inventory.json",
+      "sha256": null
+    },
+    {
+      "status": "??",
+      "path": "docs/evidence/dashboard-016-mercado-mobile.png",
+      "sha256": "ecbb50681278aa2c84e95513c0cf270da12f5b9d3df325d8c0bf2cacaf932b1a"
+    },
+    {
+      "status": "??",
+      "path": "docs/evidence/dashboard-016-mercado.png",
+      "sha256": "93ab4d1e5e2ab86ff9da73ba1cbdc3942ab8a78532b79d8049e904dd3c6bbc35"
+    },
+    {
+      "status": "??",
+      "path": "docs/evidence/dashboard-016-operaciones-mobile.png",
+      "sha256": "a74de9a9ee783963dae529dc63a524da1c027ee4098122781adad367412461b6"
+    },
+    {
+      "status": "??",
+      "path": "docs/evidence/dashboard-016-operaciones.png",
+      "sha256": "94581e9ece8d29cb42f23a68dbbaf5ea7f3849c126b409f3fe9d9a66a7613527"
+    },
+    {
+      "status": "??",
+      "path": "docs/evidence/dashboard-016-preparacion.png",
+      "sha256": "040a57a3b3c8f9e8c0f4e1e98fed7db7cd8c5bb2a70e2c65086d734ddcee2947"
+    },
+    {
+      "status": "??",
+      "path": "docs/evidence/dashboard-016-resumen-desktop.png",
+      "sha256": "84ccada6a7eb254315452e40dc21573fca3fe59e707a6f4405b618948d687c2f"
+    },
+    {
+      "status": "??",
+      "path": "docs/evidence/dashboard-016-resumen-laptop.png",
+      "sha256": "221d79e04567a7d0f991565aec8cc62c432c1c414cbe7bf2ad2a4b5fa9f97ad3"
+    },
+    {
+      "status": "??",
+      "path": "docs/evidence/dashboard-016-resumen-mobile.png",
+      "sha256": "10abcd4ee4617de81409faf0e66d388af6c0a6ff555ab8f602983f53580d438d"
+    },
+    {
+      "status": "??",
+      "path": "docs/evidence/dashboard-016-resumen-tablet.png",
+      "sha256": "bd1e0542455148a6980454d46b03e74813be5bc3a201e591a928ed1b1782379f"
+    },
+    {
+      "status": "??",
+      "path": "docs/evidence/dashboard-016-sistema-mobile.png",
+      "sha256": "8c3f3f6aefa835c5ea9b896cc04208133919d5e2905c0c0ed733f685b3894b65"
+    },
+    {
+      "status": "??",
+      "path": "docs/evidence/dashboard-016-sistema.png",
+      "sha256": "5a5489d5f99549e94319f8b72ec921600f3b0f22d7e5469b518c10a9a83d48a8"
+    },
+    {
+      "status": "??",
+      "path": "docs/evidence/dashboard-016-verification-20261201T234802.json",
+      "sha256": "acd563ea8628d0a3d10c6f9b5b5b8ef602da9d3903765a99c65d2439a29b7943"
+    },
+    {
+      "status": "??",
+      "path": "docs/evidence/dashboard-016-verification-20261202T000915.json",
+      "sha256": "0fbdd97f4d693a2de6c08123dbea2a1bf9333dc83c441c40098d4ad0dcdc3645"
+    },
+    {
+      "status": "??",
+      "path": "frontend/public/favicon.svg",
+      "sha256": "be80bdf1cde438b48ce3667eec9d4e22c01f0f77ea8c5cfc360c311bf66aeffb"
+    },
+    {
+      "status": "??",
+      "path": "frontend/src/api/contracts.ts",
+      "sha256": "508498485c919b686163c5140fde43f9f88565bd1869c12a6fe911c3f98f3be2"
+    },
+    {
+      "status": "??",
+      "path": "frontend/src/api/decode.ts",
+      "sha256": "b1c038ebb7dfeef44633fff8f282954c0403458246780484796af23f12b7331a"
+    },
+    {
+      "status": "??",
+      "path": "frontend/src/app/AppShell.tsx",
+      "sha256": "b19696d6efb77928bac78bdf54c34a4506214aaf622671b41d0136df79f67c4a"
+    },
+    {
+      "status": "??",
+      "path": "frontend/src/components/Charts.tsx",
+      "sha256": "0ad4cd8563f34b59cca50e6b109188a1294a38d391f971857d851ce3b0ca31d5"
+    },
+    {
+      "status": "??",
+      "path": "frontend/src/components/common.tsx",
+      "sha256": "a892237f1dbce9bbf1120d07df58160abd8c1cdf61f051de4dbcfffb2e4247f1"
+    },
+    {
+      "status": "??",
+      "path": "frontend/src/features/auth/AuthProvider.tsx",
+      "sha256": "5fdd8150972be068921249fc0ecfafdfd826237e1b9836542dc8bf2ea8612bd1"
+    },
+    {
+      "status": "??",
+      "path": "frontend/src/features/auth/context.ts",
+      "sha256": "9d2591a6f097b0e9a03233d6dfee5bfca117217ed2662d66b9a1f1fa461342dd"
+    },
+    {
+      "status": "??",
+      "path": "frontend/src/features/auth/session.ts",
+      "sha256": "cf17011e1bef7a6a004bd6e6fcce41c473489a06846dcf306d8d7da5d38d2bc9"
+    },
+    {
+      "status": "??",
+      "path": "frontend/src/features/dashboard/Overview.tsx",
+      "sha256": "c2a99a244407db855569a2332ff61906cd46e96e77e0e3bab0aca96ad793b657"
+    },
+    {
+      "status": "??",
+      "path": "frontend/src/features/decisions/DecisionDetail.tsx",
+      "sha256": "709998dd8fdaa343b3affcca94a96a7e84e36d999ce2c7a01b03fae0f6b50f0d"
+    },
+    {
+      "status": "??",
+      "path": "frontend/src/features/decisions/DecisionsView.tsx",
+      "sha256": "d6faf6f31758ec267297d07a066b8b676ab391daedebbc60bc517d88bbce2410"
+    },
+    {
+      "status": "??",
+      "path": "frontend/src/features/market/MarketView.tsx",
+      "sha256": "ecd2a0050f7dead4412e63e7fe738971f098447690821dd9194cf1c9ffb73f8b"
+    },
+    {
+      "status": "??",
+      "path": "frontend/src/features/system/AgentControls.tsx",
+      "sha256": "85c6da52de652fc39250b79e979e7d4d094ca6233807a9c0ee9931c9bc65a8e7"
+    },
+    {
+      "status": "??",
+      "path": "frontend/src/features/system/SystemView.tsx",
+      "sha256": "1844cce407459c11dc2da75e7a1e7b04ba0d451e6acbddb588a702fbb2d5a7fa"
+    },
+    {
+      "status": "??",
+      "path": "frontend/src/features/system/controlState.ts",
+      "sha256": "d1da53d3b4403495068cd5032b5b51028b6c84b30c83be345579db66402d58da"
+    },
+    {
+      "status": "??",
+      "path": "frontend/src/features/trading/RiskPanel.tsx",
+      "sha256": "f357eb4779e4ef495ed4c0d377949b584ebc9fa1f6d98c7e8061710bf0341c79"
+    },
+    {
+      "status": "??",
+      "path": "frontend/src/features/trading/TradingView.tsx",
+      "sha256": "85eb02f08927de2ed98f7a264e14a94a85afd024d4ca6aa9bd37dc08589ce38c"
+    },
+    {
+      "status": "??",
+      "path": "frontend/src/hooks/polling.ts",
+      "sha256": "c0a4f0ddac8f13dd5dcab8dbc7d23ae647ea24986a7cede547b618374e5a35c7"
+    },
+    {
+      "status": "??",
+      "path": "frontend/src/hooks/useDashboard.ts",
+      "sha256": "1691f811061cacf883a6e4c7c298334041bfe643e9ea6c5d1d4c020a2f270ce4"
+    },
+    {
+      "status": "??",
+      "path": "frontend/src/hooks/useHistory.ts",
+      "sha256": "26a1fbc66dfa76000d17a51386178878aee8796c5685753618a2ab8163d4d982"
+    },
+    {
+      "status": "??",
+      "path": "frontend/src/utils/format.ts",
+      "sha256": "f8771f3a57bfa881b5e94e986bc5ca975c1814cb601f2191125063e76e1994f9"
+    },
+    {
+      "status": "??",
+      "path": "frontend/tests/dashboard.test.mjs",
+      "sha256": "fb1862bb133d7a5bf4ebdfe46e732280ce43aa8f041980dc56a16fcfefeb3837"
+    },
+    {
+      "status": "??",
+      "path": "frontend/tests/register.mjs",
+      "sha256": "078a13e74940c12da4047b91eb7bc402d7ff0508f363aae4c650c22ecfde2d4c"
+    },
+    {
+      "status": "??",
+      "path": "scripts/dashboard-016-browser.mjs",
+      "sha256": "a36f8d1a8834e0468a48d7a2d1130ace9c2b174dc1f0312d4019738c372db487"
+    },
+    {
+      "status": "??",
+      "path": "scripts/dashboard-016-controlled.py",
+      "sha256": "9fcf6bd9bd67ce6b237a1cf0889a282f9677315b18341276705bbd34ec0cb38a"
+    },
+    {
+      "status": "??",
+      "path": "scripts/finalize-dashboard-016.py",
+      "sha256": "08946e5deb042dc4af92e9eddef5aa92567e08a55f0a4398f0461b5d05c83909"
+    },
+    {
+      "status": "??",
+      "path": "scripts/package-review-016.py",
+      "sha256": "d3086f6f7934cfcfc5c98d67e4b00688c3c5eb98eab1dec2213f67b53b676dea"
+    },
+    {
+      "status": "??",
+      "path": "scripts/start-live-paper-backend.ps1",
+      "sha256": "82d5f1ba8079265898fb5f27c3d21aebdd8b672df21c56be6d1388333601e2e1"
+    },
+    {
+      "status": "??",
+      "path": "scripts/verify-dashboard-016.py",
+      "sha256": "3e4ee1bbb41eb51df1ceb7f43d0bb1a1f16d7a67df50c3220af50dfd1878b986"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "stage": "016.2",
+  "source": "scripts\\verify-dashboard-016.1.py",
+  "source_sha256": "b0a2b2053775a518b6534bd4196feac1b00766adc1849f5841b12892bd5be93d",
+  "harness_sha256": "260f21fe9a53406781e2b504a67fd6de20ec807d7400a041d97e34c3407f9a83",
+  "transformations": [
+    "Replace output/work prefix dashboard-016.1-verification- with dashboard-016.2-verification-",
+    "Replace stage 016.1 with 016.2",
+    "Remove only pytest-invalid-env and pytest-invalid-prefix repetitions; keep full suite and all six optimized subsets"
+  ],
+  "note": "Temporary harness in D: .cache; approved sources/tests/scripts remain unchanged. Original verifier is preserved. No browser rerun."
+}

@@ -1,0 +1,34 @@
+{
+  "kind": "ORIGINAL_016_CODE_FROM_PRESERVED_ZIP",
+  "before": {
+    "confirmed": {
+      "status": "STOPPED",
+      "generation": 3
+    },
+    "unknown": true
+  },
+  "after": {
+    "confirmed": {
+      "status": "RUNNING",
+      "generation": 4
+    },
+    "unknown": false
+  },
+  "safety_assertion_passed": false,
+  "regression_exit_code": 1,
+  "expected_failure": true,
+  "command": [
+    "node",
+    "--import",
+    "./frontend/tests/register.mjs",
+    "--test",
+    ".cache\\dashboard-016.1-old-regression.test.mjs"
+  ],
+  "summary": [
+    "\u2139 tests 1",
+    "\u2139 pass 0",
+    "\u2139 fail 1",
+    "  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:",
+    "  false !== true"
+  ]
+}

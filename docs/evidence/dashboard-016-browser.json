@@ -1,0 +1,153 @@
+{
+  "kind": "CONTROLLED_015A",
+  "browser": "installed Chrome headless / native CDP",
+  "screenshots": [
+    "dashboard-016-resumen-desktop.png",
+    "dashboard-016-resumen-laptop.png",
+    "dashboard-016-resumen-tablet.png",
+    "dashboard-016-resumen-mobile.png",
+    "dashboard-016-mercado.png",
+    "dashboard-016-mercado-mobile.png",
+    "dashboard-016-decisiones.png",
+    "dashboard-016-decisiones-mobile.png",
+    "dashboard-016-operaciones.png",
+    "dashboard-016-operaciones-mobile.png",
+    "dashboard-016-sistema.png",
+    "dashboard-016-sistema-mobile.png",
+    "dashboard-016-error-historial.png",
+    "dashboard-016-preparacion.png",
+    "dashboard-016-backend-no-disponible.png"
+  ],
+  "checks": [
+    {
+      "name": "login-and-real-controlled-dashboard",
+      "passed": true
+    },
+    {
+      "name": "layout-desktop",
+      "width": 1440,
+      "scrollWidth": 1425,
+      "passed": true
+    },
+    {
+      "name": "layout-laptop",
+      "width": 1280,
+      "scrollWidth": 1265,
+      "passed": true
+    },
+    {
+      "name": "layout-tablet",
+      "width": 768,
+      "scrollWidth": 753,
+      "passed": true
+    },
+    {
+      "name": "layout-mobile",
+      "width": 390,
+      "scrollWidth": 390,
+      "passed": true
+    },
+    {
+      "name": "layout-desktop-views",
+      "width": 1440,
+      "scrollWidth": 1425,
+      "passed": true
+    },
+    {
+      "name": "view-mercado",
+      "passed": true
+    },
+    {
+      "name": "layout-mercado-mobile",
+      "width": 390,
+      "scrollWidth": 390,
+      "passed": true
+    },
+    {
+      "name": "layout-mercado-desktop",
+      "width": 1440,
+      "scrollWidth": 1425,
+      "passed": true
+    },
+    {
+      "name": "view-decisiones",
+      "passed": true
+    },
+    {
+      "name": "layout-decisiones-mobile",
+      "width": 390,
+      "scrollWidth": 390,
+      "passed": true
+    },
+    {
+      "name": "layout-decisiones-desktop",
+      "width": 1440,
+      "scrollWidth": 1425,
+      "passed": true
+    },
+    {
+      "name": "view-operaciones",
+      "passed": true
+    },
+    {
+      "name": "layout-operaciones-mobile",
+      "width": 390,
+      "scrollWidth": 390,
+      "passed": true
+    },
+    {
+      "name": "layout-operaciones-desktop",
+      "width": 1440,
+      "scrollWidth": 1425,
+      "passed": true
+    },
+    {
+      "name": "view-sistema",
+      "passed": true
+    },
+    {
+      "name": "layout-sistema-mobile",
+      "width": 390,
+      "scrollWidth": 390,
+      "passed": true
+    },
+    {
+      "name": "layout-sistema-desktop",
+      "width": 1440,
+      "scrollWidth": 1425,
+      "passed": true
+    },
+    {
+      "name": "history-manual-refresh-error-retry",
+      "passed": true
+    },
+    {
+      "name": "keyboard-tab-moves-focus",
+      "passed": true
+    },
+    {
+      "name": "stop-while-start-pending-and-old-generation",
+      "passed": true
+    },
+    {
+      "name": "start-pause-stop-confirmed",
+      "passed": true
+    },
+    {
+      "name": "storage-empty-focus-visible-svg-labels-lang",
+      "passed": true
+    },
+    {
+      "name": "offline-stale-state-and-recovery",
+      "passed": true
+    },
+    {
+      "name": "logout-clears-financial-ui",
+      "passed": true
+    }
+  ],
+  "external_requests": [],
+  "errors": [],
+  "verified": true,
+  "services_stopped": true
+}

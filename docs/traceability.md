@@ -1,5 +1,41 @@
 # Trazabilidad documental
 
+## Consolidación 016.2 — ADR-018 aprobada y trazabilidad preservada
+
+| Alcance aprobado | Fuente / evidencia |
+| --- | --- |
+| Cinco vistas y lectura pasiva autenticada | dashboard.md; contratos backend/frontend y pruebas de 016 intactos |
+| Incertidumbre, causalidad y STOP global | control-revision.test.mjs 22 casos; 016.1-review y capturas intactas |
+| Revisión externa 016.1 | 60 pruebas distintas comunicadas; ZIP de 606, CRC/inventario y conservación verificados |
+| Verificaciones Windows repetidas en 016.2 | evidence/dashboard-016.2-verification-*.json; informe de consolidación |
+| Conservación desde índice Git | Evidencia 016.2 de índice y utilidad de reproducibilidad 011.8 |
+
+Chrome anterior: 016 tiene 25 comprobaciones/15 capturas; 016.1 tiene 15/11 y
+2 START, 3 STOP, 0 PAUSE. PAUSE se verificó en pruebas unitarias; no se atribuye al
+recorrido 016.1. No se cuentan fixtures como ciclos reales. ADR-017 no cambia.
+
+[Informe de consolidación](dashboard-016.2-review.md). Las entradas siguientes conservan antecedentes históricos; sus estados pendientes no sustituyen esta aprobación.
+
+
+## 016.1 — Regresiones de controles concurrentes
+
+| Hallazgo / criterio | Fuente y prueba | Evidencia |
+| --- | --- | --- |
+| START antiguo elimina STOP incierto | ControlState; reproducción exacta y generaciones igual/mayor | dashboard-016.1-original-reproduction.json; control-revision.test.mjs |
+| Lectura anterior o preparación activa | Tickets al inicio; reconciliación y barreras | 22 casos nuevos nativos, junto con 25 anteriores |
+| STOP ante stale/unknown/preparación | can por acción; STOP global compartido | Chrome casos A–E/H y capturas 016.1 |
+| Navegación y sesión revocada | Coordinador de SessionManager; ámbito invalidado | Tests diferidos, Chrome F/G |
+| Backend, finanzas y archivos congelados | Snapshot inicial y verificación offline | dashboard-016.1-baseline/final/verification; informe |
+
+Las pruebas sintéticas no acreditan rendimiento, nuevos ciclos reales o puntaje académico.
+ADR-018 sigue pendiente. [Informe y limitaciones](dashboard-016.1-review.md).
+
+
+## 016 — Trazabilidad de dashboard
+
+Frontend: src/app, api, components, features, hooks y utils. Backend: app/dashboard y api/routes/dashboard.py. Pruebas: backend/tests/integration/test_dashboard.py, frontend/tests/dashboard.test.mjs y scripts/dashboard-016-browser.mjs; evidencias dashboard-016 en docs/evidence. Ver [informe](dashboard-016-review.md) para resultados y archivos. Cobertura de interfaz no equivale a aceptación académica ni evaluación histórica; 017/018 pendientes.
+
+
 ## Consolidación 015.B.3 — ADR-017 aprobada externamente
 
 La revisión externa de 015.B.2 valida 101 pruebas focalizadas normales y las mismas 101 con -O, más 323 de Paper/riesgo: 424 distintas. Linux/Python 3.13.5/scikit-learn 1.8.0, sin adaptar código o resolución histórica. Los 1661×3 y bloques completos son oficiales Windows, no independientes. Las cinco correcciones remiten a 015.B.1/B.2; sus fuentes, pruebas y evidencias se conservan intactas. ADR-017 aprobada externamente.

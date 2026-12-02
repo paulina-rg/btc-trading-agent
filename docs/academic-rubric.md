@@ -1,5 +1,24 @@
 # Rúbrica académica comunicada — Prompt 011.8
 
+## Consolidación 016.2 — Dashboard aprobado sin calificación atribuida
+
+La aprobación externa de ADR-018 acredita el alcance técnico de la interfaz Live Paper,
+no rentabilidad, valor añadido del LLM o una calificación. Las capturas CONTROLLED_015A
+son sintéticas. El único ciclo operativo previo no se repite ni equivale a 20 ciclos válidos.
+Permanecen pendientes protocolo definitivo Historical Replay, evaluación fuera de muestra
+TE, comparación LSTM_REFERENCE/LLM_AGENT/BUY_AND_HOLD, OFFICIAL/SENSITIVITY, valoración
+o liquidación final, OHLC del día de apertura, rentabilidad/drawdown, valor añadido del LLM,
+20 ciclos conforme al protocolo, demostración de nueve escenarios y entrega final.
+017 no se inicia; 018/019 pendientes. No se aprueban excepciones protectoras en bloqueos.
+
+[Informe de consolidación](dashboard-016.2-review.md). Las entradas siguientes conservan antecedentes históricos; sus estados pendientes no sustituyen esta aprobación.
+
+
+## 016 — Evidencia de interfaz, sin calificación atribuida
+
+La UI expone cartera virtual, predicción persistida, propuesta y validación separadas, controles y bitácora. Capturas CONTROLLED_015A son fixtures aislados y no ciclos Live Paper o resultados de rentabilidad. No se asignan puntos, no se declaran satisfechos los veinte ciclos ni nueve escenarios integrales; evaluación y demostración permanecen en 017/018. [Evidencia y límites](dashboard-016-review.md).
+
+
 ## Consolidación 015.B.3 — ADR-017 aprobada externamente
 
 La aprobación técnica externa de ADR-017 no asigna puntos. Un ciclo real HOLD_CASH / NO_ORDER es evidencia funcional y no prueba superioridad del LLM, rentabilidad futura o cumplimiento integral. Siguen pendientes TE, comparación LSTM_REFERENCE/LLM_AGENT/BUY_AND_HOLD, OFFICIAL/SENSITIVITY, valoración/liquidación final, protección OHLC del día de apertura, excepciones protectoras en bloqueos, métricas, 20 ciclos válidos, nueve escenarios y entrega. No se cuentan fixtures como ciclos reales.

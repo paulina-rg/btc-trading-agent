@@ -169,6 +169,7 @@ class SensitiveBoundary:
                     "/orders",
                     "/equity",
                     "/events",
+                    "/dashboard",
                 )
             )
         )
