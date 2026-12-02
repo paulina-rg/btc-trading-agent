@@ -1,0 +1,125 @@
+{
+  "reference_zip_sha256": "91d535a3ab1ebd9a87bb4d2843d2ecbcb14d40e141c3b9bd119d8c0b3d83077b",
+  "added": [
+    ".env.example",
+    "backend/tests/unit/test_replay_provenance.py",
+    "docs/evidence/replay-017b.3/Informe_017_B_3_Evaluacion_Historica.pdf",
+    "docs/evidence/replay-017b.3/comparison-017b.2-audited.json",
+    "docs/evidence/replay-017b.3/curvas_diarias.csv",
+    "docs/evidence/replay-017b.3/discrepancias_qwen.csv",
+    "docs/evidence/replay-017b.3/drawdown_pct_official.png",
+    "docs/evidence/replay-017b.3/drawdown_pct_sensitivity.png",
+    "docs/evidence/replay-017b.3/equity_official.png",
+    "docs/evidence/replay-017b.3/equity_sensitivity.png",
+    "docs/evidence/replay-017b.3/inventory.json",
+    "docs/evidence/replay-017b.3/metricas_financieras.csv",
+    "docs/evidence/replay-017b.3/metricas_predictivas.csv",
+    "docs/evidence/replay-017b.3/replay-017b.3-analysis.md",
+    "docs/evidence/replay-017c/baseline.json",
+    "docs/evidence/replay-017c/check-backend.json",
+    "docs/evidence/replay-017c/check-f01-fixture-failure.json",
+    "docs/evidence/replay-017c/check-f01.json",
+    "docs/evidence/replay-017c/check-format.json",
+    "docs/evidence/replay-017c/check-pip.json",
+    "docs/evidence/replay-017c/check-replay.json",
+    "docs/evidence/replay-017c/check-ruff-preexisting-line.json",
+    "docs/evidence/replay-017c/check-ruff.json",
+    "docs/evidence/replay-017c/f01-reproduction.json",
+    "docs/evidence/replay-017c/final-controls.json",
+    "docs/evidence/replay-017c/historical-audit.json",
+    "docs/evidence/replay-017c/historical-comparison-original.json",
+    "docs/evidence/replay-017c/historical-export-inventory-original.json",
+    "docs/evidence/replay-017c/historical-manifest-original.json",
+    "docs/evidence/replay-017c/historical-manifest.json",
+    "docs/evidence/replay-017c/historical-results-inventory.json",
+    "docs/evidence/replay-017c/historical-source-inventory.json",
+    "docs/evidence/replay-017c/initial-state.json",
+    "docs/evidence/replay-017c/integration.json",
+    "docs/evidence/replay-017c/package-differences.json",
+    "docs/evidence/replay-017c/preservation-after.json",
+    "docs/evidence/replay-017c/test-format-only.json",
+    "docs/replay-017c-review.md",
+    "scripts/audit-replay-017c-history.py",
+    "scripts/check-replay-017c.py",
+    "scripts/consolidate-replay-017c.py",
+    "scripts/package-replay-017c.py"
+  ],
+  "absent_from_current_package": [
+    "audit-017b.2/administrative-evidence/apply-017b.1.2.py",
+    "audit-017b.2/administrative-evidence/apply-017b.1.3.py",
+    "audit-017b.2/administrative-evidence/preflight-authorization-017b.1.2.local.json",
+    "audit-017b.2/administrative-evidence/preflight-authorization-017b.1.3.local.json",
+    "audit-017b.2/administrative-evidence/previous-manifest.json",
+    "audit-017b.2/administrative-evidence/resolution-017b.1.2.local.json",
+    "audit-017b.2/administrative-evidence/te-authorization-017b.1.2.local.json",
+    "audit-017b.2/administrative-evidence/te-authorization-017b.1.3.local.json",
+    "audit-017b.2/audit-checks.json",
+    "audit-017b.2/execution-report.md",
+    "audit-017b.2/preparation-evidence/authentic-017b.1.1/model-preflight-attempt.json",
+    "audit-017b.2/preparation-evidence/authentic-017b.1.1/model-preflight.json",
+    "audit-017b.2/preparation-evidence/authentic-017b.1.1/preparation.json",
+    "audit-017b.2/preparation-evidence/authentic-017b.1.2/model-preflight-attempt.json",
+    "audit-017b.2/preparation-evidence/authentic-017b.1.2/model-preflight.json",
+    "audit-017b.2/preparation-evidence/authentic-017b.1.2/preparation.json",
+    "audit-017b.2/preparation-evidence/authentic-017b.1.3/model-preflight-attempt.json",
+    "audit-017b.2/preparation-evidence/authentic-017b.1.3/model-preflight.json",
+    "audit-017b.2/preparation-evidence/authentic-017b.1.3/preparation.json",
+    "audit-017b.2/preparation-evidence/authentic-v1/preparation.json",
+    "audit-017b.2/transition.json",
+    "audit-017b.2/working-tree-status.txt"
+  ],
+  "modified": [
+    {
+      "path": "README.md",
+      "before_sha256": "22adf364bae231c7ab9f0307f44a65f1aacf67a0c15752c5c20912aaf868589c",
+      "after_sha256": "8d41b72a48b7d8410e41d0d069a879ef56ec11e51c023d92ecd3729237c33443"
+    },
+    {
+      "path": "backend/app/replay/metrics.py",
+      "before_sha256": "c4e522f22a19b6b5828524a408e3f0ea698c47593ca136438b31288123721fc3",
+      "after_sha256": "562898b292d6da23fe82c801225b8b36544dba94e4c562fc2961a1e22f80ec4a"
+    },
+    {
+      "path": "backend/tests/unit/test_replay_initial_decimal.py",
+      "before_sha256": "4e842aa1d77c24185968d9379d2d68ee940847eceea792fce8e808702d3aab53",
+      "after_sha256": "ac9338abb2de0c1cec81f9ee48d801a0212bebba69c796b8dca3bb97560790eb"
+    },
+    {
+      "path": "docs/academic-rubric.md",
+      "before_sha256": "6a6cc7c61e439d74bff651ff12f136b0e6a4974938ec7a4c15a6c3ee9d1da42b",
+      "after_sha256": "4e60642673deef227ce313d6f05dda70d6bad8db93b2046bf30c9ec23dc15a67"
+    },
+    {
+      "path": "docs/decisions.md",
+      "before_sha256": "a9a28c3407787aa7b247f8993234b7b668c37737dd8e520548b676a559e3eb83",
+      "after_sha256": "2c083d042697b8af937eeea06c5a951bad766d61839b0fbd231b03b2419afe43"
+    },
+    {
+      "path": "docs/development-status.md",
+      "before_sha256": "385d683e4022c8775f65849208d60309d3442aa07c7f20096a896851a52bd146",
+      "after_sha256": "42d4182212035a7dede009b999417f7f433977aca64bb62a0bdf57ff01747a27"
+    },
+    {
+      "path": "docs/evaluation-protocol.md",
+      "before_sha256": "f56921f4264f7d094ce0944c1438c2deba859b258c72f2f1fb443248e5a69c60",
+      "after_sha256": "705503f86cf4a70097c54a5bd0ee18f3f9da1f5775a0039c0ff13c1c002b24fd"
+    },
+    {
+      "path": "docs/replay-execution-guide.md",
+      "before_sha256": "0a8d321098510e45551a9e08470b2ae45c83ea2a540f1124f65c3d7d609df699",
+      "after_sha256": "26707bab2e011830e6566f2d430d0a20687646db8ef2182fed7716d932843ada"
+    },
+    {
+      "path": "docs/replay.md",
+      "before_sha256": "4d2280eb0747129ea4f6a0894fd9fe61b219dbc53bb61d0a09a79e7ce9203823",
+      "after_sha256": "c6055e1072e36e3a44f956a8f484de327f69cf336a52838566f1e40b9542a939"
+    },
+    {
+      "path": "docs/traceability.md",
+      "before_sha256": "73860c9540147a60cec942d8351abf021f32fb017a1344cafae8d9b622e35a2d",
+      "after_sha256": "f362fc84b5e6562b44b4336691372c5d1e4b73938d290936aba16f182ae7f818"
+    }
+  ],
+  "identical": 710,
+  "note": "Comparison of package bytes, not a Git diff; preserves preexisting working-tree changes"
+}

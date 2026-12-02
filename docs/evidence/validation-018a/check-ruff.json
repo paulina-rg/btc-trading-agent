@@ -1,0 +1,16 @@
+{
+  "command": [
+    "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+    "-m",
+    "ruff",
+    "check",
+    "backend",
+    "scripts"
+  ],
+  "cwd": "D:\\GitHub\\btc-trading-agent",
+  "started_at": "2026-12-02T18:03:56.978871+00:00",
+  "seconds": 0.13476310018450022,
+  "returncode": 1,
+  "stdout": "ISC004 Unparenthesized implicit string concatenation in collection\n  --> scripts\\validation-018a.py:46:13\n   |\n44 |               \"-NoProfile\",\n45 |               \"-Command\",\n46 | /             \"Get-Process python,pythonw,node,ollama,chrome -ErrorAction SilentlyContinue | \"\n47 | |             \"Select-Object ProcessName,Id | ConvertTo-Json -Compress\",\n   | |_____________________________________________________________________^\n48 |           ],\n49 |           capture_output=True,\n   |\nhelp: Did you forget a comma?\nhelp: Wrap implicitly concatenated strings in parentheses\n   |\n45 |             \"-Command\",\n   -             \"Get-Process python,pythonw,node,ollama,chrome -ErrorAction SilentlyContinue | \"\n   -             \"Select-Object ProcessName,Id | ConvertTo-Json -Compress\",\n46 +             (\"Get-Process python,pythonw,node,ollama,chrome -ErrorAction SilentlyContinue | \"\n47 +             \"Select-Object ProcessName,Id | ConvertTo-Json -Compress\"),\n48 |         ],\n   |\nnote: This is an unsafe fix and may change runtime behavior\n\nC401 Unnecessary generator (rewrite as a set comprehension)\n  --> scripts\\validation-018a.py:96:34\n   |\n94 |     with zipfile.ZipFile(BASE / \"btc-trading-agent-review-017c.zip\") as z:\n95 |         names = z.namelist()\n96 |         assert len(names) == len(set(n.casefold() for n in names)) == 1504\n   |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n97 |         assert z.testzip() is None\n98 |         assert set(names) == {f[\"path\"] for f in inv[\"files\"]}\n   |\nhelp: Rewrite as a set comprehension\n   |\n95 |         names = z.namelist()\n   -         assert len(names) == len(set(n.casefold() for n in names)) == 1504\n96 +         assert len(names) == len({n.casefold() for n in names}) == 1504\n97 |         assert z.testzip() is None\n   |\nnote: This is an unsafe fix and may change runtime behavior\n\nFound 2 errors.\n2 unsafe fixes available with `--fix --unsafe-fixes`.\n",
+  "stderr": ""
+}

@@ -23,6 +23,36 @@ from app.trading.accounting import movement, stringify
 D = Decimal
 
 
+def market_constraints(state, effective_at):
+    if state["identity"]["provenance"] == "AUTHENTIC_HISTORICAL_REPLAY":
+        from app.replay.authentic import config
+
+        return MarketConstraints(
+            symbol="BTCUSDT",
+            verified=True,
+            spot_allowed=True,
+            acquired_at=effective_at,
+            source=(
+                "Approved Paper convention; not observed historical exchange metadata"
+            ),
+            synthetic=True,
+            **config()["market_convention"],
+        )
+    return MarketConstraints(
+        symbol="BTCUSDT",
+        verified=True,
+        spot_allowed=True,
+        acquired_at=effective_at,
+        source="SYNTHETIC_TEST no market minimum",
+        synthetic=True,
+        quantity_step="0.000001",
+        min_quantity="0",
+        min_notional="0",
+        quantity_precision=6,
+        money_precision=18,
+    )
+
+
 class NativePlanInput(NativeContext):
     """Native strategy action, not a fabricated LLMProposal or response."""
 
@@ -42,19 +72,7 @@ class NativePlanInput(NativeContext):
             state["clock"]["execution_effective_time"]
         )
         # Explicit fixture-only convention. Not historical exchangeInfo evidence.
-        constraints = MarketConstraints(
-            symbol="BTCUSDT",
-            verified=True,
-            spot_allowed=True,
-            acquired_at=effective_at,
-            source="SYNTHETIC_TEST no market minimum",
-            synthetic=True,
-            quantity_step="0.000001",
-            min_quantity="0",
-            min_notional="0",
-            quantity_precision=6,
-            money_precision=18,
-        )
+        constraints = market_constraints(state, effective_at)
         evidence = dict(
             identity=identity,
             context=state["context"],
@@ -81,7 +99,9 @@ class NativePlanInput(NativeContext):
                 symbol="BTCUSDT",
                 reference_price=price,
                 acquired_at=effective_at,
-                source="SYNTHETIC",
+                source="REPLAY"
+                if identity["provenance"] == "AUTHENTIC_HISTORICAL_REPLAY"
+                else "SYNTHETIC",
             ),
             constraints=constraints,
             evidence_scope="SYNTHETIC_DIAGNOSTIC",
@@ -252,6 +272,15 @@ def execute(state, side, price, origin, phase, passive=False):
     elif side != "SELL" or not quantity:
         raise ValueError("Invalid financial movement")
     move = movement(side, quantity, price, scenario, policy)
+    if state["identity"]["provenance"] == "AUTHENTIC_HISTORICAL_REPLAY":
+        rules = market_constraints(
+            state, datetime.fromisoformat(state["clock"]["execution_effective_time"])
+        )
+        gross = quantity * D(move["price"])
+        if quantity < rules.min_quantity or gross < rules.min_notional:
+            return "BELOW_MARKET_MINIMUM"
+        if rules.max_notional is not None and gross > rules.max_notional:
+            return "ABOVE_MARKET_MAXIMUM"
     new_cash = cash - move["flow"] if side == "BUY" else cash + move["flow"]
     if new_cash < 0 or quantity <= 0:
         raise ValueError("Negative balance or zero quantity forbidden")
@@ -266,7 +295,7 @@ def execute(state, side, price, origin, phase, passive=False):
         movement=stringify(move),
         decision_hash=fingerprint(decision),
         position_id=state["position_id"],
-        provenance="SYNTHETIC_TEST",
+        provenance=state["identity"]["provenance"],
         authorization_kind="HISTORICAL_INTERNAL",
         mode="HISTORICAL_REPLAY",
         context_fingerprint=fingerprint(state["context"]),
@@ -473,7 +502,7 @@ def reconcile(state):
             receipt["receipt_id"] in ids
             or receipt["authorization_kind"] != "HISTORICAL_INTERNAL"
             or receipt["mode"] != "HISTORICAL_REPLAY"
-            or receipt["provenance"] != "SYNTHETIC_TEST"
+            or receipt["provenance"] != state["identity"]["provenance"]
         ):
             raise ValueError("Invalid historical receipt")
         ids.add(receipt["receipt_id"])

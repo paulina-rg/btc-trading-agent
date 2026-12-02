@@ -1,0 +1,20 @@
+{
+  "command": [
+    "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+    "-m",
+    "ruff",
+    "format",
+    "--check",
+    ".",
+    "../scripts/consolidate-replay-017c.py",
+    "../scripts/audit-replay-017c-history.py",
+    "../scripts/check-replay-017c.py",
+    "../scripts/package-replay-017c.py"
+  ],
+  "cwd": "D:\\GitHub\\btc-trading-agent\\backend",
+  "at": "2026-12-02T17:47:36.069347+00:00",
+  "seconds": 0.14034759998321533,
+  "exit_code": 0,
+  "output": "213 files already formatted\n",
+  "temp_on_d": "D:\\GitHub\\btc-trading-agent\\.cache\\replay-017c\\test-temp"
+}

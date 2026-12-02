@@ -1,0 +1,388 @@
+{
+  "provenance": "CONTROLLED/SYNTHETIC_TEST",
+  "phase": "market",
+  "result": {
+    "status": "CANCELLED",
+    "reason": "CONTROL_INVALIDATED"
+  },
+  "portfolio": {
+    "portfolio": {
+      "portfolio_id": "a03eaece-bd63-401d-bffd-42cdf6dacf93",
+      "mode": "LIVE_PAPER",
+      "strategy": "LLM_AGENT",
+      "base_currency": "BTC",
+      "quote_currency": "USDT",
+      "initial_capital": "50000",
+      "cash": "50000",
+      "quantity_btc": "0",
+      "average_entry_price": null,
+      "valuation_price": null,
+      "equity": "50000",
+      "updated_at": "2026-12-02T18:09:38.615570Z"
+    },
+    "position_id": null,
+    "protection": null,
+    "unrealized_pnl": "0",
+    "portfolio_return": "0",
+    "reconciliation": {
+      "ok": true,
+      "errors": [],
+      "cash": "50000",
+      "quantity_btc": "0",
+      "realized_pnl": "0"
+    }
+  },
+  "controls": {
+    "state": {
+      "status": "STOPPED",
+      "mode": "LIVE_PAPER",
+      "portfolio_id": "a03eaece-bd63-401d-bffd-42cdf6dacf93",
+      "session_id": "2a19e94a-ef56-4f19-a78f-ef2b428103a9",
+      "last_candle_date": null,
+      "changed_at": "2026-12-02T18:09:38.727523Z",
+      "reason": "PROCESS_RECOVERY"
+    },
+    "generation": 2,
+    "recovery_error": null,
+    "cooldown": {},
+    "signature": "8118f8d3783da16125cb4a268c52d9d53ce100616aef4607ab8a1422021be3cd",
+    "provenance": "LIVE_PAPER_015B",
+    "policy_hash": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789",
+    "dependency_status": {
+      "ready": false,
+      "preparing": true,
+      "market_ready_at": null,
+      "models_verified": false,
+      "last_failure": null
+    }
+  },
+  "requests": [
+    [
+      "MEXC_SIMULATED",
+      "/api/v3/time"
+    ],
+    [
+      "MEXC_SIMULATED",
+      "/api/v3/time"
+    ]
+  ],
+  "tables": {
+    "sessions": [
+      {
+        "session_id": "2a19e94a-ef56-4f19-a78f-ef2b428103a9",
+        "mode": "LIVE_PAPER",
+        "created_at": "2026-12-02 18:09:38.628574+00:00",
+        "label": "live-paper-v1; public market; virtual funds only"
+      }
+    ],
+    "portfolios": [
+      {
+        "portfolio_id": "a03eaece-bd63-401d-bffd-42cdf6dacf93",
+        "session_id": "2a19e94a-ef56-4f19-a78f-ef2b428103a9",
+        "mode": "LIVE_PAPER",
+        "strategy": "LLM_AGENT",
+        "base_currency": "BTC",
+        "quote_currency": "USDT",
+        "initial_capital": "50000",
+        "cash": "50000",
+        "quantity_btc": "0",
+        "average_entry_price": null,
+        "valuation_price": null,
+        "equity": "50000",
+        "updated_at": "2026-12-02 18:09:38.615570+00:00"
+      }
+    ],
+    "agent_state": [
+      {
+        "context_id": "live",
+        "status": "STOPPED",
+        "mode": "LIVE_PAPER",
+        "session_id": "2a19e94a-ef56-4f19-a78f-ef2b428103a9",
+        "portfolio_id": "a03eaece-bd63-401d-bffd-42cdf6dacf93",
+        "last_candle_date": null,
+        "changed_at": "2026-12-02 18:09:38.727523+00:00",
+        "reason": "PROCESS_RECOVERY"
+      }
+    ],
+    "broker_accounts": [
+      {
+        "portfolio_id": "a03eaece-bd63-401d-bffd-42cdf6dacf93",
+        "identity": {
+          "session_id": "2a19e94a-ef56-4f19-a78f-ef2b428103a9",
+          "portfolio_id": "a03eaece-bd63-401d-bffd-42cdf6dacf93",
+          "mode": "LIVE_PAPER",
+          "policy_id": "risk-v1",
+          "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+          "scenario": "OFFICIAL",
+          "strategy": "LLM_AGENT"
+        },
+        "replay_status": null,
+        "changed_at": "2026-12-02 18:09:38.727523+00:00",
+        "blocked_reason": null
+      }
+    ],
+    "equity_snapshots": [
+      {
+        "equity_snapshot_id": "433efa8d-4e83-4d18-b19c-c29c7a614b21",
+        "portfolio_id": "a03eaece-bd63-401d-bffd-42cdf6dacf93",
+        "mode": "LIVE_PAPER",
+        "valued_at": "2026-12-02 18:09:38.615570+00:00",
+        "cash": "50000",
+        "quantity_btc": "0",
+        "valuation_price": null,
+        "equity": "50000",
+        "recorded_at": "2026-12-02 18:09:38.642572+00:00"
+      }
+    ],
+    "agent_controls": [
+      {
+        "portfolio_id": "a03eaece-bd63-401d-bffd-42cdf6dacf93",
+        "generation": 2,
+        "policy_hash": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789",
+        "recovery_error": null,
+        "cooldown": {}
+      }
+    ],
+    "agent_evidence": [
+      {
+        "evidence_id": "3bb6dd25-5225-4601-bd64-88d488570d57",
+        "portfolio_id": "a03eaece-bd63-401d-bffd-42cdf6dacf93",
+        "run_id": null,
+        "at": "2026-12-02 18:09:38.646215+00:00",
+        "code": "LIVE_PAPER_INITIALIZED",
+        "generation": 0,
+        "payload": {
+          "kind": "LIVE_PAPER_015B",
+          "identity": {
+            "session_id": "2a19e94a-ef56-4f19-a78f-ef2b428103a9",
+            "portfolio_id": "a03eaece-bd63-401d-bffd-42cdf6dacf93",
+            "mode": "LIVE_PAPER",
+            "policy_id": "risk-v1",
+            "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+            "scenario": "OFFICIAL",
+            "strategy": "LLM_AGENT"
+          },
+          "activation": {
+            "activation_id": "live-paper-v1",
+            "mode": "LIVE_PAPER",
+            "strategy": "LLM_AGENT",
+            "scenario": "OFFICIAL",
+            "risk_fingerprint": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+            "agent_fingerprint": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789",
+            "llm_profile": "qwen3-4b-2048-grounded-v1",
+            "llm_tag": "qwen3:4b-instruct-2507-q4_K_M",
+            "llm_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+            "database": "data/runtime/agent.sqlite3",
+            "execution": "PAPER_ONLY"
+          }
+        }
+      },
+      {
+        "evidence_id": "a3ffca6e-e269-413a-a730-4c3bf308c16a",
+        "portfolio_id": "a03eaece-bd63-401d-bffd-42cdf6dacf93",
+        "run_id": null,
+        "at": "2026-12-02 18:09:38.660794+00:00",
+        "code": "PROCESS_RECOVERY",
+        "generation": 1,
+        "payload": {
+          "status": "STOPPED"
+        }
+      },
+      {
+        "evidence_id": "5b4a6057-5179-41db-9f1d-3f66a71cb86d",
+        "portfolio_id": "a03eaece-bd63-401d-bffd-42cdf6dacf93",
+        "run_id": null,
+        "at": "2026-12-02 18:09:38.678493+00:00",
+        "code": "RECOVERY_CHECKED",
+        "generation": 1,
+        "payload": {
+          "ok": true,
+          "errors": [],
+          "cancelled": 0
+        }
+      },
+      {
+        "evidence_id": "8573540d-b26b-4783-95cd-b1a3f67f3ef4",
+        "portfolio_id": "a03eaece-bd63-401d-bffd-42cdf6dacf93",
+        "run_id": null,
+        "at": "2026-12-02 18:09:38.727523+00:00",
+        "code": "PROCESS_RECOVERY",
+        "generation": 2,
+        "payload": {
+          "status": "STOPPED"
+        }
+      },
+      {
+        "evidence_id": "19e90523-e17e-45ff-b989-4658f8e3e083",
+        "portfolio_id": "a03eaece-bd63-401d-bffd-42cdf6dacf93",
+        "run_id": null,
+        "at": "2026-12-02 18:09:38.734531+00:00",
+        "code": "RECOVERY_CHECKED",
+        "generation": 2,
+        "payload": {
+          "ok": true,
+          "errors": [],
+          "cancelled": 0
+        }
+      },
+      {
+        "evidence_id": "00336e6a-fe8e-4b8e-86f3-929731708614",
+        "portfolio_id": "a03eaece-bd63-401d-bffd-42cdf6dacf93",
+        "run_id": null,
+        "at": "2026-12-02 18:09:39.783456+00:00",
+        "code": "PREPARATION_STARTED",
+        "generation": 2,
+        "payload": {}
+      },
+      {
+        "evidence_id": "ce2488f1-6196-48e1-95c2-b1679e45f335",
+        "portfolio_id": "a03eaece-bd63-401d-bffd-42cdf6dacf93",
+        "run_id": null,
+        "at": "2026-12-02 18:09:39.796466+00:00",
+        "code": "LIVE_CLOCK_MEASURED",
+        "generation": 0,
+        "payload": {
+          "policy": {
+            "identifier": "agent-clock",
+            "version": 1,
+            "absolute_tolerance_seconds": 1,
+            "initial_consecutive_samples": 3,
+            "server_resolution_seconds": 0.001,
+            "estimator": "server-minus-reception;server-plus-resolution-minus-start",
+            "authorization": "Prompt 015.B.1; explicit responsible authorization",
+            "fingerprint": "cfd4f5ae01eb4707702d95f7dbf917e3f09d65ece4abe4e10b68644e49f920f7"
+          },
+          "server_time": "2026-12-02T18:09:39.794000+00:00",
+          "verdict": "ACCEPTED",
+          "receipt": {
+            "request_id": "0c9b07ea-b4c9-4490-a6b2-a20641cec171",
+            "endpoint": "/api/v3/time",
+            "parameters_json": "{}",
+            "response_json": "{\"serverTime\":1796234979794}",
+            "response_sha256": "17e4ebe81892f60402afe0086cb72eaec11b6c6824fa808d41b8322a02c07617",
+            "attempts": [
+              {
+                "endpoint": "/api/v3/time",
+                "parameters": {},
+                "status": 200,
+                "duration_ms": 0,
+                "attempt": 1,
+                "observed_at": "2026-12-02 18:09:39.794465+00:00",
+                "failure": null,
+                "started_monotonic": 2315478.875,
+                "finished_monotonic": 2315478.875,
+                "started_at": "2026-12-02 18:09:39.793466+00:00",
+                "logical_request_id": "0c9b07ea-b4c9-4490-a6b2-a20641cec171",
+                "start_reading": {
+                  "before": 2315478.875,
+                  "utc": "2026-12-02 18:09:39.793466+00:00",
+                  "after": 2315478.875,
+                  "utc_resolution": 0.015625,
+                  "monotonic_resolution": 0.015625,
+                  "representation_resolution": 0.000001,
+                  "provenance": "PAIRED_V1",
+                  "platform": "Windows"
+                },
+                "reception_reading": {
+                  "before": 2315478.875,
+                  "utc": "2026-12-02 18:09:39.794465+00:00",
+                  "after": 2315478.875,
+                  "utc_resolution": 0.015625,
+                  "monotonic_resolution": 0.015625,
+                  "representation_resolution": 0.000001,
+                  "provenance": "PAIRED_V1",
+                  "platform": "Windows"
+                },
+                "processing_finished_monotonic": 2315478.875
+              }
+            ],
+            "wire_json": "{\"serverTime\":1796234979794}",
+            "admission_wait_seconds": 0,
+            "normalization_finished_monotonic": 2315478.875
+          },
+          "request_id": "0c9b07ea-b4c9-4490-a6b2-a20641cec171",
+          "initial_at": "2026-12-02T18:09:39.793466+00:00",
+          "received_at": "2026-12-02T18:09:39.794465+00:00",
+          "monotonic_seconds": 0,
+          "successful_seconds": 0,
+          "utc_seconds": 0.000999,
+          "lower_seconds": -0.000465,
+          "upper_seconds": 0.001534,
+          "center_seconds": 0.0005345,
+          "uncertainty_seconds": 0.0009995,
+          "timing": {
+            "utc_seconds": 0.000999,
+            "monotonic_lower_seconds": -0.03125,
+            "monotonic_upper_seconds": 0.03125,
+            "utc_quantization_seconds": 0.03125,
+            "sequential_read_uncertainty_seconds": 0,
+            "provenance": "PAIRED_V1"
+          },
+          "processing_seconds": 0,
+          "reason": "FULL_INTERVAL_WITHIN_APPROVED_TOLERANCE",
+          "effective_cutoff": "2026-12-02T18:09:39.793466+00:00",
+          "runtime_id": "30014fc3-6aa0-46ca-af1a-88c749580b26"
+        }
+      },
+      {
+        "evidence_id": "cfc987f9-340e-497a-850b-9d0a145846d8",
+        "portfolio_id": "a03eaece-bd63-401d-bffd-42cdf6dacf93",
+        "run_id": null,
+        "at": "2026-12-02 18:09:39.812640+00:00",
+        "code": "CONTROL_INVALIDATED",
+        "generation": 2,
+        "payload": {
+          "source": "CYCLE",
+          "category": "HUMAN_OR_CONTEXT_CANCELLATION",
+          "cause": "CONTROL_INVALIDATED",
+          "market_or_llm_category": null,
+          "original_generation": 2,
+          "observed_generation": 2,
+          "resulting_generation": 2,
+          "stale": false,
+          "provider_applies": false,
+          "automatic_pause": false,
+          "result": "CANCELLED"
+        }
+      }
+    ],
+    "broker_clocks": [
+      {
+        "portfolio_id": "a03eaece-bd63-401d-bffd-42cdf6dacf93",
+        "effective_at": "2026-12-02 18:09:38.615570+00:00",
+        "processed_interval_end": null,
+        "revision": 0,
+        "evidence": {
+          "kind": "INITIAL"
+        }
+      }
+    ],
+    "broker_daily": [
+      {
+        "portfolio_id": "a03eaece-bd63-401d-bffd-42cdf6dacf93",
+        "utc_day": "2026-12-02",
+        "evidence": {
+          "identity": {
+            "session_id": "2a19e94a-ef56-4f19-a78f-ef2b428103a9",
+            "portfolio_id": "a03eaece-bd63-401d-bffd-42cdf6dacf93",
+            "mode": "LIVE_PAPER",
+            "policy_id": "risk-v1",
+            "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+            "scenario": "OFFICIAL",
+            "strategy": "LLM_AGENT"
+          },
+          "utc_day": "2026-12-02",
+          "reference_equity": "50000",
+          "reference_at": "2026-12-02T00:00:00Z",
+          "reference_evidence": "initial capital; first UTC day of new Live Paper portfolio",
+          "observed_equity": "50000",
+          "observed_at": "2026-12-02T18:09:38.615570Z",
+          "loss": "0",
+          "loss_fraction": "0",
+          "locked": false,
+          "activated_at": null
+        }
+      }
+    ]
+  }
+}

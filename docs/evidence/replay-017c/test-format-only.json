@@ -1,0 +1,6 @@
+{
+  "path": "backend/tests/unit/test_replay_initial_decimal.py",
+  "ast_identical_to_approved_017b2": true,
+  "reason": "Preexisting E501: 92-character line; formatted without functional change",
+  "backend_not_repeated": true
+}

@@ -1,5 +1,80 @@
 # Evaluación prevista
 
+## Consolidación final 018.C/D y 019 — pendiente de auditoría externa
+
+La responsable comunica aprobación independiente de 018.A y 018.B en el prompt
+final y autoriza consolidar 018.C/D y 019. Documentación, guion y entrega final
+preparados sin cambios funcionales, nuevas pruebas, inferencias, servicios ni
+Git de escritura. La demostración de diez minutos ante el profesor y publicación
+por la responsable permanecen pendientes; CI configurado, pendiente ejecución
+remota. No se asigna nota ni aprobación propia. Resolución académica: históricos
+auténticos más demostración Live Paper para veinte ciclos, sin nuevos veinte
+prospectivos. F01 cerrado y 017.C-R01 resuelto; límites preservados.
+[Índice único](final-delivery.md), [matriz final](final-compliance.md) y
+[nota nueva de preservación 018.B](final-consolidation-note.md).
+Las entradas siguientes conservan antecedentes históricos y sus estados de etapa.
+
+## Resolución metodológica comunicada — 2 diciembre 2026
+
+La responsable confirma que el profesor autorizó acreditar los veinte ciclos
+con la evaluación histórica auténtica, complementada con demostración operativa
+Live Paper. No se requieren veinte ciclos prospectivos adicionales. La evidencia
+histórica 017.B.3/017.C y los dos ciclos Live Paper conservan sus procedencias;
+no se convierte replay en ejecución prospectiva ni se incluyen fixtures.
+Sin cita textual, documento de aprobación atribuido ni nota definitiva.
+[Aplicación en 018.B](validation-018b-review.md#contador-académico-y-entrega).
+Esta resolución sustituye el pendiente de veinte ciclos en los antecedentes
+siguientes; restricciones financieras, metodológicas y de seguridad intactas.
+
+## 018.A — validación controlada separada de la evaluación auténtica
+
+017.C/017 aprobadas técnicamente por revisión externa comunicada en Prompt 018.A.
+No se repite evaluación histórica ni TE. La evidencia integral controlada nueva
+no suma ciclos Live Paper; el requisito de veinte permanece pendiente. Un ciclo
+auténtico previo es candidato técnico, sujeto a los [criterios propuestos y
+límites de inspección](validation-018a-review.md). No se cambia frecuencia diaria,
+estrategia, costos ni protocolo para acelerar ciclos o declarar +20%. 018.A
+ejecutada y pendiente de auditoría; 018.B/C/D y 019 no iniciadas. Texto histórico
+y resultados anteriores conservados, sin puntos ni aprobación del profesor.
+
+## 017.C — resultados históricos auténticos y límites vigentes
+
+La responsable comunica aprobaciones independientes de 017.A/017.B.1/B.2/B.3.
+Se consolida exclusivamente el experimento `9cd7309c-74a5-5df5-baf9-ba4cc5e0d307`,
+TE 2025-07-09 a 2026-11-06, 486 fechas × 10 carteras independientes de 50000 USDT.
+No se repite TE. Oficial: comisión 0%; sensibilidad: 0.05% por lado; ambos:
+slippage adverso 0.05% por lado. Se preservan referencia LSTM+SMA20 delta 0.0005,
+regresión ajustada solo TR, riesgo y convenciones OHLC congeladas.
+
+[Resultados completos derivados](evidence/replay-017b.3/metricas_financieras.csv),
+[comparación auditada](evidence/replay-017b.3/comparison-017b.2-audited.json) e
+[informe de consolidación](replay-017c-review.md). Agente positivo en ambos escenarios,
+sin alcanzar +20%. LSTM supera lineal en MAE/RMSE y retorno en ambos; no supera
+cero en MAE. Qwen aporta frente a LSTM en oficial y resta en sensibilidad; sin
+robustez, causalidad ni significancia demostradas. Las trayectorias y decisiones
+cambian junto con costos: sensibilidad no es un efecto causal aislado de comisiones.
+
+Valoración observada y liquidación teórica son distintas; Buy & Hold queda abierto.
+El protocolo académico anterior y sus rúbricas se conservan literalmente: estas
+convenciones operativas explicitan capital 50000, escenarios de costos, frontera
+pasiva y cierre por valoración con liquidación solo informativa; no se atribuye su
+aprobación al profesor. La consulta académica previa de TE impide presentarlo como
+prueba prospectiva intacta. Preentrenamiento Qwen puede incorporar historia; aplicación
+efectiva de LLAMA_ARG_CACHE_RAM=0 no certificada retrospectivamente. OHLC, slippage,
+liquidez y apertura son modelados. Replay no equivale a ciclos Live Paper, operaciones
+reales o demostración integral de 018. 017.C pendiente de auditoría; sin nota definitiva.
+Apartados siguientes conservados como antecedentes, sin reabrir sus propuestas.
+
+
+## 017.B.1 — preparación autorizada; TE pendiente
+
+La autorización actual permite verificar originales y particiones, ajustar la
+regresión con TR y preparar la composición auténtica bajo pruebas controladas.
+No autoriza predecir o evaluar TE ni nuevas inferencias Ollama. Los protocolos
+v1/v1.1 permanecen intactos. Convenciones Paper, residencia y recuperación quedan
+sujetas a revisión y autorización posterior de identidad exacta.
+[Preparación y evidencia](replay-017b.1-review.md).
+
 ## 017.A.2 — aprobación técnica sintética acotada
 
 ADR-019 aprobada externamente para infraestructura Historical Replay sintética y
@@ -77,7 +152,7 @@ pendientes. [Alcance y fuentes de la aprobación](agent-015a.2-review.md).
 
 ## Actualización 015.A — integración controlada
 
-Los ciclos y reinicios de 015.A son pruebas controladas; no cuentan como ciclos académicos reales ni backtest/TE. Evaluaci?n independiente, Buy & Hold, valoración final y protección OHLC del día de apertura permanecen pendientes.
+Los ciclos y reinicios de 015.A son pruebas controladas; no cuentan como ciclos académicos reales ni backtest/TE. Evaluación independiente, Buy & Hold, valoración final y protección OHLC del día de apertura permanecen pendientes.
 
 [Diseño, contratos y límites](agent-orchestration.md) — [Informe y verificaciones](agent-015a-review.md).
 

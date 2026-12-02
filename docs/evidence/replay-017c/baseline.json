@@ -1,0 +1,1232 @@
+{
+  "recorded_at": "2026-12-02T17:32:38.642723+00:00",
+  "repository": {
+    "head": "30ca85342797df35cf69ab0e1118de0025f4856b",
+    "branch": "main",
+    "index": "",
+    "index_sha256": "5aee7a88a7fab5ec5629b66667f447565ce803fdac4db38f6253750925627b81",
+    "status": " M .gitignore\n M backend/app/agent/live/llm.py\n M backend/app/replay/broker.py\n M backend/app/replay/checkpoints.py\n M backend/app/replay/commit.py\n M backend/app/replay/engine.py\n M backend/app/replay/export.py\n M backend/app/replay/metrics.py\n M backend/app/replay/phases.py\n M docs/decisions.md\n M docs/development-status.md\n M docs/evaluation-protocol.md\n M docs/replay.md\n M docs/traceability.md\n?? backend/app/replay/academic.py\n?? backend/app/replay/authentic.py\n?? backend/app/replay/authentic_store.py\n?? backend/app/replay/local_llm.py\n?? backend/app/replay/manual.py\n?? backend/app/replay/pause.py\n?? backend/tests/unit/test_replay_authentic.py\n?? backend/tests/unit/test_replay_initial_decimal.py\n?? backend/tests/unit/test_replay_pause.py\n?? config/evaluation-authentic-v1.json\n?? docs/evidence/replay-017b.1-preparation.json\n?? docs/evidence/replay-017b.1-verification.json\n?? docs/evidence/replay-017b.1.1-baseline.json\n?? docs/evidence/replay-017b.1.1-preparation.json\n?? docs/evidence/replay-017b.1.1-verification.json\n?? docs/replay-017b.1-review.md\n?? docs/replay-017b.1.1-review.md\n?? docs/replay-017b.1.2-review.md\n?? docs/replay-017b.1.3-review.md\n?? docs/replay-execution-guide.md\n?? scripts/consolidate-replay-017c.py\n?? scripts/package-replay-017b1.py\n?? scripts/package-replay-017b11.py\n?? scripts/run-historical-evaluation.cmd\n?? scripts/run-historical-evaluation.ps1\n?? scripts/verify-replay-017b1.py\n?? scripts/verify-replay-017b11.py\n",
+    "free_bytes": {
+      "C:/": 6465241088,
+      "D:/": 284999864320
+    }
+  },
+  "originals": {
+    "D:\\AI-Dev\\audits\\017b.2-20261202-final\\btc-trading-agent-results-017b.2.inventory.json": {
+      "bytes": 10955,
+      "sha256": "75b7945a69a904a4be157d4f76cf6a8f7c0c10113e92fdcca6567e737fe3ea95"
+    },
+    "D:\\AI-Dev\\audits\\017b.2-20261202-final\\btc-trading-agent-results-017b.2.zip": {
+      "bytes": 50225431,
+      "sha256": "3e637392e49d025103104e1ed926aa79921d4cbe27dc48cd0ff89ca048255599"
+    },
+    "D:\\AI-Dev\\audits\\017b.2-20261202-final\\btc-trading-agent-review-017b.2.inventory.json": {
+      "bytes": 132657,
+      "sha256": "9adbcafcaa8f83827776f117bae940fabd4eb24ef713e9ad99795da83c814c7f"
+    },
+    "D:\\AI-Dev\\audits\\017b.2-20261202-final\\btc-trading-agent-review-017b.2.zip": {
+      "bytes": 4661534,
+      "sha256": "91d535a3ab1ebd9a87bb4d2843d2ecbcb14d40e141c3b9bd119d8c0b3d83077b"
+    },
+    "D:\\AI-Dev\\audits\\017b.3-20261202\\btc-trading-agent-analysis-017b.3.zip": {
+      "bytes": 819550,
+      "sha256": "aa0420445d06d3fc172e593371c34e116c8e5f78f3e86262e1ae30af799e21d8"
+    },
+    "D:\\AI-Dev\\audits\\017b.3-20261202\\Informe_017_B_3_Evaluacion_Historica.pdf": {
+      "bytes": 453679,
+      "sha256": "a2c871f837251ac13e8efa3442835fac84e2c9048c90da5434ad5caef804b7fc"
+    },
+    "D:\\GitHub\\btc-trading-agent\\artifacts\\lstm-v1\\lstm1_seed_101.pt": {
+      "bytes": 20768,
+      "sha256": "faefd4282417f88a6296d62b0986b9c78b7d75213ad1e559d465529661c33d5c"
+    },
+    "D:\\GitHub\\btc-trading-agent\\artifacts\\lstm-v1\\lstm1_seed_202.pt": {
+      "bytes": 20768,
+      "sha256": "cfa71c008febf3523b21334f136059bbd0610861bccaf162a040875db1df1363"
+    },
+    "D:\\GitHub\\btc-trading-agent\\artifacts\\lstm-v1\\lstm1_seed_303.pt": {
+      "bytes": 20768,
+      "sha256": "3afd98c1701b0965de2056c54809a6bd7af1a8e2c9daf0d55c3a41c7f52fd986"
+    },
+    "D:\\GitHub\\btc-trading-agent\\artifacts\\lstm-v1\\manifest.json": {
+      "bytes": 6224,
+      "sha256": "4f3724e23b5e465753c7da0f87f65b9d7cd6cd87aabcaaa2abe9ff6c97d98eb0"
+    },
+    "D:\\GitHub\\btc-trading-agent\\artifacts\\lstm-v1\\scaler_X_TR.joblib": {
+      "bytes": 623,
+      "sha256": "776822c6ce005d25ea2d62c1e4931a80f3e6cfb542bfa642cd98ddc7e18f220d"
+    },
+    "D:\\GitHub\\btc-trading-agent\\artifacts\\lstm-v1\\scaler_y_TR.joblib": {
+      "bytes": 623,
+      "sha256": "864365c4e8083e1dbd8ed6fdf7a6bae982ddeed2abb1cd7292cee46f595bd5a7"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\04831ad5-6d64-4f6f-8446-4849002dcba6\\export\\attempts.jsonl": {
+      "bytes": 128464,
+      "sha256": "fa303f00b9263729dc4f67f54dbf4f89ea576b8a4f1fd43aec1aecd8736ded59"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\04831ad5-6d64-4f6f-8446-4849002dcba6\\export\\comparison.json": {
+      "bytes": 1740,
+      "sha256": "8564cfcf3285d44661d555e1b0ce618c7dd4da0e9d2c4f33070837a7ae68fd82"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\04831ad5-6d64-4f6f-8446-4849002dcba6\\export\\contexts.jsonl": {
+      "bytes": 128688,
+      "sha256": "81d62b3cf0b1952914cb92f6d660ac920103cd4972f23e3d50405ccd15909a37"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\04831ad5-6d64-4f6f-8446-4849002dcba6\\export\\daily-equity.jsonl": {
+      "bytes": 68710,
+      "sha256": "eef1ef576d545ed9ade3e92b69814e015a749aca994f1137b1131b4dfc49e41f"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\04831ad5-6d64-4f6f-8446-4849002dcba6\\export\\decisions.jsonl": {
+      "bytes": 38170,
+      "sha256": "74ecf39e0cdac6e3508a0cea9f180c341155162c3b0c35eb4ea5fa5221d12b1c"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\04831ad5-6d64-4f6f-8446-4849002dcba6\\export\\events.jsonl": {
+      "bytes": 267732,
+      "sha256": "26740838bd73563bf690638df4000a9b1221d5f93723b5cfc12e6d991d6d54b2"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\04831ad5-6d64-4f6f-8446-4849002dcba6\\export\\failures.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\04831ad5-6d64-4f6f-8446-4849002dcba6\\export\\financial-executions.jsonl": {
+      "bytes": 54410,
+      "sha256": "e8d5be546b9eed5ff7ae6aeeac8c24df1836b373dbf81ed1cd1ccfc5bf08ca3a"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\04831ad5-6d64-4f6f-8446-4849002dcba6\\export\\inferences.jsonl": {
+      "bytes": 58670,
+      "sha256": "8f1e3af0d0f6a4e90b012636ef9d3a604a47a277f666a96b9d7ef60685d9aa7c"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\04831ad5-6d64-4f6f-8446-4849002dcba6\\export\\inventory.json": {
+      "bytes": 1918,
+      "sha256": "bbad160286c0a5f1cc0552875fbf6a094994e0ef7356d9495dafd7a3abd24ce0"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\04831ad5-6d64-4f6f-8446-4849002dcba6\\export\\manifest.json": {
+      "bytes": 30985,
+      "sha256": "22aae0406612ef13b631f19b0e955f3ded59c76268b301d7a26fbe7e731b2424"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\04831ad5-6d64-4f6f-8446-4849002dcba6\\export\\metrics.json": {
+      "bytes": 29557,
+      "sha256": "80c1ec4a8b6095cf566cbd14119a69136001e2141384429380af4ee1a65f21ce"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\04831ad5-6d64-4f6f-8446-4849002dcba6\\export\\predictions.jsonl": {
+      "bytes": 38844,
+      "sha256": "27556dfa55ffe85d173d8691df4e333f359ec9c43bdaac6693b3e811a4703892"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\04831ad5-6d64-4f6f-8446-4849002dcba6\\export\\protections.jsonl": {
+      "bytes": 5238,
+      "sha256": "6cf3f8c290854732513d2dc8125f5f8d1ef864ebaec2523dfd02d2afddfb6aff"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\04831ad5-6d64-4f6f-8446-4849002dcba6\\export\\recoveries.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\04831ad5-6d64-4f6f-8446-4849002dcba6\\export\\risk-observations.jsonl": {
+      "bytes": 92794,
+      "sha256": "c5aabd7c607ce956178fe568365d99118b39a7d74ce418cb5facf20cc0871933"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\04831ad5-6d64-4f6f-8446-4849002dcba6\\export\\snapshots.jsonl": {
+      "bytes": 68710,
+      "sha256": "eef1ef576d545ed9ade3e92b69814e015a749aca994f1137b1131b4dfc49e41f"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\04831ad5-6d64-4f6f-8446-4849002dcba6\\export\\tools.jsonl": {
+      "bytes": 36164,
+      "sha256": "d9e98989d647ce732903a2f783a7538cac028273a6bc34a5ff6d232f626ed07d"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\04831ad5-6d64-4f6f-8446-4849002dcba6\\manifest.json": {
+      "bytes": 30986,
+      "sha256": "73217bb32807e748992c0e25ba31cd5d569e40ed3fa18d9da23331fc28e538e5"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\04831ad5-6d64-4f6f-8446-4849002dcba6\\replay.sqlite3": {
+      "bytes": 4870144,
+      "sha256": "b9f2156017f48bc9c222c01e4b31ac6f1e81c1d2e14d53a858a8966f4387bf54"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\04831ad5-6d64-4f6f-8446-4849002dcba6\\writer.lock": {
+      "bytes": 1,
+      "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\10a01669-c3c8-55af-8f1d-737ec227abf0\\manifest.json": {
+      "bytes": 45599,
+      "sha256": "7cdb078c67fc6732a24eeb9da3cf13198329b57a3302f9cd712e6698f80295f1"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\10a01669-c3c8-55af-8f1d-737ec227abf0\\progress.json": {
+      "bytes": 1029,
+      "sha256": "dc88bb2a411cafd93f4267fd925d7482c668e2a566980d36c70315e91d4b586d"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\10a01669-c3c8-55af-8f1d-737ec227abf0\\replay.sqlite3": {
+      "bytes": 79679488,
+      "sha256": "f68f4b437d8b2e8cbf87fd1ce826af09c9821dfd910738ed7d2520b2e525f47f"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\10a01669-c3c8-55af-8f1d-737ec227abf0\\writer.lock": {
+      "bytes": 1,
+      "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\15bf8543-ecee-4522-8876-612321a19905\\export\\attempts.jsonl": {
+      "bytes": 85904,
+      "sha256": "cfc5a1c0d6cfbb101958743dbc9bb57c59935629e379bede6cae28faddc6deb4"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\15bf8543-ecee-4522-8876-612321a19905\\export\\comparison.json": {
+      "bytes": 1740,
+      "sha256": "e171aa566e0003c8e4ff456fe0ebcb2296da0cf35e5aded234cf1b45df4ac55e"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\15bf8543-ecee-4522-8876-612321a19905\\export\\contexts.jsonl": {
+      "bytes": 128688,
+      "sha256": "bffc0b52e4bd3fa9e99d21f48c7e56581a2994b42172e4e11d0856cf850769b1"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\15bf8543-ecee-4522-8876-612321a19905\\export\\daily-equity.jsonl": {
+      "bytes": 68710,
+      "sha256": "238fd1879528f5809547958119547a6152f2f85fda58fd0fa797588f6b4e416b"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\15bf8543-ecee-4522-8876-612321a19905\\export\\decisions.jsonl": {
+      "bytes": 38169,
+      "sha256": "e3e0d720ec34828e7aa8f3214f27de739eae1c5596c5b42de59e708b14703161"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\15bf8543-ecee-4522-8876-612321a19905\\export\\events.jsonl": {
+      "bytes": 267732,
+      "sha256": "7cb52c889b429e9b053c7e1262ecc50e3849662953785f4ae611558e17e6d991"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\15bf8543-ecee-4522-8876-612321a19905\\export\\failures.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\15bf8543-ecee-4522-8876-612321a19905\\export\\financial-executions.jsonl": {
+      "bytes": 54410,
+      "sha256": "e1cdd9cac375c2cc1ac8d28217a402eb2227a66894a545b29e3fb0fed0a68abf"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\15bf8543-ecee-4522-8876-612321a19905\\export\\inferences.jsonl": {
+      "bytes": 58670,
+      "sha256": "2377e8ae7df841230f7c68ef39882fdf0e18051910ea5fe0aba65e40ae5ef8c3"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\15bf8543-ecee-4522-8876-612321a19905\\export\\inventory.json": {
+      "bytes": 1917,
+      "sha256": "cdf1c84ee37f7beb999d17ca85eeac49383e3c6ba348af281cbcf3b5cd312b77"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\15bf8543-ecee-4522-8876-612321a19905\\export\\manifest.json": {
+      "bytes": 30985,
+      "sha256": "dab19e7542cf528f1426342264d718d0362cb86341e769bab4936eaa6f2e00d2"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\15bf8543-ecee-4522-8876-612321a19905\\export\\metrics.json": {
+      "bytes": 34244,
+      "sha256": "eff4b1c4127ac5ba6a62a0128fdafdc2e4230cc9ea3c134254d453117e17bc74"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\15bf8543-ecee-4522-8876-612321a19905\\export\\predictions.jsonl": {
+      "bytes": 38842,
+      "sha256": "57d0bdf9df866e509a47b7a00e581dc0c6fa1086d6da31727b2cd0044a777dd7"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\15bf8543-ecee-4522-8876-612321a19905\\export\\protections.jsonl": {
+      "bytes": 5238,
+      "sha256": "636dd04c9b2cf571ad5aa7ec44d71016671b49679839a96057c32b0da68ddf24"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\15bf8543-ecee-4522-8876-612321a19905\\export\\recoveries.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\15bf8543-ecee-4522-8876-612321a19905\\export\\risk-observations.jsonl": {
+      "bytes": 92794,
+      "sha256": "d5fc7153c3a431e401a3e83352ed944d481de5aab4022946ad06f8d8c76a30b8"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\15bf8543-ecee-4522-8876-612321a19905\\export\\snapshots.jsonl": {
+      "bytes": 68710,
+      "sha256": "238fd1879528f5809547958119547a6152f2f85fda58fd0fa797588f6b4e416b"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\15bf8543-ecee-4522-8876-612321a19905\\export\\tools.jsonl": {
+      "bytes": 36164,
+      "sha256": "2fc0a80f3c4fb53cdb211f136634da5ff7380100a54354a84cf5aee330bc8259"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\15bf8543-ecee-4522-8876-612321a19905\\manifest.json": {
+      "bytes": 30986,
+      "sha256": "2b2b5b5967caf21ed01360ebb00fa6a190d1459f777bf5a3e28d05ed7a5aad1d"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\15bf8543-ecee-4522-8876-612321a19905\\replay.sqlite3": {
+      "bytes": 4816896,
+      "sha256": "297267de5b113feb0af5bc648927c087d83bcd13cb446c6971685e9805c46d70"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\15bf8543-ecee-4522-8876-612321a19905\\writer.lock": {
+      "bytes": 1,
+      "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\2be61d1c-43fc-45e5-be8b-4fced2713b1a\\export\\comparison.json": {
+      "bytes": 1740,
+      "sha256": "2ce0e212c03a0db3d784692eff151b0314c69a40030b9c692152b153122a0ac1"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\2be61d1c-43fc-45e5-be8b-4fced2713b1a\\export\\daily-equity.jsonl": {
+      "bytes": 57316,
+      "sha256": "3bdd5751064c200707bd63d21a4e1c4c3cf6388b26488779725b7d49c1a54ba6"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\2be61d1c-43fc-45e5-be8b-4fced2713b1a\\export\\decisions.jsonl": {
+      "bytes": 38165,
+      "sha256": "d254d640b7a0fbf44de626b1c8e98dbe4e2b8421bc4397a1c873712273eaf7eb"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\2be61d1c-43fc-45e5-be8b-4fced2713b1a\\export\\events.jsonl": {
+      "bytes": 267732,
+      "sha256": "d5b8c52bd1f50ac89d2bf51d04b278c5cd3ab4f6387b9dd63ea0b2d78c21d643"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\2be61d1c-43fc-45e5-be8b-4fced2713b1a\\export\\financial-executions.jsonl": {
+      "bytes": 51098,
+      "sha256": "f2245138e6d30ab4b63baccefd76c2dbc64ef05d204a4ab03724689efa7b5a31"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\2be61d1c-43fc-45e5-be8b-4fced2713b1a\\export\\inventory.json": {
+      "bytes": 1159,
+      "sha256": "5e69124c375547b328f9a5153cf7a2e9202d7724fae2ab90089f7fb67805898e"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\2be61d1c-43fc-45e5-be8b-4fced2713b1a\\export\\manifest.json": {
+      "bytes": 29520,
+      "sha256": "eecfcb0357c31e051ac47f859309d0301086337393c2de3553fdd86698382b59"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\2be61d1c-43fc-45e5-be8b-4fced2713b1a\\export\\metrics.json": {
+      "bytes": 28043,
+      "sha256": "c089734fdfb355279b8a1012a2947db2f8240969b7b07ae4a0cf2d7384241c74"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\2be61d1c-43fc-45e5-be8b-4fced2713b1a\\export\\predictions.jsonl": {
+      "bytes": 38849,
+      "sha256": "8d48ea79e606a97a8448aeea3747079116bcd5e02f0ce94bb2c4ca554fa61511"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\2be61d1c-43fc-45e5-be8b-4fced2713b1a\\export\\protections.jsonl": {
+      "bytes": 3822,
+      "sha256": "737996168f8a39ca6d8395b03886750975536ecf4dbc09931c81c091c28c65ac"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\2be61d1c-43fc-45e5-be8b-4fced2713b1a\\export\\risk-observations.jsonl": {
+      "bytes": 59179,
+      "sha256": "a03b0a787e4bb639490524d856235fbfacdfdb6644d89bceecdae96da189a550"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\2be61d1c-43fc-45e5-be8b-4fced2713b1a\\manifest.json": {
+      "bytes": 29521,
+      "sha256": "d2d64ea53f9edb7bec93262526b4ee8dd30989c6416e6be2592386b388f17dba"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\2be61d1c-43fc-45e5-be8b-4fced2713b1a\\replay.sqlite3": {
+      "bytes": 10174464,
+      "sha256": "4f217e4768df145a66bd064ef7119b0559db90251792acbf64b261996c2dfa32"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\2be61d1c-43fc-45e5-be8b-4fced2713b1a\\writer.lock": {
+      "bytes": 1,
+      "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\349a4631-1e86-448f-a7d2-f1e2841d7ae2\\manifest.json": {
+      "bytes": 29521,
+      "sha256": "9deb503150773495e6296cf31ed89f8ad80cdffe51cf0d9165d7a64860cf22ed"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\349a4631-1e86-448f-a7d2-f1e2841d7ae2\\replay.sqlite3": {
+      "bytes": 49152,
+      "sha256": "d2b6b9be80d9a85910cca211012d3a647564e9e2557e3f7cd44538048b1b9290"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\37b37581-c1be-41c2-b44b-0cf30c5480a5\\export\\attempts.jsonl": {
+      "bytes": 515424,
+      "sha256": "9bd0a26d1c8c71e21cd3e8b66e0e3bc109f85cb9b9b418669f815cea2aa756c8"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\37b37581-c1be-41c2-b44b-0cf30c5480a5\\export\\comparison.json": {
+      "bytes": 1768,
+      "sha256": "6ddd965ef92d77c21ee0ab42272e4773fb7c7345715cc731e2b56d9da38b3828"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\37b37581-c1be-41c2-b44b-0cf30c5480a5\\export\\contexts.jsonl": {
+      "bytes": 751834,
+      "sha256": "5d3ce1ecfcd00ea89f6490768c109ee68d3cbb1fb207005f5aa06ad790701a56"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\37b37581-c1be-41c2-b44b-0cf30c5480a5\\export\\daily-equity.jsonl": {
+      "bytes": 396618,
+      "sha256": "c11b6de96ef57865d3bc8396c473063502179343f317e51d891482e3c7f3b882"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\37b37581-c1be-41c2-b44b-0cf30c5480a5\\export\\decisions.jsonl": {
+      "bytes": 227964,
+      "sha256": "239112bb3b885abc40d3dde852fd67eaca4326aa821ea92ae54957cc7f400775"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\37b37581-c1be-41c2-b44b-0cf30c5480a5\\export\\events.jsonl": {
+      "bytes": 1614633,
+      "sha256": "b9837883bc824faa0069b80a62c6dd95d1e86f352e951222f264f14b8dbcdb92"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\37b37581-c1be-41c2-b44b-0cf30c5480a5\\export\\failures.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\37b37581-c1be-41c2-b44b-0cf30c5480a5\\export\\financial-executions.jsonl": {
+      "bytes": 421842,
+      "sha256": "e8611b15b53d66d3ae225286a9a8d1ae8efc629574854ce486f8647fe3f8c86c"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\37b37581-c1be-41c2-b44b-0cf30c5480a5\\export\\inferences.jsonl": {
+      "bytes": 344583,
+      "sha256": "c926981c2ab72732059d0bc93270036594df75d99ada279f0b6e52e8e81b2a32"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\37b37581-c1be-41c2-b44b-0cf30c5480a5\\export\\inventory.json": {
+      "bytes": 1928,
+      "sha256": "eaf841483c0c90e78cbc8d87ab922e9660c5b540ba4d70525ef7194108ecfd1b"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\37b37581-c1be-41c2-b44b-0cf30c5480a5\\export\\manifest.json": {
+      "bytes": 30987,
+      "sha256": "283e514477906749ebf6f5ccb912438e949d487567c61848c98ac3068da9b342"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\37b37581-c1be-41c2-b44b-0cf30c5480a5\\export\\metrics.json": {
+      "bytes": 87558,
+      "sha256": "e1d0b57e2e0fbc0354bf8a90fb0bd90f6388bc521a329be65ae9136653db37fd"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\37b37581-c1be-41c2-b44b-0cf30c5480a5\\export\\predictions.jsonl": {
+      "bytes": 233047,
+      "sha256": "95efbba9cd6b2af5157549a09e62c0418c809bb4e2ffe0772bfd8b70e10e6de3"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\37b37581-c1be-41c2-b44b-0cf30c5480a5\\export\\protections.jsonl": {
+      "bytes": 55988,
+      "sha256": "93111dac1e00f8aa5875ef899a1cc305564b72ead53e69c932329a7c296693fa"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\37b37581-c1be-41c2-b44b-0cf30c5480a5\\export\\recoveries.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\37b37581-c1be-41c2-b44b-0cf30c5480a5\\export\\risk-observations.jsonl": {
+      "bytes": 594210,
+      "sha256": "339f2c964f7d0557109b1a0eb1cb0941809d95b3ce69de916193a00245034226"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\37b37581-c1be-41c2-b44b-0cf30c5480a5\\export\\snapshots.jsonl": {
+      "bytes": 396618,
+      "sha256": "c11b6de96ef57865d3bc8396c473063502179343f317e51d891482e3c7f3b882"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\37b37581-c1be-41c2-b44b-0cf30c5480a5\\export\\tools.jsonl": {
+      "bytes": 213820,
+      "sha256": "7f61ee37e1f07c370c44bdbfeb1d0ff4cf456e192e6831738af7068b387978c2"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\37b37581-c1be-41c2-b44b-0cf30c5480a5\\manifest.json": {
+      "bytes": 30988,
+      "sha256": "5c2fd5bdcad7e17499ffecf3e942d7b3e1d55d0998dbd6698dc9270f4da66408"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\37b37581-c1be-41c2-b44b-0cf30c5480a5\\replay.sqlite3": {
+      "bytes": 27865088,
+      "sha256": "334680190ab0a77cf277f7adcb163f8029aaa5f2c33aa098b1f7304bb58d1187"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\37b37581-c1be-41c2-b44b-0cf30c5480a5\\writer.lock": {
+      "bytes": 1,
+      "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\61a0b43b-92f3-4230-b47d-3c657c2e1267\\export\\attempts.jsonl": {
+      "bytes": 7804188,
+      "sha256": "e69a9e618f8c735c938d52240d34f2cc25bc00a993cf33769c54b66388be2a9f"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\61a0b43b-92f3-4230-b47d-3c657c2e1267\\export\\comparison.json": {
+      "bytes": 1785,
+      "sha256": "1162550ec679169ecf7239d3472803a2f143e8d12e5ed54936a2bbf0011b57df"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\61a0b43b-92f3-4230-b47d-3c657c2e1267\\export\\contexts.jsonl": {
+      "bytes": 7543762,
+      "sha256": "afffa807c43c06802a75965418753f677f718c96b12d29231aa3aa396d2c16c6"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\61a0b43b-92f3-4230-b47d-3c657c2e1267\\export\\daily-equity.jsonl": {
+      "bytes": 3979062,
+      "sha256": "921eb5e585a4b5b8a44af6b9338427c528d275f0d29c57e1b253cf5e103ade30"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\61a0b43b-92f3-4230-b47d-3c657c2e1267\\export\\decisions.jsonl": {
+      "bytes": 2306612,
+      "sha256": "64536f0c9d1c92cd6b67550e0756948d8ab901f30fada4aa19a0e4dfbe643742"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\61a0b43b-92f3-4230-b47d-3c657c2e1267\\export\\events.jsonl": {
+      "bytes": 16443774,
+      "sha256": "23934cecc57c34cd2d682368fd822c010bc9b598f6a7b61497959098e987a4d8"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\61a0b43b-92f3-4230-b47d-3c657c2e1267\\export\\failures.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\61a0b43b-92f3-4230-b47d-3c657c2e1267\\export\\financial-executions.jsonl": {
+      "bytes": 4080574,
+      "sha256": "7229ded2cfee1bc6494a487bbfedeb97208d7be96505e6fc555ba8476212cf99"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\61a0b43b-92f3-4230-b47d-3c657c2e1267\\export\\inferences.jsonl": {
+      "bytes": 3464028,
+      "sha256": "c6e8df2221c6434d869132e74d79550c78e89dd5fbfe29a5f501978d899475f4"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\61a0b43b-92f3-4230-b47d-3c657c2e1267\\export\\inventory.json": {
+      "bytes": 1941,
+      "sha256": "07c7542b32588b613072f0e6040a97247e2ceb505c205f4a4fa1f309cdbd0e63"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\61a0b43b-92f3-4230-b47d-3c657c2e1267\\export\\manifest.json": {
+      "bytes": 30986,
+      "sha256": "638189dd63432936e54a1bcb30b966754bcc5f6d486dfafccb3e84dd3cee0b89"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\61a0b43b-92f3-4230-b47d-3c657c2e1267\\export\\metrics.json": {
+      "bytes": 460320,
+      "sha256": "fc6d1d397f299ef164b8f9cc835d28837d3d94ca0280dcd9833e740e62d265ec"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\61a0b43b-92f3-4230-b47d-3c657c2e1267\\export\\predictions.jsonl": {
+      "bytes": 2360953,
+      "sha256": "76ea6ea9a1322c16bce49a17e982335d6abf707d4ebb9aa8bd4417946f6584d0"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\61a0b43b-92f3-4230-b47d-3c657c2e1267\\export\\protections.jsonl": {
+      "bytes": 532324,
+      "sha256": "14a324e72d4f7fbfb8f8f394743b7429c4523509cebb712e46fe2be43339bf7d"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\61a0b43b-92f3-4230-b47d-3c657c2e1267\\export\\recoveries.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\61a0b43b-92f3-4230-b47d-3c657c2e1267\\export\\risk-observations.jsonl": {
+      "bytes": 5861622,
+      "sha256": "4ecf0803486f25d0796500bfb0cfbb7fe9f594d8ecab9f3e5ba37f1bdeddafc7"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\61a0b43b-92f3-4230-b47d-3c657c2e1267\\export\\snapshots.jsonl": {
+      "bytes": 3979062,
+      "sha256": "921eb5e585a4b5b8a44af6b9338427c528d275f0d29c57e1b253cf5e103ade30"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\61a0b43b-92f3-4230-b47d-3c657c2e1267\\export\\tools.jsonl": {
+      "bytes": 2153754,
+      "sha256": "c7f2701e399513a7f259ffc104b3d47a32a629b1f9b7b7594236ebea4dd9a474"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\61a0b43b-92f3-4230-b47d-3c657c2e1267\\manifest.json": {
+      "bytes": 30987,
+      "sha256": "e59fb914ce62b56a2aaf54d9c06c6c16e277c2542b0c068d1ffb80c6c830c879"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\61a0b43b-92f3-4230-b47d-3c657c2e1267\\replay.sqlite3": {
+      "bytes": 283377664,
+      "sha256": "5b7c6d374f797eb81cb4c7ec6b4dedc015ef59e2623e64400c07c0fbffe6dd2c"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\61a0b43b-92f3-4230-b47d-3c657c2e1267\\writer.lock": {
+      "bytes": 1,
+      "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\6a824660-0917-4c6f-9e76-6c1f7abf3669\\export\\comparison.json": {
+      "bytes": 1740,
+      "sha256": "f5829468132e47e8f6c5d61ca6d30f77a898ea0789ad58dcc81815842f54a33f"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\6a824660-0917-4c6f-9e76-6c1f7abf3669\\export\\daily-equity.jsonl": {
+      "bytes": 57327,
+      "sha256": "f278ad0b188bc538614b59774f47627b0b1a39a75a5ac975a19c3147c1cfeb0e"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\6a824660-0917-4c6f-9e76-6c1f7abf3669\\export\\decisions.jsonl": {
+      "bytes": 38174,
+      "sha256": "b9b4500dc492c40aef29a4c74b8c4802e0edc67474dfcee7b3d2544aaeb4d909"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\6a824660-0917-4c6f-9e76-6c1f7abf3669\\export\\events.jsonl": {
+      "bytes": 267732,
+      "sha256": "60c891d858ba1ac13dd3565615f79c3ce0b321110b70dd71be9de0734e8973bb"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\6a824660-0917-4c6f-9e76-6c1f7abf3669\\export\\financial-executions.jsonl": {
+      "bytes": 51098,
+      "sha256": "b9ad61683cc6af4a9b2751c5316038d2ce4920cbafddb48f7b597a9803b8bf80"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\6a824660-0917-4c6f-9e76-6c1f7abf3669\\export\\inventory.json": {
+      "bytes": 1159,
+      "sha256": "e4f059c547f6aa2f199f36fabce63c2efa675c2c292b5b5cf6d288c23e481b14"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\6a824660-0917-4c6f-9e76-6c1f7abf3669\\export\\manifest.json": {
+      "bytes": 29520,
+      "sha256": "ef8859ac08ce784144b26c8e18382fcc993ed9b2ff569c897db5420d3fe2bb77"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\6a824660-0917-4c6f-9e76-6c1f7abf3669\\export\\metrics.json": {
+      "bytes": 28061,
+      "sha256": "d083513ad73b2fa659779a61fec242588b70d659aaca6d65b090edba6572dd1b"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\6a824660-0917-4c6f-9e76-6c1f7abf3669\\export\\predictions.jsonl": {
+      "bytes": 38847,
+      "sha256": "4a8e1cfe8cae6aafe0a651b08731b4a716ee51373cf0dd234624ca111829f207"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\6a824660-0917-4c6f-9e76-6c1f7abf3669\\export\\protections.jsonl": {
+      "bytes": 3822,
+      "sha256": "2ce7848a6b10a395696a81efdfb60a11e2e0f4d22c0c929d590bf4652912eb40"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\6a824660-0917-4c6f-9e76-6c1f7abf3669\\export\\risk-observations.jsonl": {
+      "bytes": 59179,
+      "sha256": "c98e861512f386a1babe5d6a27882b32c4ece9186aac8744d9476acddd3d73ce"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\6a824660-0917-4c6f-9e76-6c1f7abf3669\\manifest.json": {
+      "bytes": 29521,
+      "sha256": "72c638bcc7fe2d647a663d9a59fd8289aa95e52dcfa46a983cdd06c8c6aa7fc8"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\6a824660-0917-4c6f-9e76-6c1f7abf3669\\replay.sqlite3": {
+      "bytes": 10174464,
+      "sha256": "cc88d7a3ee7dba55449d599ce8a78e16f48c311a49a0a1e1a10a51b8d9307fe3"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\6a824660-0917-4c6f-9e76-6c1f7abf3669\\writer.lock": {
+      "bytes": 1,
+      "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\7adc818d-3dc6-4b73-b694-6ed15b24246f\\export\\comparison.json": {
+      "bytes": 1502,
+      "sha256": "2cada7fd22b73a753eaa2077347d508646256c511bc451b252fa0daafe043fda"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\7adc818d-3dc6-4b73-b694-6ed15b24246f\\export\\daily-equity.jsonl": {
+      "bytes": 53446,
+      "sha256": "d01caf288c8de67165cf47bb5538d130e6899df8f737f7a4cecff741a519e672"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\7adc818d-3dc6-4b73-b694-6ed15b24246f\\export\\decisions.jsonl": {
+      "bytes": 34030,
+      "sha256": "bdf2d322810583713d1f0bd2db111e995c52157ce309fc7f827f2efdb684781c"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\7adc818d-3dc6-4b73-b694-6ed15b24246f\\export\\events.jsonl": {
+      "bytes": 243732,
+      "sha256": "e1f46a11216aa90c49ff472270a4de9704ad7816a46a040f38cbbca585fd53e3"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\7adc818d-3dc6-4b73-b694-6ed15b24246f\\export\\financial-executions.jsonl": {
+      "bytes": 60461,
+      "sha256": "7f0d0a49d676105046e86a5b3a62d7ee84ec3eaa4a9e97761c80a424a1f88b66"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\7adc818d-3dc6-4b73-b694-6ed15b24246f\\export\\inventory.json": {
+      "bytes": 1116,
+      "sha256": "d740c59e2ea70b8ecbb1b025b32de13b4744e69fc80f202d78442f7e0db694a4"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\7adc818d-3dc6-4b73-b694-6ed15b24246f\\export\\manifest.json": {
+      "bytes": 10690,
+      "sha256": "11c7c05bf01ab2febe76f2f4b35d4a5bce2ff4b008c85cbfffb31799569af664"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\7adc818d-3dc6-4b73-b694-6ed15b24246f\\export\\metrics.json": {
+      "bytes": 23212,
+      "sha256": "955904d724b10a1d64671eeeca9c5b1e50d76d599a6d5044f6329a0af0718d4c"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\7adc818d-3dc6-4b73-b694-6ed15b24246f\\export\\predictions.jsonl": {
+      "bytes": 38833,
+      "sha256": "dacb9d56a82e6f5dfbc421c5662174f2d45a426aca2ed835343be91573084057"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\7adc818d-3dc6-4b73-b694-6ed15b24246f\\export\\protections.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\7adc818d-3dc6-4b73-b694-6ed15b24246f\\export\\risk-observations.jsonl": {
+      "bytes": 54443,
+      "sha256": "91ed48f24468c763eeedf87fdd9e655ed0558cb00294e3b62c175390b8d3dbd3"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\7adc818d-3dc6-4b73-b694-6ed15b24246f\\manifest.json": {
+      "bytes": 10691,
+      "sha256": "209db0850a05b289db9cb59d4efe017cf69f9c39d5089972998113e74eddcda7"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\7adc818d-3dc6-4b73-b694-6ed15b24246f\\replay.sqlite3": {
+      "bytes": 8867840,
+      "sha256": "c8a7f364c0ae14139ebca9425d096c29cbe7cfebc79cf3187a06607ac54a6a7c"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\7adc818d-3dc6-4b73-b694-6ed15b24246f\\writer.lock": {
+      "bytes": 1,
+      "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\9cd7309c-74a5-5df5-baf9-ba4cc5e0d307\\manifest.json": {
+      "bytes": 45815,
+      "sha256": "f5691da738886aab9be6f9a6eaa2428a16c17226a84b58258f95bd542d3f3a36"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\9cd7309c-74a5-5df5-baf9-ba4cc5e0d307\\progress.json": {
+      "bytes": 2169,
+      "sha256": "d96b0ffa93ba19d78053b774767f55d6fe336f3a08f2dfad32e949aac227e20f"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\9cd7309c-74a5-5df5-baf9-ba4cc5e0d307\\replay.sqlite3": {
+      "bytes": 384950272,
+      "sha256": "598a15afa498c192b1aeda3496051dafec2edda16399058c56d1f86730177831"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\9cd7309c-74a5-5df5-baf9-ba4cc5e0d307\\writer.lock": {
+      "bytes": 1,
+      "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\bb7faa04-ebdb-4bd4-918a-a60ddf26be93\\export\\attempts.jsonl": {
+      "bytes": 5218668,
+      "sha256": "575010cd035a82090be63096a947b2c7b8186d543cb0f9e1ff58aa33a46f215a"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\bb7faa04-ebdb-4bd4-918a-a60ddf26be93\\export\\comparison.json": {
+      "bytes": 1784,
+      "sha256": "b29612a1d40c297001d616113efe0315638a4221a5a81fec402c230f5f34b367"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\bb7faa04-ebdb-4bd4-918a-a60ddf26be93\\export\\contexts.jsonl": {
+      "bytes": 7543762,
+      "sha256": "eb28840c24297d050d1a1b36534483c9e8b1448947d03af78f7bdb4058fa6e0c"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\bb7faa04-ebdb-4bd4-918a-a60ddf26be93\\export\\daily-equity.jsonl": {
+      "bytes": 3979164,
+      "sha256": "953b6b69cfcb4d6784096269922c768aa502e1afb5cf437fa2e3dcc77497c87d"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\bb7faa04-ebdb-4bd4-918a-a60ddf26be93\\export\\decisions.jsonl": {
+      "bytes": 2306502,
+      "sha256": "be02aa60df5c615a6577fc7e8cf74b4e7d5a6f9b376e679bd36e24f91ddbf0b1"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\bb7faa04-ebdb-4bd4-918a-a60ddf26be93\\export\\events.jsonl": {
+      "bytes": 16443774,
+      "sha256": "de36fa5df694a4de89c7c24effc150a33458e7d57e38723bea8a087d4ebc1599"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\bb7faa04-ebdb-4bd4-918a-a60ddf26be93\\export\\failures.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\bb7faa04-ebdb-4bd4-918a-a60ddf26be93\\export\\financial-executions.jsonl": {
+      "bytes": 4080574,
+      "sha256": "41f58d4b41fef5d706d24a5019eb787176b5e58afe0a5b9506e93c9ba039512d"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\bb7faa04-ebdb-4bd4-918a-a60ddf26be93\\export\\inferences.jsonl": {
+      "bytes": 3464016,
+      "sha256": "4486ffc23d2340bfb13a487b70cc23c2d528b2bd242754010e443080a58ab733"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\bb7faa04-ebdb-4bd4-918a-a60ddf26be93\\export\\inventory.json": {
+      "bytes": 1941,
+      "sha256": "84b08ac7f035e53703f44ff74cb67218c9ab705dbf8221640f3f26d4ab4c8b6c"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\bb7faa04-ebdb-4bd4-918a-a60ddf26be93\\export\\manifest.json": {
+      "bytes": 30986,
+      "sha256": "de761ff17e0850b86a7d4060eb786c947147ebb8e1c11d21f8082c1d927ff45b"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\bb7faa04-ebdb-4bd4-918a-a60ddf26be93\\export\\metrics.json": {
+      "bytes": 651205,
+      "sha256": "66839dcd7a98c9971564ccf103c64242d6a6c28f29a07387ad9e06108bda3f55"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\bb7faa04-ebdb-4bd4-918a-a60ddf26be93\\export\\predictions.jsonl": {
+      "bytes": 2360712,
+      "sha256": "144f47de4de75f8368dacd3ce1f57fe481a5f221405ad112277b3e22c0ce21e0"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\bb7faa04-ebdb-4bd4-918a-a60ddf26be93\\export\\protections.jsonl": {
+      "bytes": 532324,
+      "sha256": "cc6caaa36642ee9653cbb8998b375aa230884463e7e47bd7597cea3fc9dc939f"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\bb7faa04-ebdb-4bd4-918a-a60ddf26be93\\export\\recoveries.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\bb7faa04-ebdb-4bd4-918a-a60ddf26be93\\export\\risk-observations.jsonl": {
+      "bytes": 5861622,
+      "sha256": "cbd45ecbe2f00f29e41ce7c8a749f187f3c22aefd5066a919cf143ba8a70d318"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\bb7faa04-ebdb-4bd4-918a-a60ddf26be93\\export\\snapshots.jsonl": {
+      "bytes": 3979164,
+      "sha256": "953b6b69cfcb4d6784096269922c768aa502e1afb5cf437fa2e3dcc77497c87d"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\bb7faa04-ebdb-4bd4-918a-a60ddf26be93\\export\\tools.jsonl": {
+      "bytes": 2153754,
+      "sha256": "c0e6d15f70a31e1b5abb2783117d926aece3066e815f77796bfd02d76c5ce462"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\bb7faa04-ebdb-4bd4-918a-a60ddf26be93\\manifest.json": {
+      "bytes": 30987,
+      "sha256": "70a36bdf0d6ef1e6de280eccca4560741fd0b6c06ae07f7745f9893add11d067"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\bb7faa04-ebdb-4bd4-918a-a60ddf26be93\\replay.sqlite3": {
+      "bytes": 280047616,
+      "sha256": "9cacfdcd70b15a14be117609326c2c9f11f2ea2aa584140e0f027bef67218844"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\bb7faa04-ebdb-4bd4-918a-a60ddf26be93\\writer.lock": {
+      "bytes": 1,
+      "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\cf80ca2d-9d1b-468a-907e-56dce4cc6785\\export\\attempts.jsonl": {
+      "bytes": 770784,
+      "sha256": "ef985aa466b429d104193b2f9eb7c83056d16d21a07d8a54ffbe6319abb644d5"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\cf80ca2d-9d1b-468a-907e-56dce4cc6785\\export\\comparison.json": {
+      "bytes": 1767,
+      "sha256": "79df830e80bdd960be67191bb1016df9a81f776febce6d35b7bfd9d2e93e2e1a"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\cf80ca2d-9d1b-468a-907e-56dce4cc6785\\export\\contexts.jsonl": {
+      "bytes": 751834,
+      "sha256": "3948b02e5273aa881a15448591c0f2afa5479fdc692b7edbe8c830752b204e3f"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\cf80ca2d-9d1b-468a-907e-56dce4cc6785\\export\\daily-equity.jsonl": {
+      "bytes": 396604,
+      "sha256": "d4b43ee8c53312772b09a397a9a8f138c361070900ed1e794b23f14c761d367d"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\cf80ca2d-9d1b-468a-907e-56dce4cc6785\\export\\decisions.jsonl": {
+      "bytes": 227974,
+      "sha256": "eadc2f411863c5670e8f2af50ac6f9d835c09bdac0c592de17bc9982b2889ff1"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\cf80ca2d-9d1b-468a-907e-56dce4cc6785\\export\\events.jsonl": {
+      "bytes": 1614633,
+      "sha256": "fb2eae3e38400326068baf5944cf6ff4d009d21e996e420d3bb31c501e3af3a7"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\cf80ca2d-9d1b-468a-907e-56dce4cc6785\\export\\failures.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\cf80ca2d-9d1b-468a-907e-56dce4cc6785\\export\\financial-executions.jsonl": {
+      "bytes": 421842,
+      "sha256": "82f1f0826d64ce0b1070487c2e3b471c49509c86f36419e2d66cc6ae4493fd3e"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\cf80ca2d-9d1b-468a-907e-56dce4cc6785\\export\\inferences.jsonl": {
+      "bytes": 344583,
+      "sha256": "4043b05f3cd3f0918952cf7a126a9999f751238d15c66eef21495db75a22251a"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\cf80ca2d-9d1b-468a-907e-56dce4cc6785\\export\\inventory.json": {
+      "bytes": 1928,
+      "sha256": "20e7eb69056c35903c5d77fc1d2a9d42be4f34919c32307e488861fe2d77855e"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\cf80ca2d-9d1b-468a-907e-56dce4cc6785\\export\\manifest.json": {
+      "bytes": 30987,
+      "sha256": "2c9fc454b1247f02a7b6e5d2bb286b35327066ef4f1f0a501e008926f8e92317"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\cf80ca2d-9d1b-468a-907e-56dce4cc6785\\export\\metrics.json": {
+      "bytes": 67318,
+      "sha256": "919d8f51eb2df7e07a36ec9f938faae6105dde07d2bc4a1e503f9a37b86f30e4"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\cf80ca2d-9d1b-468a-907e-56dce4cc6785\\export\\predictions.jsonl": {
+      "bytes": 233113,
+      "sha256": "33dcbdc56ab5a04fa7b1f753fcd45bbddd5ceec9d0a344f3dfc8f2b8698150f7"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\cf80ca2d-9d1b-468a-907e-56dce4cc6785\\export\\protections.jsonl": {
+      "bytes": 55988,
+      "sha256": "41fd0c21b070f6ae8bab6d9a555e270279cfe3f3bec38e0d51e38286fe8c0e5b"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\cf80ca2d-9d1b-468a-907e-56dce4cc6785\\export\\recoveries.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\cf80ca2d-9d1b-468a-907e-56dce4cc6785\\export\\risk-observations.jsonl": {
+      "bytes": 594210,
+      "sha256": "5742532c7f998c655bbbef9abcd7e6731c85a67deb4e36653e026fad042eff04"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\cf80ca2d-9d1b-468a-907e-56dce4cc6785\\export\\snapshots.jsonl": {
+      "bytes": 396604,
+      "sha256": "d4b43ee8c53312772b09a397a9a8f138c361070900ed1e794b23f14c761d367d"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\cf80ca2d-9d1b-468a-907e-56dce4cc6785\\export\\tools.jsonl": {
+      "bytes": 213820,
+      "sha256": "c1c85d33528bb69d92ba387b849c01eee995b7a09c33dd28b3085acab09c342c"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\cf80ca2d-9d1b-468a-907e-56dce4cc6785\\manifest.json": {
+      "bytes": 30988,
+      "sha256": "31da5aae9ca8050a0d53c1e2409865eb742c24b278f9550dd57d4f73c616df9c"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\cf80ca2d-9d1b-468a-907e-56dce4cc6785\\replay.sqlite3": {
+      "bytes": 28192768,
+      "sha256": "c91151aede30e8004f101f94eeb4f779c34e0c5605ae744a4d32a61c7f1b335c"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\cf80ca2d-9d1b-468a-907e-56dce4cc6785\\writer.lock": {
+      "bytes": 1,
+      "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\d1a78f78-0a6d-51ef-a6f2-665e306a9421\\manifest.json": {
+      "bytes": 45599,
+      "sha256": "9aeebd0f5f1d0be235afe008fbc98de401a32cb53b241a4ce2500a1ed3a4c5d5"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\d1a78f78-0a6d-51ef-a6f2-665e306a9421\\replay.sqlite3": {
+      "bytes": 163840,
+      "sha256": "8002f71a1a18a1387d90043ca6175d5897395c6c4bff9b9575216d3b24ea4d45"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\d1a78f78-0a6d-51ef-a6f2-665e306a9421\\writer.lock": {
+      "bytes": 1,
+      "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\dc78d340-8cd2-4c54-85fc-a8162c395546\\manifest.json": {
+      "bytes": 10691,
+      "sha256": "f81be46e10dbf6af2cf1ea247f9ca89026ad8762597df305a824eedf77ebf148"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\dc78d340-8cd2-4c54-85fc-a8162c395546\\replay.sqlite3": {
+      "bytes": 8867840,
+      "sha256": "b6aa76b95249da695bb98867f6193a8931fa9f482da3a6e13ffeea15ba0d5442"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\dc78d340-8cd2-4c54-85fc-a8162c395546\\writer.lock": {
+      "bytes": 1,
+      "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\fee84592-479b-4bcb-8240-f0d4b8bfef81\\export\\attempts.jsonl": {
+      "bytes": 85904,
+      "sha256": "873489f05ecc6d4f6d36c401652817288be8d0bb498dcf2e4259ed81ac99a803"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\fee84592-479b-4bcb-8240-f0d4b8bfef81\\export\\comparison.json": {
+      "bytes": 1740,
+      "sha256": "932e740a8f1b4fc7a4c73f23153151deeda7c55d232498f214bffdc1900e4cbe"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\fee84592-479b-4bcb-8240-f0d4b8bfef81\\export\\contexts.jsonl": {
+      "bytes": 128688,
+      "sha256": "66ec3a5df26dfac5074a5a7c0ec06c5d3330ebcffaeda3e8b1fd00f231283f51"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\fee84592-479b-4bcb-8240-f0d4b8bfef81\\export\\daily-equity.jsonl": {
+      "bytes": 68710,
+      "sha256": "db5d5e03bdf4aaf19c01b0f19fc5912cb72b95cafd99201a58bcfd935a8db314"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\fee84592-479b-4bcb-8240-f0d4b8bfef81\\export\\decisions.jsonl": {
+      "bytes": 38173,
+      "sha256": "2e75efc0de8edcd5cf9444accbcdb37d37dec28934531938ed798c259c53d5fa"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\fee84592-479b-4bcb-8240-f0d4b8bfef81\\export\\events.jsonl": {
+      "bytes": 267732,
+      "sha256": "53765a03370b3f7fd73bc2a0b503ed11505fb3a0a823f6fe57bdb8884bd0bdfd"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\fee84592-479b-4bcb-8240-f0d4b8bfef81\\export\\failures.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\fee84592-479b-4bcb-8240-f0d4b8bfef81\\export\\financial-executions.jsonl": {
+      "bytes": 54410,
+      "sha256": "1c207caa955c2162e1c36fc2e8badbb25097b22d5ecd05ce0d0b849da5623055"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\fee84592-479b-4bcb-8240-f0d4b8bfef81\\export\\inferences.jsonl": {
+      "bytes": 58669,
+      "sha256": "f21bb4b43021448bd6cc213f0173d2de503d77adb35fecd301e0e24d3c509e50"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\fee84592-479b-4bcb-8240-f0d4b8bfef81\\export\\inventory.json": {
+      "bytes": 1917,
+      "sha256": "e7e6d1adceafb36b8dedd8522a0718c6c25b50e1e472a2dfa2c139cf69d8ba29"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\fee84592-479b-4bcb-8240-f0d4b8bfef81\\export\\manifest.json": {
+      "bytes": 30985,
+      "sha256": "b3989daf3f599a2b1e307f86b4648657dcfdd2c96412bf184986035619a0ea52"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\fee84592-479b-4bcb-8240-f0d4b8bfef81\\export\\metrics.json": {
+      "bytes": 34243,
+      "sha256": "72d97e8b38cfc032731ba6dfc8027ef8e92140dbda78727f3588386d2c0d247c"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\fee84592-479b-4bcb-8240-f0d4b8bfef81\\export\\predictions.jsonl": {
+      "bytes": 38837,
+      "sha256": "3442538fb753ee3a77a9f46d23586d169f47f8243da0bc4b1e0ae77e492537fe"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\fee84592-479b-4bcb-8240-f0d4b8bfef81\\export\\protections.jsonl": {
+      "bytes": 5238,
+      "sha256": "2964fafc6d399c1cc4ac2cd16bcd3971b767f0d11e24ba391c268df00b02d74b"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\fee84592-479b-4bcb-8240-f0d4b8bfef81\\export\\recoveries.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\fee84592-479b-4bcb-8240-f0d4b8bfef81\\export\\risk-observations.jsonl": {
+      "bytes": 92794,
+      "sha256": "00d2bc747ce6ac5c707eb840e49ceb0e3f41e1d44b69a0dd5a89c1f7c05884ce"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\fee84592-479b-4bcb-8240-f0d4b8bfef81\\export\\snapshots.jsonl": {
+      "bytes": 68710,
+      "sha256": "db5d5e03bdf4aaf19c01b0f19fc5912cb72b95cafd99201a58bcfd935a8db314"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\fee84592-479b-4bcb-8240-f0d4b8bfef81\\export\\tools.jsonl": {
+      "bytes": 36164,
+      "sha256": "c020c877294b8786193736e21aa72f24105dbe9a8821fe931d388a6d151d7199"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\fee84592-479b-4bcb-8240-f0d4b8bfef81\\manifest.json": {
+      "bytes": 30986,
+      "sha256": "5d7878b7aed2046e5792478214015c5ecb70142b8d6ff8416c400b3dee1f8fd9"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\fee84592-479b-4bcb-8240-f0d4b8bfef81\\replay.sqlite3": {
+      "bytes": 4816896,
+      "sha256": "33819c9b47966d56669758f06aa9db9c7510c7194edf419c53ee56d38322a873"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\experiments\\fee84592-479b-4bcb-8240-f0d4b8bfef81\\writer.lock": {
+      "bytes": 1,
+      "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\replay\\authentic-017b.1.1\\model-preflight-attempt.json": {
+      "bytes": 137,
+      "sha256": "4babcb795be3f40bb1efd6eeac1ac81acaa6f3b3d1edc950663774ad2a35528a"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\replay\\authentic-017b.1.1\\model-preflight.json": {
+      "bytes": 44886,
+      "sha256": "c1e5482592c37e94905bc10d60e5b8c73282f771a3181d74d0a2791e78e7e2b4"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\replay\\authentic-017b.1.1\\preparation.json": {
+      "bytes": 45599,
+      "sha256": "9aeebd0f5f1d0be235afe008fbc98de401a32cb53b241a4ce2500a1ed3a4c5d5"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\replay\\authentic-017b.1.2\\model-preflight-attempt.json": {
+      "bytes": 137,
+      "sha256": "3d5c4e40174c9aac07f5abf46edac7eef8f7accfeef3bcd75e57a5551b6ed4e6"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\replay\\authentic-017b.1.2\\model-preflight.json": {
+      "bytes": 44594,
+      "sha256": "2bc55146f8093856995827ce2b0993ef7659108fb7f5e9b8131a8f001ccb9289"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\replay\\authentic-017b.1.2\\preparation.json": {
+      "bytes": 45599,
+      "sha256": "7cdb078c67fc6732a24eeb9da3cf13198329b57a3302f9cd712e6698f80295f1"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\replay\\authentic-017b.1.3\\model-preflight-attempt.json": {
+      "bytes": 137,
+      "sha256": "98c17cf7b25bc8f42fc0abc7dc282d17689c2064306f2ca9b002ec3236701f3c"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\replay\\authentic-017b.1.3\\model-preflight.json": {
+      "bytes": 44696,
+      "sha256": "b6f3d2a0b3cd5d39a521ccb98415c1ba77ff766f92f82bf6a4dd5fa8456b7889"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\replay\\authentic-017b.1.3\\preparation.json": {
+      "bytes": 45815,
+      "sha256": "f5691da738886aab9be6f9a6eaa2428a16c17226a84b58258f95bd542d3f3a36"
+    },
+    "D:\\GitHub\\btc-trading-agent\\data\\replay\\authentic-v1\\preparation.json": {
+      "bytes": 45252,
+      "sha256": "107dfb76f633c4ffc73ba44dbbacad8aed32a4403792e74503f49c3bc6a9e308"
+    }
+  },
+  "protected_files": {
+    "artifacts/lstm-v1/lstm1_seed_101.pt": "faefd4282417f88a6296d62b0986b9c78b7d75213ad1e559d465529661c33d5c",
+    "artifacts/lstm-v1/lstm1_seed_202.pt": "cfa71c008febf3523b21334f136059bbd0610861bccaf162a040875db1df1363",
+    "artifacts/lstm-v1/lstm1_seed_303.pt": "3afd98c1701b0965de2056c54809a6bd7af1a8e2c9daf0d55c3a41c7f52fd986",
+    "artifacts/lstm-v1/manifest.json": "4f3724e23b5e465753c7da0f87f65b9d7cd6cd87aabcaaa2abe9ff6c97d98eb0",
+    "artifacts/lstm-v1/scaler_X_TR.joblib": "776822c6ce005d25ea2d62c1e4931a80f3e6cfb542bfa642cd98ddc7e18f220d",
+    "artifacts/lstm-v1/scaler_y_TR.joblib": "864365c4e8083e1dbd8ed6fdf7a6bae982ddeed2abb1cd7292cee46f595bd5a7",
+    "backend/app/__init__.py": "295a17579d40150e7775d87fd0d4a86177aec30679f01efe58a66e351cc0071b",
+    "backend/app/agent/__init__.py": "defe204a9a9102726bc15f7cf043a60c6bf826dc5cb19f2885a93b0058806b6e",
+    "backend/app/agent/api_contracts.py": "908831754029facd00c2e4461b84ed0f95c22385e91cafeb9bf863632f763b4a",
+    "backend/app/agent/boundary.py": "49656495d0bb2067f1a511e8020100f1600d3bf15840280a102dfb538b14c848",
+    "backend/app/agent/broker.py": "76dd722b8ecfbe46c4c7dd2ecc66c5fd6d96af3a3a6f57d6dba1ccbf97d8a83f",
+    "backend/app/agent/config.py": "fa12212baed16772864deaf5e2e6766e19c607f0b3cf5bb29954c749d8d75a6d",
+    "backend/app/agent/context.py": "146f6eaa19940b39e3ca95de31a3cc77da2d8501b86351328a1f3a452bef7967",
+    "backend/app/agent/controls.py": "e288facc83bf42352216d0c17ea65e35de9ad988c4e1a5ad5af5ebbdcf748490",
+    "backend/app/agent/dependencies.py": "aa0c9b0352ef6d352ceda71f78f58430c8f6c438ee8072d352050ae7e0e00bab",
+    "backend/app/agent/errors.py": "bab4d13813b658ad5eda47a61a31b42af5ae8dd5b924c45b06997f1dd9b56839",
+    "backend/app/agent/executions.py": "64cf40e8d6148d7e81b86d2bfead760a6a58c496c7b09bba1d33346df0456281",
+    "backend/app/agent/failures.py": "823a4ea1f45729a6bdb59325506992bf9079373940a461b46789a7fce7ef4df3",
+    "backend/app/agent/live/__init__.py": "e7770a9a7cd112fcc5e6a12e83703f90319752a4d793ce40bec644359786657f",
+    "backend/app/agent/live/acquisition.py": "d7558d10d8af405e39b65de1be1066c99f20619a203083df674a5652f8a73b33",
+    "backend/app/agent/live/activation.py": "cc053e925ec0d0ab116eca4f6334c08a20bf47ab0772fcaca6c1a6b914d7c562",
+    "backend/app/agent/live/assembly.py": "d0894318dfd6915098ab7a3482c5abba1523e95de9ff6a3b983c39b853387826",
+    "backend/app/agent/live/broker.py": "9d0778e0e4c663034ad4ec489ed3eba8120826c1f2e6955dded37fbd00c29817",
+    "backend/app/agent/live/clock.py": "44d7fa4c826c8dbcfddb6eca3b19e22c97c8ce494bbb0725724ea59a5b5b88a1",
+    "backend/app/agent/live/daily.py": "5312eec54c813a096a3b93523a7b1797917751346e83eb93a5e1e3a7032d0e5d",
+    "backend/app/agent/live/database.py": "5fa7ddbbe02eba21b3caa8ede6a81a79634ef9ec1573f16e8ccdee237eb03baf",
+    "backend/app/agent/live/evidence.py": "3496bf8aa35e0db8a5cf80bc2c35427c24e8fe241fb70286efb77408ebe237ea",
+    "backend/app/agent/live/llm.py": "3384f07395136e252c1876daad070ba2dc21479a2fe751bf38ee0b67909696e8",
+    "backend/app/agent/live/market.py": "2349b1b4f4b9df53ecea5939fff33382bdbed2177c8e3c96f73b1844b9d5e135",
+    "backend/app/agent/live/processes.py": "dab8145feb58e254b6c8ff673f5099075d6d921d73286176680fa923af015b97",
+    "backend/app/agent/live/runtime.py": "51142af9a3270966a9c3fcb7658262b4250f10faaf6ca348fbe2bee8dd42f2a4",
+    "backend/app/agent/monitor.py": "2779fb53e20d0de97c17da93c200ae36b4fca1bd04c91197c73e8013bffd6a9a",
+    "backend/app/agent/orchestrator.py": "4a8116dfd53f4c01409434de2758427dde9fa28733ef7bee9ca154d9f0f0e7ef",
+    "backend/app/agent/recovery.py": "de39fda4c1e692c12c5c49f1ad8a234fcdb482e422999a2d7444584471b7fd94",
+    "backend/app/agent/scheduler.py": "2148bbbe2a73ca31a34765c7a806ca7feb59536ed7a0ded7f5c2de9b35486fea",
+    "backend/app/api/__init__.py": "ab555acc3c8fdb3718b600f6f9fb22a27e52bbb568598ce9fcf1587cd2c56b0b",
+    "backend/app/api/router.py": "9f4ffdde394cb50ba42f52c33d7774de47fa2bfac9b14130e077d45adacac19f",
+    "backend/app/api/routes/__init__.py": "4e974a6aaf81b0730d31e65941140a98ce492f90b6fd0e1ece99b3f57e062eb1",
+    "backend/app/api/routes/agent.py": "2754f23c26e372ea3423c520ca1317af0e5130098a3ac511ea07fb36448fcadc",
+    "backend/app/api/routes/auth.py": "37844cc7239d54faee3017084e0af83bd3b67bc743f31e020152d94d595f6141",
+    "backend/app/api/routes/dashboard.py": "972ba1c5c2c475b87328d3ea15dcca42d61e0e4b4a532b177656df965ab9ab81",
+    "backend/app/api/routes/diagnostic.py": "6801de3672b626f25fedabc5a6c503327a67e4c66a172d1daff7e8213f1112b4",
+    "backend/app/api/routes/health.py": "3a0289aae8eae0591885dc0914d926a7cd3dd4353283b38a11803e2166d03b68",
+    "backend/app/api/security_docs.py": "a8f37ea5d56e854300b5b9995fe82b4221a6997b8af8e63dec63a9f3b3334573",
+    "backend/app/core/__init__.py": "ceb46638ed5442eaea4a146c5888570711802b9ee384eff4ab2c8ce691e2dbc1",
+    "backend/app/core/config.py": "f94378a344c227ae067041661714e1dae5eeeac6bd3bf0bf98448f787e7fb6a8",
+    "backend/app/core/security.py": "3d7ad4f16a9f054dea8ea68ed692e17b83aa75c70ff281e9522d1c5165e0fd02",
+    "backend/app/core/security_config.py": "753ac6d76532139f2775f0c889a0b8f36aa4d85ea23e494ef2fd66d4b5f4aa3f",
+    "backend/app/core/sessions.py": "7e9759389ece73fa1197598020144d88713d6cd47d303201262fad09c9f3392d",
+    "backend/app/dashboard/__init__.py": "af3c0687c41e91f89a11d8188e5e5c55c8e177a120f563ab8a1a2363bff442e0",
+    "backend/app/dashboard/contracts.py": "84888f000c51c3a9f03dd9604e530097b369d8f3e20b6a941a8f9aea2809b556",
+    "backend/app/dashboard/history.py": "e2a1a01f58cfe8a788d9b9113e5ee85621d933daba1d423691db81d80a7b2d34",
+    "backend/app/dashboard/projection.py": "b57d05abbc569593b0b4e1fe1893094b7869f7cdb35d57aff41562ebbbff36bf",
+    "backend/app/db/__init__.py": "6015de8db7fd7613a3933bcda22be49324dd02410eb6875c81cfd5a0a2fbcd83",
+    "backend/app/db/agent.py": "cdab0a7a31850512fede956201ce93d5c38eb95a65f68fe90b3851b299ae2942",
+    "backend/app/db/base.py": "46ff2e94b7956dbdccbd030e6c737de89dc60f5ae27a720e173acdc8e080c435",
+    "backend/app/db/finalization.py": "66c09d17a16ad2281d0f9f8de5d7b362de82d073f909faa541f75c7113f0cb79",
+    "backend/app/db/financial.py": "87b616e22e84fa336299057e8d56a9cf3d57847e37497c2bb5130cd476c9b236",
+    "backend/app/db/models.py": "78524427bfa4f43fc3cc368356ab36daa2f6b69fe97f00c8fcda297ce45e50bd",
+    "backend/app/db/repositories.py": "9296cee4513395478e9886dfb66f8e29ff04e3d173765fd2ceb0665d879c5081",
+    "backend/app/db/session.py": "a1affe84087559331ae9eb67f72095ac8aa26b5348426ec534a3b42484a3dfdb",
+    "backend/app/db/types.py": "19af08c5aa314c424844469dbf354125b1829235a61439bf2f260d7897b698b6",
+    "backend/app/forecasting/__init__.py": "0b803f9c95c8d6f2436a07d231140e2a6bdcd063429ba9dfdf3be2bca9a2da35",
+    "backend/app/forecasting/artifacts.py": "ab512295721ae0c2be157141ccbe37babd6e52ba73821e8ec338dfc460129647",
+    "backend/app/forecasting/config.py": "4babd1a47bd6f7176c0eba488ac9a1e72c6ca9417281da0f0241e0acae63d975",
+    "backend/app/forecasting/diagnostics.py": "6133f11ff96776b29fdc86ae65c9d45edec5db3bd97f2f072e1361b70b0b988b",
+    "backend/app/forecasting/errors.py": "3d688f7214a2c344c14fbe87d5b98348bac3846064f3353097a820c861c691e6",
+    "backend/app/forecasting/inference.py": "1731c15eeefe5846a5a63a165463aa888bc9750d48cfd3cbcc74d5a70944aee9",
+    "backend/app/forecasting/model.py": "f6565ab8caa09627846cbc6e5c5fecbb810e9327ac97185d97d070aefac321e9",
+    "backend/app/forecasting/service.py": "61d1ae5272507b03efaac3eafd6f24e89708a457d06d3cbe78ddd66947a83122",
+    "backend/app/llm/__init__.py": "d9b6b4fe6a6248e111f0d2ae52e4f1a971ec78753724dfe7f2df55fbd109db9c",
+    "backend/app/llm/assessment_0116.py": "22750e6af26cc608e65a412d31b1fffd11ad64997c2ebafd8fb474ac00a38f00",
+    "backend/app/llm/assessment_grounded.py": "57982b1c434b1a31a09d83e15224eb75165985c63d964f7bbbd97ae3d7d1cb04",
+    "backend/app/llm/client.py": "b00303cfe2720ed9a8ac88237a39ede5f0e90e5f507377a50b4666aac64815c5",
+    "backend/app/llm/config.py": "e724ec95e349dd40a423396a8aaf937bf40f089cdbdf5b681a138c85129a3cc2",
+    "backend/app/llm/context.py": "d328a4e7e31807d4083e6602f2b11609b18129e2bd06abec4aa3df5d59f8e614",
+    "backend/app/llm/diagnostics.py": "15472fe0c767ef43cf7225b47ea8f52a2eca106499d4452d782e1addfc16fbcc",
+    "backend/app/llm/errors.py": "9fc7aec17c46132e101ccfe355bc289766a4dfd376221bf7f5d63f086a7ed76f",
+    "backend/app/llm/generation.py": "a133dea782278717206d2bfd62b66077962ad4969ebdbdea9227e8c9ae81568c",
+    "backend/app/llm/generation_v5.py": "c9c0f28fbd7671e211187860ec72201ae243c2f5dc929d73dd9e7681916bc0ba",
+    "backend/app/llm/grounded_reasons.py": "ee55e357fa48ef78fd5a52cb548f16d776e9e778b38c4efc605722ca12373ef8",
+    "backend/app/llm/prompts.py": "6313818fb5b8955b22f825d1ba4a4b3e8cff7850c92be862ad13dfb026b4847a",
+    "backend/app/llm/prompts_v5.py": "dc1f2f67dc0d3c2c3d27f0a8985c2d37492166e0741d514f9a2b6247b32aa496",
+    "backend/app/llm/resources.py": "d6e6b03a7b0c836278dbf190ce8c7728ac284dc48c5c0c66565cf46ce224d967",
+    "backend/app/llm/service.py": "cc1d900c15b290cf3327e72da32ec6d58243fdecf04c8df37834db282143c174",
+    "backend/app/llm/tools.py": "7eec8c4fab7b8134e9a81e4295cf4baada07092fa01e5d0c9270e24e9c6b2561",
+    "backend/app/llm/validation.py": "0844a15b977179f312cc90c549111adc51382ac8627cbbcf85afbc42122fb747",
+    "backend/app/main.py": "5158aeec2688aa4c52e4b3af53a0a2f6d229a14066eb936ca873a1a72d8b7c79",
+    "backend/app/market/__init__.py": "05f7328556fbd942e4153ff8f16c740ac0f06d6750925dfab8b9aad460e1c776",
+    "backend/app/market/client.py": "c97666d6660020669066067f55bf8f85f0c0211caa2d77f709a632bf3de3e25b",
+    "backend/app/market/config.py": "06ca1fe914d2d7663e19425d14f2c632dcf3853ac0f8ac8282db01bc0ca9f79f",
+    "backend/app/market/diagnostics.py": "d2c7032923572d083e0861a3d873f3cf6016ab2ff9de7125e7efe4292909e609",
+    "backend/app/market/errors.py": "ab8b9b8e4cff3321ecd126a5eb77379f655493a75c98606ba377b266c10eca34",
+    "backend/app/market/indicators.py": "53828d60a3dab97479e52f4e7f586b6b2f4079e8ff9412d9eedc6cff4e75063c",
+    "backend/app/market/normalization.py": "5cd973454d70a3b26d84cbb7b382e56cafad318dbbd37ccb7992e42c2362abe1",
+    "backend/app/market/receipt.py": "53fcc21edb797109ac450f0536706687858223d9969600432716ade3002e51e1",
+    "backend/app/market/service.py": "325c27b225e3c2ba9031d685c04dfeaf50828e0914d6b6eacf0fe72581496c5c",
+    "backend/app/market/timing.py": "07f9efb782341b037ea0f0fbb1fdedcdc574d1f0894798b2b7d0af7290778784",
+    "backend/app/market/types.py": "2a01696547c06f6f7510a991b957c009e8a19fc255896af44240d981c197f714",
+    "backend/app/replay/__init__.py": "82b350228bd89307e7be2fecdc081d69e6d0d4b6cefbf396d02570d90ae946ff",
+    "backend/app/replay/academic.py": "872292a0fba7dff4afcca05647efd8c2bf004005ffd30b1c65b1cffb520f0e2b",
+    "backend/app/replay/authentic.py": "c186d1a675d3b86a37a23e4cca509f297f0fdd5194c085283299e635274de4e7",
+    "backend/app/replay/authentic_store.py": "b848ece723598a5cb11b7b54941a89810ca1554356d1eb4b9d184921411f8252",
+    "backend/app/replay/broker.py": "0ffce2aa4dcda5d884cb69c8cd33f9ff61fb50048774c106de9a47c4d571156f",
+    "backend/app/replay/checkpoints.py": "7bb222f541607be38bb2c8470a9309e736a3907ed84ab7d29cccc87bcbf30320",
+    "backend/app/replay/cli.py": "19a2184c0a04ec0faa0e6a03b0b65785d7417920776f3523b87923ad47fe8f2b",
+    "backend/app/replay/commit.py": "b8282516831a5850f2b25e8d6efb4dc237dba40d8c74cb628736407e3ac2497c",
+    "backend/app/replay/config.py": "b4ccfb051e3d400943faf75046ef288c808f788ec37c5d8dd75a11c3ae39c586",
+    "backend/app/replay/contracts.py": "b28beaa99cd45979eaf4fae8e8d2fa695054640f7f700edc95a32eae81397bc6",
+    "backend/app/replay/data.py": "60bbb772a0494ab06996eb184d1958fc399c66714d4cc222c7325b5f6e8f7d3c",
+    "backend/app/replay/engine.py": "c329d525853b8f2f2c51ef1307ac783b2efec66a1a157715da6a4d95492c34f1",
+    "backend/app/replay/export.py": "d09c13469f39a90e570b063890fb25d48103f6d942bfdc081e720952d31d399f",
+    "backend/app/replay/forecasting.py": "8a1a8a545b367b4e3e49e4e498f3c01eed5b1c1c5789acb79c6a7efc747727c5",
+    "backend/app/replay/history.py": "37c3f579b949a5394317035012d1ce937f1fa0135bcfb284fd91ca70e9e56471",
+    "backend/app/replay/local_llm.py": "75e7a0e984b08b735acb9fe445ec81bbe1721f3cae6a1bf111ff7de0dfe40309",
+    "backend/app/replay/manual.py": "30d57d837dee65e02eaae3359e7024964a519695d7f9a77744203003162576d5",
+    "backend/app/replay/metrics.py": "c4e522f22a19b6b5828524a408e3f0ea698c47593ca136438b31288123721fc3",
+    "backend/app/replay/pause.py": "f88b5ead8e30d9ba6ce3b6687ae5e750cfa73adcf3a26ccc1e44df56ddb3317e",
+    "backend/app/replay/phases.py": "7871a84c5e062d9ed6586df678e2863c2e9b456a516e0d9d4170b55953523878",
+    "backend/app/replay/strategies.py": "fefb9edcb500707a76523bf8365ce1da20a5bb711e109af398432ad1305160d4",
+    "backend/app/risk/__init__.py": "4801c2e7fc1bb1bfa30d75f915e2ccd41c40b025b968140dc7c328c8badb9db6",
+    "backend/app/risk/config.py": "8a94d3554cc063c2f290f4346487419080bbd2eccae0a5daabf3e2e411fcc039",
+    "backend/app/risk/daily.py": "6ac48597c64d5fdc019cf16969b98366e0f4021f9aabf75baeb2dac20071e0c7",
+    "backend/app/risk/engine.py": "7b53a52339d4b02f5f614d76302ee6023b57d1854336f78a163738e410064155",
+    "backend/app/risk/market.py": "5e00b45b46053eff6517146bb74c8df3d77d2c49d1a1f4be4ce0e3b61a5b2c1d",
+    "backend/app/risk/observation.py": "933719f616ba35d7f4e9240b2dcf66b9201a7c2c8455b1fd9737c3d587cc2177",
+    "backend/app/risk/operational.py": "f6f227759d7636b59011f2f9cbc4599e48727ffc2bf0341f61a5e19da1d6e1ba",
+    "backend/app/risk/protection.py": "10a724f7738860fbfdb1d9b4d75abe4e1c3c3a307e42f1114845601e7d4caa8f",
+    "backend/app/risk/types.py": "76183cf8215a3e48c6e8701550487f77c5a6cf29aa4df6ceef58f356ca314da9",
+    "backend/app/schemas/__init__.py": "173720a39298eca94ed9e8a8f3a83936bcc81a666a6cca48aff8db6743ee2d6c",
+    "backend/app/schemas/agent.py": "16a97d6c79314a029c30ff8c2fe2e958ca586f728bbc58475eaa454b6fa56454",
+    "backend/app/schemas/auth.py": "229b58874a42c47001a00ac3d40c745fc4090b1e71f0178eafea58842f17aab0",
+    "backend/app/schemas/common.py": "c945f8b38d464ec0ee286489d3d78ed81c509ba6cde8b876b856949595045763",
+    "backend/app/schemas/decision.py": "68efca732deb7ff55f6a650f5989713324bb790473b9d9ea82720837a560de1c",
+    "backend/app/schemas/events.py": "ec024b16bbeead88e467a1e929deebd56779177154a78f8232b1dc388f6e3d61",
+    "backend/app/schemas/health.py": "07e55c6f9a701dc3620f3e7d7a8b7501786ab5cd50a550182ea7c549c4eeda7c",
+    "backend/app/schemas/market.py": "8b20b652e0673bf96bcbfb2d2d05c1753ba639b522da5f5df6068fdfb88cf2a7",
+    "backend/app/schemas/portfolio.py": "82d56f3202ef506664a4789fe9096a8c0912eb35ebff7ea209f367495eedf1c0",
+    "backend/app/schemas/prediction.py": "bd639b07866cf03a81f585151c2d719b0303a3894e16c38fee043c1ebe95a30f",
+    "backend/app/schemas/trading.py": "c65caf1e256c9a0f90e8914759d45fea137851bccb9c07f6838ce2fdf2040d0d",
+    "backend/app/trading/__init__.py": "d085bbc985456df8c398a00b2b3d653af696242d3ce109d09b9f219954741b0c",
+    "backend/app/trading/accounting.py": "9795b631a3456c9c9a16b8613c1a87fa6bf06671ff35df41d253736749398071",
+    "backend/app/trading/boundary.py": "23e9d7ff635aff1cfc0b5a8a4f0a0b6e8a1b626d5bf29c130f332078863a45a2",
+    "backend/app/trading/contracts.py": "1116a314aa5dd400d155e2bc1d553925091bc5ff53bab2b6d15e08a46442f672",
+    "backend/app/trading/errors.py": "990f1b322e95eac81cb1557f5c706f43c14ca7b8b108cd8afae93daa7f2dad2f",
+    "backend/app/trading/reconciliation.py": "f162f46df9bbdd0140b29ca71b09cd91cbc47f22bc57c087a3e3f448b413060a",
+    "backend/app/trading/service.py": "6647d428f78c82246b4a33dde17f84a5109a3357105a3e68a88ba0b7c17cd344",
+    "backend/app/trading/signals.py": "cccf16dfdc20e8bd3463422200ab4a40a478ae624bb6acd5241d92b998335590",
+    "backend/app/trading/temporal.py": "3582f0662f9dfa38ea8a6add05e71df498e03f5148c6cc1426aa6ecc0fcb4c23",
+    "backend/requirements-dev.txt": "69352f247d6efa26f2526af22ac78455d54b68974797f4cb0e4cebb77ce6066c",
+    "backend/requirements.txt": "82c932dc0179816899c9ba9b58385235b792b7bfc584313ea559242f58a49df7",
+    "backend/tests/fixtures/llm_rubric_011_5.json": "39402ef8e8acdfd18f319fe890545e9fb0d0423adc1f25e05de5d36f6d2efac8",
+    "backend/tests/fixtures/llm_rubric_011_6.json": "ac4c8f2e588b4d0567596da19d3b645994aaf5a560cdab190605eec671fe8470",
+    "backend/tests/fixtures/llm_rubric_011_7.json": "4d618d5429b50227d57aaf0ec505d880cc016b6d07fe30e13db8bdfcf7afee50",
+    "backend/tests/fixtures/llm_validation_011_1.json": "00dbc00088c5d3fb156610e969acd3ef1c8508ccbd70f86150d07d58ceec0909",
+    "backend/tests/fixtures/llm_validation_011_2.json": "5c8e93ce0f2ccffe81c79b5d61b3816f7ed483b8b5d098b4e92903aaeef28ce5",
+    "backend/tests/fixtures/lstm_parity_2026-11-18.json": "13b8e1078aff33d82ec25a41972154c9f843efe4a25031a71fd80a9289064c9d",
+    "backend/tests/unit/test_llm_grounded.py": "fd25e1c0928bf870af51bf39007647c35fdde2b7fc876fdc7b37e076cf974630",
+    "backend/tests/unit/test_llm_methodology.py": "32c05024d9d627f58edfd750adebf0902ade5d924b9c8aa9479a433b9dff946d",
+    "backend/tests/unit/test_llm_v5.py": "cd9e3e48a7863d6c7c1b6f896604b9681faa49390bb21123c8a2fc1133e62f01",
+    "config/agent-clock-v1.json": "49395798976e4352feea756c2bf901d7ba910749f555461fd146805a42b1786c",
+    "config/agent-live-paper-v1.json": "90530c1bc9948a72fd0fdd393fac39f191f9f90b9fb79511b107ad6474e888c1",
+    "config/agent.json": "323a82e56de2d5184dd2c50f5b33d3ffb6744c4031cdfc54090c4a3efeb67ff8",
+    "config/evaluation-authentic-v1.json": "fc9bde2512e082ee04ecc0440102b6522016f2f16cd6cfb7bc2fa763c544c716",
+    "config/evaluation-v1.1.json": "424ea0e4a92bbca7100b4adb288fbd6ae9f49bf03a82b04917f10b36cb298f1f",
+    "config/evaluation-v1.json": "9db2fe01a1920370162787e8481663b01bd227e29f8bef0b9f56efa6c6f1f8e9",
+    "config/llm-qwen3-4b-2048-diagnostic.json": "e00dc3cd3b33e2347b98383cdcd87c73d64975f47961c5fe2939d2ce9a3fc782",
+    "config/llm-qwen3-4b-2048-grounded-v1.json": "6e42b8d7ec4e07a903bedb6af775f8eee0205f2e4966cdbf0b6c499725364b14",
+    "config/llm-qwen3-4b-2048-v5-diagnostic.json": "11e0b43628d298573f257b7d3d923819037e383b9009623812f27b9f07aac85e",
+    "config/llm-qwen3-4b-diagnostic.json": "0af4a5dba5d2be885f6fe338e327c88a368705a28db294cb3cba787dd47cb63c",
+    "config/llm.json": "40c616917cb088b83c85cda89bbbd43bb511aa02fd6f4610155d5e6041591824",
+    "config/risk.json": "bb183d62f1dda2ee1efd62fe19ae3ac8327e2b618f16acb5e153a293253e1b0c",
+    "docs/evidence/agent-015b-market-rules-final.json": "552f3f4abdf6b327c9a18a04a8d9abbcfc1f0a312b4c6f1ee7909c7b5c633e8b",
+    "docs/evidence/llm-011-after-unload.json": "be35454aec7f0fe940bb8206b98c276a51de0a21dc2bd3f75eedbe3d93920741",
+    "docs/evidence/llm-011-environment.json": "7adf79a4e14af2a9d21daa63a8f46dfa728e6fa4d97bedb2c94b25ef4b559302",
+    "docs/evidence/llm-011-evaluation.json": "3651fb7d991ffec075c5b87bf6ca28cf2ecbca378c96dd9a73627aed6f10ed3f",
+    "docs/evidence/llm-011-final-state.json": "3e083080553488bec1b7ceb29f8a0df808efeef2c0504bd99c890254ca2bf604",
+    "docs/evidence/llm-011-isolated-json-probe.json": "10018fafbdc3d0e88963538e24cae9f878fa5d16306989d7c22ff7205c935014",
+    "docs/evidence/llm-011-prompt-v1.txt": "f3f0a5e5a8fbdd2e4bc7859253f7abab42e8702bd99b32f97d3aad2e7904db1f",
+    "docs/evidence/llm-011-prompt-v2.txt": "7faa0925610b1b0ceedccf02ead37e29e2b9b4b6971a4c436767d78bfd3afe31",
+    "docs/evidence/llm-011-prompt-v3.txt": "423dcb2139378a147f2c6a144db273e23d59291d4748993938145ae38c1776a6",
+    "docs/evidence/llm-011-protocol-probe.json": "4de46daec05d5850a09994be95c85bf8fa6e0454985c481917a8d45731e76965",
+    "docs/evidence/llm-011-quality-v1-failed.json": "6d0bdf0a948bc9571c12fc4090264003b4e0f61f3de4e4ef40c2befc3955985b",
+    "docs/evidence/llm-011-quality-v2-failed.json": "9a97ddc87686eac117ccc2f2ce6cddce3c5733df5966f7352489e7e26ad2aef0",
+    "docs/evidence/llm-011-quality.json": "49c652b3518d5ac311057021f9527fe1506cfef3f8f88d7c22611de12d8e4f8c",
+    "docs/evidence/llm-011-runtime-v1-failed.json": "17e482e94defaaa7c2a9f6891bf5ef16a13f8baf5ff3f6a6aab7e787eb4ec161",
+    "docs/evidence/llm-011-runtime-v2-failed.json": "a35f27804ae673a9cf3a2bf9cd011549c2d02ca84f54b277f936a453b55dd87f",
+    "docs/evidence/llm-011-runtime.json": "861e8a214de6ef9163cd351eca15486c3a9e0028a0e9391fe6ab47a4fd7c576f",
+    "docs/evidence/llm-011-unavailable.json": "c87fa99aaf2edebc1cab8c79dde5c0631d1772698553886e96050b0312a6a81a",
+    "docs/evidence/llm-011-verification.json": "5764af539e3d0726122526d7cca9ba2f3d8b36fdb1270ce8617b091d0a7eb646",
+    "docs/evidence/llm-011.1-after-stop.json": "7b9b59a4b347cdd6e720b5f3181c246e9516b3182beb46b91a0706265656eb31",
+    "docs/evidence/llm-011.1-assessment-exits.json": "dbfc4922ff8b1758020d033467dbd59b0fe7f70dabe0459e16a0c147cb72ee98",
+    "docs/evidence/llm-011.1-final-state.json": "f5b62f85f78cd0a416ceca3e9232d16cd1db983c56495728752d4400f287b577",
+    "docs/evidence/llm-011.1-performance.json": "964ad62f2ced9c8af50b1d34f07e0afee4556b560032d64eff136be7a4babeed",
+    "docs/evidence/llm-011.1-prompt-v4.json": "0728a80bd9c23f01eacb32534ce6cba1a44975aa9ac4405abb8b56f512a3f7fc",
+    "docs/evidence/llm-011.1-regression-review.json": "fe9a3922fa02819f0710eb4734e13efb93c9f19e73a7815ab7841f86584b0aee",
+    "docs/evidence/llm-011.1-regression.json": "7d72a924f7117d70f3d8f0832ac6b94216c4eecf9dd3cef5a8e8aaa2bdead6a4",
+    "docs/evidence/llm-011.1-runtime.json": "4b95e6cf0f1f09ac7959b9a0d11d96c4917d131580a6030bbff1ca683abe8e34",
+    "docs/evidence/llm-011.1-validation-review.json": "23aa4946e076ebbb5a4d7f3bd4b1eb4d1d80fc0931b17cb3b11ac88665a720af",
+    "docs/evidence/llm-011.1-validation.json": "c4cf0aceff88c044d80929d17efdbc79dad1cd2063d202bee296b625845d23b2",
+    "docs/evidence/llm-011.1-verification.json": "e5a71f8c2bc9e677a29f3ffc7114460db04cdf50071b7b8d06836ff1884b9974",
+    "docs/evidence/llm-011.2-cli-preflight.json": "301b86ee3c2eb790a6fa92007d9ca5327bc6ac77651e0fe37cec4f74fdea1093",
+    "docs/evidence/llm-011.2-final-resources.json": "876e3a8d09f2bfb4f8dbf32bf0439c20ae09be93b570f846712fb37b8dcd8ce1",
+    "docs/evidence/llm-011.2-preflight.json": "486cb957c47ecfafd61b372cf30f6d48ede507f7a2a404d82e7f3202895ae81d",
+    "docs/evidence/llm-011.2-runtime-20261130T200110586.json": "05a6a80c1a65be10192817419d2f55cfeafb1d4eca3c6f14046e4301932b0f05",
+    "docs/evidence/llm-011.2-runtime-20261130T200213131.json": "92603278977bb76f066d6fe178276f3dd655ac5dcd3e0b3b59eb61185ba6164a",
+    "docs/evidence/llm-011.2-verification.json": "3f548d9fd0b3f21018344ae447952a32bd4b75095cd11afb1d64878e7fa85fa2",
+    "docs/evidence/llm-011.3-closure.json": "45273907fd749323e7f4e5d7669cc1ac2173c7a6fe026e433e11132caeaf86e7",
+    "docs/evidence/llm-011.3-download.json": "bf4167f54a6bd03e36a858902b37d3f5b39af26afd1155e014bb8abe21951812",
+    "docs/evidence/llm-011.3-environment.json": "73f529f184d1e4840d912a0e339bbf4e754584e28766c7f7dd24b8d8c9c76590",
+    "docs/evidence/llm-011.3-evaluation-status.json": "1e797ff7dd7080a795a4d309e704fa66c7dac2e5354b0993bb8100f1b0a62965",
+    "docs/evidence/llm-011.3-final-resources.json": "95abc972d56377f768ccaa376d868ca0f7633393cf2d054b4025d902b9a2c7a8",
+    "docs/evidence/llm-011.3-initial-resources.json": "badf379c364900aa2690f1b6447c0691ee56f2a9bd0f4fa677ae2f59c8518baa",
+    "docs/evidence/llm-011.3-runtime-20261130T204510552.json": "fa539ae78627356e58eed710fa6cd281b6c7ca5a45382cee18d9d4f780674de0",
+    "docs/evidence/llm-011.3-verification.json": "4532f43929708b41bf9bb4a22ee953bed3860ae434feff7db94b707ad58748c4",
+    "docs/evidence/llm-011.4-after-stop.json": "e6989efc47c6cc4eee50c1db60939d03f887514a6c2394ac740467a365572799",
+    "docs/evidence/llm-011.4-compatibility-context.json": "71c9aa48456f9c425b361c40edaa52d6cf3e948f386961edba55b3308458fdf7",
+    "docs/evidence/llm-011.4-compatibility-review.json": "245e3163513247f443962e3b757551b96d9c6edacf7ff7795b80959f956b5454",
+    "docs/evidence/llm-011.4-compatibility.json": "a0eb319502b1e1a993e7c93f550d958c1a64f7082f2c24b84bf08036cc7b1fb5",
+    "docs/evidence/llm-011.4-essential-checks.json": "670fa09357d1f15e2bdca7044ee235d49d494effacf6504317a52fc6f1647344",
+    "docs/evidence/llm-011.4-evaluation-status.json": "6cefd4ac2e683ff723aa76f627c6f276563cb162b18737113979d5eb11a310d6",
+    "docs/evidence/llm-011.4-final-resources.json": "5f7393e9c5175b7fa61968e686bd4220f3a87199683851d1bc7986d2ca5f7872",
+    "docs/evidence/llm-011.4-known-context.json": "718d074e1b6ec4328cd060cae9b4077395569ec310185e7f63072ef500668cca",
+    "docs/evidence/llm-011.4-known-review.json": "ca5f7c6ed5764f66a7b3524d6e053f9840617501210ca28b97998a312ca609d4",
+    "docs/evidence/llm-011.4-known.json": "8ca0d055a8f23586ce633dcea2c62d9bbd9420bca093db9970e7c2e818df1cd0",
+    "docs/evidence/llm-011.4-performance.json": "4ef4e66a5cbde2eacbe26a95ebd27775394be444e83543a05550e4f36409228e",
+    "docs/evidence/llm-011.4-process-snapshot.json": "04958dcf32261ccaca7e97a8934563317c6269b89cdcb9463dac83ea7ebef66c",
+    "docs/evidence/llm-011.4-runtime-20261130T205710085.json": "a3680eed46af908088197f884fe4f12bbf07c754b3690d29f84cbee425848e75",
+    "docs/evidence/llm-011.4-runtime-20261130T210028315.json": "f6c3346e4f3a0f2bd0ff87d5c60d677764440a832daa2b281a2821b4a2b2ca1e",
+    "docs/evidence/llm-011.4-verification.json": "e2b6d6b88637846916fe0ed04d77e0f37299a1ca5c35ec19db548326b3cf82a8",
+    "docs/evidence/llm-011.5-after-stop.json": "fe479ad93baedcdca33c08e8c204b321b2a5923ae8e8b8a330a7d0a7bf56ce7c",
+    "docs/evidence/llm-011.5-compatibility-context.json": "6bd88edca804c3a632013b9b0f94182a29385ab7951c1af01ba4675084da0420",
+    "docs/evidence/llm-011.5-compatibility-review.json": "ee97333f92ee6fdddb7ce59d4bd20ad154fbf8ba9d27225755d5f52f2b135800",
+    "docs/evidence/llm-011.5-compatibility.json": "ad5506501192d24a07ec0567497312a01bc74105461059060038a2f250012208",
+    "docs/evidence/llm-011.5-evaluation-status.json": "48bdafa71eac05b1838d65e6c2b4385654d65ed6ce2440b3f4d77317c777bce5",
+    "docs/evidence/llm-011.5-experiment.json": "a88f45d6f63b2b663b9fa519252a4e1d7186a223c7082930f650b882cdad7540",
+    "docs/evidence/llm-011.5-final-resources.json": "10d7dcc3a60c07d4f30496cbbf8b52635e93190449cfdfbfd1b74fb651fb3908",
+    "docs/evidence/llm-011.5-performance.json": "a6c948bab504ab42db31705d723356a54a37c0c7bb0b1ab5d35b2f10b6e90dcc",
+    "docs/evidence/llm-011.5-runtime-20261130T212657166.json": "f3d7dd525647612d1b8255ac77be5c34afd0254836b0bd46794d64dce61483c6",
+    "docs/evidence/llm-011.5-verification.json": "730882ed101380b4e0bbe458613d2f67ae0f36841848ff7b8bed1f758ff62911",
+    "docs/evidence/llm-011.6-after-stop.json": "e3b057f271a0be87e0d688238758da4028e7cac5c4287341132941dd5082630a",
+    "docs/evidence/llm-011.6-compatibility-reassessment.json": "a86050c380e3917ed7771955ccb1f32ed68acd661b0f31918285dcc647b8b9b6",
+    "docs/evidence/llm-011.6-evaluation-status.json": "fe8bbe5a9e518a0458ee6911c0a568075f8beeb584e396646cdb6d23db6e1f4a",
+    "docs/evidence/llm-011.6-final-resources.json": "c31a5de76242871d88e43672da3780fd5f9649c55522205776da17473ab9706b",
+    "docs/evidence/llm-011.6-known-context.json": "c4c4e2b3e5390a61803eb8c198267d6d54428ee885eeff83d38da43d21539ab7",
+    "docs/evidence/llm-011.6-known-review.json": "87a13287cff22ef1dd0b95357a63a0217c80d2fbfe1715d7881f34c536fdbf96",
+    "docs/evidence/llm-011.6-known.json": "247a9177c62dfe1f370612529b1d82787e4a00ac1d936cb7b434f96491dc6663",
+    "docs/evidence/llm-011.6-methodology.json": "fef8d9f321239b3b26d6d2e96acd694ad566139417d8dae024cf4980de2fbf28",
+    "docs/evidence/llm-011.6-performance-known.json": "a2d72980c9af1decf0f775e029bfac58823e726d4d58ad6e5fb90091abe2d2a6",
+    "docs/evidence/llm-011.6-runtime-20261130T214551448.json": "6b0c7eff49483b9aeb9225da90b22d1ee7485a2c8eabd5333ec9e4056ed80b40",
+    "docs/evidence/llm-011.6-verification.json": "b6e6179ec5beeee7b9ed247f43cc41fa8e4d586da27459cb24114e44bea9deb3",
+    "docs/evidence/llm-011.7-after-stop.json": "7170464231c25903929316c408acd4b64ac30c6488d782ee20821cff69dacdac",
+    "docs/evidence/llm-011.7-compatibility-context.json": "6c978a1cfc94f7f7098e3ebc2bc1e9cea54eaa50abaf9b120e506ffb1ee156dc",
+    "docs/evidence/llm-011.7-compatibility-review.json": "47b4c4ac97297b8e0eb5245c2c1d07ff8524d2575e80ea9c58c6ca656e2daed0",
+    "docs/evidence/llm-011.7-compatibility.json": "7de8258093b94a2ccadd2c0f7ad41d29425b6a89244cc49efe19633bbb9e6e78",
+    "docs/evidence/llm-011.7-evaluation-status.json": "368333b2883e662406302ea4e2479c50bedf78de3c63d75a42a8bd01b739fa63",
+    "docs/evidence/llm-011.7-experiment.json": "e74b175c18b6e7d994b40c20f577ec9abe9cd3f996fdab2bbdbd0cb3563a4e08",
+    "docs/evidence/llm-011.7-final-resources.json": "880bcdcb9bc89b14036368022fed2c2acae530c30a75c57ec83c6c5f08b604ef",
+    "docs/evidence/llm-011.7-known-context.json": "f5b6d45e0c93177e7b7bad978c79386b02a2ea2bf9ac677fe4dac3e54d30524c",
+    "docs/evidence/llm-011.7-known-review.json": "7206a5208688fcb6edddde6603206fd4810d36f176d1d3cf5aa02c8b1538830f",
+    "docs/evidence/llm-011.7-known.json": "b8470e95314c0756bd3fec02122836e807afdf202272932c614f5e6b1c43bf29",
+    "docs/evidence/llm-011.7-new-context.json": "c884873734907944bdea76d42f6dc9ec4b50e2eb1c3c45c079ef11b0832762f6",
+    "docs/evidence/llm-011.7-new-review.json": "1a6689b73fcf6ef474a8041ace6370361777faad5e02a11c7f8eab71d4e4c54c",
+    "docs/evidence/llm-011.7-new.json": "2c05989b73be535b24c2842933aa9b2e6a1bcea22fbd77541d43096ea8184baf",
+    "docs/evidence/llm-011.7-options-preflight.json": "247bee721ae6562815ec5ee1921b3acf6d81e58e1b0e1b09f045e9d46864178a",
+    "docs/evidence/llm-011.7-performance-compatibility.json": "3dc25d394e356a7b0185e8c588ff8266543f2d31bdd0138f826453618626bd3a",
+    "docs/evidence/llm-011.7-performance-known.json": "026c9ce7ce87c4e6368d5b78a264fb19e65cdb9695cd9c01fbdde396e674ad86",
+    "docs/evidence/llm-011.7-performance-new.json": "217b68f23bd0f92864ca6f183578045248eb0f6f96e3d002b706f918ab296d0b",
+    "docs/evidence/llm-011.7-runtime-20261130T221240564.json": "6e5f3ccc427b115051baa22af083d58066a6546dd307036ae00d21fee0b6cd24",
+    "docs/evidence/llm-011.7-runtime-20261130T221410378.json": "53af97ae2c7696f797653b43c805bff4468dbf010088b382e73b2d53114134ba",
+    "docs/evidence/llm-011.7-runtime-20261130T221912336.json": "2f41b2547d9f69c78353fb68f5138db0d919ad559a5f0da4db3b14e08829f6bb",
+    "docs/evidence/llm-011.7-verification.json": "ad0347dd894ca326a47f7f092275eedc2df133187066fe07aaf79d8933c1039c",
+    "docs/evidence/replay-017b.1-preparation.json": "7338e75a31e080c749d875958fcf9559b1bb7f11582cc7c1793a0e0980d4b3d3",
+    "scripts/run-historical-evaluation.cmd": "d3ad8102e82383e5f7703565dc977f9727f2693db9f9a6194143bb56e7c28cbd",
+    "scripts/run-historical-evaluation.ps1": "f7899acb81b7eb0015f60efe13fcac43fd3225741cd0f2bdac749446ee2b7b0b",
+    "scripts/run-llm-0115.ps1": "7d6232948653a0b1b7a9355c6a7f6783fb0fa4754dcd58d197af697b1ddce770",
+    "scripts/run-llm-0116.ps1": "b3c38b404c497b700fb9e686377aad6a110fe673c6c21a788f2b9af063c694c7",
+    "scripts/run-llm-0117.ps1": "d5d75d7825a565be354869d6902595277f660116bd839088275e4b067529718e",
+    "scripts/start-ollama.ps1": "1d464330c9f6d77272d4cf98148c94dcb84798db910e8a1b6d5fbdb10e7148a7",
+    "scripts/stop-ollama.ps1": "be9e37350727fd8667bd37aa698ca0b9cca5884593a8ee49de0bb9509f87061f"
+  },
+  "protected_files_verified": 280,
+  "manifest_fingerprint": "57971188501602127716436052d0abfb5f56f19f79303233dbbf75c92cf393d0",
+  "review_identity": "9e03b1c252b74d7dd0bde50db657322e1331aa1646361a9e67d059dfc2bdb74f",
+  "experiment_id": "9cd7309c-74a5-5df5-baf9-ba4cc5e0d307",
+  "references_017c_r01": {
+    "017b.2-20261202-final/btc-trading-agent-results-017b.2.zip": "3e637392e49d025103104e1ed926aa79921d4cbe27dc48cd0ff89ca048255599",
+    "017b.2-20261202-final/btc-trading-agent-results-017b.2.inventory.json": "75b7945a69a904a4be157d4f76cf6a8f7c0c10113e92fdcca6567e737fe3ea95",
+    "017b.2-20261202-final/btc-trading-agent-review-017b.2.zip": "91d535a3ab1ebd9a87bb4d2843d2ecbcb14d40e141c3b9bd119d8c0b3d83077b",
+    "017b.2-20261202-final/btc-trading-agent-review-017b.2.inventory.json": "9adbcafcaa8f83827776f117bae940fabd4eb24ef713e9ad99795da83c814c7f",
+    "017b.3-20261202/btc-trading-agent-analysis-017b.3.zip": "aa0420445d06d3fc172e593371c34e116c8e5f78f3e86262e1ae30af799e21d8",
+    "017b.3-20261202/Informe_017_B_3_Evaluacion_Historica.pdf": "a2c871f837251ac13e8efa3442835fac84e2c9048c90da5434ad5caef804b7fc"
+  },
+  "analysis_internal_inventory_sha256": "e5cee9696b87332c650374fccee027c3c63a46c9357ee9cc3bb55c9286591308",
+  "comparison_only_two_provenance_labels_changed": true,
+  "crc_sizes_hashes_paths_duplicates_verified": {
+    "review": 742,
+    "results": 57,
+    "analysis": 12
+  },
+  "pdf_resolution": {
+    "reference": "017.C-R01",
+    "canonical_pdf_sha256": "146f0992e483882f4bd5cc7bfa1ae5182fee276210800422463cd264b95ba3f5",
+    "external_pdf_preserved": true,
+    "independent_report": "2178 differing bytes confined to PDF object 27 application/c2pa; no cryptographic C2PA verification claimed",
+    "codex_check": "Exact hashes verified; independent PDF-object diagnosis not repeated"
+  }
+}

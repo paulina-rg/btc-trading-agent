@@ -1,0 +1,14 @@
+{
+  "command": "..\\.venv\\Scripts\\python.exe -m pytest tests/unit/test_replay_provenance.py -k paired_preserves --tb=short -q",
+  "cwd": "backend",
+  "before_correction": true,
+  "exit_code": 1,
+  "passed": 1,
+  "failed": 1,
+  "deselected": 8,
+  "pytest_seconds": "0.71",
+  "warning": "StarletteDeprecationWarning: httpx TestClient deprecated",
+  "failure": "AUTHENTIC_HISTORICAL_REPLAY expected; SYNTHETIC_TEST returned; other 4 fields identical",
+  "historical_metrics_sha256": "c4e522f22a19b6b5828524a408e3f0ea698c47593ca136438b31288123721fc3",
+  "no_new_inference_or_te": true
+}

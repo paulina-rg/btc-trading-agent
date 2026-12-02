@@ -1,0 +1,31 @@
+{
+  "historical_code_root": "D:\\GitHub\\btc-trading-agent\\.cache\\replay-017c\\historical-source",
+  "code_loaded_from": "D:\\GitHub\\btc-trading-agent\\.cache\\replay-017c\\historical-source\\backend\\app\\replay\\metrics.py",
+  "historical_metrics_sha256": "c4e522f22a19b6b5828524a408e3f0ea698c47593ca136438b31288123721fc3",
+  "experiment_id": "9cd7309c-74a5-5df5-baf9-ba4cc5e0d307",
+  "review_identity": "9e03b1c252b74d7dd0bde50db657322e1331aa1646361a9e67d059dfc2bdb74f",
+  "manifest_fingerprint": "57971188501602127716436052d0abfb5f56f19f79303233dbbf75c92cf393d0",
+  "source_identity_exact": true,
+  "sqlite_access": "copy only; mode=ro; query_only=ON; no writer lease",
+  "original_iter_events_integrity_and_both_chains": "passed",
+  "status": "COMPLETED_AUTHENTIC",
+  "checkpoints": 48600,
+  "portfolio_days": 4860,
+  "coverage": {
+    "LSTM_REFERENCE:OFFICIAL": 486,
+    "LSTM_REFERENCE:SENSITIVITY": 486,
+    "LLM_AGENT:OFFICIAL": 486,
+    "LLM_AGENT:SENSITIVITY": 486,
+    "BUY_AND_HOLD:OFFICIAL": 486,
+    "BUY_AND_HOLD:SENSITIVITY": 486,
+    "LINEAR_REFERENCE:OFFICIAL": 486,
+    "LINEAR_REFERENCE:SENSITIVITY": 486,
+    "CASH:OFFICIAL": 486,
+    "CASH:SENSITIVITY": 486
+  },
+  "original_comparison_reproduced": true,
+  "new_inferences": 0,
+  "training": 0,
+  "start_resume_export_calls": 0,
+  "seconds": 12.067629900295287
+}

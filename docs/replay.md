@@ -1,5 +1,28 @@
 # Historical Replay — infraestructura 017.A
 
+## 017.C — consolidación auténtica, sin nueva ejecución
+
+La aprobación técnica de 017.B.1/B.2/B.3 fue comunicada por la responsable.
+El experimento aprobado conserva identidad, 48600 checkpoints y 4860 días-portafolio;
+el anterior `10a01669-c3c8-55af-8f1d-737ec227abf0` permanece cerrado por incertidumbre,
+con sus evidencias separadas. F01 solo corrige `paired` para conservar procedencia.
+Código histórico y código corregido quedan separados; validación de hashes estricta.
+[Informe y procedimiento de auditoría](replay-017c-review.md).
+Derivados independientes preservados en `evidence/replay-017b.3/`; no reemplazan
+las exportaciones originales. No se ejecutan Start, Resume, Ollama o TE en 017.C.
+017.C pendiente de auditoría independiente; 018 pendiente.
+Apartados siguientes: antecedentes de preparación e infraestructura.
+
+
+## Preparación 017.B.1
+
+Composición auténtica preparada por autorización expresa, con datos originales
+verificados, tabla exacta de particiones y regresión exclusivamente TR. TE sigue
+bloqueado por autorización externa de identidad exacta. No se alteran protocolos
+históricos. [Revisión y convenciones pendientes](replay-017b.1-review.md) y
+[guía PowerShell](replay-execution-guide.md). Los apartados 017.A siguientes son
+antecedentes; su composición sintética sigue disponible sin proveedores reales.
+
 ## 017.A.2 — aprobación externa del alcance sintético
 
 ADR-019 y las correcciones 017.A.1 están aprobadas externamente: gaps bloqueados,

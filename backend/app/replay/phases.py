@@ -5,7 +5,9 @@ from app.replay.checkpoints import Store
 
 class PhaseProof:
     def __init__(self, store, combination, event_hash, *, connection=None):
-        if type(store) is not Store:
+        from app.replay.authentic_store import AuthenticStore
+
+        if type(store) not in (Store, AuthenticStore):
             raise ValueError("Owned experiment required")
         self.store, self.combination, self.event_hash = store, combination, event_hash
         self.connection = connection

@@ -1,0 +1,62 @@
+{
+  "experiment_id": "9cd7309c-74a5-5df5-baf9-ba4cc5e0d307",
+  "provenance": "AUTHENTIC_HISTORICAL_REPLAY",
+  "scope": "derived independent analysis; originals unchanged",
+  "files": [
+    {
+      "path": "Informe_017_B_3_Evaluacion_Historica.pdf",
+      "bytes": 453679,
+      "sha256": "146f0992e483882f4bd5cc7bfa1ae5182fee276210800422463cd264b95ba3f5"
+    },
+    {
+      "path": "comparison-017b.2-audited.json",
+      "bytes": 2100,
+      "sha256": "faea44d842406560bac6e17a0d6bf47651ca6f0b8cf159ce156260430c36e0bf"
+    },
+    {
+      "path": "curvas_diarias.csv",
+      "bytes": 362572,
+      "sha256": "58fab3ccdd3c65946ceebec259698feebe3eb3ffa8ece97d8c87133ff26870b4"
+    },
+    {
+      "path": "discrepancias_qwen.csv",
+      "bytes": 735,
+      "sha256": "7446cf3d229911ae83334ca541a7060ab4afb413967acd0972907597d2ba87a1"
+    },
+    {
+      "path": "drawdown_pct_official.png",
+      "bytes": 96355,
+      "sha256": "24e07e02dd601d930b5849ec5b6bed58ce53eb8d17de340bcaa3aef539261fd3"
+    },
+    {
+      "path": "drawdown_pct_sensitivity.png",
+      "bytes": 101618,
+      "sha256": "6430b3bccffcc8248cc4178fd41f2efe2372f2a529999bd1dd6c71a10c10ddb1"
+    },
+    {
+      "path": "equity_official.png",
+      "bytes": 104290,
+      "sha256": "518b560b1cad82401cc3925c89db26024e82b5b0f8f16b1a7507d79dbf851a93"
+    },
+    {
+      "path": "equity_sensitivity.png",
+      "bytes": 108995,
+      "sha256": "a17cc64cd030b66843c0f1fef094b8983e514d4526038bee3512646edb09a692"
+    },
+    {
+      "path": "metricas_financieras.csv",
+      "bytes": 1768,
+      "sha256": "c362e8dc752943992e3079c75b00ecc325b52ac1914f16e033433b7aac0f171f"
+    },
+    {
+      "path": "metricas_predictivas.csv",
+      "bytes": 231,
+      "sha256": "9565ee8c444564f210493725eff57cbfcd48660d624ed6fe36970c2cdcaba83e"
+    },
+    {
+      "path": "replay-017b.3-analysis.md",
+      "bytes": 4828,
+      "sha256": "abddb989b4e7199c1341a9776c52af812ee1e15f07f3b238dd71e605fcbbacef"
+    }
+  ]
+}

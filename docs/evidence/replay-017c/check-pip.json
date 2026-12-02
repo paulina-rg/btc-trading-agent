@@ -1,0 +1,14 @@
+{
+  "command": [
+    "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+    "-m",
+    "pip",
+    "check"
+  ],
+  "cwd": "D:\\GitHub\\btc-trading-agent\\backend",
+  "at": "2026-12-02T17:47:18.414105+00:00",
+  "seconds": 3.065392800141126,
+  "exit_code": 0,
+  "output": "No broken requirements found.\n",
+  "temp_on_d": "D:\\GitHub\\btc-trading-agent\\.cache\\replay-017c\\test-temp"
+}

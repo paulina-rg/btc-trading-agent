@@ -1,0 +1,3673 @@
+{
+  "stage": "018.B",
+  "started_at": "2026-12-02T18:25:45.204140+00:00",
+  "offline_verification": "Approved 018.A reused; baseline.json source correspondence",
+  "cycle": {
+    "status": "NOT_EXECUTED"
+  },
+  "phases": {},
+  "gateway": "Internal invocation of the same ProposalGate and LLMService; no HTTP gateway request claimed",
+  "ollama_started_by_this_check": false,
+  "resources_initial": {
+    "C_free_bytes": 6440554496,
+    "ram_available_bytes": 6787997696,
+    "D_free_bytes": 283829526528
+  },
+  "financial_before": {
+    "portfolio": {
+      "portfolio_id": "a111f559-46b3-4f8f-9e52-44f30a3a44e4",
+      "mode": "LIVE_PAPER",
+      "strategy": "LLM_AGENT",
+      "base_currency": "BTC",
+      "quote_currency": "USDT",
+      "initial_capital": "50000",
+      "cash": "50000",
+      "quantity_btc": "0",
+      "average_entry_price": null,
+      "valuation_price": null,
+      "equity": "50000",
+      "updated_at": "2026-12-01T21:41:44.155235Z"
+    },
+    "position_id": null,
+    "protection": null,
+    "unrealized_pnl": "0",
+    "portfolio_return": "0",
+    "reconciliation": {
+      "ok": true,
+      "errors": [],
+      "cash": "50000",
+      "quantity_btc": "0",
+      "realized_pnl": "0"
+    }
+  },
+  "reconciled_before": {
+    "ok": true,
+    "errors": [],
+    "cash": "50000",
+    "quantity_btc": "0",
+    "realized_pnl": "0"
+  },
+  "failure_category": "connectivity",
+  "failure": "MarketError",
+  "final_control": {
+    "state": {
+      "status": "STOPPED",
+      "mode": "LIVE_PAPER",
+      "portfolio_id": "a111f559-46b3-4f8f-9e52-44f30a3a44e4",
+      "session_id": "16f8f862-b41a-4a99-a051-0460641d24f7",
+      "last_candle_date": null,
+      "changed_at": "2026-12-02T18:25:52.479593Z",
+      "reason": "APPLICATION_SHUTDOWN"
+    },
+    "generation": 20,
+    "recovery_error": null,
+    "cooldown": {},
+    "signature": "8118f8d3783da16125cb4a268c52d9d53ce100616aef4607ab8a1422021be3cd",
+    "provenance": "LIVE_PAPER_015B",
+    "policy_hash": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789",
+    "dependency_status": {
+      "ready": false,
+      "preparing": false,
+      "market_ready_at": null,
+      "models_verified": false,
+      "last_failure": null
+    }
+  },
+  "final_financial": {
+    "portfolio": {
+      "portfolio_id": "a111f559-46b3-4f8f-9e52-44f30a3a44e4",
+      "mode": "LIVE_PAPER",
+      "strategy": "LLM_AGENT",
+      "base_currency": "BTC",
+      "quote_currency": "USDT",
+      "initial_capital": "50000",
+      "cash": "50000",
+      "quantity_btc": "0",
+      "average_entry_price": null,
+      "valuation_price": null,
+      "equity": "50000",
+      "updated_at": "2026-12-01T21:41:44.155235Z"
+    },
+    "position_id": null,
+    "protection": null,
+    "unrealized_pnl": "0",
+    "portfolio_return": "0",
+    "reconciliation": {
+      "ok": true,
+      "errors": [],
+      "cash": "50000",
+      "quantity_btc": "0",
+      "realized_pnl": "0"
+    }
+  },
+  "events": [
+    {
+      "id": "c8444bb9-548a-40ec-9bfc-8a0476241972",
+      "run_id": null,
+      "code": "LIVE_PAPER_INITIALIZED",
+      "at": "2026-12-01T18:07:26.836851+00:00",
+      "generation": 0,
+      "payload": {
+        "kind": "LIVE_PAPER_015B",
+        "identity": {
+          "session_id": "16f8f862-b41a-4a99-a051-0460641d24f7",
+          "portfolio_id": "a111f559-46b3-4f8f-9e52-44f30a3a44e4",
+          "mode": "LIVE_PAPER",
+          "policy_id": "risk-v1",
+          "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+          "scenario": "OFFICIAL",
+          "strategy": "LLM_AGENT"
+        },
+        "activation": {
+          "activation_id": "live-paper-v1",
+          "mode": "LIVE_PAPER",
+          "strategy": "LLM_AGENT",
+          "scenario": "OFFICIAL",
+          "risk_fingerprint": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+          "agent_fingerprint": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789",
+          "llm_profile": "qwen3-4b-2048-grounded-v1",
+          "llm_tag": "qwen3:4b-instruct-2507-q4_K_M",
+          "llm_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+          "database": "data/runtime/agent.sqlite3",
+          "execution": "PAPER_ONLY"
+        }
+      }
+    },
+    {
+      "id": "6cb2b57e-4938-4161-9223-fe733455a8c4",
+      "run_id": null,
+      "code": "PROCESS_RECOVERY",
+      "at": "2026-12-01T18:07:27.152956+00:00",
+      "generation": 1,
+      "payload": {
+        "status": "STOPPED"
+      }
+    },
+    {
+      "id": "529ad8f1-bbad-4a7b-9b91-3e6d58847d58",
+      "run_id": null,
+      "code": "RECOVERY_CHECKED",
+      "at": "2026-12-01T18:07:27.171981+00:00",
+      "generation": 1,
+      "payload": {
+        "ok": true,
+        "errors": [],
+        "cancelled": 0
+      }
+    },
+    {
+      "id": "434494a5-5101-4f74-a509-c53753e08961",
+      "run_id": null,
+      "code": "LIVE_RULES_ACQUIRED",
+      "at": "2026-12-01T18:07:27.487879+00:00",
+      "generation": 0,
+      "payload": {
+        "fields": {
+          "symbol": "BTCUSDT",
+          "status": "1",
+          "baseAsset": "BTC",
+          "baseAssetPrecision": 8,
+          "quoteAsset": "USDT",
+          "quotePrecision": 2,
+          "quoteAssetPrecision": 2,
+          "baseCommissionPrecision": 8,
+          "quoteCommissionPrecision": 2,
+          "orderTypes": [
+            "LIMIT",
+            "MARKET",
+            "LIMIT_MAKER"
+          ],
+          "isSpotTradingAllowed": true,
+          "isMarginTradingAllowed": false,
+          "quoteAmountPrecision": "1",
+          "baseSizePrecision": "0.000001",
+          "permissions": [
+            "SPOT"
+          ],
+          "filters": [
+            {
+              "filterType": "PERCENT_PRICE_BY_SIDE",
+              "bidMultiplierUp": "0.005",
+              "askMultiplierDown": "0.005"
+            }
+          ],
+          "maxQuoteAmount": "4000000",
+          "makerCommission": "0",
+          "takerCommission": "0.0005",
+          "quoteAmountPrecisionMarket": "1",
+          "maxQuoteAmountMarket": "4000000",
+          "fullName": "Bitcoin",
+          "tradeSideType": 1,
+          "contractAddress": "",
+          "conceptPlateIds": [
+            50,
+            5,
+            39,
+            12
+          ],
+          "firstOpenTime": 1506787200000,
+          "conceptPlates": [
+            "Main",
+            "LAYER 1 / LAYER 2",
+            "BTC Ecosystem",
+            "POW"
+          ],
+          "st": false
+        },
+        "acquired_at": "2026-12-01T18:07:27.486880+00:00",
+        "source": "https://api.mexc.com/api/v3/exchangeInfo?symbol=BTCUSDT",
+        "transport": "PUBLIC_TLS_HTTP",
+        "runtime_id": "5c60a702-8b4f-419f-98c0-773679551294"
+      }
+    },
+    {
+      "id": "a0b4b7df-f03d-42f2-bbf7-4bb265a80481",
+      "run_id": null,
+      "code": "APPLICATION_SHUTDOWN",
+      "at": "2026-12-01T18:07:27.496442+00:00",
+      "generation": 2,
+      "payload": {
+        "status": "STOPPED"
+      }
+    },
+    {
+      "id": "7af0235b-6cd8-4560-be93-0f512df5d5b1",
+      "run_id": null,
+      "code": "PROCESS_RECOVERY",
+      "at": "2026-12-01T19:41:10.803459+00:00",
+      "generation": 3,
+      "payload": {
+        "status": "STOPPED"
+      }
+    },
+    {
+      "id": "421dc010-0837-4f9a-8543-92e7c4910797",
+      "run_id": null,
+      "code": "RECOVERY_CHECKED",
+      "at": "2026-12-01T19:41:10.925001+00:00",
+      "generation": 3,
+      "payload": {
+        "ok": true,
+        "errors": [],
+        "cancelled": 0
+      }
+    },
+    {
+      "id": "327d448e-f393-408f-b642-b1a657e7184c",
+      "run_id": null,
+      "code": "LIVE_RULES_ACQUIRED",
+      "at": "2026-12-01T19:41:11.865856+00:00",
+      "generation": 0,
+      "payload": {
+        "fields": {
+          "symbol": "BTCUSDT",
+          "status": "1",
+          "baseAsset": "BTC",
+          "baseAssetPrecision": 8,
+          "quoteAsset": "USDT",
+          "quotePrecision": 2,
+          "quoteAssetPrecision": 2,
+          "baseCommissionPrecision": 8,
+          "quoteCommissionPrecision": 2,
+          "orderTypes": [
+            "LIMIT",
+            "MARKET",
+            "LIMIT_MAKER"
+          ],
+          "isSpotTradingAllowed": true,
+          "isMarginTradingAllowed": false,
+          "quoteAmountPrecision": "1",
+          "baseSizePrecision": "0.000001",
+          "permissions": [
+            "SPOT"
+          ],
+          "filters": [
+            {
+              "filterType": "PERCENT_PRICE_BY_SIDE",
+              "bidMultiplierUp": "0.005",
+              "askMultiplierDown": "0.005"
+            }
+          ],
+          "maxQuoteAmount": "4000000",
+          "makerCommission": "0",
+          "takerCommission": "0.0005",
+          "quoteAmountPrecisionMarket": "1",
+          "maxQuoteAmountMarket": "4000000",
+          "fullName": "Bitcoin",
+          "tradeSideType": 1,
+          "contractAddress": "",
+          "conceptPlateIds": [
+            50,
+            5,
+            39,
+            12
+          ],
+          "firstOpenTime": 1506787200000,
+          "conceptPlates": [
+            "Main",
+            "LAYER 1 / LAYER 2",
+            "BTC Ecosystem",
+            "POW"
+          ],
+          "st": false
+        },
+        "acquired_at": "2026-12-01T19:41:11.863847+00:00",
+        "source": "https://api.mexc.com/api/v3/exchangeInfo?symbol=BTCUSDT",
+        "transport": "PUBLIC_TLS_HTTP",
+        "runtime_id": "d7a3d346-806c-4eb7-8f71-eb38f0c372e7"
+      }
+    },
+    {
+      "id": "3387b817-aa62-472a-a2ab-2c6dc67886c5",
+      "run_id": null,
+      "code": "LIVE_RULES_VERIFIED",
+      "at": "2026-12-01T19:41:11.878644+00:00",
+      "generation": 0,
+      "payload": {
+        "fields": {
+          "symbol": "BTCUSDT",
+          "status": "1",
+          "baseAsset": "BTC",
+          "baseAssetPrecision": 8,
+          "quoteAsset": "USDT",
+          "quotePrecision": 2,
+          "quoteAssetPrecision": 2,
+          "baseCommissionPrecision": 8,
+          "quoteCommissionPrecision": 2,
+          "orderTypes": [
+            "LIMIT",
+            "MARKET",
+            "LIMIT_MAKER"
+          ],
+          "isSpotTradingAllowed": true,
+          "isMarginTradingAllowed": false,
+          "quoteAmountPrecision": "1",
+          "baseSizePrecision": "0.000001",
+          "permissions": [
+            "SPOT"
+          ],
+          "filters": [
+            {
+              "filterType": "PERCENT_PRICE_BY_SIDE",
+              "bidMultiplierUp": "0.005",
+              "askMultiplierDown": "0.005"
+            }
+          ],
+          "maxQuoteAmount": "4000000",
+          "makerCommission": "0",
+          "takerCommission": "0.0005",
+          "quoteAmountPrecisionMarket": "1",
+          "maxQuoteAmountMarket": "4000000",
+          "fullName": "Bitcoin",
+          "tradeSideType": 1,
+          "contractAddress": "",
+          "conceptPlateIds": [
+            50,
+            5,
+            39,
+            12
+          ],
+          "firstOpenTime": 1506787200000,
+          "conceptPlates": [
+            "Main",
+            "LAYER 1 / LAYER 2",
+            "BTC Ecosystem",
+            "POW"
+          ],
+          "st": false
+        },
+        "acquired_at": "2026-12-01T19:41:11.863847+00:00",
+        "constraints": {
+          "symbol": "BTCUSDT",
+          "verified": true,
+          "spot_allowed": true,
+          "acquired_at": "2026-12-01T19:41:11.863847Z",
+          "source": "https://api.mexc.com/api/v3/exchangeInfo?symbol=BTCUSDT",
+          "synthetic": false,
+          "quantity_precision": 8,
+          "money_precision": 2,
+          "quantity_step": "0.000001",
+          "min_quantity": "0.000001",
+          "max_quantity": null,
+          "min_notional": "1",
+          "max_notional": "4000000",
+          "unverified_reason": null
+        },
+        "quantity_step_origin": "PAPER_CONVENTION_NOT_OFFICIAL_STEP_SIZE",
+        "unverified": [
+          "official quantity lattice beyond explicit received filters"
+        ],
+        "transport": "PUBLIC_TLS_HTTP",
+        "price_filter_compatibility": {
+          "source": "https://www.mexc.com/api-docs/spot-v3/market-data-endpoints/exchange-information",
+          "frozen_slippage": "0.0005",
+          "check": "Paper slippage <= each observed PERCENT_PRICE_BY_SIDE ratio; fixed acquired quote as lastPrice reference",
+          "scope": "PAPER_CONVENTION_ONLY_NOT_A_REAL_ORDER_COMPLIANCE_GUARANTEE"
+        },
+        "runtime_id": "d7a3d346-806c-4eb7-8f71-eb38f0c372e7"
+      }
+    },
+    {
+      "id": "7293f5a3-0a9a-4a5d-9c84-2b0e9e0c1caa",
+      "run_id": null,
+      "code": "LIVE_TICKER_ACQUIRED",
+      "at": "2026-12-01T19:41:12.684021+00:00",
+      "generation": 0,
+      "payload": {
+        "acquisition_id": "65a453d4-39f9-418f-90a6-a4936b959802",
+        "endpoint": "/api/v3/ticker/price",
+        "quote": {
+          "symbol": "BTCUSDT",
+          "reference_price": "60749.04",
+          "acquired_at": "2026-12-01T19:41:12.684021Z",
+          "source": "MEXC_TICKER",
+          "max_age_seconds": 30,
+          "freshness_evidence": "Measured acquisition 65a453d4-39f9-418f-90a6-a4936b959802; Paper use only",
+          "freshness_scope": "REAL_MARKET"
+        },
+        "started_monotonic": 2234570.062,
+        "finished_monotonic": 2234570.859,
+        "successful_seconds": 0.7970000002533197,
+        "logical_seconds": 0.7970000002533197,
+        "attempts": [
+          {
+            "endpoint": "/api/v3/ticker/price",
+            "parameters": {
+              "symbol": "BTCUSDT"
+            },
+            "status": 200,
+            "duration_ms": 797.0000002533197,
+            "attempt": 1,
+            "observed_at": "2026-12-01T19:41:12.684021+00:00",
+            "failure": null,
+            "started_monotonic": 2234570.062,
+            "finished_monotonic": 2234570.859,
+            "started_at": "2026-12-01T19:41:11.885645+00:00"
+          }
+        ],
+        "context": "d7a3d346-806c-4eb7-8f71-eb38f0c372e7",
+        "transport": "PUBLIC_TLS_HTTP",
+        "runtime_id": "d7a3d346-806c-4eb7-8f71-eb38f0c372e7"
+      }
+    },
+    {
+      "id": "a4516c56-a636-4ef1-b946-9a768da26f92",
+      "run_id": null,
+      "code": "LIVE_DAILY_ACQUIRED",
+      "at": "2026-12-01T19:41:13.332337+00:00",
+      "generation": 0,
+      "payload": {
+        "cutoff": "2026-12-01T19:41:12.335000+00:00",
+        "acquired_at": "2026-12-01T19:41:13.297558+00:00",
+        "server_offset_seconds": -0.653159,
+        "snapshot": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2026-11-30",
+          "close": "59607.11",
+          "returns20": [
+            0.002964694441048848,
+            -0.03433357916546971,
+            -0.04408502983437907,
+            -0.06109203136852158,
+            0.01886109711440602,
+            -0.007287167146096967,
+            0.0010181017096709951,
+            -0.028798141840780552,
+            -0.017298465598323428,
+            -0.04882071685507285,
+            0.02133712563515062,
+            0.017549695710720244,
+            0.0001767610616435841,
+            -0.023653238790221538,
+            0.010428291518825428,
+            0.001727747374717225,
+            -0.010506632469650615,
+            -0.009119093924798349,
+            0.010770480687710122,
+            -0.006807886404371923
+          ],
+          "sma20": "62981.686",
+          "sma20_distance": -0.0535802741133351,
+          "volatility20": 0.023433937674983935
+        },
+        "closed_count": 21,
+        "close_conventions": [
+          "exclusive"
+        ],
+        "transport": "PUBLIC_TLS_HTTP",
+        "runtime_id": "d7a3d346-806c-4eb7-8f71-eb38f0c372e7"
+      }
+    },
+    {
+      "id": "b8aa9fd6-d4a0-45f5-926d-7fd0004a858a",
+      "run_id": null,
+      "code": "APPLICATION_SHUTDOWN",
+      "at": "2026-12-01T19:41:13.338351+00:00",
+      "generation": 4,
+      "payload": {
+        "status": "STOPPED"
+      }
+    },
+    {
+      "id": "3ff0a399-7542-4c14-8a34-536e678149c3",
+      "run_id": null,
+      "code": "PROCESS_RECOVERY",
+      "at": "2026-12-01T20:44:37.036769+00:00",
+      "generation": 5,
+      "payload": {
+        "status": "STOPPED"
+      }
+    },
+    {
+      "id": "41164ada-abaa-46e9-96b9-a5d778918099",
+      "run_id": null,
+      "code": "RECOVERY_CHECKED",
+      "at": "2026-12-01T20:44:37.141352+00:00",
+      "generation": 5,
+      "payload": {
+        "ok": true,
+        "errors": [],
+        "cancelled": 0
+      }
+    },
+    {
+      "id": "dbc95614-c3a5-4083-a9b8-0d3d8bf25f4b",
+      "run_id": null,
+      "code": "LIVE_CLOCK_MEASURED",
+      "at": "2026-12-01T20:44:37.504113+00:00",
+      "generation": 0,
+      "payload": {
+        "policy": {
+          "identifier": "agent-clock",
+          "version": 1,
+          "absolute_tolerance_seconds": 1,
+          "initial_consecutive_samples": 3,
+          "server_resolution_seconds": 0.001,
+          "estimator": "server-minus-reception;server-plus-resolution-minus-start",
+          "authorization": "Prompt 015.B.1; explicit responsible authorization",
+          "fingerprint": "cfd4f5ae01eb4707702d95f7dbf917e3f09d65ece4abe4e10b68644e49f920f7"
+        },
+        "server_time": "2026-12-01T20:44:36.863000+00:00",
+        "verdict": "ACCEPTED",
+        "receipt": {
+          "request_id": "9082eec7-d3c0-4d01-8b79-3d72414d7747",
+          "endpoint": "/api/v3/time",
+          "parameters_json": "{}",
+          "response_json": "{\"serverTime\":1796157876863}",
+          "response_sha256": "e2a8287fd733782d2cce18471e978cd444e26280088bdb5e417f0ab64cd8fb4c",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/time",
+              "parameters": {},
+              "status": 200,
+              "duration_ms": 358.99999970570207,
+              "attempt": 1,
+              "observed_at": "2026-12-01 20:44:37.503097+00:00",
+              "failure": null,
+              "started_monotonic": 2238375.328,
+              "finished_monotonic": 2238375.687,
+              "started_at": "2026-12-01 20:44:37.148328+00:00",
+              "logical_request_id": "9082eec7-d3c0-4d01-8b79-3d72414d7747"
+            }
+          ],
+          "wire_json": "{\"serverTime\":1796157876863}",
+          "admission_wait_seconds": 0.0
+        },
+        "request_id": "9082eec7-d3c0-4d01-8b79-3d72414d7747",
+        "initial_at": "2026-12-01T20:44:37.148328+00:00",
+        "received_at": "2026-12-01T20:44:37.503097+00:00",
+        "monotonic_seconds": 0.35899999970570207,
+        "utc_seconds": 0.354769,
+        "lower_seconds": -0.640097,
+        "upper_seconds": -0.284328,
+        "center_seconds": -0.4622125,
+        "uncertainty_seconds": 0.1778845,
+        "utc_resolution_seconds": 0.015625,
+        "monotonic_resolution_seconds": 0.015625,
+        "reason": "FULL_INTERVAL_WITHIN_APPROVED_TOLERANCE",
+        "effective_cutoff": "2026-12-01T20:44:36.863000+00:00",
+        "runtime_id": "244127a4-3008-4cac-bce3-a6c9a3f2a62a"
+      }
+    },
+    {
+      "id": "911aa5e4-b6dc-474c-807f-e7257ecaf55e",
+      "run_id": null,
+      "code": "LIVE_CLOCK_MEASURED",
+      "at": "2026-12-01T20:44:37.813242+00:00",
+      "generation": 0,
+      "payload": {
+        "policy": {
+          "identifier": "agent-clock",
+          "version": 1,
+          "absolute_tolerance_seconds": 1,
+          "initial_consecutive_samples": 3,
+          "server_resolution_seconds": 0.001,
+          "estimator": "server-minus-reception;server-plus-resolution-minus-start",
+          "authorization": "Prompt 015.B.1; explicit responsible authorization",
+          "fingerprint": "cfd4f5ae01eb4707702d95f7dbf917e3f09d65ece4abe4e10b68644e49f920f7"
+        },
+        "server_time": "2026-12-01T20:44:37.119000+00:00",
+        "verdict": "ACCEPTED",
+        "receipt": {
+          "request_id": "b9cdcf30-180a-4947-92c1-4836c2de7685",
+          "endpoint": "/api/v3/time",
+          "parameters_json": "{}",
+          "response_json": "{\"serverTime\":1796157877119}",
+          "response_sha256": "f700f634aacb9fb2bc11cee5a771888ec5b2bb70e80726530c460c33e5dd916c",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/time",
+              "parameters": {},
+              "status": 200,
+              "duration_ms": 296.99999978765845,
+              "attempt": 1,
+              "observed_at": "2026-12-01 20:44:37.811250+00:00",
+              "failure": null,
+              "started_monotonic": 2238375.703,
+              "finished_monotonic": 2238376.0,
+              "started_at": "2026-12-01 20:44:37.524004+00:00",
+              "logical_request_id": "b9cdcf30-180a-4947-92c1-4836c2de7685"
+            }
+          ],
+          "wire_json": "{\"serverTime\":1796157877119}",
+          "admission_wait_seconds": 0.0
+        },
+        "request_id": "b9cdcf30-180a-4947-92c1-4836c2de7685",
+        "initial_at": "2026-12-01T20:44:37.524004+00:00",
+        "received_at": "2026-12-01T20:44:37.811250+00:00",
+        "monotonic_seconds": 0.29699999978765845,
+        "utc_seconds": 0.287246,
+        "lower_seconds": -0.69225,
+        "upper_seconds": -0.404004,
+        "center_seconds": -0.548127,
+        "uncertainty_seconds": 0.14412300000000003,
+        "utc_resolution_seconds": 0.015625,
+        "monotonic_resolution_seconds": 0.015625,
+        "reason": "FULL_INTERVAL_WITHIN_APPROVED_TOLERANCE",
+        "effective_cutoff": "2026-12-01T20:44:37.119000+00:00",
+        "runtime_id": "244127a4-3008-4cac-bce3-a6c9a3f2a62a"
+      }
+    },
+    {
+      "id": "f33ac602-7203-4f0f-9eb9-faea062a1486",
+      "run_id": null,
+      "code": "LIVE_CLOCK_MEASURED",
+      "at": "2026-12-01T20:44:38.115148+00:00",
+      "generation": 0,
+      "payload": {
+        "policy": {
+          "identifier": "agent-clock",
+          "version": 1,
+          "absolute_tolerance_seconds": 1,
+          "initial_consecutive_samples": 3,
+          "server_resolution_seconds": 0.001,
+          "estimator": "server-minus-reception;server-plus-resolution-minus-start",
+          "authorization": "Prompt 015.B.1; explicit responsible authorization",
+          "fingerprint": "cfd4f5ae01eb4707702d95f7dbf917e3f09d65ece4abe4e10b68644e49f920f7"
+        },
+        "server_time": "2026-12-01T20:44:37.418000+00:00",
+        "verdict": "ACCEPTED",
+        "receipt": {
+          "request_id": "6e3acde8-28ac-4fc3-a619-adcec055c702",
+          "endpoint": "/api/v3/time",
+          "parameters_json": "{}",
+          "response_json": "{\"serverTime\":1796157877418}",
+          "response_sha256": "82dd8f0fc3725504d3fecbca3b70a0d724673a6e0406760822225d8fc063dd78",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/time",
+              "parameters": {},
+              "status": 200,
+              "duration_ms": 280.9999999590218,
+              "attempt": 1,
+              "observed_at": "2026-12-01 20:44:38.114150+00:00",
+              "failure": null,
+              "started_monotonic": 2238376.015,
+              "finished_monotonic": 2238376.296,
+              "started_at": "2026-12-01 20:44:37.827240+00:00",
+              "logical_request_id": "6e3acde8-28ac-4fc3-a619-adcec055c702"
+            }
+          ],
+          "wire_json": "{\"serverTime\":1796157877418}",
+          "admission_wait_seconds": 0.01500000013038516
+        },
+        "request_id": "6e3acde8-28ac-4fc3-a619-adcec055c702",
+        "initial_at": "2026-12-01T20:44:37.827240+00:00",
+        "received_at": "2026-12-01T20:44:38.114150+00:00",
+        "monotonic_seconds": 0.2809999999590218,
+        "utc_seconds": 0.28691,
+        "lower_seconds": -0.69615,
+        "upper_seconds": -0.40824,
+        "center_seconds": -0.552195,
+        "uncertainty_seconds": 0.14395500000000003,
+        "utc_resolution_seconds": 0.015625,
+        "monotonic_resolution_seconds": 0.015625,
+        "reason": "FULL_INTERVAL_WITHIN_APPROVED_TOLERANCE",
+        "effective_cutoff": "2026-12-01T20:44:37.418000+00:00",
+        "runtime_id": "244127a4-3008-4cac-bce3-a6c9a3f2a62a"
+      }
+    },
+    {
+      "id": "0d4f272f-5b43-4c0a-b612-bd477dfbc9e6",
+      "run_id": null,
+      "code": "LIVE_RULES_ACQUIRED",
+      "at": "2026-12-01T20:44:38.632068+00:00",
+      "generation": 0,
+      "payload": {
+        "fields": {
+          "symbol": "BTCUSDT",
+          "status": "1",
+          "baseAsset": "BTC",
+          "baseAssetPrecision": 8,
+          "quoteAsset": "USDT",
+          "quotePrecision": 2,
+          "quoteAssetPrecision": 2,
+          "baseCommissionPrecision": 8,
+          "quoteCommissionPrecision": 2,
+          "orderTypes": [
+            "LIMIT",
+            "MARKET",
+            "LIMIT_MAKER"
+          ],
+          "isSpotTradingAllowed": true,
+          "isMarginTradingAllowed": false,
+          "quoteAmountPrecision": "1",
+          "baseSizePrecision": "0.000001",
+          "permissions": [
+            "SPOT"
+          ],
+          "filters": [
+            {
+              "filterType": "PERCENT_PRICE_BY_SIDE",
+              "bidMultiplierUp": "0.005",
+              "askMultiplierDown": "0.005"
+            }
+          ],
+          "maxQuoteAmount": "4000000",
+          "makerCommission": "0",
+          "takerCommission": "0.0005",
+          "quoteAmountPrecisionMarket": "1",
+          "maxQuoteAmountMarket": "4000000",
+          "fullName": "Bitcoin",
+          "tradeSideType": 1,
+          "contractAddress": "",
+          "conceptPlateIds": [
+            50,
+            5,
+            39,
+            12
+          ],
+          "firstOpenTime": 1506787200000,
+          "conceptPlates": [
+            "Main",
+            "LAYER 1 / LAYER 2",
+            "BTC Ecosystem",
+            "POW"
+          ],
+          "st": false
+        },
+        "acquired_at": "2026-12-01T20:44:38.629944+00:00",
+        "source": "https://api.mexc.com/api/v3/exchangeInfo?symbol=BTCUSDT",
+        "receipt": {
+          "request_id": "a0163fcc-c6ce-4acd-97d6-b8b59cfeaa00",
+          "endpoint": "/api/v3/exchangeInfo",
+          "parameters_json": "{\"symbol\":\"BTCUSDT\"}",
+          "response_json": "{\"exchangeFilters\":[],\"rateLimits\":[],\"serverTime\":1796157861781,\"symbols\":[{\"baseAsset\":\"BTC\",\"baseAssetPrecision\":8,\"baseCommissionPrecision\":8,\"baseSizePrecision\":\"0.000001\",\"conceptPlateIds\":[50,5,39,12],\"conceptPlates\":[\"Main\",\"LAYER 1 / LAYER 2\",\"BTC Ecosystem\",\"POW\"],\"contractAddress\":\"\",\"filters\":[{\"askMultiplierDown\":\"0.005\",\"bidMultiplierUp\":\"0.005\",\"filterType\":\"PERCENT_PRICE_BY_SIDE\"}],\"firstOpenTime\":1506787200000,\"fullName\":\"Bitcoin\",\"isMarginTradingAllowed\":false,\"isSpotTradingAllowed\":true,\"makerCommission\":\"0\",\"maxQuoteAmount\":\"4000000\",\"maxQuoteAmountMarket\":\"4000000\",\"orderTypes\":[\"LIMIT\",\"MARKET\",\"LIMIT_MAKER\"],\"permissions\":[\"SPOT\"],\"quoteAmountPrecision\":\"1\",\"quoteAmountPrecisionMarket\":\"1\",\"quoteAsset\":\"USDT\",\"quoteAssetPrecision\":2,\"quoteCommissionPrecision\":2,\"quotePrecision\":2,\"st\":false,\"status\":\"1\",\"symbol\":\"BTCUSDT\",\"takerCommission\":\"0.0005\",\"tradeSideType\":1}],\"timezone\":\"CST\"}",
+          "response_sha256": "5d6ce81bf6fd6f803591e0bd430b170b7470065163947b94fb46bc8e6b43b837",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/exchangeInfo",
+              "parameters": {
+                "symbol": "BTCUSDT"
+              },
+              "status": 200,
+              "duration_ms": 500.0,
+              "attempt": 1,
+              "observed_at": "2026-12-01 20:44:38.629944+00:00",
+              "failure": null,
+              "started_monotonic": 2238376.312,
+              "finished_monotonic": 2238376.812,
+              "started_at": "2026-12-01 20:44:38.127166+00:00",
+              "logical_request_id": "a0163fcc-c6ce-4acd-97d6-b8b59cfeaa00"
+            }
+          ],
+          "wire_json": "{\"timezone\":\"CST\",\"serverTime\":1796157861781,\"rateLimits\":[],\"exchangeFilters\":[],\"symbols\":[{\"symbol\":\"BTCUSDT\",\"status\":\"1\",\"baseAsset\":\"BTC\",\"baseAssetPrecision\":8,\"quoteAsset\":\"USDT\",\"quotePrecision\":2,\"quoteAssetPrecision\":2,\"baseCommissionPrecision\":8,\"quoteCommissionPrecision\":2,\"orderTypes\":[\"LIMIT\",\"MARKET\",\"LIMIT_MAKER\"],\"isSpotTradingAllowed\":true,\"isMarginTradingAllowed\":false,\"quoteAmountPrecision\":\"1\",\"baseSizePrecision\":\"0.000001\",\"permissions\":[\"SPOT\"],\"filters\":[{\"filterType\":\"PERCENT_PRICE_BY_SIDE\",\"bidMultiplierUp\":\"0.005\",\"askMultiplierDown\":\"0.005\"}],\"maxQuoteAmount\":\"4000000\",\"makerCommission\":\"0\",\"takerCommission\":\"0.0005\",\"quoteAmountPrecisionMarket\":\"1\",\"maxQuoteAmountMarket\":\"4000000\",\"fullName\":\"Bitcoin\",\"tradeSideType\":1,\"contractAddress\":\"\",\"conceptPlateIds\":[50,5,39,12],\"firstOpenTime\":1506787200000,\"conceptPlates\":[\"Main\",\"LAYER 1 / LAYER 2\",\"BTC Ecosystem\",\"POW\"],\"st\":false}]}",
+          "admission_wait_seconds": 0.0
+        },
+        "transport": "PUBLIC_TLS_HTTP",
+        "runtime_id": "244127a4-3008-4cac-bce3-a6c9a3f2a62a"
+      }
+    },
+    {
+      "id": "41df45c4-fb30-43b7-a362-f5bd8f6f7cea",
+      "run_id": null,
+      "code": "LIVE_RULES_VERIFIED",
+      "at": "2026-12-01T20:44:38.641377+00:00",
+      "generation": 0,
+      "payload": {
+        "fields": {
+          "symbol": "BTCUSDT",
+          "status": "1",
+          "baseAsset": "BTC",
+          "baseAssetPrecision": 8,
+          "quoteAsset": "USDT",
+          "quotePrecision": 2,
+          "quoteAssetPrecision": 2,
+          "baseCommissionPrecision": 8,
+          "quoteCommissionPrecision": 2,
+          "orderTypes": [
+            "LIMIT",
+            "MARKET",
+            "LIMIT_MAKER"
+          ],
+          "isSpotTradingAllowed": true,
+          "isMarginTradingAllowed": false,
+          "quoteAmountPrecision": "1",
+          "baseSizePrecision": "0.000001",
+          "permissions": [
+            "SPOT"
+          ],
+          "filters": [
+            {
+              "filterType": "PERCENT_PRICE_BY_SIDE",
+              "bidMultiplierUp": "0.005",
+              "askMultiplierDown": "0.005"
+            }
+          ],
+          "maxQuoteAmount": "4000000",
+          "makerCommission": "0",
+          "takerCommission": "0.0005",
+          "quoteAmountPrecisionMarket": "1",
+          "maxQuoteAmountMarket": "4000000",
+          "fullName": "Bitcoin",
+          "tradeSideType": 1,
+          "contractAddress": "",
+          "conceptPlateIds": [
+            50,
+            5,
+            39,
+            12
+          ],
+          "firstOpenTime": 1506787200000,
+          "conceptPlates": [
+            "Main",
+            "LAYER 1 / LAYER 2",
+            "BTC Ecosystem",
+            "POW"
+          ],
+          "st": false
+        },
+        "acquired_at": "2026-12-01T20:44:38.629944+00:00",
+        "constraints": {
+          "symbol": "BTCUSDT",
+          "verified": true,
+          "spot_allowed": true,
+          "acquired_at": "2026-12-01T20:44:38.629944Z",
+          "source": "https://api.mexc.com/api/v3/exchangeInfo?symbol=BTCUSDT",
+          "synthetic": false,
+          "quantity_precision": 8,
+          "money_precision": 2,
+          "quantity_step": "0.000001",
+          "min_quantity": "0.000001",
+          "max_quantity": null,
+          "min_notional": "1",
+          "max_notional": "4000000",
+          "unverified_reason": null
+        },
+        "quantity_step_origin": "PAPER_CONVENTION_NOT_OFFICIAL_STEP_SIZE",
+        "unverified": [
+          "official quantity lattice beyond explicit received filters"
+        ],
+        "transport": "PUBLIC_TLS_HTTP",
+        "price_filter_compatibility": {
+          "source": "https://www.mexc.com/api-docs/spot-v3/market-data-endpoints/exchange-information",
+          "frozen_slippage": "0.0005",
+          "check": "Paper slippage <= each observed PERCENT_PRICE_BY_SIDE ratio; fixed acquired quote as lastPrice reference",
+          "scope": "PAPER_CONVENTION_ONLY_NOT_A_REAL_ORDER_COMPLIANCE_GUARANTEE"
+        },
+        "runtime_id": "244127a4-3008-4cac-bce3-a6c9a3f2a62a"
+      }
+    },
+    {
+      "id": "24d13b95-0cec-48fd-a9e9-538a653171a2",
+      "run_id": null,
+      "code": "LIVE_CLOCK_MEASURED",
+      "at": "2026-12-01T20:44:38.933222+00:00",
+      "generation": 0,
+      "payload": {
+        "policy": {
+          "identifier": "agent-clock",
+          "version": 1,
+          "absolute_tolerance_seconds": 1,
+          "initial_consecutive_samples": 3,
+          "server_resolution_seconds": 0.001,
+          "estimator": "server-minus-reception;server-plus-resolution-minus-start",
+          "authorization": "Prompt 015.B.1; explicit responsible authorization",
+          "fingerprint": "cfd4f5ae01eb4707702d95f7dbf917e3f09d65ece4abe4e10b68644e49f920f7"
+        },
+        "server_time": "2026-12-01T20:44:38.242000+00:00",
+        "verdict": "ACCEPTED",
+        "receipt": {
+          "request_id": "93de302d-03b4-4f52-af36-04b45a75da50",
+          "endpoint": "/api/v3/time",
+          "parameters_json": "{}",
+          "response_json": "{\"serverTime\":1796157878242}",
+          "response_sha256": "a53d3f7477c77358e808e406b5616c3734539bbd382cc839f740da7200a9c672",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/time",
+              "parameters": {},
+              "status": 200,
+              "duration_ms": 280.9999999590218,
+              "attempt": 1,
+              "observed_at": "2026-12-01 20:44:38.931231+00:00",
+              "failure": null,
+              "started_monotonic": 2238376.828,
+              "finished_monotonic": 2238377.109,
+              "started_at": "2026-12-01 20:44:38.648376+00:00",
+              "logical_request_id": "93de302d-03b4-4f52-af36-04b45a75da50"
+            }
+          ],
+          "wire_json": "{\"serverTime\":1796157878242}",
+          "admission_wait_seconds": 0.0
+        },
+        "request_id": "93de302d-03b4-4f52-af36-04b45a75da50",
+        "initial_at": "2026-12-01T20:44:38.648376+00:00",
+        "received_at": "2026-12-01T20:44:38.931231+00:00",
+        "monotonic_seconds": 0.2809999999590218,
+        "utc_seconds": 0.282855,
+        "lower_seconds": -0.689231,
+        "upper_seconds": -0.405376,
+        "center_seconds": -0.5473035,
+        "uncertainty_seconds": 0.1419275,
+        "utc_resolution_seconds": 0.015625,
+        "monotonic_resolution_seconds": 0.015625,
+        "reason": "FULL_INTERVAL_WITHIN_APPROVED_TOLERANCE",
+        "effective_cutoff": "2026-12-01T20:44:38.242000+00:00",
+        "runtime_id": "244127a4-3008-4cac-bce3-a6c9a3f2a62a"
+      }
+    },
+    {
+      "id": "e0b02e39-4c8c-4d61-9297-8d5ef5ff6bf7",
+      "run_id": null,
+      "code": "LIVE_TICKER_ACQUIRED",
+      "at": "2026-12-01T20:44:39.242403+00:00",
+      "generation": 0,
+      "payload": {
+        "acquisition_id": "c5a20261-04d3-45bf-8fbb-b9127b2456e3",
+        "endpoint": "/api/v3/ticker/price",
+        "quote": {
+          "symbol": "BTCUSDT",
+          "reference_price": "60533.89",
+          "acquired_at": "2026-12-01T20:44:39.241406Z",
+          "source": "MEXC_TICKER",
+          "max_age_seconds": 30,
+          "freshness_evidence": "Measured acquisition c5a20261-04d3-45bf-8fbb-b9127b2456e3; Paper use only",
+          "freshness_scope": "REAL_MARKET"
+        },
+        "started_monotonic": 2238377.125,
+        "finished_monotonic": 2238377.421,
+        "successful_seconds": 0.29600000008940697,
+        "logical_seconds": 0.29600000008940697,
+        "attempts": [
+          {
+            "endpoint": "/api/v3/ticker/price",
+            "parameters": {
+              "symbol": "BTCUSDT"
+            },
+            "status": 200,
+            "duration_ms": 296.00000008940697,
+            "attempt": 1,
+            "observed_at": "2026-12-01T20:44:39.241406+00:00",
+            "failure": null,
+            "started_monotonic": 2238377.125,
+            "finished_monotonic": 2238377.421,
+            "started_at": "2026-12-01T20:44:38.943292+00:00",
+            "logical_request_id": "c5a20261-04d3-45bf-8fbb-b9127b2456e3"
+          }
+        ],
+        "context": "244127a4-3008-4cac-bce3-a6c9a3f2a62a",
+        "receipt": {
+          "request_id": "c5a20261-04d3-45bf-8fbb-b9127b2456e3",
+          "endpoint": "/api/v3/ticker/price",
+          "parameters_json": "{\"symbol\":\"BTCUSDT\"}",
+          "response_json": "{\"price\":\"60533.89\",\"symbol\":\"BTCUSDT\"}",
+          "response_sha256": "b8feede60688cbf48ecc363172376747b4d33780662245f41e19b7f27b239cf6",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/ticker/price",
+              "parameters": {
+                "symbol": "BTCUSDT"
+              },
+              "status": 200,
+              "duration_ms": 296.00000008940697,
+              "attempt": 1,
+              "observed_at": "2026-12-01 20:44:39.241406+00:00",
+              "failure": null,
+              "started_monotonic": 2238377.125,
+              "finished_monotonic": 2238377.421,
+              "started_at": "2026-12-01 20:44:38.943292+00:00",
+              "logical_request_id": "c5a20261-04d3-45bf-8fbb-b9127b2456e3"
+            }
+          ],
+          "wire_json": "{\"symbol\":\"BTCUSDT\",\"price\":\"60533.89\"}",
+          "admission_wait_seconds": 0.0
+        },
+        "transport": "PUBLIC_TLS_HTTP",
+        "runtime_id": "244127a4-3008-4cac-bce3-a6c9a3f2a62a"
+      }
+    },
+    {
+      "id": "83a1eb36-cf24-46eb-ab19-8a988577b721",
+      "run_id": null,
+      "code": "LIVE_CLOCK_MEASURED",
+      "at": "2026-12-01T20:44:39.547647+00:00",
+      "generation": 0,
+      "payload": {
+        "policy": {
+          "identifier": "agent-clock",
+          "version": 1,
+          "absolute_tolerance_seconds": 1,
+          "initial_consecutive_samples": 3,
+          "server_resolution_seconds": 0.001,
+          "estimator": "server-minus-reception;server-plus-resolution-minus-start",
+          "authorization": "Prompt 015.B.1; explicit responsible authorization",
+          "fingerprint": "cfd4f5ae01eb4707702d95f7dbf917e3f09d65ece4abe4e10b68644e49f920f7"
+        },
+        "server_time": "2026-12-01T20:44:38.852000+00:00",
+        "verdict": "ACCEPTED",
+        "receipt": {
+          "request_id": "ac95c029-a92d-4e6f-b63e-68b30984a0e3",
+          "endpoint": "/api/v3/time",
+          "parameters_json": "{}",
+          "response_json": "{\"serverTime\":1796157878852}",
+          "response_sha256": "c72a773ed255d0576344d14a29d7bebd5306cae5d03e439fdcfce8b1af398ce1",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/time",
+              "parameters": {},
+              "status": 200,
+              "duration_ms": 297.00000025331974,
+              "attempt": 1,
+              "observed_at": "2026-12-01 20:44:39.545355+00:00",
+              "failure": null,
+              "started_monotonic": 2238377.437,
+              "finished_monotonic": 2238377.734,
+              "started_at": "2026-12-01 20:44:39.260868+00:00",
+              "logical_request_id": "ac95c029-a92d-4e6f-b63e-68b30984a0e3"
+            }
+          ],
+          "wire_json": "{\"serverTime\":1796157878852}",
+          "admission_wait_seconds": 0.0
+        },
+        "request_id": "ac95c029-a92d-4e6f-b63e-68b30984a0e3",
+        "initial_at": "2026-12-01T20:44:39.260868+00:00",
+        "received_at": "2026-12-01T20:44:39.545355+00:00",
+        "monotonic_seconds": 0.29700000025331974,
+        "utc_seconds": 0.284487,
+        "lower_seconds": -0.693355,
+        "upper_seconds": -0.407868,
+        "center_seconds": -0.5506115,
+        "uncertainty_seconds": 0.14274350000000002,
+        "utc_resolution_seconds": 0.015625,
+        "monotonic_resolution_seconds": 0.015625,
+        "reason": "FULL_INTERVAL_WITHIN_APPROVED_TOLERANCE",
+        "effective_cutoff": "2026-12-01T20:44:38.852000+00:00",
+        "runtime_id": "244127a4-3008-4cac-bce3-a6c9a3f2a62a"
+      }
+    },
+    {
+      "id": "51ce6d43-c434-48e2-8739-c2ce0731c35f",
+      "run_id": null,
+      "code": "LIVE_DAILY_ACQUIRED",
+      "at": "2026-12-01T20:44:39.882201+00:00",
+      "generation": 0,
+      "payload": {
+        "cutoff": "2026-12-01T20:44:38.852000+00:00",
+        "acquired_at": "2026-12-01T20:44:39.855032+00:00",
+        "server_offset_seconds": -0.693355,
+        "snapshot": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2026-11-30",
+          "close": "59607.11",
+          "returns20": [
+            0.002964694441048848,
+            -0.03433357916546971,
+            -0.04408502983437907,
+            -0.06109203136852158,
+            0.01886109711440602,
+            -0.007287167146096967,
+            0.0010181017096709951,
+            -0.028798141840780552,
+            -0.017298465598323428,
+            -0.04882071685507285,
+            0.02133712563515062,
+            0.017549695710720244,
+            0.0001767610616435841,
+            -0.023653238790221538,
+            0.010428291518825428,
+            0.001727747374717225,
+            -0.010506632469650615,
+            -0.009119093924798349,
+            0.010770480687710122,
+            -0.006807886404371923
+          ],
+          "sma20": "62981.686",
+          "sma20_distance": -0.0535802741133351,
+          "volatility20": 0.023433937674983935
+        },
+        "closed_count": 21,
+        "close_conventions": [
+          "exclusive"
+        ],
+        "transport": "PUBLIC_TLS_HTTP",
+        "server_receipt": {
+          "request_id": "ac95c029-a92d-4e6f-b63e-68b30984a0e3",
+          "endpoint": "/api/v3/time",
+          "parameters_json": "{}",
+          "response_json": "{\"serverTime\":1796157878852}",
+          "response_sha256": "c72a773ed255d0576344d14a29d7bebd5306cae5d03e439fdcfce8b1af398ce1",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/time",
+              "parameters": {},
+              "status": 200,
+              "duration_ms": 297.00000025331974,
+              "attempt": 1,
+              "observed_at": "2026-12-01 20:44:39.545355+00:00",
+              "failure": null,
+              "started_monotonic": 2238377.437,
+              "finished_monotonic": 2238377.734,
+              "started_at": "2026-12-01 20:44:39.260868+00:00",
+              "logical_request_id": "ac95c029-a92d-4e6f-b63e-68b30984a0e3"
+            }
+          ],
+          "wire_json": "{\"serverTime\":1796157878852}",
+          "admission_wait_seconds": 0.0
+        },
+        "klines_receipt": {
+          "request_id": "e7f66b7e-8f36-4ef2-9553-5f8867528e50",
+          "endpoint": "/api/v3/klines",
+          "parameters_json": "{\"interval\":\"1d\",\"limit\":22,\"symbol\":\"BTCUSDT\"}",
+          "response_json": "[[1794268800000,\"75346.36\",\"75425.82\",\"72763\",\"73788.38\",\"4920.89891876\",1794355200000,\"363959029.44\"],[1794355200000,\"73788.38\",\"74788.61\",\"73217.09\",\"74007.14\",\"3441.27229083\",1794441600000,\"254326622.77\"],[1794441600000,\"74007.14\",\"74219.11\",\"71150.01\",\"71466.21\",\"2370.94862391\",1794528000000,\"171699498.18\"],[1794528000000,\"71466.21\",\"71536.78\",\"67718.67\",\"68315.62\",\"4566.28615728\",1794614400000,\"315769185.8\"],[1794614400000,\"68315.62\",\"68448.84\",\"63365.44\",\"64142.08\",\"4955.45076361\",1794700800000,\"326812394.14\"],[1794700800000,\"64142.08\",\"66118.25\",\"62071.86\",\"65351.87\",\"4534.19973788\",1794787200000,\"292333734.64\"],[1794787200000,\"65351.87\",\"65620.31\",\"63903.3\",\"64875.64\",\"3358.31963193\",1794873600000,\"217573766.04\"],[1794873600000,\"64875.64\",\"65452.98\",\"63374\",\"64941.69\",\"7061.74949305\",1794960000000,\"455392437.67\"],[1794960000000,\"64941.69\",\"64987.5\",\"62100\",\"63071.49\",\"4775.19812223\",1795046400000,\"303564505.95\"],[1795046400000,\"63071.49\",\"64081.64\",\"61441.68\",\"61980.45\",\"5066.45279858\",1795132800000,\"318838201.56\"],[1795132800000,\"61980.45\",\"62617.05\",\"58000\",\"58954.52\",\"9867.81467008\",1795219200000,\"593044170.39\"],[1795219200000,\"58954.52\",\"60940\",\"55230\",\"60212.44\",\"11613.9396272\",1795305600000,\"675491217.33\"],[1795305600000,\"60212.44\",\"61635\",\"58786.89\",\"61269.15\",\"5195.37735434\",1795392000000,\"313697553.49\"],[1795392000000,\"61269.15\",\"64617.98\",\"60400\",\"61279.98\",\"10778.54287358\",1795478400000,\"670194721.02\"],[1795478400000,\"61279.98\",\"61660\",\"59276.68\",\"59830.51\",\"5576.9254571\",1795564800000,\"335925455.97\"],[1795564800000,\"59830.51\",\"60555\",\"57326.21\",\"60454.44\",\"7840.05640963\",1795651200000,\"462578783.27\"],[1795651200000,\"60454.44\",\"61600\",\"59950\",\"60558.89\",\"3397.75350998\",1795737600000,\"206365493.89\"],[1795737600000,\"60558.89\",\"62186.14\",\"58855.67\",\"59922.62\",\"4308.68327144\",1795824000000,\"261763503.49\"],[1795824000000,\"59922.62\",\"60268.22\",\"58950\",\"59376.18\",\"1912.88707514\",1795910400000,\"113909685.95\"],[1795910400000,\"59376.18\",\"60931.88\",\"58300.77\",\"60015.69\",\"3766.57629715\",1795996800000,\"223954240.15\"],[1795996800000,\"60015.69\",\"60643.69\",\"57882.88\",\"59607.11\",\"6798.66685316\",1796083200000,\"402581253.96\"],[1796083200000,\"59607.11\",\"61483.14\",\"59268.51\",\"60533.89\",\"5499.77505215\",1796169600000,\"333177330.55\"]]",
+          "response_sha256": "45c6e293626940ffe8f5270fa4888acaa1607010b0e3fe4a2d07bd80d01cad23",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/klines",
+              "parameters": {
+                "symbol": "BTCUSDT",
+                "interval": "1d",
+                "limit": 22
+              },
+              "status": 200,
+              "duration_ms": 280.9999999590218,
+              "attempt": 1,
+              "observed_at": "2026-12-01 20:44:39.855032+00:00",
+              "failure": null,
+              "started_monotonic": 2238377.75,
+              "finished_monotonic": 2238378.031,
+              "started_at": "2026-12-01 20:44:39.560864+00:00",
+              "logical_request_id": "e7f66b7e-8f36-4ef2-9553-5f8867528e50"
+            }
+          ],
+          "wire_json": "[[1794268800000,\"75346.36\",\"75425.82\",\"72763\",\"73788.38\",\"4920.89891876\",1794355200000,\"363959029.44\"],[1794355200000,\"73788.38\",\"74788.61\",\"73217.09\",\"74007.14\",\"3441.27229083\",1794441600000,\"254326622.77\"],[1794441600000,\"74007.14\",\"74219.11\",\"71150.01\",\"71466.21\",\"2370.94862391\",1794528000000,\"171699498.18\"],[1794528000000,\"71466.21\",\"71536.78\",\"67718.67\",\"68315.62\",\"4566.28615728\",1794614400000,\"315769185.8\"],[1794614400000,\"68315.62\",\"68448.84\",\"63365.44\",\"64142.08\",\"4955.45076361\",1794700800000,\"326812394.14\"],[1794700800000,\"64142.08\",\"66118.25\",\"62071.86\",\"65351.87\",\"4534.19973788\",1794787200000,\"292333734.64\"],[1794787200000,\"65351.87\",\"65620.31\",\"63903.3\",\"64875.64\",\"3358.31963193\",1794873600000,\"217573766.04\"],[1794873600000,\"64875.64\",\"65452.98\",\"63374\",\"64941.69\",\"7061.74949305\",1794960000000,\"455392437.67\"],[1794960000000,\"64941.69\",\"64987.5\",\"62100\",\"63071.49\",\"4775.19812223\",1795046400000,\"303564505.95\"],[1795046400000,\"63071.49\",\"64081.64\",\"61441.68\",\"61980.45\",\"5066.45279858\",1795132800000,\"318838201.56\"],[1795132800000,\"61980.45\",\"62617.05\",\"58000\",\"58954.52\",\"9867.81467008\",1795219200000,\"593044170.39\"],[1795219200000,\"58954.52\",\"60940\",\"55230\",\"60212.44\",\"11613.9396272\",1795305600000,\"675491217.33\"],[1795305600000,\"60212.44\",\"61635\",\"58786.89\",\"61269.15\",\"5195.37735434\",1795392000000,\"313697553.49\"],[1795392000000,\"61269.15\",\"64617.98\",\"60400\",\"61279.98\",\"10778.54287358\",1795478400000,\"670194721.02\"],[1795478400000,\"61279.98\",\"61660\",\"59276.68\",\"59830.51\",\"5576.9254571\",1795564800000,\"335925455.97\"],[1795564800000,\"59830.51\",\"60555\",\"57326.21\",\"60454.44\",\"7840.05640963\",1795651200000,\"462578783.27\"],[1795651200000,\"60454.44\",\"61600\",\"59950\",\"60558.89\",\"3397.75350998\",1795737600000,\"206365493.89\"],[1795737600000,\"60558.89\",\"62186.14\",\"58855.67\",\"59922.62\",\"4308.68327144\",1795824000000,\"261763503.49\"],[1795824000000,\"59922.62\",\"60268.22\",\"58950\",\"59376.18\",\"1912.88707514\",1795910400000,\"113909685.95\"],[1795910400000,\"59376.18\",\"60931.88\",\"58300.77\",\"60015.69\",\"3766.57629715\",1795996800000,\"223954240.15\"],[1795996800000,\"60015.69\",\"60643.69\",\"57882.88\",\"59607.11\",\"6798.66685316\",1796083200000,\"402581253.96\"],[1796083200000,\"59607.11\",\"61483.14\",\"59268.51\",\"60533.89\",\"5499.77505215\",1796169600000,\"333177330.55\"]]",
+          "admission_wait_seconds": 0.015999999828636646
+        },
+        "runtime_id": "244127a4-3008-4cac-bce3-a6c9a3f2a62a"
+      }
+    },
+    {
+      "id": "b6589fd3-8f5e-4d27-8caa-e32ca715e720",
+      "run_id": null,
+      "code": "APPLICATION_SHUTDOWN",
+      "at": "2026-12-01T20:48:05.639853+00:00",
+      "generation": 6,
+      "payload": {
+        "status": "STOPPED"
+      }
+    },
+    {
+      "id": "2d2abff8-795e-4fd4-994d-89eeb7e150d9",
+      "run_id": null,
+      "code": "PROCESS_RECOVERY",
+      "at": "2026-12-01T20:48:11.545104+00:00",
+      "generation": 7,
+      "payload": {
+        "status": "STOPPED"
+      }
+    },
+    {
+      "id": "b349e10f-8a76-4046-9259-dadb7da8a911",
+      "run_id": null,
+      "code": "RECOVERY_CHECKED",
+      "at": "2026-12-01T20:48:11.645585+00:00",
+      "generation": 7,
+      "payload": {
+        "ok": true,
+        "errors": [],
+        "cancelled": 0
+      }
+    },
+    {
+      "id": "98bf25ef-9c8e-4a96-8699-0ac589b9734d",
+      "run_id": null,
+      "code": "APPLICATION_SHUTDOWN",
+      "at": "2026-12-01T20:48:11.688944+00:00",
+      "generation": 8,
+      "payload": {
+        "status": "STOPPED"
+      }
+    },
+    {
+      "id": "e71b5a58-eef8-4891-9e59-b64276e3a666",
+      "run_id": null,
+      "code": "PROCESS_RECOVERY",
+      "at": "2026-12-01T21:40:47.818268+00:00",
+      "generation": 9,
+      "payload": {
+        "status": "STOPPED"
+      }
+    },
+    {
+      "id": "4c6905c2-7dbb-46fd-bba3-0bb21e4cbbcf",
+      "run_id": null,
+      "code": "RECOVERY_CHECKED",
+      "at": "2026-12-01T21:40:47.925238+00:00",
+      "generation": 9,
+      "payload": {
+        "ok": true,
+        "errors": [],
+        "cancelled": 0
+      }
+    },
+    {
+      "id": "74f297c0-d742-430d-88e7-6c74201d5ed1",
+      "run_id": null,
+      "code": "LIVE_CLOCK_MEASURED",
+      "at": "2026-12-01T21:40:48.425580+00:00",
+      "generation": 0,
+      "payload": {
+        "policy": {
+          "identifier": "agent-clock",
+          "version": 1,
+          "absolute_tolerance_seconds": 1,
+          "initial_consecutive_samples": 3,
+          "server_resolution_seconds": 0.001,
+          "estimator": "server-minus-reception;server-plus-resolution-minus-start",
+          "authorization": "Prompt 015.B.1; explicit responsible authorization",
+          "fingerprint": "cfd4f5ae01eb4707702d95f7dbf917e3f09d65ece4abe4e10b68644e49f920f7"
+        },
+        "server_time": "2026-12-01T21:40:47.720000+00:00",
+        "verdict": "ACCEPTED",
+        "receipt": {
+          "request_id": "91097e04-7aa3-409a-af7e-86736977d29a",
+          "endpoint": "/api/v3/time",
+          "parameters_json": "{}",
+          "response_json": "{\"serverTime\":1796161247720}",
+          "response_sha256": "b7fb2b2b3ef2af41e14e4c639be9a2d4c6615fb98456e393c105fe73d9fdfcd4",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/time",
+              "parameters": {},
+              "status": 200,
+              "duration_ms": 500.0,
+              "attempt": 1,
+              "observed_at": "2026-12-01 21:40:48.423521+00:00",
+              "failure": null,
+              "started_monotonic": 2241746.109,
+              "finished_monotonic": 2241746.609,
+              "started_at": "2026-12-01 21:40:47.933086+00:00",
+              "logical_request_id": "91097e04-7aa3-409a-af7e-86736977d29a"
+            }
+          ],
+          "wire_json": "{\"serverTime\":1796161247720}",
+          "admission_wait_seconds": 0.0
+        },
+        "request_id": "91097e04-7aa3-409a-af7e-86736977d29a",
+        "initial_at": "2026-12-01T21:40:47.933086+00:00",
+        "received_at": "2026-12-01T21:40:48.423521+00:00",
+        "monotonic_seconds": 0.5,
+        "utc_seconds": 0.490435,
+        "lower_seconds": -0.703521,
+        "upper_seconds": -0.212086,
+        "center_seconds": -0.4578035,
+        "uncertainty_seconds": 0.24571749999999998,
+        "utc_resolution_seconds": 0.015625,
+        "monotonic_resolution_seconds": 0.015625,
+        "reason": "FULL_INTERVAL_WITHIN_APPROVED_TOLERANCE",
+        "effective_cutoff": "2026-12-01T21:40:47.720000+00:00",
+        "runtime_id": "0a332b8b-541c-438a-9080-9e6bb539f93a"
+      }
+    },
+    {
+      "id": "a2038ac9-3781-46a2-a66b-f06a4653c46d",
+      "run_id": null,
+      "code": "LIVE_CLOCK_MEASURED",
+      "at": "2026-12-01T21:40:48.729348+00:00",
+      "generation": 0,
+      "payload": {
+        "policy": {
+          "identifier": "agent-clock",
+          "version": 1,
+          "absolute_tolerance_seconds": 1,
+          "initial_consecutive_samples": 3,
+          "server_resolution_seconds": 0.001,
+          "estimator": "server-minus-reception;server-plus-resolution-minus-start",
+          "authorization": "Prompt 015.B.1; explicit responsible authorization",
+          "fingerprint": "cfd4f5ae01eb4707702d95f7dbf917e3f09d65ece4abe4e10b68644e49f920f7"
+        },
+        "server_time": "2026-12-01T21:40:47.982000+00:00",
+        "verdict": "ACCEPTED",
+        "receipt": {
+          "request_id": "523645cc-45c8-4049-9e23-5e9f5349626d",
+          "endpoint": "/api/v3/time",
+          "parameters_json": "{}",
+          "response_json": "{\"serverTime\":1796161247982}",
+          "response_sha256": "79ed26ef4129ea68269f51ca804cfb581d3c2403682da6e3061e5c4d27738859",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/time",
+              "parameters": {},
+              "status": 200,
+              "duration_ms": 280.9999999590218,
+              "attempt": 1,
+              "observed_at": "2026-12-01 21:40:48.727352+00:00",
+              "failure": null,
+              "started_monotonic": 2241746.625,
+              "finished_monotonic": 2241746.906,
+              "started_at": "2026-12-01 21:40:48.444657+00:00",
+              "logical_request_id": "523645cc-45c8-4049-9e23-5e9f5349626d"
+            }
+          ],
+          "wire_json": "{\"serverTime\":1796161247982}",
+          "admission_wait_seconds": 0.0
+        },
+        "request_id": "523645cc-45c8-4049-9e23-5e9f5349626d",
+        "initial_at": "2026-12-01T21:40:48.444657+00:00",
+        "received_at": "2026-12-01T21:40:48.727352+00:00",
+        "monotonic_seconds": 0.2809999999590218,
+        "utc_seconds": 0.282695,
+        "lower_seconds": -0.745352,
+        "upper_seconds": -0.461657,
+        "center_seconds": -0.6035045,
+        "uncertainty_seconds": 0.14184750000000002,
+        "utc_resolution_seconds": 0.015625,
+        "monotonic_resolution_seconds": 0.015625,
+        "reason": "FULL_INTERVAL_WITHIN_APPROVED_TOLERANCE",
+        "effective_cutoff": "2026-12-01T21:40:47.982000+00:00",
+        "runtime_id": "0a332b8b-541c-438a-9080-9e6bb539f93a"
+      }
+    },
+    {
+      "id": "433f8c3b-4d2c-4c8c-b879-e4a51d77830d",
+      "run_id": null,
+      "code": "LIVE_CLOCK_MEASURED",
+      "at": "2026-12-01T21:40:48.931178+00:00",
+      "generation": 0,
+      "payload": {
+        "policy": {
+          "identifier": "agent-clock",
+          "version": 1,
+          "absolute_tolerance_seconds": 1,
+          "initial_consecutive_samples": 3,
+          "server_resolution_seconds": 0.001,
+          "estimator": "server-minus-reception;server-plus-resolution-minus-start",
+          "authorization": "Prompt 015.B.1; explicit responsible authorization",
+          "fingerprint": "cfd4f5ae01eb4707702d95f7dbf917e3f09d65ece4abe4e10b68644e49f920f7"
+        },
+        "server_time": "2026-12-01T21:40:48.284000+00:00",
+        "verdict": "ACCEPTED",
+        "receipt": {
+          "request_id": "f5d62c62-1820-4bc3-8b7d-1151bcafdbfc",
+          "endpoint": "/api/v3/time",
+          "parameters_json": "{}",
+          "response_json": "{\"serverTime\":1796161248284}",
+          "response_sha256": "c3f09d08514ba271b07b5116a462aaa895df121ff17cd1c77346e5c07cc58a03",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/time",
+              "parameters": {},
+              "status": 200,
+              "duration_ms": 188.0000000819564,
+              "attempt": 1,
+              "observed_at": "2026-12-01 21:40:48.930179+00:00",
+              "failure": null,
+              "started_monotonic": 2241746.921,
+              "finished_monotonic": 2241747.109,
+              "started_at": "2026-12-01 21:40:48.747218+00:00",
+              "logical_request_id": "f5d62c62-1820-4bc3-8b7d-1151bcafdbfc"
+            }
+          ],
+          "wire_json": "{\"serverTime\":1796161248284}",
+          "admission_wait_seconds": 0.0
+        },
+        "request_id": "f5d62c62-1820-4bc3-8b7d-1151bcafdbfc",
+        "initial_at": "2026-12-01T21:40:48.747218+00:00",
+        "received_at": "2026-12-01T21:40:48.930179+00:00",
+        "monotonic_seconds": 0.1880000000819564,
+        "utc_seconds": 0.182961,
+        "lower_seconds": -0.646179,
+        "upper_seconds": -0.462218,
+        "center_seconds": -0.5541985,
+        "uncertainty_seconds": 0.09198049999999997,
+        "utc_resolution_seconds": 0.015625,
+        "monotonic_resolution_seconds": 0.015625,
+        "reason": "FULL_INTERVAL_WITHIN_APPROVED_TOLERANCE",
+        "effective_cutoff": "2026-12-01T21:40:48.284000+00:00",
+        "runtime_id": "0a332b8b-541c-438a-9080-9e6bb539f93a"
+      }
+    },
+    {
+      "id": "5d2dbe6f-a5a1-418c-ad4a-238834324aad",
+      "run_id": null,
+      "code": "LIVE_RULES_ACQUIRED",
+      "at": "2026-12-01T21:40:49.250958+00:00",
+      "generation": 0,
+      "payload": {
+        "fields": {
+          "symbol": "BTCUSDT",
+          "status": "1",
+          "baseAsset": "BTC",
+          "baseAssetPrecision": 8,
+          "quoteAsset": "USDT",
+          "quotePrecision": 2,
+          "quoteAssetPrecision": 2,
+          "baseCommissionPrecision": 8,
+          "quoteCommissionPrecision": 2,
+          "orderTypes": [
+            "LIMIT",
+            "MARKET",
+            "LIMIT_MAKER"
+          ],
+          "isSpotTradingAllowed": true,
+          "isMarginTradingAllowed": false,
+          "quoteAmountPrecision": "1",
+          "baseSizePrecision": "0.000001",
+          "permissions": [
+            "SPOT"
+          ],
+          "filters": [
+            {
+              "filterType": "PERCENT_PRICE_BY_SIDE",
+              "bidMultiplierUp": "0.005",
+              "askMultiplierDown": "0.005"
+            }
+          ],
+          "maxQuoteAmount": "4000000",
+          "makerCommission": "0",
+          "takerCommission": "0.0005",
+          "quoteAmountPrecisionMarket": "1",
+          "maxQuoteAmountMarket": "4000000",
+          "fullName": "Bitcoin",
+          "tradeSideType": 1,
+          "contractAddress": "",
+          "conceptPlateIds": [
+            50,
+            5,
+            39,
+            12
+          ],
+          "firstOpenTime": 1506787200000,
+          "conceptPlates": [
+            "Main",
+            "LAYER 1 / LAYER 2",
+            "BTC Ecosystem",
+            "POW"
+          ],
+          "st": false
+        },
+        "acquired_at": "2026-12-01T21:40:49.248957+00:00",
+        "source": "https://api.mexc.com/api/v3/exchangeInfo?symbol=BTCUSDT",
+        "receipt": {
+          "request_id": "77a0bb78-d58e-4798-a4e8-a16d715b6a6e",
+          "endpoint": "/api/v3/exchangeInfo",
+          "parameters_json": "{\"symbol\":\"BTCUSDT\"}",
+          "response_json": "{\"exchangeFilters\":[],\"rateLimits\":[],\"serverTime\":1796161248515,\"symbols\":[{\"baseAsset\":\"BTC\",\"baseAssetPrecision\":8,\"baseCommissionPrecision\":8,\"baseSizePrecision\":\"0.000001\",\"conceptPlateIds\":[50,5,39,12],\"conceptPlates\":[\"Main\",\"LAYER 1 / LAYER 2\",\"BTC Ecosystem\",\"POW\"],\"contractAddress\":\"\",\"filters\":[{\"askMultiplierDown\":\"0.005\",\"bidMultiplierUp\":\"0.005\",\"filterType\":\"PERCENT_PRICE_BY_SIDE\"}],\"firstOpenTime\":1506787200000,\"fullName\":\"Bitcoin\",\"isMarginTradingAllowed\":false,\"isSpotTradingAllowed\":true,\"makerCommission\":\"0\",\"maxQuoteAmount\":\"4000000\",\"maxQuoteAmountMarket\":\"4000000\",\"orderTypes\":[\"LIMIT\",\"MARKET\",\"LIMIT_MAKER\"],\"permissions\":[\"SPOT\"],\"quoteAmountPrecision\":\"1\",\"quoteAmountPrecisionMarket\":\"1\",\"quoteAsset\":\"USDT\",\"quoteAssetPrecision\":2,\"quoteCommissionPrecision\":2,\"quotePrecision\":2,\"st\":false,\"status\":\"1\",\"symbol\":\"BTCUSDT\",\"takerCommission\":\"0.0005\",\"tradeSideType\":1}],\"timezone\":\"CST\"}",
+          "response_sha256": "c12e30b8c2c06e27d038df10ef6d1c953ba1be03daa2c3b1dcf90e994a05f2a8",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/exchangeInfo",
+              "parameters": {
+                "symbol": "BTCUSDT"
+              },
+              "status": 200,
+              "duration_ms": 311.9999999180436,
+              "attempt": 1,
+              "observed_at": "2026-12-01 21:40:49.248957+00:00",
+              "failure": null,
+              "started_monotonic": 2241747.125,
+              "finished_monotonic": 2241747.437,
+              "started_at": "2026-12-01 21:40:48.943260+00:00",
+              "logical_request_id": "77a0bb78-d58e-4798-a4e8-a16d715b6a6e"
+            }
+          ],
+          "wire_json": "{\"timezone\":\"CST\",\"serverTime\":1796161248515,\"rateLimits\":[],\"exchangeFilters\":[],\"symbols\":[{\"symbol\":\"BTCUSDT\",\"status\":\"1\",\"baseAsset\":\"BTC\",\"baseAssetPrecision\":8,\"quoteAsset\":\"USDT\",\"quotePrecision\":2,\"quoteAssetPrecision\":2,\"baseCommissionPrecision\":8,\"quoteCommissionPrecision\":2,\"orderTypes\":[\"LIMIT\",\"MARKET\",\"LIMIT_MAKER\"],\"isSpotTradingAllowed\":true,\"isMarginTradingAllowed\":false,\"quoteAmountPrecision\":\"1\",\"baseSizePrecision\":\"0.000001\",\"permissions\":[\"SPOT\"],\"filters\":[{\"filterType\":\"PERCENT_PRICE_BY_SIDE\",\"bidMultiplierUp\":\"0.005\",\"askMultiplierDown\":\"0.005\"}],\"maxQuoteAmount\":\"4000000\",\"makerCommission\":\"0\",\"takerCommission\":\"0.0005\",\"quoteAmountPrecisionMarket\":\"1\",\"maxQuoteAmountMarket\":\"4000000\",\"fullName\":\"Bitcoin\",\"tradeSideType\":1,\"contractAddress\":\"\",\"conceptPlateIds\":[50,5,39,12],\"firstOpenTime\":1506787200000,\"conceptPlates\":[\"Main\",\"LAYER 1 / LAYER 2\",\"BTC Ecosystem\",\"POW\"],\"st\":false}]}",
+          "admission_wait_seconds": 0.0
+        },
+        "transport": "PUBLIC_TLS_HTTP",
+        "runtime_id": "0a332b8b-541c-438a-9080-9e6bb539f93a"
+      }
+    },
+    {
+      "id": "9974c482-caec-46b5-aa1e-45732fcfc35c",
+      "run_id": null,
+      "code": "LIVE_RULES_VERIFIED",
+      "at": "2026-12-01T21:40:49.265925+00:00",
+      "generation": 0,
+      "payload": {
+        "fields": {
+          "symbol": "BTCUSDT",
+          "status": "1",
+          "baseAsset": "BTC",
+          "baseAssetPrecision": 8,
+          "quoteAsset": "USDT",
+          "quotePrecision": 2,
+          "quoteAssetPrecision": 2,
+          "baseCommissionPrecision": 8,
+          "quoteCommissionPrecision": 2,
+          "orderTypes": [
+            "LIMIT",
+            "MARKET",
+            "LIMIT_MAKER"
+          ],
+          "isSpotTradingAllowed": true,
+          "isMarginTradingAllowed": false,
+          "quoteAmountPrecision": "1",
+          "baseSizePrecision": "0.000001",
+          "permissions": [
+            "SPOT"
+          ],
+          "filters": [
+            {
+              "filterType": "PERCENT_PRICE_BY_SIDE",
+              "bidMultiplierUp": "0.005",
+              "askMultiplierDown": "0.005"
+            }
+          ],
+          "maxQuoteAmount": "4000000",
+          "makerCommission": "0",
+          "takerCommission": "0.0005",
+          "quoteAmountPrecisionMarket": "1",
+          "maxQuoteAmountMarket": "4000000",
+          "fullName": "Bitcoin",
+          "tradeSideType": 1,
+          "contractAddress": "",
+          "conceptPlateIds": [
+            50,
+            5,
+            39,
+            12
+          ],
+          "firstOpenTime": 1506787200000,
+          "conceptPlates": [
+            "Main",
+            "LAYER 1 / LAYER 2",
+            "BTC Ecosystem",
+            "POW"
+          ],
+          "st": false
+        },
+        "acquired_at": "2026-12-01T21:40:49.248957+00:00",
+        "constraints": {
+          "symbol": "BTCUSDT",
+          "verified": true,
+          "spot_allowed": true,
+          "acquired_at": "2026-12-01T21:40:49.248957Z",
+          "source": "https://api.mexc.com/api/v3/exchangeInfo?symbol=BTCUSDT",
+          "synthetic": false,
+          "quantity_precision": 8,
+          "money_precision": 2,
+          "quantity_step": "0.000001",
+          "min_quantity": "0.000001",
+          "max_quantity": null,
+          "min_notional": "1",
+          "max_notional": "4000000",
+          "unverified_reason": null
+        },
+        "quantity_step_origin": "PAPER_CONVENTION_NOT_OFFICIAL_STEP_SIZE",
+        "unverified": [
+          "official quantity lattice beyond explicit received filters"
+        ],
+        "transport": "PUBLIC_TLS_HTTP",
+        "price_filter_compatibility": {
+          "source": "https://www.mexc.com/api-docs/spot-v3/market-data-endpoints/exchange-information",
+          "frozen_slippage": "0.0005",
+          "check": "Paper slippage <= each observed PERCENT_PRICE_BY_SIDE ratio; fixed acquired quote as lastPrice reference",
+          "scope": "PAPER_CONVENTION_ONLY_NOT_A_REAL_ORDER_COMPLIANCE_GUARANTEE"
+        },
+        "runtime_id": "0a332b8b-541c-438a-9080-9e6bb539f93a"
+      }
+    },
+    {
+      "id": "1b77871c-4ed4-4284-a591-978e440bd815",
+      "run_id": null,
+      "code": "LIVE_CLOCK_MEASURED",
+      "at": "2026-12-01T21:40:49.548541+00:00",
+      "generation": 0,
+      "payload": {
+        "policy": {
+          "identifier": "agent-clock",
+          "version": 1,
+          "absolute_tolerance_seconds": 1,
+          "initial_consecutive_samples": 3,
+          "server_resolution_seconds": 0.001,
+          "estimator": "server-minus-reception;server-plus-resolution-minus-start",
+          "authorization": "Prompt 015.B.1; explicit responsible authorization",
+          "fingerprint": "cfd4f5ae01eb4707702d95f7dbf917e3f09d65ece4abe4e10b68644e49f920f7"
+        },
+        "server_time": "2026-12-01T21:40:48.833000+00:00",
+        "verdict": "ACCEPTED",
+        "receipt": {
+          "request_id": "3078ba97-3376-429a-87ec-6ad18a4e4603",
+          "endpoint": "/api/v3/time",
+          "parameters_json": "{}",
+          "response_json": "{\"serverTime\":1796161248833}",
+          "response_sha256": "43aef8fefd9c36adac3b4f2e7cb79bc626a3425a9e9721309fcd0aa5b349c511",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/time",
+              "parameters": {},
+              "status": 200,
+              "duration_ms": 280.9999999590218,
+              "attempt": 1,
+              "observed_at": "2026-12-01 21:40:49.545462+00:00",
+              "failure": null,
+              "started_monotonic": 2241747.453,
+              "finished_monotonic": 2241747.734,
+              "started_at": "2026-12-01 21:40:49.273206+00:00",
+              "logical_request_id": "3078ba97-3376-429a-87ec-6ad18a4e4603"
+            }
+          ],
+          "wire_json": "{\"serverTime\":1796161248833}",
+          "admission_wait_seconds": 0.0
+        },
+        "request_id": "3078ba97-3376-429a-87ec-6ad18a4e4603",
+        "initial_at": "2026-12-01T21:40:49.273206+00:00",
+        "received_at": "2026-12-01T21:40:49.545462+00:00",
+        "monotonic_seconds": 0.2809999999590218,
+        "utc_seconds": 0.272256,
+        "lower_seconds": -0.712462,
+        "upper_seconds": -0.439206,
+        "center_seconds": -0.575834,
+        "uncertainty_seconds": 0.13662800000000003,
+        "utc_resolution_seconds": 0.015625,
+        "monotonic_resolution_seconds": 0.015625,
+        "reason": "FULL_INTERVAL_WITHIN_APPROVED_TOLERANCE",
+        "effective_cutoff": "2026-12-01T21:40:48.833000+00:00",
+        "runtime_id": "0a332b8b-541c-438a-9080-9e6bb539f93a"
+      }
+    },
+    {
+      "id": "80bd5c52-ddc8-4f0e-bf70-6ac476418c68",
+      "run_id": null,
+      "code": "LIVE_TICKER_ACQUIRED",
+      "at": "2026-12-01T21:40:49.853731+00:00",
+      "generation": 0,
+      "payload": {
+        "acquisition_id": "ab43bd64-59bf-413c-8027-d37e0a2034f1",
+        "endpoint": "/api/v3/ticker/price",
+        "quote": {
+          "symbol": "BTCUSDT",
+          "reference_price": "60290.04",
+          "acquired_at": "2026-12-01T21:40:49.852738Z",
+          "source": "MEXC_TICKER",
+          "max_age_seconds": 30,
+          "freshness_evidence": "Measured acquisition ab43bd64-59bf-413c-8027-d37e0a2034f1; Paper use only",
+          "freshness_scope": "REAL_MARKET"
+        },
+        "started_monotonic": 2241747.75,
+        "finished_monotonic": 2241748.031,
+        "successful_seconds": 0.2809999999590218,
+        "logical_seconds": 0.29699999978765845,
+        "attempts": [
+          {
+            "endpoint": "/api/v3/ticker/price",
+            "parameters": {
+              "symbol": "BTCUSDT"
+            },
+            "status": 200,
+            "duration_ms": 280.9999999590218,
+            "attempt": 1,
+            "observed_at": "2026-12-01T21:40:49.852738+00:00",
+            "failure": null,
+            "started_monotonic": 2241747.75,
+            "finished_monotonic": 2241748.031,
+            "started_at": "2026-12-01T21:40:49.564761+00:00",
+            "logical_request_id": "ab43bd64-59bf-413c-8027-d37e0a2034f1"
+          }
+        ],
+        "context": "0a332b8b-541c-438a-9080-9e6bb539f93a",
+        "receipt": {
+          "request_id": "ab43bd64-59bf-413c-8027-d37e0a2034f1",
+          "endpoint": "/api/v3/ticker/price",
+          "parameters_json": "{\"symbol\":\"BTCUSDT\"}",
+          "response_json": "{\"price\":\"60290.04\",\"symbol\":\"BTCUSDT\"}",
+          "response_sha256": "afbf3dbdfc243b0310588b5ec1b42b4a2495b533697863e248cdb25323a37be7",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/ticker/price",
+              "parameters": {
+                "symbol": "BTCUSDT"
+              },
+              "status": 200,
+              "duration_ms": 280.9999999590218,
+              "attempt": 1,
+              "observed_at": "2026-12-01 21:40:49.852738+00:00",
+              "failure": null,
+              "started_monotonic": 2241747.75,
+              "finished_monotonic": 2241748.031,
+              "started_at": "2026-12-01 21:40:49.564761+00:00",
+              "logical_request_id": "ab43bd64-59bf-413c-8027-d37e0a2034f1"
+            }
+          ],
+          "wire_json": "{\"symbol\":\"BTCUSDT\",\"price\":\"60290.04\"}",
+          "admission_wait_seconds": 0.015999999828636646
+        },
+        "transport": "PUBLIC_TLS_HTTP",
+        "runtime_id": "0a332b8b-541c-438a-9080-9e6bb539f93a"
+      }
+    },
+    {
+      "id": "6b6ff6f3-77d9-4fc5-88e0-3ff12b4ba527",
+      "run_id": null,
+      "code": "LIVE_CLOCK_MEASURED",
+      "at": "2026-12-01T21:40:50.161997+00:00",
+      "generation": 0,
+      "payload": {
+        "policy": {
+          "identifier": "agent-clock",
+          "version": 1,
+          "absolute_tolerance_seconds": 1,
+          "initial_consecutive_samples": 3,
+          "server_resolution_seconds": 0.001,
+          "estimator": "server-minus-reception;server-plus-resolution-minus-start",
+          "authorization": "Prompt 015.B.1; explicit responsible authorization",
+          "fingerprint": "cfd4f5ae01eb4707702d95f7dbf917e3f09d65ece4abe4e10b68644e49f920f7"
+        },
+        "server_time": "2026-12-01T21:40:49.411000+00:00",
+        "verdict": "ACCEPTED",
+        "receipt": {
+          "request_id": "0f4bff1e-9e98-433f-9884-616653255224",
+          "endpoint": "/api/v3/time",
+          "parameters_json": "{}",
+          "response_json": "{\"serverTime\":1796161249411}",
+          "response_sha256": "9ab341fa76384457531740d239c4e23545c5d715ab7538fe8db0284789f0c5bb",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/time",
+              "parameters": {},
+              "status": 200,
+              "duration_ms": 296.99999978765845,
+              "attempt": 1,
+              "observed_at": "2026-12-01 21:40:50.160001+00:00",
+              "failure": null,
+              "started_monotonic": 2241748.046,
+              "finished_monotonic": 2241748.343,
+              "started_at": "2026-12-01 21:40:49.871674+00:00",
+              "logical_request_id": "0f4bff1e-9e98-433f-9884-616653255224"
+            }
+          ],
+          "wire_json": "{\"serverTime\":1796161249411}",
+          "admission_wait_seconds": 0.0
+        },
+        "request_id": "0f4bff1e-9e98-433f-9884-616653255224",
+        "initial_at": "2026-12-01T21:40:49.871674+00:00",
+        "received_at": "2026-12-01T21:40:50.160001+00:00",
+        "monotonic_seconds": 0.29699999978765845,
+        "utc_seconds": 0.288327,
+        "lower_seconds": -0.749001,
+        "upper_seconds": -0.459674,
+        "center_seconds": -0.6043375,
+        "uncertainty_seconds": 0.1446635,
+        "utc_resolution_seconds": 0.015625,
+        "monotonic_resolution_seconds": 0.015625,
+        "reason": "FULL_INTERVAL_WITHIN_APPROVED_TOLERANCE",
+        "effective_cutoff": "2026-12-01T21:40:49.411000+00:00",
+        "runtime_id": "0a332b8b-541c-438a-9080-9e6bb539f93a"
+      }
+    },
+    {
+      "id": "e4de0ae4-5720-4205-80f8-dd5fc65a717f",
+      "run_id": null,
+      "code": "LIVE_DAILY_ACQUIRED",
+      "at": "2026-12-01T21:40:50.386241+00:00",
+      "generation": 0,
+      "payload": {
+        "cutoff": "2026-12-01T21:40:49.411000+00:00",
+        "acquired_at": "2026-12-01T21:40:50.364247+00:00",
+        "server_offset_seconds": -0.749001,
+        "snapshot": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2026-11-30",
+          "close": "59607.11",
+          "returns20": [
+            0.002964694441048848,
+            -0.03433357916546971,
+            -0.04408502983437907,
+            -0.06109203136852158,
+            0.01886109711440602,
+            -0.007287167146096967,
+            0.0010181017096709951,
+            -0.028798141840780552,
+            -0.017298465598323428,
+            -0.04882071685507285,
+            0.02133712563515062,
+            0.017549695710720244,
+            0.0001767610616435841,
+            -0.023653238790221538,
+            0.010428291518825428,
+            0.001727747374717225,
+            -0.010506632469650615,
+            -0.009119093924798349,
+            0.010770480687710122,
+            -0.006807886404371923
+          ],
+          "sma20": "62981.686",
+          "sma20_distance": -0.0535802741133351,
+          "volatility20": 0.023433937674983935
+        },
+        "closed_count": 21,
+        "close_conventions": [
+          "exclusive"
+        ],
+        "transport": "PUBLIC_TLS_HTTP",
+        "server_receipt": {
+          "request_id": "0f4bff1e-9e98-433f-9884-616653255224",
+          "endpoint": "/api/v3/time",
+          "parameters_json": "{}",
+          "response_json": "{\"serverTime\":1796161249411}",
+          "response_sha256": "9ab341fa76384457531740d239c4e23545c5d715ab7538fe8db0284789f0c5bb",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/time",
+              "parameters": {},
+              "status": 200,
+              "duration_ms": 296.99999978765845,
+              "attempt": 1,
+              "observed_at": "2026-12-01 21:40:50.160001+00:00",
+              "failure": null,
+              "started_monotonic": 2241748.046,
+              "finished_monotonic": 2241748.343,
+              "started_at": "2026-12-01 21:40:49.871674+00:00",
+              "logical_request_id": "0f4bff1e-9e98-433f-9884-616653255224"
+            }
+          ],
+          "wire_json": "{\"serverTime\":1796161249411}",
+          "admission_wait_seconds": 0.0
+        },
+        "klines_receipt": {
+          "request_id": "45a326c1-c9ad-482c-891d-db7c7286573e",
+          "endpoint": "/api/v3/klines",
+          "parameters_json": "{\"interval\":\"1d\",\"limit\":22,\"symbol\":\"BTCUSDT\"}",
+          "response_json": "[[1794268800000,\"75346.36\",\"75425.82\",\"72763\",\"73788.38\",\"4920.89891876\",1794355200000,\"363959029.44\"],[1794355200000,\"73788.38\",\"74788.61\",\"73217.09\",\"74007.14\",\"3441.27229083\",1794441600000,\"254326622.77\"],[1794441600000,\"74007.14\",\"74219.11\",\"71150.01\",\"71466.21\",\"2370.94862391\",1794528000000,\"171699498.18\"],[1794528000000,\"71466.21\",\"71536.78\",\"67718.67\",\"68315.62\",\"4566.28615728\",1794614400000,\"315769185.8\"],[1794614400000,\"68315.62\",\"68448.84\",\"63365.44\",\"64142.08\",\"4955.45076361\",1794700800000,\"326812394.14\"],[1794700800000,\"64142.08\",\"66118.25\",\"62071.86\",\"65351.87\",\"4534.19973788\",1794787200000,\"292333734.64\"],[1794787200000,\"65351.87\",\"65620.31\",\"63903.3\",\"64875.64\",\"3358.31963193\",1794873600000,\"217573766.04\"],[1794873600000,\"64875.64\",\"65452.98\",\"63374\",\"64941.69\",\"7061.74949305\",1794960000000,\"455392437.67\"],[1794960000000,\"64941.69\",\"64987.5\",\"62100\",\"63071.49\",\"4775.19812223\",1795046400000,\"303564505.95\"],[1795046400000,\"63071.49\",\"64081.64\",\"61441.68\",\"61980.45\",\"5066.45279858\",1795132800000,\"318838201.56\"],[1795132800000,\"61980.45\",\"62617.05\",\"58000\",\"58954.52\",\"9867.81467008\",1795219200000,\"593044170.39\"],[1795219200000,\"58954.52\",\"60940\",\"55230\",\"60212.44\",\"11613.9396272\",1795305600000,\"675491217.33\"],[1795305600000,\"60212.44\",\"61635\",\"58786.89\",\"61269.15\",\"5195.37735434\",1795392000000,\"313697553.49\"],[1795392000000,\"61269.15\",\"64617.98\",\"60400\",\"61279.98\",\"10778.54287358\",1795478400000,\"670194721.02\"],[1795478400000,\"61279.98\",\"61660\",\"59276.68\",\"59830.51\",\"5576.9254571\",1795564800000,\"335925455.97\"],[1795564800000,\"59830.51\",\"60555\",\"57326.21\",\"60454.44\",\"7840.05640963\",1795651200000,\"462578783.27\"],[1795651200000,\"60454.44\",\"61600\",\"59950\",\"60558.89\",\"3397.75350998\",1795737600000,\"206365493.89\"],[1795737600000,\"60558.89\",\"62186.14\",\"58855.67\",\"59922.62\",\"4308.68327144\",1795824000000,\"261763503.49\"],[1795824000000,\"59922.62\",\"60268.22\",\"58950\",\"59376.18\",\"1912.88707514\",1795910400000,\"113909685.95\"],[1795910400000,\"59376.18\",\"60931.88\",\"58300.77\",\"60015.69\",\"3766.57629715\",1795996800000,\"223954240.15\"],[1795996800000,\"60015.69\",\"60643.69\",\"57882.88\",\"59607.11\",\"6798.66685316\",1796083200000,\"402581253.96\"],[1796083200000,\"59607.11\",\"61483.14\",\"59268.51\",\"60292.5\",\"5649.37235539\",1796169600000,\"342213198.33\"]]",
+          "response_sha256": "9e6528bb1a33c5c7b931bfe0ad7be49dbdeab9287025cfc516fd3b0987fcceb7",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/klines",
+              "parameters": {
+                "symbol": "BTCUSDT",
+                "interval": "1d",
+                "limit": 22
+              },
+              "status": 200,
+              "duration_ms": 186.9999999180436,
+              "attempt": 1,
+              "observed_at": "2026-12-01 21:40:50.364247+00:00",
+              "failure": null,
+              "started_monotonic": 2241748.359,
+              "finished_monotonic": 2241748.546,
+              "started_at": "2026-12-01 21:40:50.179064+00:00",
+              "logical_request_id": "45a326c1-c9ad-482c-891d-db7c7286573e"
+            }
+          ],
+          "wire_json": "[[1794268800000,\"75346.36\",\"75425.82\",\"72763\",\"73788.38\",\"4920.89891876\",1794355200000,\"363959029.44\"],[1794355200000,\"73788.38\",\"74788.61\",\"73217.09\",\"74007.14\",\"3441.27229083\",1794441600000,\"254326622.77\"],[1794441600000,\"74007.14\",\"74219.11\",\"71150.01\",\"71466.21\",\"2370.94862391\",1794528000000,\"171699498.18\"],[1794528000000,\"71466.21\",\"71536.78\",\"67718.67\",\"68315.62\",\"4566.28615728\",1794614400000,\"315769185.8\"],[1794614400000,\"68315.62\",\"68448.84\",\"63365.44\",\"64142.08\",\"4955.45076361\",1794700800000,\"326812394.14\"],[1794700800000,\"64142.08\",\"66118.25\",\"62071.86\",\"65351.87\",\"4534.19973788\",1794787200000,\"292333734.64\"],[1794787200000,\"65351.87\",\"65620.31\",\"63903.3\",\"64875.64\",\"3358.31963193\",1794873600000,\"217573766.04\"],[1794873600000,\"64875.64\",\"65452.98\",\"63374\",\"64941.69\",\"7061.74949305\",1794960000000,\"455392437.67\"],[1794960000000,\"64941.69\",\"64987.5\",\"62100\",\"63071.49\",\"4775.19812223\",1795046400000,\"303564505.95\"],[1795046400000,\"63071.49\",\"64081.64\",\"61441.68\",\"61980.45\",\"5066.45279858\",1795132800000,\"318838201.56\"],[1795132800000,\"61980.45\",\"62617.05\",\"58000\",\"58954.52\",\"9867.81467008\",1795219200000,\"593044170.39\"],[1795219200000,\"58954.52\",\"60940\",\"55230\",\"60212.44\",\"11613.9396272\",1795305600000,\"675491217.33\"],[1795305600000,\"60212.44\",\"61635\",\"58786.89\",\"61269.15\",\"5195.37735434\",1795392000000,\"313697553.49\"],[1795392000000,\"61269.15\",\"64617.98\",\"60400\",\"61279.98\",\"10778.54287358\",1795478400000,\"670194721.02\"],[1795478400000,\"61279.98\",\"61660\",\"59276.68\",\"59830.51\",\"5576.9254571\",1795564800000,\"335925455.97\"],[1795564800000,\"59830.51\",\"60555\",\"57326.21\",\"60454.44\",\"7840.05640963\",1795651200000,\"462578783.27\"],[1795651200000,\"60454.44\",\"61600\",\"59950\",\"60558.89\",\"3397.75350998\",1795737600000,\"206365493.89\"],[1795737600000,\"60558.89\",\"62186.14\",\"58855.67\",\"59922.62\",\"4308.68327144\",1795824000000,\"261763503.49\"],[1795824000000,\"59922.62\",\"60268.22\",\"58950\",\"59376.18\",\"1912.88707514\",1795910400000,\"113909685.95\"],[1795910400000,\"59376.18\",\"60931.88\",\"58300.77\",\"60015.69\",\"3766.57629715\",1795996800000,\"223954240.15\"],[1795996800000,\"60015.69\",\"60643.69\",\"57882.88\",\"59607.11\",\"6798.66685316\",1796083200000,\"402581253.96\"],[1796083200000,\"59607.11\",\"61483.14\",\"59268.51\",\"60292.5\",\"5649.37235539\",1796169600000,\"342213198.33\"]]",
+          "admission_wait_seconds": 0.0
+        },
+        "runtime_id": "0a332b8b-541c-438a-9080-9e6bb539f93a"
+      }
+    },
+    {
+      "id": "d31965af-6581-4840-922d-298acf4e25c1",
+      "run_id": null,
+      "code": "PROCESS_RECOVERY",
+      "at": "2026-12-01T21:40:54.319780+00:00",
+      "generation": 10,
+      "payload": {
+        "status": "STOPPED"
+      }
+    },
+    {
+      "id": "d2897c1c-9807-4a61-b28a-1be3a0761dd2",
+      "run_id": null,
+      "code": "RECOVERY_CHECKED",
+      "at": "2026-12-01T21:40:54.329783+00:00",
+      "generation": 10,
+      "payload": {
+        "ok": true,
+        "errors": [],
+        "cancelled": 0
+      }
+    },
+    {
+      "id": "be8cf360-5fe0-4f46-a373-e0ead27ff154",
+      "run_id": null,
+      "code": "LIVE_CLOCK_MEASURED",
+      "at": "2026-12-01T21:40:54.769648+00:00",
+      "generation": 0,
+      "payload": {
+        "policy": {
+          "identifier": "agent-clock",
+          "version": 1,
+          "absolute_tolerance_seconds": 1,
+          "initial_consecutive_samples": 3,
+          "server_resolution_seconds": 0.001,
+          "estimator": "server-minus-reception;server-plus-resolution-minus-start",
+          "authorization": "Prompt 015.B.1; explicit responsible authorization",
+          "fingerprint": "cfd4f5ae01eb4707702d95f7dbf917e3f09d65ece4abe4e10b68644e49f920f7"
+        },
+        "server_time": "2026-12-01T21:40:54.103000+00:00",
+        "verdict": "ACCEPTED",
+        "receipt": {
+          "request_id": "fbb62978-b8d3-439c-8b69-7f929bb09bd3",
+          "endpoint": "/api/v3/time",
+          "parameters_json": "{}",
+          "response_json": "{\"serverTime\":1796161254103}",
+          "response_sha256": "259470a64dee2be87bc93f2b1f0b1b1b040df85df0c175e2371d6ad35179766a",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/time",
+              "parameters": {},
+              "status": 200,
+              "duration_ms": 203.00000021234155,
+              "attempt": 1,
+              "observed_at": "2026-12-01 21:40:54.767655+00:00",
+              "failure": null,
+              "started_monotonic": 2241752.75,
+              "finished_monotonic": 2241752.953,
+              "started_at": "2026-12-01 21:40:54.563697+00:00",
+              "logical_request_id": "fbb62978-b8d3-439c-8b69-7f929bb09bd3"
+            }
+          ],
+          "wire_json": "{\"serverTime\":1796161254103}",
+          "admission_wait_seconds": 0.0
+        },
+        "request_id": "fbb62978-b8d3-439c-8b69-7f929bb09bd3",
+        "initial_at": "2026-12-01T21:40:54.563697+00:00",
+        "received_at": "2026-12-01T21:40:54.767655+00:00",
+        "monotonic_seconds": 0.20300000021234155,
+        "utc_seconds": 0.203958,
+        "lower_seconds": -0.664655,
+        "upper_seconds": -0.459697,
+        "center_seconds": -0.562176,
+        "uncertainty_seconds": 0.10247899999999999,
+        "utc_resolution_seconds": 0.015625,
+        "monotonic_resolution_seconds": 0.015625,
+        "reason": "FULL_INTERVAL_WITHIN_APPROVED_TOLERANCE",
+        "effective_cutoff": "2026-12-01T21:40:54.103000+00:00",
+        "runtime_id": "0a332b8b-541c-438a-9080-9e6bb539f93a"
+      }
+    },
+    {
+      "id": "af1af822-c755-4564-a7c4-54cf70ae7d97",
+      "run_id": null,
+      "code": "LIVE_CLOCK_MEASURED",
+      "at": "2026-12-01T21:40:54.974437+00:00",
+      "generation": 0,
+      "payload": {
+        "policy": {
+          "identifier": "agent-clock",
+          "version": 1,
+          "absolute_tolerance_seconds": 1,
+          "initial_consecutive_samples": 3,
+          "server_resolution_seconds": 0.001,
+          "estimator": "server-minus-reception;server-plus-resolution-minus-start",
+          "authorization": "Prompt 015.B.1; explicit responsible authorization",
+          "fingerprint": "cfd4f5ae01eb4707702d95f7dbf917e3f09d65ece4abe4e10b68644e49f920f7"
+        },
+        "server_time": "2026-12-01T21:40:54.318000+00:00",
+        "verdict": "ACCEPTED",
+        "receipt": {
+          "request_id": "12e6d3e1-c837-47ed-9133-0a06af0300ac",
+          "endpoint": "/api/v3/time",
+          "parameters_json": "{}",
+          "response_json": "{\"serverTime\":1796161254318}",
+          "response_sha256": "92058e91ec4c491c72efd554b76e20c0f8120f121996a1a507fe67054f7b619e",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/time",
+              "parameters": {},
+              "status": 200,
+              "duration_ms": 188.0000000819564,
+              "attempt": 1,
+              "observed_at": "2026-12-01 21:40:54.972425+00:00",
+              "failure": null,
+              "started_monotonic": 2241752.968,
+              "finished_monotonic": 2241753.156,
+              "started_at": "2026-12-01 21:40:54.782974+00:00",
+              "logical_request_id": "12e6d3e1-c837-47ed-9133-0a06af0300ac"
+            }
+          ],
+          "wire_json": "{\"serverTime\":1796161254318}",
+          "admission_wait_seconds": 0.014999999664723873
+        },
+        "request_id": "12e6d3e1-c837-47ed-9133-0a06af0300ac",
+        "initial_at": "2026-12-01T21:40:54.782974+00:00",
+        "received_at": "2026-12-01T21:40:54.972425+00:00",
+        "monotonic_seconds": 0.1880000000819564,
+        "utc_seconds": 0.189451,
+        "lower_seconds": -0.654425,
+        "upper_seconds": -0.463974,
+        "center_seconds": -0.5591995000000001,
+        "uncertainty_seconds": 0.09522550000000002,
+        "utc_resolution_seconds": 0.015625,
+        "monotonic_resolution_seconds": 0.015625,
+        "reason": "FULL_INTERVAL_WITHIN_APPROVED_TOLERANCE",
+        "effective_cutoff": "2026-12-01T21:40:54.318000+00:00",
+        "runtime_id": "0a332b8b-541c-438a-9080-9e6bb539f93a"
+      }
+    },
+    {
+      "id": "869456ee-0c22-4894-9ce9-2713b2755fd0",
+      "run_id": null,
+      "code": "LIVE_CLOCK_MEASURED",
+      "at": "2026-12-01T21:40:55.179769+00:00",
+      "generation": 0,
+      "payload": {
+        "policy": {
+          "identifier": "agent-clock",
+          "version": 1,
+          "absolute_tolerance_seconds": 1,
+          "initial_consecutive_samples": 3,
+          "server_resolution_seconds": 0.001,
+          "estimator": "server-minus-reception;server-plus-resolution-minus-start",
+          "authorization": "Prompt 015.B.1; explicit responsible authorization",
+          "fingerprint": "cfd4f5ae01eb4707702d95f7dbf917e3f09d65ece4abe4e10b68644e49f920f7"
+        },
+        "server_time": "2026-12-01T21:40:54.530000+00:00",
+        "verdict": "ACCEPTED",
+        "receipt": {
+          "request_id": "6e834abe-225b-4f8d-bd5e-53ac034c503a",
+          "endpoint": "/api/v3/time",
+          "parameters_json": "{}",
+          "response_json": "{\"serverTime\":1796161254530}",
+          "response_sha256": "24fdc6ec3dd794ee9290646e6389fe146f56f14c359ea8e58f53c4c384ee98c3",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/time",
+              "parameters": {},
+              "status": 200,
+              "duration_ms": 188.0000000819564,
+              "attempt": 1,
+              "observed_at": "2026-12-01 21:40:55.177771+00:00",
+              "failure": null,
+              "started_monotonic": 2241753.171,
+              "finished_monotonic": 2241753.359,
+              "started_at": "2026-12-01 21:40:54.991881+00:00",
+              "logical_request_id": "6e834abe-225b-4f8d-bd5e-53ac034c503a"
+            }
+          ],
+          "wire_json": "{\"serverTime\":1796161254530}",
+          "admission_wait_seconds": 0.0
+        },
+        "request_id": "6e834abe-225b-4f8d-bd5e-53ac034c503a",
+        "initial_at": "2026-12-01T21:40:54.991881+00:00",
+        "received_at": "2026-12-01T21:40:55.177771+00:00",
+        "monotonic_seconds": 0.1880000000819564,
+        "utc_seconds": 0.18589,
+        "lower_seconds": -0.647771,
+        "upper_seconds": -0.460881,
+        "center_seconds": -0.554326,
+        "uncertainty_seconds": 0.093445,
+        "utc_resolution_seconds": 0.015625,
+        "monotonic_resolution_seconds": 0.015625,
+        "reason": "FULL_INTERVAL_WITHIN_APPROVED_TOLERANCE",
+        "effective_cutoff": "2026-12-01T21:40:54.530000+00:00",
+        "runtime_id": "0a332b8b-541c-438a-9080-9e6bb539f93a"
+      }
+    },
+    {
+      "id": "113367c2-8717-4a1e-8449-81822c8dd5c6",
+      "run_id": null,
+      "code": "LIVE_CLOCK_MEASURED",
+      "at": "2026-12-01T21:40:55.384454+00:00",
+      "generation": 0,
+      "payload": {
+        "policy": {
+          "identifier": "agent-clock",
+          "version": 1,
+          "absolute_tolerance_seconds": 1,
+          "initial_consecutive_samples": 3,
+          "server_resolution_seconds": 0.001,
+          "estimator": "server-minus-reception;server-plus-resolution-minus-start",
+          "authorization": "Prompt 015.B.1; explicit responsible authorization",
+          "fingerprint": "cfd4f5ae01eb4707702d95f7dbf917e3f09d65ece4abe4e10b68644e49f920f7"
+        },
+        "server_time": "2026-12-01T21:40:54.737000+00:00",
+        "verdict": "ACCEPTED",
+        "receipt": {
+          "request_id": "9fac041b-238a-4d75-926e-1cd866605cdd",
+          "endpoint": "/api/v3/time",
+          "parameters_json": "{}",
+          "response_json": "{\"serverTime\":1796161254737}",
+          "response_sha256": "ad4d2bd1281ef3a911236be6a2175a2f95694493fd2535304f09c8e450ffaedc",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/time",
+              "parameters": {},
+              "status": 200,
+              "duration_ms": 186.9999999180436,
+              "attempt": 1,
+              "observed_at": "2026-12-01 21:40:55.382457+00:00",
+              "failure": null,
+              "started_monotonic": 2241753.375,
+              "finished_monotonic": 2241753.562,
+              "started_at": "2026-12-01 21:40:55.192125+00:00",
+              "logical_request_id": "9fac041b-238a-4d75-926e-1cd866605cdd"
+            }
+          ],
+          "wire_json": "{\"serverTime\":1796161254737}",
+          "admission_wait_seconds": 0.0
+        },
+        "request_id": "9fac041b-238a-4d75-926e-1cd866605cdd",
+        "initial_at": "2026-12-01T21:40:55.192125+00:00",
+        "received_at": "2026-12-01T21:40:55.382457+00:00",
+        "monotonic_seconds": 0.1869999999180436,
+        "utc_seconds": 0.190332,
+        "lower_seconds": -0.645457,
+        "upper_seconds": -0.454125,
+        "center_seconds": -0.5497909999999999,
+        "uncertainty_seconds": 0.09566599999999997,
+        "utc_resolution_seconds": 0.015625,
+        "monotonic_resolution_seconds": 0.015625,
+        "reason": "FULL_INTERVAL_WITHIN_APPROVED_TOLERANCE",
+        "effective_cutoff": "2026-12-01T21:40:54.737000+00:00",
+        "runtime_id": "0a332b8b-541c-438a-9080-9e6bb539f93a"
+      }
+    },
+    {
+      "id": "d86408b0-862c-4658-b853-673153fcc508",
+      "run_id": null,
+      "code": "LIVE_TICKER_ACQUIRED",
+      "at": "2026-12-01T21:40:55.589026+00:00",
+      "generation": 0,
+      "payload": {
+        "acquisition_id": "3a55209b-8c6b-43af-8d23-bb0e5a92e1de",
+        "endpoint": "/api/v3/ticker/price",
+        "quote": {
+          "symbol": "BTCUSDT",
+          "reference_price": "60300.14",
+          "acquired_at": "2026-12-01T21:40:55.586933Z",
+          "source": "MEXC_TICKER",
+          "max_age_seconds": 30,
+          "freshness_evidence": "Measured acquisition 3a55209b-8c6b-43af-8d23-bb0e5a92e1de; Paper use only",
+          "freshness_scope": "REAL_MARKET"
+        },
+        "started_monotonic": 2241753.578,
+        "finished_monotonic": 2241753.765,
+        "successful_seconds": 0.1869999999180436,
+        "logical_seconds": 0.1869999999180436,
+        "attempts": [
+          {
+            "endpoint": "/api/v3/ticker/price",
+            "parameters": {
+              "symbol": "BTCUSDT"
+            },
+            "status": 200,
+            "duration_ms": 186.9999999180436,
+            "attempt": 1,
+            "observed_at": "2026-12-01T21:40:55.586933+00:00",
+            "failure": null,
+            "started_monotonic": 2241753.578,
+            "finished_monotonic": 2241753.765,
+            "started_at": "2026-12-01T21:40:55.399887+00:00",
+            "logical_request_id": "3a55209b-8c6b-43af-8d23-bb0e5a92e1de"
+          }
+        ],
+        "context": "0a332b8b-541c-438a-9080-9e6bb539f93a",
+        "receipt": {
+          "request_id": "3a55209b-8c6b-43af-8d23-bb0e5a92e1de",
+          "endpoint": "/api/v3/ticker/price",
+          "parameters_json": "{\"symbol\":\"BTCUSDT\"}",
+          "response_json": "{\"price\":\"60300.14\",\"symbol\":\"BTCUSDT\"}",
+          "response_sha256": "28cd0fb83b6c159652d56e8957705c85511c9919beee54b1285eab682f93e334",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/ticker/price",
+              "parameters": {
+                "symbol": "BTCUSDT"
+              },
+              "status": 200,
+              "duration_ms": 186.9999999180436,
+              "attempt": 1,
+              "observed_at": "2026-12-01 21:40:55.586933+00:00",
+              "failure": null,
+              "started_monotonic": 2241753.578,
+              "finished_monotonic": 2241753.765,
+              "started_at": "2026-12-01 21:40:55.399887+00:00",
+              "logical_request_id": "3a55209b-8c6b-43af-8d23-bb0e5a92e1de"
+            }
+          ],
+          "wire_json": "{\"symbol\":\"BTCUSDT\",\"price\":\"60300.14\"}",
+          "admission_wait_seconds": 0.0
+        },
+        "transport": "PUBLIC_TLS_HTTP",
+        "runtime_id": "0a332b8b-541c-438a-9080-9e6bb539f93a"
+      }
+    },
+    {
+      "id": "6547ca45-e975-4750-b08a-32774f5e4ca9",
+      "run_id": null,
+      "code": "LIVE_CLOCK_MEASURED",
+      "at": "2026-12-01T21:40:55.793970+00:00",
+      "generation": 0,
+      "payload": {
+        "policy": {
+          "identifier": "agent-clock",
+          "version": 1,
+          "absolute_tolerance_seconds": 1,
+          "initial_consecutive_samples": 3,
+          "server_resolution_seconds": 0.001,
+          "estimator": "server-minus-reception;server-plus-resolution-minus-start",
+          "authorization": "Prompt 015.B.1; explicit responsible authorization",
+          "fingerprint": "cfd4f5ae01eb4707702d95f7dbf917e3f09d65ece4abe4e10b68644e49f920f7"
+        },
+        "server_time": "2026-12-01T21:40:55.140000+00:00",
+        "verdict": "ACCEPTED",
+        "receipt": {
+          "request_id": "b6198b7c-5acc-4858-a34b-737b56312b0f",
+          "endpoint": "/api/v3/time",
+          "parameters_json": "{}",
+          "response_json": "{\"serverTime\":1796161255140}",
+          "response_sha256": "ba4503934571ade56159ad8cfcfc0327deb8f93d55cb2a5d0bb8b39a143a29c6",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/time",
+              "parameters": {},
+              "status": 200,
+              "duration_ms": 186.9999999180436,
+              "attempt": 1,
+              "observed_at": "2026-12-01 21:40:55.791970+00:00",
+              "failure": null,
+              "started_monotonic": 2241753.781,
+              "finished_monotonic": 2241753.968,
+              "started_at": "2026-12-01 21:40:55.603549+00:00",
+              "logical_request_id": "b6198b7c-5acc-4858-a34b-737b56312b0f"
+            }
+          ],
+          "wire_json": "{\"serverTime\":1796161255140}",
+          "admission_wait_seconds": 0.0
+        },
+        "request_id": "b6198b7c-5acc-4858-a34b-737b56312b0f",
+        "initial_at": "2026-12-01T21:40:55.603549+00:00",
+        "received_at": "2026-12-01T21:40:55.791970+00:00",
+        "monotonic_seconds": 0.1869999999180436,
+        "utc_seconds": 0.188421,
+        "lower_seconds": -0.65197,
+        "upper_seconds": -0.462549,
+        "center_seconds": -0.5572595,
+        "uncertainty_seconds": 0.09471050000000003,
+        "utc_resolution_seconds": 0.015625,
+        "monotonic_resolution_seconds": 0.015625,
+        "reason": "FULL_INTERVAL_WITHIN_APPROVED_TOLERANCE",
+        "effective_cutoff": "2026-12-01T21:40:55.140000+00:00",
+        "runtime_id": "0a332b8b-541c-438a-9080-9e6bb539f93a"
+      }
+    },
+    {
+      "id": "09c87364-9e45-464a-879e-97847f8f31d6",
+      "run_id": null,
+      "code": "LIVE_DAILY_ACQUIRED",
+      "at": "2026-12-01T21:40:56.012902+00:00",
+      "generation": 0,
+      "payload": {
+        "cutoff": "2026-12-01T21:40:55.140000+00:00",
+        "acquired_at": "2026-12-01T21:40:55.996411+00:00",
+        "server_offset_seconds": -0.65197,
+        "snapshot": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2026-11-30",
+          "close": "59607.11",
+          "returns20": [
+            0.002964694441048848,
+            -0.03433357916546971,
+            -0.04408502983437907,
+            -0.06109203136852158,
+            0.01886109711440602,
+            -0.007287167146096967,
+            0.0010181017096709951,
+            -0.028798141840780552,
+            -0.017298465598323428,
+            -0.04882071685507285,
+            0.02133712563515062,
+            0.017549695710720244,
+            0.0001767610616435841,
+            -0.023653238790221538,
+            0.010428291518825428,
+            0.001727747374717225,
+            -0.010506632469650615,
+            -0.009119093924798349,
+            0.010770480687710122,
+            -0.006807886404371923
+          ],
+          "sma20": "62981.686",
+          "sma20_distance": -0.0535802741133351,
+          "volatility20": 0.023433937674983935
+        },
+        "closed_count": 21,
+        "close_conventions": [
+          "exclusive"
+        ],
+        "transport": "PUBLIC_TLS_HTTP",
+        "server_receipt": {
+          "request_id": "b6198b7c-5acc-4858-a34b-737b56312b0f",
+          "endpoint": "/api/v3/time",
+          "parameters_json": "{}",
+          "response_json": "{\"serverTime\":1796161255140}",
+          "response_sha256": "ba4503934571ade56159ad8cfcfc0327deb8f93d55cb2a5d0bb8b39a143a29c6",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/time",
+              "parameters": {},
+              "status": 200,
+              "duration_ms": 186.9999999180436,
+              "attempt": 1,
+              "observed_at": "2026-12-01 21:40:55.791970+00:00",
+              "failure": null,
+              "started_monotonic": 2241753.781,
+              "finished_monotonic": 2241753.968,
+              "started_at": "2026-12-01 21:40:55.603549+00:00",
+              "logical_request_id": "b6198b7c-5acc-4858-a34b-737b56312b0f"
+            }
+          ],
+          "wire_json": "{\"serverTime\":1796161255140}",
+          "admission_wait_seconds": 0.0
+        },
+        "klines_receipt": {
+          "request_id": "b66767a6-c361-4910-9265-f4900e8b4ca3",
+          "endpoint": "/api/v3/klines",
+          "parameters_json": "{\"interval\":\"1d\",\"limit\":22,\"symbol\":\"BTCUSDT\"}",
+          "response_json": "[[1794268800000,\"75346.36\",\"75425.82\",\"72763\",\"73788.38\",\"4920.89891876\",1794355200000,\"363959029.44\"],[1794355200000,\"73788.38\",\"74788.61\",\"73217.09\",\"74007.14\",\"3441.27229083\",1794441600000,\"254326622.77\"],[1794441600000,\"74007.14\",\"74219.11\",\"71150.01\",\"71466.21\",\"2370.94862391\",1794528000000,\"171699498.18\"],[1794528000000,\"71466.21\",\"71536.78\",\"67718.67\",\"68315.62\",\"4566.28615728\",1794614400000,\"315769185.8\"],[1794614400000,\"68315.62\",\"68448.84\",\"63365.44\",\"64142.08\",\"4955.45076361\",1794700800000,\"326812394.14\"],[1794700800000,\"64142.08\",\"66118.25\",\"62071.86\",\"65351.87\",\"4534.19973788\",1794787200000,\"292333734.64\"],[1794787200000,\"65351.87\",\"65620.31\",\"63903.3\",\"64875.64\",\"3358.31963193\",1794873600000,\"217573766.04\"],[1794873600000,\"64875.64\",\"65452.98\",\"63374\",\"64941.69\",\"7061.74949305\",1794960000000,\"455392437.67\"],[1794960000000,\"64941.69\",\"64987.5\",\"62100\",\"63071.49\",\"4775.19812223\",1795046400000,\"303564505.95\"],[1795046400000,\"63071.49\",\"64081.64\",\"61441.68\",\"61980.45\",\"5066.45279858\",1795132800000,\"318838201.56\"],[1795132800000,\"61980.45\",\"62617.05\",\"58000\",\"58954.52\",\"9867.81467008\",1795219200000,\"593044170.39\"],[1795219200000,\"58954.52\",\"60940\",\"55230\",\"60212.44\",\"11613.9396272\",1795305600000,\"675491217.33\"],[1795305600000,\"60212.44\",\"61635\",\"58786.89\",\"61269.15\",\"5195.37735434\",1795392000000,\"313697553.49\"],[1795392000000,\"61269.15\",\"64617.98\",\"60400\",\"61279.98\",\"10778.54287358\",1795478400000,\"670194721.02\"],[1795478400000,\"61279.98\",\"61660\",\"59276.68\",\"59830.51\",\"5576.9254571\",1795564800000,\"335925455.97\"],[1795564800000,\"59830.51\",\"60555\",\"57326.21\",\"60454.44\",\"7840.05640963\",1795651200000,\"462578783.27\"],[1795651200000,\"60454.44\",\"61600\",\"59950\",\"60558.89\",\"3397.75350998\",1795737600000,\"206365493.89\"],[1795737600000,\"60558.89\",\"62186.14\",\"58855.67\",\"59922.62\",\"4308.68327144\",1795824000000,\"261763503.49\"],[1795824000000,\"59922.62\",\"60268.22\",\"58950\",\"59376.18\",\"1912.88707514\",1795910400000,\"113909685.95\"],[1795910400000,\"59376.18\",\"60931.88\",\"58300.77\",\"60015.69\",\"3766.57629715\",1795996800000,\"223954240.15\"],[1795996800000,\"60015.69\",\"60643.69\",\"57882.88\",\"59607.11\",\"6798.66685316\",1796083200000,\"402581253.96\"],[1796083200000,\"59607.11\",\"61483.14\",\"59268.51\",\"60300.15\",\"5649.3731194\",1796169600000,\"342213244.38\"]]",
+          "response_sha256": "3734c2e5d80924485a928639a9ba666cba200e269b7e7d48fc011429f53ce809",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/klines",
+              "parameters": {
+                "symbol": "BTCUSDT",
+                "interval": "1d",
+                "limit": 22
+              },
+              "status": 200,
+              "duration_ms": 186.9999999180436,
+              "attempt": 1,
+              "observed_at": "2026-12-01 21:40:55.996411+00:00",
+              "failure": null,
+              "started_monotonic": 2241753.984,
+              "finished_monotonic": 2241754.171,
+              "started_at": "2026-12-01 21:40:55.807978+00:00",
+              "logical_request_id": "b66767a6-c361-4910-9265-f4900e8b4ca3"
+            }
+          ],
+          "wire_json": "[[1794268800000,\"75346.36\",\"75425.82\",\"72763\",\"73788.38\",\"4920.89891876\",1794355200000,\"363959029.44\"],[1794355200000,\"73788.38\",\"74788.61\",\"73217.09\",\"74007.14\",\"3441.27229083\",1794441600000,\"254326622.77\"],[1794441600000,\"74007.14\",\"74219.11\",\"71150.01\",\"71466.21\",\"2370.94862391\",1794528000000,\"171699498.18\"],[1794528000000,\"71466.21\",\"71536.78\",\"67718.67\",\"68315.62\",\"4566.28615728\",1794614400000,\"315769185.8\"],[1794614400000,\"68315.62\",\"68448.84\",\"63365.44\",\"64142.08\",\"4955.45076361\",1794700800000,\"326812394.14\"],[1794700800000,\"64142.08\",\"66118.25\",\"62071.86\",\"65351.87\",\"4534.19973788\",1794787200000,\"292333734.64\"],[1794787200000,\"65351.87\",\"65620.31\",\"63903.3\",\"64875.64\",\"3358.31963193\",1794873600000,\"217573766.04\"],[1794873600000,\"64875.64\",\"65452.98\",\"63374\",\"64941.69\",\"7061.74949305\",1794960000000,\"455392437.67\"],[1794960000000,\"64941.69\",\"64987.5\",\"62100\",\"63071.49\",\"4775.19812223\",1795046400000,\"303564505.95\"],[1795046400000,\"63071.49\",\"64081.64\",\"61441.68\",\"61980.45\",\"5066.45279858\",1795132800000,\"318838201.56\"],[1795132800000,\"61980.45\",\"62617.05\",\"58000\",\"58954.52\",\"9867.81467008\",1795219200000,\"593044170.39\"],[1795219200000,\"58954.52\",\"60940\",\"55230\",\"60212.44\",\"11613.9396272\",1795305600000,\"675491217.33\"],[1795305600000,\"60212.44\",\"61635\",\"58786.89\",\"61269.15\",\"5195.37735434\",1795392000000,\"313697553.49\"],[1795392000000,\"61269.15\",\"64617.98\",\"60400\",\"61279.98\",\"10778.54287358\",1795478400000,\"670194721.02\"],[1795478400000,\"61279.98\",\"61660\",\"59276.68\",\"59830.51\",\"5576.9254571\",1795564800000,\"335925455.97\"],[1795564800000,\"59830.51\",\"60555\",\"57326.21\",\"60454.44\",\"7840.05640963\",1795651200000,\"462578783.27\"],[1795651200000,\"60454.44\",\"61600\",\"59950\",\"60558.89\",\"3397.75350998\",1795737600000,\"206365493.89\"],[1795737600000,\"60558.89\",\"62186.14\",\"58855.67\",\"59922.62\",\"4308.68327144\",1795824000000,\"261763503.49\"],[1795824000000,\"59922.62\",\"60268.22\",\"58950\",\"59376.18\",\"1912.88707514\",1795910400000,\"113909685.95\"],[1795910400000,\"59376.18\",\"60931.88\",\"58300.77\",\"60015.69\",\"3766.57629715\",1795996800000,\"223954240.15\"],[1795996800000,\"60015.69\",\"60643.69\",\"57882.88\",\"59607.11\",\"6798.66685316\",1796083200000,\"402581253.96\"],[1796083200000,\"59607.11\",\"61483.14\",\"59268.51\",\"60300.15\",\"5649.3731194\",1796169600000,\"342213244.38\"]]",
+          "admission_wait_seconds": 0.0
+        },
+        "runtime_id": "0a332b8b-541c-438a-9080-9e6bb539f93a"
+      }
+    },
+    {
+      "id": "b19810cb-c597-4fb5-931d-daecc0c8f0f9",
+      "run_id": null,
+      "code": "ADMIN_CONTROL",
+      "at": "2026-12-01T21:40:58.064940+00:00",
+      "generation": 11,
+      "payload": {
+        "status": "RUNNING"
+      }
+    },
+    {
+      "id": "a2fc68c3-340a-4735-9098-8cf26bf9a9f6",
+      "run_id": null,
+      "code": "LIVE_CLOCK_MEASURED",
+      "at": "2026-12-01T21:40:58.353784+00:00",
+      "generation": 0,
+      "payload": {
+        "policy": {
+          "identifier": "agent-clock",
+          "version": 1,
+          "absolute_tolerance_seconds": 1,
+          "initial_consecutive_samples": 3,
+          "server_resolution_seconds": 0.001,
+          "estimator": "server-minus-reception;server-plus-resolution-minus-start",
+          "authorization": "Prompt 015.B.1; explicit responsible authorization",
+          "fingerprint": "cfd4f5ae01eb4707702d95f7dbf917e3f09d65ece4abe4e10b68644e49f920f7"
+        },
+        "server_time": "2026-12-01T21:40:57.640000+00:00",
+        "verdict": "ACCEPTED",
+        "receipt": {
+          "request_id": "c29c57be-77e3-4b42-ab12-5e75ed50caf1",
+          "endpoint": "/api/v3/time",
+          "parameters_json": "{}",
+          "response_json": "{\"serverTime\":1796161257640}",
+          "response_sha256": "3ee47be70b70f9ebaf9c7ef961a2baa26171f333312357259b6fb177413a308f",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/time",
+              "parameters": {},
+              "status": 200,
+              "duration_ms": 250.0,
+              "attempt": 1,
+              "observed_at": "2026-12-01 21:40:58.351706+00:00",
+              "failure": null,
+              "started_monotonic": 2241756.281,
+              "finished_monotonic": 2241756.531,
+              "started_at": "2026-12-01 21:40:58.100762+00:00",
+              "logical_request_id": "c29c57be-77e3-4b42-ab12-5e75ed50caf1"
+            }
+          ],
+          "wire_json": "{\"serverTime\":1796161257640}",
+          "admission_wait_seconds": 0.0
+        },
+        "request_id": "c29c57be-77e3-4b42-ab12-5e75ed50caf1",
+        "initial_at": "2026-12-01T21:40:58.100762+00:00",
+        "received_at": "2026-12-01T21:40:58.351706+00:00",
+        "monotonic_seconds": 0.25,
+        "utc_seconds": 0.250944,
+        "lower_seconds": -0.711706,
+        "upper_seconds": -0.459762,
+        "center_seconds": -0.585734,
+        "uncertainty_seconds": 0.12597199999999997,
+        "utc_resolution_seconds": 0.015625,
+        "monotonic_resolution_seconds": 0.015625,
+        "reason": "FULL_INTERVAL_WITHIN_APPROVED_TOLERANCE",
+        "effective_cutoff": "2026-12-01T21:40:57.640000+00:00",
+        "runtime_id": "0a332b8b-541c-438a-9080-9e6bb539f93a"
+      }
+    },
+    {
+      "id": "9d016329-7ce1-44eb-9a2b-0d9d58d3b9c0",
+      "run_id": null,
+      "code": "LIVE_DAILY_ACQUIRED",
+      "at": "2026-12-01T21:40:58.577114+00:00",
+      "generation": 0,
+      "payload": {
+        "cutoff": "2026-12-01T21:40:57.640000+00:00",
+        "acquired_at": "2026-12-01T21:40:58.556133+00:00",
+        "server_offset_seconds": -0.711706,
+        "snapshot": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2026-11-30",
+          "close": "59607.11",
+          "returns20": [
+            0.002964694441048848,
+            -0.03433357916546971,
+            -0.04408502983437907,
+            -0.06109203136852158,
+            0.01886109711440602,
+            -0.007287167146096967,
+            0.0010181017096709951,
+            -0.028798141840780552,
+            -0.017298465598323428,
+            -0.04882071685507285,
+            0.02133712563515062,
+            0.017549695710720244,
+            0.0001767610616435841,
+            -0.023653238790221538,
+            0.010428291518825428,
+            0.001727747374717225,
+            -0.010506632469650615,
+            -0.009119093924798349,
+            0.010770480687710122,
+            -0.006807886404371923
+          ],
+          "sma20": "62981.686",
+          "sma20_distance": -0.0535802741133351,
+          "volatility20": 0.023433937674983935
+        },
+        "closed_count": 21,
+        "close_conventions": [
+          "exclusive"
+        ],
+        "transport": "PUBLIC_TLS_HTTP",
+        "server_receipt": {
+          "request_id": "c29c57be-77e3-4b42-ab12-5e75ed50caf1",
+          "endpoint": "/api/v3/time",
+          "parameters_json": "{}",
+          "response_json": "{\"serverTime\":1796161257640}",
+          "response_sha256": "3ee47be70b70f9ebaf9c7ef961a2baa26171f333312357259b6fb177413a308f",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/time",
+              "parameters": {},
+              "status": 200,
+              "duration_ms": 250.0,
+              "attempt": 1,
+              "observed_at": "2026-12-01 21:40:58.351706+00:00",
+              "failure": null,
+              "started_monotonic": 2241756.281,
+              "finished_monotonic": 2241756.531,
+              "started_at": "2026-12-01 21:40:58.100762+00:00",
+              "logical_request_id": "c29c57be-77e3-4b42-ab12-5e75ed50caf1"
+            }
+          ],
+          "wire_json": "{\"serverTime\":1796161257640}",
+          "admission_wait_seconds": 0.0
+        },
+        "klines_receipt": {
+          "request_id": "caac30dc-a468-4eb8-b1ff-13856b5d225b",
+          "endpoint": "/api/v3/klines",
+          "parameters_json": "{\"interval\":\"1d\",\"limit\":22,\"symbol\":\"BTCUSDT\"}",
+          "response_json": "[[1794268800000,\"75346.36\",\"75425.82\",\"72763\",\"73788.38\",\"4920.89891876\",1794355200000,\"363959029.44\"],[1794355200000,\"73788.38\",\"74788.61\",\"73217.09\",\"74007.14\",\"3441.27229083\",1794441600000,\"254326622.77\"],[1794441600000,\"74007.14\",\"74219.11\",\"71150.01\",\"71466.21\",\"2370.94862391\",1794528000000,\"171699498.18\"],[1794528000000,\"71466.21\",\"71536.78\",\"67718.67\",\"68315.62\",\"4566.28615728\",1794614400000,\"315769185.8\"],[1794614400000,\"68315.62\",\"68448.84\",\"63365.44\",\"64142.08\",\"4955.45076361\",1794700800000,\"326812394.14\"],[1794700800000,\"64142.08\",\"66118.25\",\"62071.86\",\"65351.87\",\"4534.19973788\",1794787200000,\"292333734.64\"],[1794787200000,\"65351.87\",\"65620.31\",\"63903.3\",\"64875.64\",\"3358.31963193\",1794873600000,\"217573766.04\"],[1794873600000,\"64875.64\",\"65452.98\",\"63374\",\"64941.69\",\"7061.74949305\",1794960000000,\"455392437.67\"],[1794960000000,\"64941.69\",\"64987.5\",\"62100\",\"63071.49\",\"4775.19812223\",1795046400000,\"303564505.95\"],[1795046400000,\"63071.49\",\"64081.64\",\"61441.68\",\"61980.45\",\"5066.45279858\",1795132800000,\"318838201.56\"],[1795132800000,\"61980.45\",\"62617.05\",\"58000\",\"58954.52\",\"9867.81467008\",1795219200000,\"593044170.39\"],[1795219200000,\"58954.52\",\"60940\",\"55230\",\"60212.44\",\"11613.9396272\",1795305600000,\"675491217.33\"],[1795305600000,\"60212.44\",\"61635\",\"58786.89\",\"61269.15\",\"5195.37735434\",1795392000000,\"313697553.49\"],[1795392000000,\"61269.15\",\"64617.98\",\"60400\",\"61279.98\",\"10778.54287358\",1795478400000,\"670194721.02\"],[1795478400000,\"61279.98\",\"61660\",\"59276.68\",\"59830.51\",\"5576.9254571\",1795564800000,\"335925455.97\"],[1795564800000,\"59830.51\",\"60555\",\"57326.21\",\"60454.44\",\"7840.05640963\",1795651200000,\"462578783.27\"],[1795651200000,\"60454.44\",\"61600\",\"59950\",\"60558.89\",\"3397.75350998\",1795737600000,\"206365493.89\"],[1795737600000,\"60558.89\",\"62186.14\",\"58855.67\",\"59922.62\",\"4308.68327144\",1795824000000,\"261763503.49\"],[1795824000000,\"59922.62\",\"60268.22\",\"58950\",\"59376.18\",\"1912.88707514\",1795910400000,\"113909685.95\"],[1795910400000,\"59376.18\",\"60931.88\",\"58300.77\",\"60015.69\",\"3766.57629715\",1795996800000,\"223954240.15\"],[1795996800000,\"60015.69\",\"60643.69\",\"57882.88\",\"59607.11\",\"6798.66685316\",1796083200000,\"402581253.96\"],[1796083200000,\"59607.11\",\"61483.14\",\"59268.51\",\"60300.15\",\"5649.3731194\",1796169600000,\"342213244.38\"]]",
+          "response_sha256": "3734c2e5d80924485a928639a9ba666cba200e269b7e7d48fc011429f53ce809",
+          "attempts": [
+            {
+              "endpoint": "/api/v3/klines",
+              "parameters": {
+                "symbol": "BTCUSDT",
+                "interval": "1d",
+                "limit": 22
+              },
+              "status": 200,
+              "duration_ms": 188.0000000819564,
+              "attempt": 1,
+              "observed_at": "2026-12-01 21:40:58.556133+00:00",
+              "failure": null,
+              "started_monotonic": 2241756.546,
+              "finished_monotonic": 2241756.734,
+              "started_at": "2026-12-01 21:40:58.371001+00:00",
+              "logical_request_id": "caac30dc-a468-4eb8-b1ff-13856b5d225b"
+            }
+          ],
+          "wire_json": "[[1794268800000,\"75346.36\",\"75425.82\",\"72763\",\"73788.38\",\"4920.89891876\",1794355200000,\"363959029.44\"],[1794355200000,\"73788.38\",\"74788.61\",\"73217.09\",\"74007.14\",\"3441.27229083\",1794441600000,\"254326622.77\"],[1794441600000,\"74007.14\",\"74219.11\",\"71150.01\",\"71466.21\",\"2370.94862391\",1794528000000,\"171699498.18\"],[1794528000000,\"71466.21\",\"71536.78\",\"67718.67\",\"68315.62\",\"4566.28615728\",1794614400000,\"315769185.8\"],[1794614400000,\"68315.62\",\"68448.84\",\"63365.44\",\"64142.08\",\"4955.45076361\",1794700800000,\"326812394.14\"],[1794700800000,\"64142.08\",\"66118.25\",\"62071.86\",\"65351.87\",\"4534.19973788\",1794787200000,\"292333734.64\"],[1794787200000,\"65351.87\",\"65620.31\",\"63903.3\",\"64875.64\",\"3358.31963193\",1794873600000,\"217573766.04\"],[1794873600000,\"64875.64\",\"65452.98\",\"63374\",\"64941.69\",\"7061.74949305\",1794960000000,\"455392437.67\"],[1794960000000,\"64941.69\",\"64987.5\",\"62100\",\"63071.49\",\"4775.19812223\",1795046400000,\"303564505.95\"],[1795046400000,\"63071.49\",\"64081.64\",\"61441.68\",\"61980.45\",\"5066.45279858\",1795132800000,\"318838201.56\"],[1795132800000,\"61980.45\",\"62617.05\",\"58000\",\"58954.52\",\"9867.81467008\",1795219200000,\"593044170.39\"],[1795219200000,\"58954.52\",\"60940\",\"55230\",\"60212.44\",\"11613.9396272\",1795305600000,\"675491217.33\"],[1795305600000,\"60212.44\",\"61635\",\"58786.89\",\"61269.15\",\"5195.37735434\",1795392000000,\"313697553.49\"],[1795392000000,\"61269.15\",\"64617.98\",\"60400\",\"61279.98\",\"10778.54287358\",1795478400000,\"670194721.02\"],[1795478400000,\"61279.98\",\"61660\",\"59276.68\",\"59830.51\",\"5576.9254571\",1795564800000,\"335925455.97\"],[1795564800000,\"59830.51\",\"60555\",\"57326.21\",\"60454.44\",\"7840.05640963\",1795651200000,\"462578783.27\"],[1795651200000,\"60454.44\",\"61600\",\"59950\",\"60558.89\",\"3397.75350998\",1795737600000,\"206365493.89\"],[1795737600000,\"60558.89\",\"62186.14\",\"58855.67\",\"59922.62\",\"4308.68327144\",1795824000000,\"261763503.49\"],[1795824000000,\"59922.62\",\"60268.22\",\"58950\",\"59376.18\",\"1912.88707514\",1795910400000,\"113909685.95\"],[1795910400000,\"59376.18\",\"60931.88\",\"58300.77\",\"60015.69\",\"3766.57629715\",1795996800000,\"223954240.15\"],[1795996800000,\"60015.69\",\"60643.69\",\"57882.88\",\"59607.11\",\"6798.66685316\",1796083200000,\"402581253.96\"],[1796083200000,\"59607.11\",\"61483.14\",\"59268.51\",\"60300.15\",\"5649.3731194\",1796169600000,\"342213244.38\"]]",
+          "admission_wait_seconds": 0.0
+        },
+        "runtime_id": "0a332b8b-541c-438a-9080-9e6bb539f93a"
+      }
+    },
+    {
+      "id": "b0c11c37-1635-4e27-bc47-36fca5968e02",
+      "run_id": "b3b5b980-7c9c-4500-a472-27d8cf422dc5",
+      "code": "CYCLE_RESERVED",
+      "at": "2026-12-01T21:40:58.589968+00:00",
+      "generation": 11,
+      "payload": {
+        "provenance": "MEXC_PUBLIC"
+      }
+    },
+    {
+      "id": "0316f6f4-5739-49d7-a2c7-6bae01c48603",
+      "run_id": "b3b5b980-7c9c-4500-a472-27d8cf422dc5",
+      "code": "CONTEXT_PREPARED",
+      "at": "2026-12-01T21:40:58.625931+00:00",
+      "generation": 11,
+      "payload": {
+        "context_id": "dd45c3a3-652a-4ceb-80f2-3e79475f8c65",
+        "market": {
+          "symbol": "BTCUSDT",
+          "candle_date": "2026-11-30",
+          "close": "59607.11",
+          "sma20": "62981.686",
+          "sma20_distance": -0.0535802741133351,
+          "volatility20": 0.023433937674983935,
+          "predicted_return": 0.000647989145363681,
+          "target_date": "2026-12-01",
+          "model_version": "lstm-v1"
+        },
+        "portfolio": {
+          "mode": "LIVE_PAPER",
+          "strategy": "LLM_AGENT",
+          "cash": "50000",
+          "quantity_btc": "0",
+          "average_entry_price": null,
+          "valuation_price": null,
+          "equity": "50000",
+          "position": "CASH"
+        },
+        "reference": {
+          "date": "2026-11-30",
+          "threshold": 0.0005,
+          "forecast_condition": true,
+          "sma_condition": false,
+          "signal": "CASH",
+          "reason": "Exposici\u00f3n comprada requiere ambas condiciones estrictas."
+        },
+        "prediction": {
+          "prediction_id": "6be2c91d-2f03-4f4c-a626-5081018859db",
+          "symbol": "BTCUSDT",
+          "observed_candle_date": "2026-11-30",
+          "target_date": "2026-12-01",
+          "predicted_return": 0.000647989145363681,
+          "model_version": "lstm-v1",
+          "generated_at": "2026-12-01T21:40:58.610933Z",
+          "inference_ms": 7,
+          "seed_predictions": {
+            "seed_101": -0.0001494518801337108,
+            "seed_202": 0.0010391907999292016,
+            "seed_303": 0.0010542285162955523
+          }
+        },
+        "inference": "LSTM_CPU_AND_OLLAMA_LOCAL",
+        "context_immutable": true
+      }
+    },
+    {
+      "id": "6fdd1a2e-0011-4613-b1ca-a48b57fb086a",
+      "run_id": "b3b5b980-7c9c-4500-a472-27d8cf422dc5",
+      "code": "LIVE_DECISION_READY",
+      "at": "2026-12-01T21:41:44.144461+00:00",
+      "generation": 11,
+      "payload": {
+        "context": {
+          "snapshot": {
+            "symbol": "BTCUSDT",
+            "candle_date": "2026-11-30",
+            "close": "59607.11",
+            "returns20": [
+              0.002964694441048848,
+              -0.03433357916546971,
+              -0.04408502983437907,
+              -0.06109203136852158,
+              0.01886109711440602,
+              -0.007287167146096967,
+              0.0010181017096709951,
+              -0.028798141840780552,
+              -0.017298465598323428,
+              -0.04882071685507285,
+              0.02133712563515062,
+              0.017549695710720244,
+              0.0001767610616435841,
+              -0.023653238790221538,
+              0.010428291518825428,
+              0.001727747374717225,
+              -0.010506632469650615,
+              -0.009119093924798349,
+              0.010770480687710122,
+              -0.006807886404371923
+            ],
+            "sma20": "62981.686",
+            "sma20_distance": -0.0535802741133351,
+            "volatility20": 0.023433937674983935
+          },
+          "prediction": {
+            "prediction_id": "6be2c91d-2f03-4f4c-a626-5081018859db",
+            "symbol": "BTCUSDT",
+            "observed_candle_date": "2026-11-30",
+            "target_date": "2026-12-01",
+            "predicted_return": 0.000647989145363681,
+            "model_version": "lstm-v1",
+            "generated_at": "2026-12-01T21:40:58.610933Z",
+            "inference_ms": 7,
+            "seed_predictions": {
+              "seed_101": -0.0001494518801337108,
+              "seed_202": 0.0010391907999292016,
+              "seed_303": 0.0010542285162955523
+            }
+          },
+          "portfolio": {
+            "portfolio_id": "a111f559-46b3-4f8f-9e52-44f30a3a44e4",
+            "mode": "LIVE_PAPER",
+            "strategy": "LLM_AGENT",
+            "base_currency": "BTC",
+            "quote_currency": "USDT",
+            "initial_capital": "50000",
+            "cash": "50000",
+            "quantity_btc": "0",
+            "average_entry_price": null,
+            "valuation_price": null,
+            "equity": "50000",
+            "updated_at": "2026-12-01T18:07:26.741312Z"
+          }
+        },
+        "proposal": {
+          "action": "HOLD_CASH",
+          "symbol": "BTCUSDT",
+          "candle_date": "2026-11-30",
+          "reason": "En la vela 2026-11-30, el pron\u00f3stico es 0.0647989145363681% y el cierre es inferior a la SMA20. Sin BTC, prefiero permanecer sin exposici\u00f3n ante la incertidumbre. La referencia indica HOLD_CASH; mi propuesta coincide con ella."
+        },
+        "obtained": {
+          "get_market_snapshot": {
+            "symbol": "BTCUSDT",
+            "candle_date": "2026-11-30",
+            "close": "59607.11",
+            "sma20": "62981.686",
+            "sma20_distance": -0.0535802741133351,
+            "volatility20": 0.023433937674983935,
+            "predicted_return": 0.000647989145363681,
+            "target_date": "2026-12-01",
+            "model_version": "lstm-v1"
+          },
+          "get_portfolio_state": {
+            "mode": "LIVE_PAPER",
+            "strategy": "LLM_AGENT",
+            "cash": "50000",
+            "quantity_btc": "0",
+            "average_entry_price": null,
+            "valuation_price": null,
+            "equity": "50000",
+            "position": "CASH"
+          },
+          "get_reference_signal": {
+            "date": "2026-11-30",
+            "threshold": 0.0005,
+            "forecast_condition": true,
+            "sma_condition": false,
+            "signal": "CASH",
+            "reason": "Exposici\u00f3n comprada requiere ambas condiciones estrictas."
+          }
+        },
+        "inference": {
+          "result": {
+            "proposal": {
+              "action": "HOLD_CASH",
+              "symbol": "BTCUSDT",
+              "candle_date": "2026-11-30",
+              "reason": "En la vela 2026-11-30, el pron\u00f3stico es 0.0647989145363681% y el cierre es inferior a la SMA20. Sin BTC, prefiero permanecer sin exposici\u00f3n ante la incertidumbre. La referencia indica HOLD_CASH; mi propuesta coincide con ella."
+            },
+            "generated_at": "2026-12-01T21:41:44.140215+00:00",
+            "total_seconds": 43.5160000002943,
+            "tool_names": [
+              "get_market_snapshot",
+              "get_portfolio_state",
+              "get_reference_signal"
+            ],
+            "metrics": [
+              {
+                "wall_seconds": 18.391000000294298,
+                "total_duration_seconds": 18.386327,
+                "load_duration_seconds": 4.0882024,
+                "prompt_eval_duration_seconds": 9.75246,
+                "eval_duration_seconds": 4.51048,
+                "prompt_eval_count": 597,
+                "eval_count": 51
+              },
+              {
+                "wall_seconds": 25.094000000040978,
+                "total_duration_seconds": 25.0818706,
+                "load_duration_seconds": 0.0036761,
+                "prompt_eval_duration_seconds": 13.026506,
+                "eval_duration_seconds": 12.021659,
+                "prompt_eval_count": 773,
+                "eval_count": 124
+              }
+            ],
+            "rounds": 1,
+            "tool_events": [
+              {
+                "name": "get_market_snapshot",
+                "status": "success"
+              },
+              {
+                "name": "get_portfolio_state",
+                "status": "success"
+              },
+              {
+                "name": "get_reference_signal",
+                "status": "success"
+              }
+            ],
+            "prompt_version": "011.7-grounded-prompt-v1",
+            "contextual_schema_version": "011.7-grounded-schema-v1",
+            "diagnostic_only": true
+          },
+          "events": [
+            {
+              "stage": "tools",
+              "payload": {
+                "tool_calls": [
+                  {
+                    "id": "iWjXSC6zyFHWERTrbufC72hSPkd3itnI",
+                    "function": {
+                      "index": 0,
+                      "name": "get_market_snapshot",
+                      "arguments": {}
+                    }
+                  },
+                  {
+                    "id": "eaZ9veuK1rqU1yo8AwAp1FgYzx5SyjRm",
+                    "function": {
+                      "index": 1,
+                      "name": "get_portfolio_state",
+                      "arguments": {}
+                    }
+                  },
+                  {
+                    "id": "iPMdSE1x6qBuzYE32ZdYfVJZD1xdJF1F",
+                    "function": {
+                      "index": 2,
+                      "name": "get_reference_signal",
+                      "arguments": {}
+                    }
+                  }
+                ]
+              },
+              "timing": {
+                "wall_seconds": 18.391000000294298,
+                "total_duration_seconds": 18.386327,
+                "load_duration_seconds": 4.0882024,
+                "prompt_eval_duration_seconds": 9.75246,
+                "eval_duration_seconds": 4.51048,
+                "prompt_eval_count": 597,
+                "eval_count": 51
+              }
+            },
+            {
+              "stage": "prepared_final",
+              "payload": {
+                "facts": {
+                  "symbol": "BTCUSDT",
+                  "required_candle_date": "2026-11-30",
+                  "lstm_target_date": "2026-12-01",
+                  "forecast_return": "0.000647989145363681",
+                  "forecast_percent": "0.0647989145363681",
+                  "forecast_percent_text": "0.0647989145363681%",
+                  "frozen_threshold_return": "0.0005",
+                  "forecast_vs_threshold": "ABOVE",
+                  "forecast_above_threshold": true,
+                  "close": "59607.11",
+                  "sma20": "62981.686",
+                  "close_vs_sma20": "BELOW",
+                  "close_above_sma20": false,
+                  "sma20_distance": -0.0535802741133351,
+                  "volatility20": 0.023433937674983935,
+                  "cash": "50000",
+                  "quantity_btc": "0",
+                  "equity": "50000",
+                  "compatible_actions": [
+                    "BUY",
+                    "HOLD_CASH"
+                  ],
+                  "current_portfolio_position": "NO_BTC",
+                  "reference_target_exposure": "ZERO_BTC",
+                  "reference_action_if_followed": "HOLD_CASH",
+                  "frozen_threshold_percent": "0.05",
+                  "frozen_threshold_percent_text": "0.05%"
+                },
+                "schema": {
+                  "$defs": {
+                    "Action": {
+                      "enum": [
+                        "BUY",
+                        "HOLD_CASH"
+                      ],
+                      "title": "Action",
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": false,
+                  "properties": {
+                    "action": {
+                      "$ref": "#/$defs/Action"
+                    },
+                    "symbol": {
+                      "const": "BTCUSDT",
+                      "title": "Symbol",
+                      "type": "string",
+                      "enum": [
+                        "BTCUSDT"
+                      ]
+                    },
+                    "candle_date": {
+                      "format": "date",
+                      "title": "Candle Date",
+                      "type": "string",
+                      "enum": [
+                        "2026-11-30"
+                      ]
+                    },
+                    "reason": {
+                      "maxLength": 450,
+                      "minLength": 1,
+                      "title": "Reason",
+                      "type": "string",
+                      "enum": [
+                        "En la vela 2026-11-30, el pron\u00f3stico es 0.0647989145363681% y el cierre es inferior a la SMA20. Sin BTC, prefiero abrir exposici\u00f3n pese a la incertidumbre. La referencia indica HOLD_CASH; mi propuesta discrepa de ella.",
+                        "En la vela 2026-11-30, el pron\u00f3stico es 0.0647989145363681% y el cierre es inferior a la SMA20. Sin BTC, prefiero permanecer sin exposici\u00f3n ante la incertidumbre. La referencia indica HOLD_CASH; mi propuesta coincide con ella."
+                      ]
+                    }
+                  },
+                  "required": [
+                    "action",
+                    "symbol",
+                    "candle_date",
+                    "reason"
+                  ],
+                  "title": "LLMProposal",
+                  "type": "object"
+                },
+                "original_tool_results": {
+                  "get_market_snapshot": {
+                    "symbol": "BTCUSDT",
+                    "candle_date": "2026-11-30",
+                    "close": "59607.11",
+                    "sma20": "62981.686",
+                    "sma20_distance": -0.0535802741133351,
+                    "volatility20": 0.023433937674983935,
+                    "predicted_return": 0.000647989145363681,
+                    "target_date": "2026-12-01",
+                    "model_version": "lstm-v1"
+                  },
+                  "get_portfolio_state": {
+                    "mode": "LIVE_PAPER",
+                    "strategy": "LLM_AGENT",
+                    "cash": "50000",
+                    "quantity_btc": "0",
+                    "average_entry_price": null,
+                    "valuation_price": null,
+                    "equity": "50000",
+                    "position": "CASH"
+                  },
+                  "get_reference_signal": {
+                    "date": "2026-11-30",
+                    "threshold": 0.0005,
+                    "forecast_condition": true,
+                    "sma_condition": false,
+                    "signal": "CASH",
+                    "reason": "Exposici\u00f3n comprada requiere ambas condiciones estrictas."
+                  }
+                },
+                "grounded_reasons_version": "011.7-grounded-reasons-v1",
+                "grounded_options": [
+                  {
+                    "id": "011.7-grounded-reasons-v1:31c97823227fd0505da6:BUY",
+                    "action": "BUY",
+                    "text": "En la vela 2026-11-30, el pron\u00f3stico es 0.0647989145363681% y el cierre es inferior a la SMA20. Sin BTC, prefiero abrir exposici\u00f3n pese a la incertidumbre. La referencia indica HOLD_CASH; mi propuesta discrepa de ella.",
+                    "provenance": {
+                      "cash": "50000",
+                      "close": "59607.11",
+                      "close_above_sma20": false,
+                      "close_vs_sma20": "BELOW",
+                      "compatible_actions": [
+                        "BUY",
+                        "HOLD_CASH"
+                      ],
+                      "current_portfolio_position": "NO_BTC",
+                      "equity": "50000",
+                      "forecast_above_threshold": true,
+                      "forecast_percent": "0.0647989145363681",
+                      "forecast_percent_text": "0.0647989145363681%",
+                      "forecast_return": "0.000647989145363681",
+                      "forecast_vs_threshold": "ABOVE",
+                      "frozen_threshold_percent": "0.05",
+                      "frozen_threshold_percent_text": "0.05%",
+                      "frozen_threshold_return": "0.0005",
+                      "lstm_target_date": "2026-12-01",
+                      "quantity_btc": "0",
+                      "reference_action_if_followed": "HOLD_CASH",
+                      "reference_target_exposure": "ZERO_BTC",
+                      "required_candle_date": "2026-11-30",
+                      "sma20": "62981.686",
+                      "sma20_distance": -0.0535802741133351,
+                      "symbol": "BTCUSDT",
+                      "volatility20": 0.023433937674983935
+                    },
+                    "reference_relation": "DISAGREE",
+                    "category": "explicit_exposure_preference_buy"
+                  },
+                  {
+                    "id": "011.7-grounded-reasons-v1:31c97823227fd0505da6:HOLD_CASH",
+                    "action": "HOLD_CASH",
+                    "text": "En la vela 2026-11-30, el pron\u00f3stico es 0.0647989145363681% y el cierre es inferior a la SMA20. Sin BTC, prefiero permanecer sin exposici\u00f3n ante la incertidumbre. La referencia indica HOLD_CASH; mi propuesta coincide con ella.",
+                    "provenance": {
+                      "cash": "50000",
+                      "close": "59607.11",
+                      "close_above_sma20": false,
+                      "close_vs_sma20": "BELOW",
+                      "compatible_actions": [
+                        "BUY",
+                        "HOLD_CASH"
+                      ],
+                      "current_portfolio_position": "NO_BTC",
+                      "equity": "50000",
+                      "forecast_above_threshold": true,
+                      "forecast_percent": "0.0647989145363681",
+                      "forecast_percent_text": "0.0647989145363681%",
+                      "forecast_return": "0.000647989145363681",
+                      "forecast_vs_threshold": "ABOVE",
+                      "frozen_threshold_percent": "0.05",
+                      "frozen_threshold_percent_text": "0.05%",
+                      "frozen_threshold_return": "0.0005",
+                      "lstm_target_date": "2026-12-01",
+                      "quantity_btc": "0",
+                      "reference_action_if_followed": "HOLD_CASH",
+                      "reference_target_exposure": "ZERO_BTC",
+                      "required_candle_date": "2026-11-30",
+                      "sma20": "62981.686",
+                      "sma20_distance": -0.0535802741133351,
+                      "symbol": "BTCUSDT",
+                      "volatility20": 0.023433937674983935
+                    },
+                    "reference_relation": "MATCH",
+                    "category": "explicit_exposure_preference_hold_cash"
+                  }
+                ]
+              },
+              "timing": {}
+            },
+            {
+              "stage": "proposal",
+              "payload": {
+                "content": "{\"action\": \"HOLD_CASH\", \"candle_date\": \"2026-11-30\", \"reason\": \"En la vela 2026-11-30, el pron\u00f3stico es 0.0647989145363681% y el cierre es inferior a la SMA20. Sin BTC, prefiero permanecer sin exposici\u00f3n ante la incertidumbre. La referencia indica HOLD_CASH; mi propuesta coincide con ella.\",\"symbol\": \"BTCUSDT\"}",
+                "tool_calls": []
+              },
+              "timing": {
+                "wall_seconds": 25.094000000040978,
+                "total_duration_seconds": 25.0818706,
+                "load_duration_seconds": 0.0036761,
+                "prompt_eval_duration_seconds": 13.026506,
+                "eval_duration_seconds": 12.021659,
+                "prompt_eval_count": 773,
+                "eval_count": 124
+              }
+            },
+            {
+              "stage": "grounded_selection",
+              "payload": {
+                "selected_option": {
+                  "id": "011.7-grounded-reasons-v1:31c97823227fd0505da6:HOLD_CASH",
+                  "action": "HOLD_CASH",
+                  "text": "En la vela 2026-11-30, el pron\u00f3stico es 0.0647989145363681% y el cierre es inferior a la SMA20. Sin BTC, prefiero permanecer sin exposici\u00f3n ante la incertidumbre. La referencia indica HOLD_CASH; mi propuesta coincide con ella.",
+                  "provenance": {
+                    "cash": "50000",
+                    "close": "59607.11",
+                    "close_above_sma20": false,
+                    "close_vs_sma20": "BELOW",
+                    "compatible_actions": [
+                      "BUY",
+                      "HOLD_CASH"
+                    ],
+                    "current_portfolio_position": "NO_BTC",
+                    "equity": "50000",
+                    "forecast_above_threshold": true,
+                    "forecast_percent": "0.0647989145363681",
+                    "forecast_percent_text": "0.0647989145363681%",
+                    "forecast_return": "0.000647989145363681",
+                    "forecast_vs_threshold": "ABOVE",
+                    "frozen_threshold_percent": "0.05",
+                    "frozen_threshold_percent_text": "0.05%",
+                    "frozen_threshold_return": "0.0005",
+                    "lstm_target_date": "2026-12-01",
+                    "quantity_btc": "0",
+                    "reference_action_if_followed": "HOLD_CASH",
+                    "reference_target_exposure": "ZERO_BTC",
+                    "required_candle_date": "2026-11-30",
+                    "sma20": "62981.686",
+                    "sma20_distance": -0.0535802741133351,
+                    "symbol": "BTCUSDT",
+                    "volatility20": 0.023433937674983935
+                  },
+                  "reference_relation": "MATCH",
+                  "category": "explicit_exposure_preference_hold_cash"
+                },
+                "validation": "passed",
+                "selection_by": "LLM",
+                "text_authored_by": "backend"
+              },
+              "timing": {}
+            }
+          ],
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+          "resources": [
+            {
+              "stage": "preflight",
+              "monotonic_seconds": 2241756.812,
+              "available_physical_bytes": 5814566912
+            },
+            {
+              "stage": "preflight",
+              "monotonic_seconds": 2241757.812,
+              "available_physical_bytes": 5815402496
+            },
+            {
+              "stage": "preflight",
+              "monotonic_seconds": 2241758.812,
+              "available_physical_bytes": 5834981376
+            },
+            {
+              "stage": "before_model_load",
+              "monotonic_seconds": 2241758.843,
+              "available_physical_bytes": 5835251712
+            },
+            {
+              "stage": "before_live_chat",
+              "monotonic_seconds": 2241758.843,
+              "available_physical_bytes": 5835251712
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241759.812,
+              "available_physical_bytes": 5309452288
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241760.828,
+              "available_physical_bytes": 4684824576
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241761.828,
+              "available_physical_bytes": 3518734336
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241762.843,
+              "available_physical_bytes": 3178430464
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241763.843,
+              "available_physical_bytes": 3135021056
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241764.859,
+              "available_physical_bytes": 3126169600
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241765.859,
+              "available_physical_bytes": 3116548096
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241766.859,
+              "available_physical_bytes": 3122434048
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241767.875,
+              "available_physical_bytes": 3122855936
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241768.875,
+              "available_physical_bytes": 3123204096
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241769.89,
+              "available_physical_bytes": 3127554048
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241770.906,
+              "available_physical_bytes": 3130732544
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241771.921,
+              "available_physical_bytes": 3130142720
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241772.937,
+              "available_physical_bytes": 3135987712
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241773.937,
+              "available_physical_bytes": 3136528384
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241774.953,
+              "available_physical_bytes": 3136835584
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241775.953,
+              "available_physical_bytes": 3136782336
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241776.953,
+              "available_physical_bytes": 3137294336
+            },
+            {
+              "stage": "after_live_chat",
+              "monotonic_seconds": 2241777.234,
+              "available_physical_bytes": 3137302528
+            },
+            {
+              "stage": "before_live_chat",
+              "monotonic_seconds": 2241777.234,
+              "available_physical_bytes": 3137302528
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241777.953,
+              "available_physical_bytes": 3070005248
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241778.968,
+              "available_physical_bytes": 3041996800
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241779.984,
+              "available_physical_bytes": 3038990336
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241781.0,
+              "available_physical_bytes": 3029131264
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241782.015,
+              "available_physical_bytes": 3079602176
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241783.031,
+              "available_physical_bytes": 3073085440
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241784.031,
+              "available_physical_bytes": 3074494464
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241785.046,
+              "available_physical_bytes": 3076362240
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241786.046,
+              "available_physical_bytes": 3077804032
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241787.062,
+              "available_physical_bytes": 3081629696
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241788.062,
+              "available_physical_bytes": 3072270336
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241789.078,
+              "available_physical_bytes": 3082293248
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241790.093,
+              "available_physical_bytes": 3093311488
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241791.109,
+              "available_physical_bytes": 3077312512
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241792.109,
+              "available_physical_bytes": 3070386176
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241793.125,
+              "available_physical_bytes": 3076882432
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241794.14,
+              "available_physical_bytes": 3076825088
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241795.156,
+              "available_physical_bytes": 3082248192
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241796.156,
+              "available_physical_bytes": 3079602176
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241797.171,
+              "available_physical_bytes": 3079585792
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241798.187,
+              "available_physical_bytes": 3088343040
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241799.203,
+              "available_physical_bytes": 3089080320
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241800.218,
+              "available_physical_bytes": 3087679488
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241801.234,
+              "available_physical_bytes": 3087581184
+            },
+            {
+              "stage": "during_inference",
+              "monotonic_seconds": 2241802.234,
+              "available_physical_bytes": 3089530880
+            },
+            {
+              "stage": "after_live_chat",
+              "monotonic_seconds": 2241802.328,
+              "available_physical_bytes": 3089530880
+            },
+            {
+              "stage": "after_live_proposal",
+              "monotonic_seconds": 2241802.328,
+              "available_physical_bytes": 3089522688
+            }
+          ],
+          "runtime_models": [
+            {
+              "name": "qwen3:4b-instruct-2507-q4_K_M",
+              "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+              "context_length": 2048,
+              "size_vram": 0
+            },
+            {
+              "name": "qwen3:4b-instruct-2507-q4_K_M",
+              "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+              "context_length": 2048,
+              "size_vram": 0
+            }
+          ],
+          "transport": "LOCAL_HTTP"
+        },
+        "runtime_id": "0a332b8b-541c-438a-9080-9e6bb539f93a"
+      }
+    },
+    {
+      "id": "f880bdae-944d-4961-84b0-f0aba0985a4b",
+      "run_id": "b3b5b980-7c9c-4500-a472-27d8cf422dc5",
+      "code": "PROPOSAL_VALIDATED",
+      "at": "2026-12-01T21:41:44.148702+00:00",
+      "generation": 11,
+      "payload": {
+        "proposal": {
+          "action": "HOLD_CASH",
+          "symbol": "BTCUSDT",
+          "candle_date": "2026-11-30",
+          "reason": "En la vela 2026-11-30, el pron\u00f3stico es 0.0647989145363681% y el cierre es inferior a la SMA20. Sin BTC, prefiero permanecer sin exposici\u00f3n ante la incertidumbre. La referencia indica HOLD_CASH; mi propuesta coincide con ella."
+        },
+        "tools": {
+          "get_market_snapshot": {
+            "symbol": "BTCUSDT",
+            "candle_date": "2026-11-30",
+            "close": "59607.11",
+            "sma20": "62981.686",
+            "sma20_distance": -0.0535802741133351,
+            "volatility20": 0.023433937674983935,
+            "predicted_return": 0.000647989145363681,
+            "target_date": "2026-12-01",
+            "model_version": "lstm-v1"
+          },
+          "get_portfolio_state": {
+            "mode": "LIVE_PAPER",
+            "strategy": "LLM_AGENT",
+            "cash": "50000",
+            "quantity_btc": "0",
+            "average_entry_price": null,
+            "valuation_price": null,
+            "equity": "50000",
+            "position": "CASH"
+          },
+          "get_reference_signal": {
+            "date": "2026-11-30",
+            "threshold": 0.0005,
+            "forecast_condition": true,
+            "sma_condition": false,
+            "signal": "CASH",
+            "reason": "Exposici\u00f3n comprada requiere ambas condiciones estrictas."
+          }
+        },
+        "provenance": "OLLAMA_LOCAL_GROUNDED"
+      }
+    },
+    {
+      "id": "f8ddcba1-c391-499d-bdaf-b0496ef9efa4",
+      "run_id": "b3b5b980-7c9c-4500-a472-27d8cf422dc5",
+      "code": "CYCLE_FINISHED",
+      "at": "2026-12-01T21:41:44.186235+00:00",
+      "generation": 11,
+      "payload": {
+        "result": {
+          "status": "NO_ORDER",
+          "decision_id": "1da81916-e7b9-4064-8b6a-ac7ada69cfe0",
+          "action": "HOLD_CASH",
+          "signal_origin": "LLM_PROPOSAL",
+          "risk": {
+            "result": "NOT_APPLICABLE",
+            "rejection_codes": [],
+            "detail": null,
+            "authorized_quantity": null,
+            "validated_at": "2026-12-01T21:41:44.155235Z"
+          },
+          "protective_intent": null,
+          "temporal": {
+            "revision": 1,
+            "effective_at": "2026-12-01T21:41:44.155235+00:00",
+            "interval_consumed": false
+          }
+        },
+        "elapsed_seconds": 46.109999999869615,
+        "prediction_id": "6be2c91d-2f03-4f4c-a626-5081018859db"
+      }
+    },
+    {
+      "id": "e2ce608b-6de6-4eb2-84a9-b776064ef073",
+      "run_id": null,
+      "code": "MONITOR_NO_POSITION",
+      "at": "2026-12-01T21:41:54.364858+00:00",
+      "generation": 11,
+      "payload": {
+        "status": "NO_POSITION"
+      }
+    },
+    {
+      "id": "98948bcd-8b78-4234-ba08-ce9d22582968",
+      "run_id": null,
+      "code": "ADMIN_CONTROL",
+      "at": "2026-12-01T21:41:54.544530+00:00",
+      "generation": 12,
+      "payload": {
+        "status": "PAUSED"
+      }
+    },
+    {
+      "id": "6189eecc-5767-423e-8fa4-ee2b5d6ea931",
+      "run_id": null,
+      "code": "ADMIN_CONTROL",
+      "at": "2026-12-01T21:41:54.561822+00:00",
+      "generation": 13,
+      "payload": {
+        "status": "STOPPED"
+      }
+    },
+    {
+      "id": "90391762-3a5a-4866-b67d-55c26cd1cdbd",
+      "run_id": null,
+      "code": "APPLICATION_SHUTDOWN",
+      "at": "2026-12-01T21:41:54.721497+00:00",
+      "generation": 14,
+      "payload": {
+        "status": "STOPPED"
+      }
+    },
+    {
+      "id": "50b3fa1a-3d32-49b5-aa62-c9952a33c55e",
+      "run_id": null,
+      "code": "PROCESS_RECOVERY",
+      "at": "2026-12-01T21:41:55.051395+00:00",
+      "generation": 15,
+      "payload": {
+        "status": "STOPPED"
+      }
+    },
+    {
+      "id": "1f0098ef-b2d9-4992-811e-1e750a43a34f",
+      "run_id": null,
+      "code": "RECOVERY_CHECKED",
+      "at": "2026-12-01T21:41:55.072976+00:00",
+      "generation": 15,
+      "payload": {
+        "ok": true,
+        "errors": [],
+        "cancelled": 0
+      }
+    },
+    {
+      "id": "d0cb976e-90bb-4070-8fa0-6bf1003c90e9",
+      "run_id": null,
+      "code": "APPLICATION_SHUTDOWN",
+      "at": "2026-12-01T21:41:55.413972+00:00",
+      "generation": 16,
+      "payload": {
+        "status": "STOPPED"
+      }
+    },
+    {
+      "id": "11ee115b-1485-4dc2-8974-afe92d4031b0",
+      "run_id": null,
+      "code": "PROCESS_RECOVERY",
+      "at": "2026-12-01T21:42:01.904382+00:00",
+      "generation": 17,
+      "payload": {
+        "status": "STOPPED"
+      }
+    },
+    {
+      "id": "cf15dba5-d8c4-4f3d-8ab3-f384f27e8658",
+      "run_id": null,
+      "code": "RECOVERY_CHECKED",
+      "at": "2026-12-01T21:42:02.016920+00:00",
+      "generation": 17,
+      "payload": {
+        "ok": true,
+        "errors": [],
+        "cancelled": 0
+      }
+    },
+    {
+      "id": "8963ca0f-6ad5-475e-920e-a40358ac3cb9",
+      "run_id": null,
+      "code": "APPLICATION_SHUTDOWN",
+      "at": "2026-12-01T21:42:02.059542+00:00",
+      "generation": 18,
+      "payload": {
+        "status": "STOPPED"
+      }
+    },
+    {
+      "id": "aec93c38-4316-4f16-91a3-6dcb145e0b7c",
+      "run_id": null,
+      "code": "PROCESS_RECOVERY",
+      "at": "2026-12-02T18:25:49.182724+00:00",
+      "generation": 19,
+      "payload": {
+        "status": "STOPPED"
+      }
+    },
+    {
+      "id": "f207ee85-8e77-4139-a204-69786dad0791",
+      "run_id": null,
+      "code": "RECOVERY_CHECKED",
+      "at": "2026-12-02T18:25:49.288681+00:00",
+      "generation": 19,
+      "payload": {
+        "ok": true,
+        "errors": [],
+        "cancelled": 0
+      }
+    },
+    {
+      "id": "7796ade9-334c-4a2a-8bd5-35aa12415e33",
+      "run_id": null,
+      "code": "APPLICATION_SHUTDOWN",
+      "at": "2026-12-02T18:25:52.479593+00:00",
+      "generation": 20,
+      "payload": {
+        "status": "STOPPED"
+      }
+    }
+  ],
+  "market_requests": [
+    {
+      "endpoint": "/api/v3/time",
+      "parameters": {},
+      "status": null,
+      "duration_ms": 94.0000000409782,
+      "attempt": 1,
+      "observed_at": "2026-12-02 18:25:49.404139+00:00",
+      "failure": "connectivity",
+      "started_monotonic": 2316448.39,
+      "finished_monotonic": 2316448.484,
+      "started_at": "2026-12-02 18:25:49.303611+00:00",
+      "logical_request_id": "d58e2445-0559-41bd-a376-591da09a026d",
+      "start_reading": {
+        "before": 2316448.39,
+        "utc": "2026-12-02 18:25:49.303611+00:00",
+        "after": 2316448.39,
+        "utc_resolution": 0.015625,
+        "monotonic_resolution": 0.015625,
+        "representation_resolution": 1e-06,
+        "provenance": "PAIRED_V1",
+        "platform": "Windows"
+      },
+      "reception_reading": {
+        "before": 2316448.484,
+        "utc": "2026-12-02 18:25:49.404139+00:00",
+        "after": 2316448.484,
+        "utc_resolution": 0.015625,
+        "monotonic_resolution": 0.015625,
+        "representation_resolution": 1e-06,
+        "provenance": "PAIRED_V1",
+        "platform": "Windows"
+      },
+      "processing_finished_monotonic": 2316448.484
+    },
+    {
+      "endpoint": "/api/v3/time",
+      "parameters": {},
+      "status": null,
+      "duration_ms": 46.99999978765845,
+      "attempt": 2,
+      "observed_at": "2026-12-02 18:25:50.441964+00:00",
+      "failure": "connectivity",
+      "started_monotonic": 2316449.484,
+      "finished_monotonic": 2316449.531,
+      "started_at": "2026-12-02 18:25:50.405317+00:00",
+      "logical_request_id": "d58e2445-0559-41bd-a376-591da09a026d",
+      "start_reading": {
+        "before": 2316449.484,
+        "utc": "2026-12-02 18:25:50.405317+00:00",
+        "after": 2316449.484,
+        "utc_resolution": 0.015625,
+        "monotonic_resolution": 0.015625,
+        "representation_resolution": 1e-06,
+        "provenance": "PAIRED_V1",
+        "platform": "Windows"
+      },
+      "reception_reading": {
+        "before": 2316449.531,
+        "utc": "2026-12-02 18:25:50.441964+00:00",
+        "after": 2316449.531,
+        "utc_resolution": 0.015625,
+        "monotonic_resolution": 0.015625,
+        "representation_resolution": 1e-06,
+        "provenance": "PAIRED_V1",
+        "platform": "Windows"
+      },
+      "processing_finished_monotonic": 2316449.531
+    },
+    {
+      "endpoint": "/api/v3/time",
+      "parameters": {},
+      "status": null,
+      "duration_ms": 30.999999959021807,
+      "attempt": 3,
+      "observed_at": "2026-12-02 18:25:52.472895+00:00",
+      "failure": "connectivity",
+      "started_monotonic": 2316451.531,
+      "finished_monotonic": 2316451.562,
+      "started_at": "2026-12-02 18:25:52.442764+00:00",
+      "logical_request_id": "d58e2445-0559-41bd-a376-591da09a026d",
+      "start_reading": {
+        "before": 2316451.531,
+        "utc": "2026-12-02 18:25:52.442764+00:00",
+        "after": 2316451.531,
+        "utc_resolution": 0.015625,
+        "monotonic_resolution": 0.015625,
+        "representation_resolution": 1e-06,
+        "provenance": "PAIRED_V1",
+        "platform": "Windows"
+      },
+      "reception_reading": {
+        "before": 2316451.562,
+        "utc": "2026-12-02 18:25:52.472895+00:00",
+        "after": 2316451.562,
+        "utc_resolution": 0.015625,
+        "monotonic_resolution": 0.015625,
+        "representation_resolution": 1e-06,
+        "provenance": "PAIRED_V1",
+        "platform": "Windows"
+      },
+      "processing_finished_monotonic": 2316451.562
+    }
+  ],
+  "finished_at": "2026-12-02T18:25:52.505508+00:00",
+  "resources_final": {
+    "C_free_bytes": 6440554496,
+    "ram_available_bytes": 6800076800,
+    "D_free_bytes": 283829526528
+  }
+}

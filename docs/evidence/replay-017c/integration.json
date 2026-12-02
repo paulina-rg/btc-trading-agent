@@ -1,0 +1,42 @@
+{
+  "corrected_source_rejected_as_historical": "Experiment sources or dependency versions changed",
+  "only_protected_change": [
+    "backend/app/replay/metrics.py"
+  ],
+  "audited_numbers_equal_corrected_paired": true,
+  "derived_members_copied_verbatim": {
+    "comparison-017b.2-audited.json": "faea44d842406560bac6e17a0d6bf47651ca6f0b8cf159ce156260430c36e0bf",
+    "curvas_diarias.csv": "58fab3ccdd3c65946ceebec259698feebe3eb3ffa8ece97d8c87133ff26870b4",
+    "discrepancias_qwen.csv": "7446cf3d229911ae83334ca541a7060ab4afb413967acd0972907597d2ba87a1",
+    "drawdown_pct_official.png": "24e07e02dd601d930b5849ec5b6bed58ce53eb8d17de340bcaa3aef539261fd3",
+    "drawdown_pct_sensitivity.png": "6430b3bccffcc8248cc4178fd41f2efe2372f2a529999bd1dd6c71a10c10ddb1",
+    "equity_official.png": "518b560b1cad82401cc3925c89db26024e82b5b0f8f16b1a7507d79dbf851a93",
+    "equity_sensitivity.png": "a17cc64cd030b66843c0f1fef094b8983e514d4526038bee3512646edb09a692",
+    "Informe_017_B_3_Evaluacion_Historica.pdf": "146f0992e483882f4bd5cc7bfa1ae5182fee276210800422463cd264b95ba3f5",
+    "inventory.json": "e5cee9696b87332c650374fccee027c3c63a46c9357ee9cc3bb55c9286591308",
+    "metricas_financieras.csv": "c362e8dc752943992e3079c75b00ecc325b52ac1914f16e033433b7aac0f171f",
+    "metricas_predictivas.csv": "9565ee8c444564f210493725eff57cbfcd48660d624ed6fe36970c2cdcaba83e",
+    "replay-017b.3-analysis.md": "abddb989b4e7199c1341a9776c52af812ee1e15f07f3b238dd71e605fcbbacef"
+  },
+  "env_example": {
+    "exists": true,
+    "tracked": true,
+    "same_bytes_as_head": true,
+    "sha256": "ef99e4f9c13f95d8570f408c6fd599b287346789369bb388a5cdc7440a9ff0b5",
+    "secrets_empty": true,
+    "omitted_from_017b2_review_zip": true
+  },
+  "versions": {
+    "pytest": "9.2.0",
+    "ruff": "0.17.6",
+    "pip": "25.0.1",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "scikit-learn": "1.6.1",
+    "SQLAlchemy": "2.0.58",
+    "httpx": "0.29.0",
+    "fastapi": "0.165.0",
+    "pydantic": "2.14.4"
+  },
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]"
+}

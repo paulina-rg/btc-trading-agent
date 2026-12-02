@@ -1,0 +1,117 @@
+{
+  "stage": "018.B",
+  "status": "EXECUTED_PENDING_INDEPENDENT_AUDIT",
+  "external_018a_approval": "Communicated by responsible in Prompt 018.B; no blocking defects or corrective stage. 835 members, six new integral tests, existing 1280/backend and 47/frontend, nine required scenarios, seven financial runs/22 snapshots reconstructed. Not rerun here.",
+  "run": {
+    "run_id": "090dcefc-26e1-4697-a448-a7f4d96bba02",
+    "session_id": "16f8f862-b41a-4a99-a051-0460641d24f7",
+    "portfolio_id": "a111f559-46b3-4f8f-9e52-44f30a3a44e4",
+    "symbol": "BTCUSDT",
+    "mode": "LIVE_PAPER",
+    "candle_date": "2026-12-01",
+    "status": "COMPLETED",
+    "started_at": "2026-12-02T18:27:24.128968Z",
+    "finished_at": "2026-12-02T18:28:09.287034Z",
+    "simulated_at": null,
+    "total_ms": null,
+    "decision_id": "5db967dd-6272-4dfb-9d47-18ea807531a4"
+  },
+  "prediction": {
+    "prediction_id": "8b0e2989-fe9e-462f-9016-e4219bceb35b",
+    "symbol": "BTCUSDT",
+    "observed_candle_date": "2026-12-01",
+    "target_date": "2026-12-02",
+    "predicted_return": 0.00022074413330604634,
+    "model_version": "lstm-v1",
+    "generated_at": "2026-12-02T18:27:24.145969Z",
+    "inference_ms": 6,
+    "seed_predictions": {
+      "seed_101": -0.0005598728312179446,
+      "seed_202": 0.0004780195886269212,
+      "seed_303": 0.0007440856425091624
+    }
+  },
+  "proposal": {
+    "action": "HOLD_CASH",
+    "symbol": "BTCUSDT",
+    "candle_date": "2026-12-01",
+    "reason": "En la vela 2026-12-01, el pronóstico es 0.022074413330604634% y el cierre es inferior a la SMA20. Sin BTC, prefiero permanecer sin exposición ante la incertidumbre. La referencia indica HOLD_CASH; mi propuesta coincide con ella."
+  },
+  "tool_calls": [
+    {
+      "id": "UCSanW42DyPwkd7q8V1ufgM22JBI3GNL",
+      "function": {
+        "index": 0,
+        "name": "get_market_snapshot",
+        "arguments": {}
+      }
+    },
+    {
+      "id": "OhFwffLxezlEHSlvmVBLIvhvDeaiKYfu",
+      "function": {
+        "index": 1,
+        "name": "get_portfolio_state",
+        "arguments": {}
+      }
+    },
+    {
+      "id": "Wf47yZZLLAlnsRdyJNboRuXOUKFhTN8m",
+      "function": {
+        "index": 2,
+        "name": "get_reference_signal",
+        "arguments": {}
+      }
+    }
+  ],
+  "runtime_models": [
+    {
+      "name": "qwen3:4b-instruct-2507-q4_K_M",
+      "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "context_length": 2048,
+      "size_vram": 0
+    },
+    {
+      "name": "qwen3:4b-instruct-2507-q4_K_M",
+      "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "context_length": 2048,
+      "size_vram": 0
+    }
+  ],
+  "ram_min_during_inference_bytes": 3990564864,
+  "inference_samples": 51,
+  "llm_seconds": 43.061999999918044,
+  "chat_requests": 2,
+  "risk": "NOT_APPLICABLE",
+  "result": "NO_ORDER",
+  "reconciled": {
+    "ok": true,
+    "errors": [],
+    "cash": "50000",
+    "quantity_btc": "0",
+    "realized_pnl": "0"
+  },
+  "candidate_valid_cycles": [
+    "b3b5b980-7c9c-4500-a472-27d8cf422dc5",
+    "090dcefc-26e1-4697-a448-a7f4d96bba02"
+  ],
+  "anomalies": [
+    {
+      "attempt": "real-check-20261202T182545.json",
+      "result": "Sandbox connectivity; original client three bounded attempts; no server, inference or new cycle."
+    },
+    {
+      "attempt": "real-check-20261202T182608.json",
+      "result": "Harness incorrectly reported prior completed run as current and stopped before new run/prediction/inference. Preserved verbatim; this cycle field is historical and must NOT be counted as a new cycle. Exact eligible-date filter corrected only in harness."
+    },
+    {
+      "check": "offline Ollama manifest comparison",
+      "result": "Initial assertion compared tag wrapper file hash to API digest; wrong comparison corrected in harness preparation only. Original manifest layer verified and unchanged frozen API identity checks passed; no identity bypass."
+    },
+    {
+      "check": "final preservation export",
+      "result": "Initial comparison included portfolio updated_at and failed as timestamp advanced legitimately. Final check compares all other portfolio fields; raw records retained. No financial discrepancy."
+    }
+  ],
+  "browser": "Three authenticated operational views on same backend after STOP; no controlled suite repeated.",
+  "scope": "No functional changes, installs, TE, training, Git writes, real orders or 018.C."
+}

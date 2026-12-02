@@ -1,5 +1,15 @@
 # Seguridad local — Prompt 012
 
+## 018.A — controles revalidados en composición aislada
+
+Sesiones/cookie/CSRF/Origin/Host/gateway y contratos negativos se reejecutan con
+transportes controlados; navegador real comprueba respuestas tardías, red,
+logout pendiente y revocación entre pestañas. STOP durante preparación, mercado,
+inferencia y transición financiera se valida sin cartera privada, secretos
+frontend ni servicios externos. [Resultados y límites](validation-018a-review.md).
+No hay cambios productivos ni ampliación del perímetro. 018.A no aprobada;
+demostración/operación auténticas y etapas posteriores requieren autorización.
+
 ## Consolidación 016.2 — Seguridad del dashboard aprobada
 
 ADR-018 aprobada externamente solo para Live Paper virtual. Se conservan cookie HttpOnly/

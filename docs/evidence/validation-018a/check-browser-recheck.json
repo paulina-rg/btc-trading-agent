@@ -1,0 +1,12 @@
+{
+  "command": [
+    "node",
+    "scripts/validation-018a-browser.mjs"
+  ],
+  "cwd": "D:\\GitHub\\btc-trading-agent",
+  "started_at": "2026-12-02T18:06:01.073963+00:00",
+  "seconds": 10.47301570000127,
+  "returncode": 1,
+  "stdout": "Controlled backend and Vite ready\nChrome debugging endpoint ready\nChrome protocol connected\nBrowser verification failed: CDP_TIMEOUT:Page.enable\n{\"verified\":false,\"checks\":0,\"screenshots\":0,\"services_stopped\":true}\n",
+  "stderr": ""
+}

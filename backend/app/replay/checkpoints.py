@@ -76,6 +76,10 @@ class Store:
             source_identity=source_identity(),
         )
         manifest["manifest_fingerprint"] = fingerprint(manifest)
+        return store.initialize(manifest)
+
+    def initialize(self, manifest):
+        store = self
         store.manifest_path.write_text(canonical(manifest) + "\n", encoding="utf-8")
         with sqlite3.connect(store.path) as con:
             con.executescript(f"""
@@ -126,6 +130,14 @@ class Store:
                     )
             con.execute("INSERT INTO identity VALUES(1,?)", (canonical(manifest),))
         return store
+
+    def source_identity(self):
+        return source_identity()
+
+    def authorized_rows(self):
+        from app.replay.commit import authorized_rows
+
+        return authorized_rows(self.manifest()["fixture"])
 
     def manifest(self, force=False):
         if self.path.is_symlink() or self.manifest_path.is_symlink():
@@ -288,7 +300,7 @@ class Store:
         return dict(row) | {"state": self.hydrate(con, strict_json(row["payload"]))}
 
     def iter_events(self, con, hydrate=False):
-        if self.manifest(force=True)["source_identity"] != source_identity():
+        if self.manifest(force=True)["source_identity"] != self.source_identity():
             raise ValueError("Experiment sources or dependency versions changed")
         if (
             con.execute("PRAGMA integrity_check").fetchone()[0] != "ok"

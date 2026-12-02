@@ -1,0 +1,16 @@
+{
+  "command": [
+    "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+    "-m",
+    "ruff",
+    "check",
+    "backend",
+    "scripts"
+  ],
+  "cwd": "D:\\GitHub\\btc-trading-agent",
+  "started_at": "2026-12-02T18:15:39.479744+00:00",
+  "seconds": 0.14091579988598824,
+  "returncode": 1,
+  "stdout": "FURB157 [*] Verbose expression in `Decimal` constructor\n  --> scripts\\summarize-validation-018a.py:18:29\n   |\n16 |         doc = json.loads(path.read_text(\"utf-8\"))\n17 |         wallet = doc[\"portfolio\"][\"portfolio\"]\n18 |         cash, btc = Decimal(\"50000\"), Decimal(\"0\")\n   |                             ^^^^^^^\n19 |         receipts = doc[\"tables\"].get(\"broker_receipts\", [])\n20 |         executions = []\n   |\nhelp: Replace with `50000`\n   |\n17 |         wallet = doc[\"portfolio\"][\"portfolio\"]\n   -         cash, btc = Decimal(\"50000\"), Decimal(\"0\")\n18 +         cash, btc = Decimal(50000), Decimal(\"0\")\n19 |         receipts = doc[\"tables\"].get(\"broker_receipts\", [])\n   |\n\nFURB157 [*] Verbose expression in `Decimal` constructor\n  --> scripts\\summarize-validation-018a.py:18:47\n   |\n16 |         doc = json.loads(path.read_text(\"utf-8\"))\n17 |         wallet = doc[\"portfolio\"][\"portfolio\"]\n18 |         cash, btc = Decimal(\"50000\"), Decimal(\"0\")\n   |                                               ^^^\n19 |         receipts = doc[\"tables\"].get(\"broker_receipts\", [])\n20 |         executions = []\n   |\nhelp: Replace with `0`\n   |\n17 |         wallet = doc[\"portfolio\"][\"portfolio\"]\n   -         cash, btc = Decimal(\"50000\"), Decimal(\"0\")\n18 +         cash, btc = Decimal(\"50000\"), Decimal(0)\n19 |         receipts = doc[\"tables\"].get(\"broker_receipts\", [])\n   |\n\nFURB157 [*] Verbose expression in `Decimal` constructor\n  --> scripts\\summarize-validation-018a.py:50:73\n   |\n48 |                 assert Decimal(protection[\"stop_price\"]) == entry * Decimal(\"0.96\")\n49 |                 assert Decimal(protection[\"target_price\"]) == entry * Decimal(\"1.08\")\n50 |                 assert Decimal(protection[\"estimated_loss\"]) <= Decimal(\"500\")\n   |                                                                         ^^^^^\n51 |                 opening = next(\n52 |                     r for r in receipts if r[\"request_id\"] == position[\"opening_id\"]\n   |\nhelp: Replace with `500`\n   |\n49 |                 assert Decimal(protection[\"target_price\"]) == entry * Decimal(\"1.08\")\n   -                 assert Decimal(protection[\"estimated_loss\"]) <= Decimal(\"500\")\n50 +                 assert Decimal(protection[\"estimated_loss\"]) <= Decimal(500)\n51 |                 opening = next(\n   |\n\nFound 3 errors.\n[*] 3 fixable with `--fix`.\n",
+  "stderr": ""
+}

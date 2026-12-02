@@ -1,0 +1,89 @@
+{
+  "experiment_id": "f6edf46d-4596-5a33-a0a0-69aa2e690f00",
+  "review_identity": "70aa7977d8048ca9b311ea78be6960064183117ee8bdb84630d510fea7bb7308",
+  "manifest_fingerprint": "d57ec07398911c2e34c04f8bc3ed4ff11c35e3a896e56911621b3eb497c74c4c",
+  "dataset_fingerprint": "767a1d8d57ede648f731fa56befd8a666dbe04af5e1c2b0ec1f7e5d164bd6bb6",
+  "authentic_config_fingerprint": "32f46a02231925135c705761b1a4b6e07e8bdd19aae59ce5aa4f58027bc153cd",
+  "linear": {
+    "coefficients": [
+      0.03698968092236272,
+      0.01719840324610713,
+      0.016571840767609272,
+      0.009194888332944828,
+      0.0019068298115095925,
+      0.0032459111086840515,
+      -0.018787362402241083,
+      0.02446753028120751,
+      -0.0030961728284944847,
+      -0.0012571401726935866,
+      0.01883290691896488,
+      0.0355729178220596,
+      -0.0017848798976943258,
+      -0.04130710647185048,
+      0.011702976068807042,
+      0.03613648099054469,
+      0.019423359465663016,
+      0.01350215915348996,
+      0.045601493759272,
+      -0.08356821622044952
+    ],
+    "dataset_hashes": {
+      "Avance_1_Capitulo_7_BTCUSDT_MEXC.ipynb": "1203764036d6939405f54ec979c5ab7eae7b5a9adfcba1e262169a0047e54c22",
+      "BTCUSDT_daily_processed.csv": "ed5134fcf640fe24ac90993b82acdf96cd704f14d658b63383825e27d1c9fa7d",
+      "BTCUSDT_daily_processed_extended.csv": "1525d16639e91cc5fae79e9ba3f0d38268679e3faa7bd0088f4844690323751d",
+      "ejemplos_y_particiones.csv": "105b219b2532f2a5b5dcbd12973fb6fe07ef370ca531e606b3ec842cfcb9bb79"
+    },
+    "examples": 2265,
+    "fingerprint": "c740543bb49f6dce5d452b5607e68518d4c0b97f2f9f4879bbacc985dc95aca8",
+    "input": "20 simple returns chronological; no scaling",
+    "intercept": 0.0013988054786120484,
+    "model": "LinearRegression()",
+    "partition": "TR",
+    "training_hash": "fa0980a729464ca2e771ad020706a9a2f33f3116b6a162742bf99d7adb9a0db2",
+    "versions": {
+      "numpy": "2.3.5",
+      "scikit-learn": "1.6.1",
+      "scipy": "1.18.1"
+    }
+  },
+  "linear_fingerprint": "c740543bb49f6dce5d452b5607e68518d4c0b97f2f9f4879bbacc985dc95aca8",
+  "data_evidence": {
+    "exact_partition_table": true,
+    "extended_rows": 3311,
+    "hashes": {
+      "Avance_1_Capitulo_7_BTCUSDT_MEXC.ipynb": "1203764036d6939405f54ec979c5ab7eae7b5a9adfcba1e262169a0047e54c22",
+      "BTCUSDT_daily_processed.csv": "ed5134fcf640fe24ac90993b82acdf96cd704f14d658b63383825e27d1c9fa7d",
+      "BTCUSDT_daily_processed_extended.csv": "1525d16639e91cc5fae79e9ba3f0d38268679e3faa7bd0088f4844690323751d",
+      "ejemplos_y_particiones.csv": "105b219b2532f2a5b5dcbd12973fb6fe07ef370ca531e606b3ec842cfcb9bb79"
+    },
+    "indicators_checked": 3242,
+    "original_rows": 3299,
+    "partitions": {
+      "TE_RESERVED": 486,
+      "TR": 2265,
+      "VA": 485
+    },
+    "prices_timestamps_segments_equal": true,
+    "provenance": "VERIFIED_ACADEMIC_INPUTS_NO_TE_EVALUATION",
+    "qwen_proposals": 0,
+    "replay_close_conventions": {
+      "exclusive": 507
+    },
+    "replay_observations": "original CSV; extended file is provenance comparison only",
+    "te_predictions": 0,
+    "tr_segments": {
+      "1": 281,
+      "2": 188,
+      "3": 1796
+    },
+    "volume_differences": {
+      "quote_volume": 26,
+      "volume": 5
+    },
+    "volume_maximum_difference": {
+      "quote_volume": "2E-7",
+      "volume": "4E-12"
+    }
+  },
+  "source_identity_fingerprint": "1c82f7710b9e5bf6b555e7fad98808a4a0208592cffae95d0b0d6f325cf9a6c8"
+}

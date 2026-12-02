@@ -1,0 +1,19 @@
+{
+  "kind": "CONTROLLED/SYNTHETIC_TEST",
+  "browser": "installed Chrome headless / native CDP",
+  "screenshots": [],
+  "checks": [
+    {
+      "name": "login-and-real-controlled-dashboard",
+      "passed": true
+    },
+    {
+      "name": "real-frontend-STOP-during-market",
+      "passed": true
+    }
+  ],
+  "external_requests": [],
+  "errors": [],
+  "verified": true,
+  "services_stopped": true
+}

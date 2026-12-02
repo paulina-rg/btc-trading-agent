@@ -1,0 +1,14 @@
+{
+  "functional_and_historical_members_preserved": true,
+  "baseline_members": 835,
+  "changed_baseline_members": [
+    "docs/decisions.md",
+    "docs/development-status.md",
+    "docs/traceability.md"
+  ],
+  "index_unchanged": true,
+  "head_unchanged": true,
+  "links_missing": [],
+  "git_diff_check": 0,
+  "verification": "Focused evidence/identity/accounting checks only; no repeated suites."
+}

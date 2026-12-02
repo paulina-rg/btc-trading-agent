@@ -1,0 +1,13 @@
+{
+  "command": [
+    "npm.cmd",
+    "run",
+    "lint"
+  ],
+  "cwd": "D:\\GitHub\\btc-trading-agent\\frontend",
+  "started_at": "2026-12-02T18:04:07.079147+00:00",
+  "seconds": 32.53170179994777,
+  "returncode": 0,
+  "stdout": "\n> btcusdt-ai-trading-agent-frontend@0.0.0 lint\n> eslint .\n\n",
+  "stderr": ""
+}

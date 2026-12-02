@@ -1,0 +1,6 @@
+{
+  "at": "2026-12-02T18:16:21.009473+00:00",
+  "available_physical_bytes": 7431593984,
+  "node": "v24.22.1",
+  "memory_measurement_limit": "Actual RAM measured at final verification only; initial baseline recorded disk/processes, not RAM. Fixture 6 GiB readers are synthetic, not host resource measurements."
+}

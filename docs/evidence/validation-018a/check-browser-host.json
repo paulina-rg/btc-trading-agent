@@ -1,0 +1,12 @@
+{
+  "command": [
+    "node",
+    "scripts/validation-018a-browser.mjs"
+  ],
+  "cwd": "D:\\GitHub\\btc-trading-agent",
+  "started_at": "2026-12-02T18:07:08.083769+00:00",
+  "seconds": 20.844452099874616,
+  "returncode": 0,
+  "stdout": "Controlled backend and Vite ready\nChrome debugging endpoint ready\nChrome protocol connected\nBrowser opened local interface\n{\"verified\":true,\"checks\":20,\"screenshots\":11,\"services_stopped\":true}\n",
+  "stderr": ""
+}

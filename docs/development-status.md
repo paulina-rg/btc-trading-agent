@@ -1,5 +1,90 @@
 # Estado de desarrollo
 
+## Consolidación final 018.C/D y 019 — pendiente de auditoría externa
+
+La responsable comunica aprobación independiente de 018.A y 018.B en el prompt
+final y autoriza consolidar 018.C/D y 019. Documentación, guion y entrega final
+preparados sin cambios funcionales, nuevas pruebas, inferencias, servicios ni
+Git de escritura. La demostración de diez minutos ante el profesor y publicación
+por la responsable permanecen pendientes; CI configurado, pendiente ejecución
+remota. No se asigna nota ni aprobación propia. Resolución académica: históricos
+auténticos más demostración Live Paper para veinte ciclos, sin nuevos veinte
+prospectivos. F01 cerrado y 017.C-R01 resuelto; límites preservados.
+[Índice único](final-delivery.md), [matriz final](final-compliance.md) y
+[nota nueva de preservación 018.B](final-consolidation-note.md).
+Las entradas siguientes conservan antecedentes históricos y sus estados de etapa.
+
+## 018.B — ejecutada, pendiente de auditoría independiente
+
+Prompt 018.B comunica aprobación independiente de 018.A sin bloqueantes ni etapa
+correctiva. Se reutiliza su evidencia y se ejecuta un ?nico ciclo nuevo auténtico:
+`090dcefc-26e1-4697-a448-a7f4d96bba02`, vela 2026-12-01, COMPLETED /
+HOLD_CASH / NO_ORDER. Cartera 50000 USDT/0 BTC, reconciliada; STOPPED y servicios
+propios cerrados. Dos ciclos Live Paper únicos. La responsable comunica que el
+profesor autorizó acreditar los veinte ciclos mediante evaluación histórica
+auténtica complementada con demostración Live Paper; no se requieren veinte
+ciclos prospectivos adicionales. Evidencias históricas y operativas separadas,
+sin nota definitiva. Incidencias de entorno/harness preservadas; sin cambios funcionales,
+nuevas suites, TE, instalaciones o Git de escritura. 018.B no aprobada; no 018.C.
+[Informe y evidencia](validation-018b-review.md). Estados siguientes: antecedentes.
+
+## 018.A — ejecutada, pendiente de auditoría independiente
+
+La responsable comunica en Prompt 018.A la aprobación técnica independiente de
+017.C y el cierre técnico de 017, sin calificación académica. Sus verificaciones
+comunicadas se distinguen de la nueva comprobación local de identidad de 1504
+miembros/hashes y fuentes actuales. Solo se autoriza 018.A.
+
+Validación integral controlada: modelos/políticas/código funcional conservados;
+1280 pruebas existentes con resultado final satisfactorio, seis escenarios
+financieros reconstruibles, 47 pruebas frontend, navegador real y STOP por fases.
+Fallos iniciales del harness/entorno y repeticiones focalizadas preservados.
+Un ciclo Live Paper previo es candidato técnico; cero nuevos, veinte pendientes.
+No se declara aprobada 018.A ni se inicia 018.B/C/D o 019. [Informe, evidencias,
+limitaciones y entrega](validation-018a-review.md). Las entradas anteriores son
+antecedentes y no sustituyen este estado vigente.
+
+## 017.C — implementada, pendiente de auditoría independiente
+
+Alcance autorizado: consolidación de 017.B.3, corrección de una línea en
+`paired`, diez regresiones y conservación de la ejecución 017.B.1.3. Aprobaciones
+previas de 017.A/017.B.1/017.B.2/017.B.3 comunicadas por la responsable en Prompt
+017.C; no son comprobaciones nuevas de Codex. Resolución específica 017.C-R01:
+PDF canónico desde el ZIP verificado; PDF externo discrepante preservado.
+
+Experimento `9cd7309c-74a5-5df5-baf9-ba4cc5e0d307`, COMPLETED_AUTHENTIC,
+48600 checkpoints, 4860 días-portafolio. La copia histórica completa conserva
+los 280 archivos protegidos; código corregido rechazado como código histórico.
+No hubo nuevas inferencias, TE, entrenamiento, cambio financiero ni Git de escritura.
+Resultados, pruebas, hashes y limitaciones en el [informe](replay-017c-review.md).
+No se declara aprobada 017.C. 018 pendiente; sin calificación definitiva.
+Los estados anteriores se conservan como antecedentes.
+
+
+## 017.B.1.1 — pausa cooperativa y nueva admisión de carga
+
+Preparación académica 017.B.1 considerada adecuada por la revisión independiente
+comunicada por la responsable; coeficientes oficiales Windows conservados.
+Corregidos exclusivamente pausa cooperativa del runner auténtico, recuperación
+manual con prueba de ningún chat enviado y tres muestras nuevas al perder la
+residencia. Nueva preparación versionada; la anterior y sus evidencias se
+conservan. Verificación enfocada: 44 normales y 251 bajo -O, sin backend completo
+ni build frontend. No hay consultas Ollama/MEXC, preflight Qwen auténtico, TE,
+autorizaciones reales ni operaciones Git de escritura.
+[Revisión](replay-017b.1.1-review.md) y [guía](replay-execution-guide.md).
+
+## 017.B.1 — preparación autorizada; ejecución TE bloqueada
+
+La responsable autoriza composición auténtica, procedencia, reproducción de
+particiones, ajuste lineal exclusivamente TR y pruebas controladas. Se preparan
+runner PowerShell y activación posterior por identidad exacta, sin generar la
+autorización. Hashes originales verificados; tabla completa TR/VA/TE reproducida.
+Las diferencias pequeñas de volúmenes entre CSV, convenciones Paper, residencia
+y política sin reintentos se someten a revisión expresa. No se ejecutan TE,
+inferencias Ollama nuevas, 017.B.2/017.C ni operaciones Git de escritura.
+[Revisión](replay-017b.1-review.md) y [guía](replay-execution-guide.md).
+Los apartados anteriores se conservan como antecedentes de sus etapas.
+
 ## 017.A.2 — infraestructura sintética aprobada; 017.B pendiente
 
 ADR-019 aprobada externamente para el alcance sintético de 017.A/017.A.1.

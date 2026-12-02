@@ -1,0 +1,126 @@
+{
+  "reference": {
+    "btc-trading-agent-review-017c.zip": "95c482fdf6efbe6be445c706d7deb6a25815a3ee007d20fd78738f925117c038",
+    "btc-trading-agent-review-017c.inventory.json": "710979e5eeec1f9ae58ce813bfdd308214b1b72ce6777ae6a15778aca423e0f9"
+  },
+  "historical_source": "742 members remain in approved external 017.C ZIP under audit/historical-source/, not duplicated in 018.A",
+  "added": [
+    "backend/tests/integration/test_validation_018a.py",
+    "docs/evidence/validation-018a/academic-cycle-inspection.json",
+    "docs/evidence/validation-018a/baseline.json",
+    "docs/evidence/validation-018a/browser-initial-failure.json",
+    "docs/evidence/validation-018a/browser-second-failure.json",
+    "docs/evidence/validation-018a/check-browser-host.json",
+    "docs/evidence/validation-018a/check-browser-recheck.json",
+    "docs/evidence/validation-018a/check-browser.json",
+    "docs/evidence/validation-018a/check-focused.json",
+    "docs/evidence/validation-018a/check-format-final.json",
+    "docs/evidence/validation-018a/check-format-release.json",
+    "docs/evidence/validation-018a/check-format.json",
+    "docs/evidence/validation-018a/check-frontend-build.json",
+    "docs/evidence/validation-018a/check-frontend-lint.json",
+    "docs/evidence/validation-018a/check-frontend-tests.json",
+    "docs/evidence/validation-018a/check-frontend-typecheck.json",
+    "docs/evidence/validation-018a/check-multiday.json",
+    "docs/evidence/validation-018a/check-new-final.json",
+    "docs/evidence/validation-018a/check-new-integration.json",
+    "docs/evidence/validation-018a/check-pip.json",
+    "docs/evidence/validation-018a/check-rejection-recheck.json",
+    "docs/evidence/validation-018a/check-ruff-final-recheck.json",
+    "docs/evidence/validation-018a/check-ruff-final.json",
+    "docs/evidence/validation-018a/check-ruff-release.json",
+    "docs/evidence/validation-018a/check-ruff.json",
+    "docs/evidence/validation-018a/check-stop-finance.json",
+    "docs/evidence/validation-018a/check-stop-inference-recheck.json",
+    "docs/evidence/validation-018a/check-stop-inference.json",
+    "docs/evidence/validation-018a/check-stop-market.json",
+    "docs/evidence/validation-018a/check-subprocess-recheck.json",
+    "docs/evidence/validation-018a/coverage-plan.md",
+    "docs/evidence/validation-018a/environment-final.json",
+    "docs/evidence/validation-018a/final-controls.json",
+    "docs/evidence/validation-018a/focused.xml",
+    "docs/evidence/validation-018a/package-differences.json",
+    "docs/evidence/validation-018a/preservation-after.json",
+    "docs/evidence/validation-018a/scenario-buy.json",
+    "docs/evidence/validation-018a/scenario-hold.json",
+    "docs/evidence/validation-018a/scenario-rejection.json",
+    "docs/evidence/validation-018a/scenario-sell.json",
+    "docs/evidence/validation-018a/scenario-sl.json",
+    "docs/evidence/validation-018a/scenario-tp.json",
+    "docs/evidence/validation-018a/static-inspection.json",
+    "docs/evidence/validation-018a/stop-finance-browser.json",
+    "docs/evidence/validation-018a/stop-finance-chain.json",
+    "docs/evidence/validation-018a/stop-inference-browser.json",
+    "docs/evidence/validation-018a/stop-inference-chain.json",
+    "docs/evidence/validation-018a/stop-inference-initial-failure.json",
+    "docs/evidence/validation-018a/stop-inference-initial-outcome.json",
+    "docs/evidence/validation-018a/stop-market-browser.json",
+    "docs/evidence/validation-018a/stop-market-chain.json",
+    "docs/evidence/validation-018a/subprocess-recheck.xml",
+    "docs/evidence/validation-018a/summary.json",
+    "docs/evidence/validation-018a/validation-018a-a-preparacion.png",
+    "docs/evidence/validation-018a/validation-018a-b-stop-desconocido.png",
+    "docs/evidence/validation-018a/validation-018a-browser.json",
+    "docs/evidence/validation-018a/validation-018a-c-start-tardio.png",
+    "docs/evidence/validation-018a/validation-018a-d-dashboard-desactualizado.png",
+    "docs/evidence/validation-018a/validation-018a-e-stop-confirmado.png",
+    "docs/evidence/validation-018a/validation-018a-f-incertidumbre-otra-vista.png",
+    "docs/evidence/validation-018a/validation-018a-f-preparacion-otra-vista.png",
+    "docs/evidence/validation-018a/validation-018a-resumen-desktop.png",
+    "docs/evidence/validation-018a/validation-018a-resumen-laptop.png",
+    "docs/evidence/validation-018a/validation-018a-resumen-mobile.png",
+    "docs/evidence/validation-018a/validation-018a-resumen-tablet.png",
+    "docs/validation-018a-review.md",
+    "scripts/inspect-validation-018a.py",
+    "scripts/package-validation-018a.py",
+    "scripts/summarize-validation-018a.py",
+    "scripts/validation-018a-browser.mjs",
+    "scripts/validation-018a-stop-browser.mjs",
+    "scripts/validation-018a-stop-server.py",
+    "scripts/validation-018a.py"
+  ],
+  "removed": [],
+  "modified": [
+    {
+      "path": "README.md",
+      "before_sha256": "8d41b72a48b7d8410e41d0d069a879ef56ec11e51c023d92ecd3729237c33443",
+      "after_sha256": "ced91ef53a047a421b17fd09ab6625ce61fcc16fd8fb5e4b4e012baff157b6e8"
+    },
+    {
+      "path": "docs/academic-rubric.md",
+      "before_sha256": "4e60642673deef227ce313d6f05dda70d6bad8db93b2046bf30c9ec23dc15a67",
+      "after_sha256": "ace8815f4f06ec2e3252a7a6d8a453ad836f2ebec60ca10e093299612c153561"
+    },
+    {
+      "path": "docs/decisions.md",
+      "before_sha256": "2c083d042697b8af937eeea06c5a951bad766d61839b0fbd231b03b2419afe43",
+      "after_sha256": "b768d02f5c50aa310375fad08e07d733185c0a012400e6ba1d51afd75bae7636"
+    },
+    {
+      "path": "docs/development-status.md",
+      "before_sha256": "42d4182212035a7dede009b999417f7f433977aca64bb62a0bdf57ff01747a27",
+      "after_sha256": "2bebf3a429d1baf1eb842d827a9929ed36881d6d84526d5b1643e99e4d7e83f7"
+    },
+    {
+      "path": "docs/evaluation-protocol.md",
+      "before_sha256": "705503f86cf4a70097c54a5bd0ee18f3f9da1f5775a0039c0ff13c1c002b24fd",
+      "after_sha256": "5187dd95e07c8db36ce7f97abe5d2e413492ccbbeb5204a5afeb6b4f3972359e"
+    },
+    {
+      "path": "docs/requirements.md",
+      "before_sha256": "614f625b37d7e4f9b93808a5653acbdb12790130e3d456900ec8bf31b5190caf",
+      "after_sha256": "8d0c20f9c5517994922e087932f8a47949b163317231fefd7246b4a922919dfe"
+    },
+    {
+      "path": "docs/security.md",
+      "before_sha256": "df60c6d8b8dae510a5fc50292906503345b1ce9d320af0f5e6eeb41c8eacabe6",
+      "after_sha256": "c3530bfbbd439966a6862868792cb5b457bac66686c7bf9393df26f748cd5bc6"
+    },
+    {
+      "path": "docs/traceability.md",
+      "before_sha256": "f362fc84b5e6562b44b4336691372c5d1e4b73938d290936aba16f182ae7f818",
+      "after_sha256": "8a1a1b4aa39fd58c6ff164fa4505c34d0afd5df8bc20832ee1c03de452357f6b"
+    }
+  ],
+  "identical": 754
+}

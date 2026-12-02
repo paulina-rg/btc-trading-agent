@@ -61,6 +61,11 @@ class GuardedClient(OllamaClient):
 
 
 class LiveLLM:
+    def new_guard(self):
+        return MemoryGuard(
+            self.resource_reader, entry_bytes=self.config.memory_entry_bytes
+        )
+
     def __init__(self, *, transport=None, resource_reader=resources):
         self.config = LLMConfig.load("qwen3-4b-2048-grounded-v1")
         self.client = GuardedClient(self.config, transport=transport)
@@ -88,10 +93,9 @@ class LiveLLM:
     def propose(self, context):
         if not self.lock.acquire(blocking=False):
             raise AgentError("PROPOSAL_BUSY")
-        guard = MemoryGuard(
-            self.resource_reader, entry_bytes=self.config.memory_entry_bytes
-        )
+        guard = self.new_guard()
         self.events = []
+        self.client.runtime_models = []
         self.client.guard = guard
         self.client.first_chat = True
         try:

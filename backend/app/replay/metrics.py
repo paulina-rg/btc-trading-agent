@@ -13,8 +13,8 @@ def predictive(rows, expected_dates, model, provenance):
     dates = [r[0] for r in rows]
     if dates != sorted(set(dates)) or not set(dates) <= set(expected_dates):
         raise ValueError("Invalid prediction coverage")
-    if provenance != "SYNTHETIC_TEST":
-        raise ValueError("017.A accepts synthetic predictive evaluation only")
+    if provenance not in ("SYNTHETIC_TEST", "AUTHENTIC_HISTORICAL_REPLAY"):
+        raise ValueError("Explicit experimental provenance required")
     with localcontext(ARITHMETIC):
         values = [(bounded_result(a), bounded_result(p)) for _, a, p in rows]
         complete = dates == expected_dates
@@ -94,7 +94,7 @@ def paired(left, right):
             right["metrics"]["observed_return"]
         )
         return {
-            "provenance": "SYNTHETIC_TEST",
+            "provenance": left["provenance"],
             "delta_return": str(delta),
             "delta_return_percentage_points": str(delta * 100),
             "causal_claim": False,

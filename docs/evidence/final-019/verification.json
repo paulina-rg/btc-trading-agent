@@ -1,0 +1,1574 @@
+{
+  "at_utc": "2026-12-02T22:01:39.706157+00:00",
+  "stage": "018.C/D + 019; pending external audit",
+  "approved_package_comparison": {
+    "D:\\AI-Dev\\audits\\018a-20261202\\btc-trading-agent-review-018a.zip": {
+      "sha256": "3d55c72e1dc3a58c7de682ee60eb965f5b4f8022b4010d4e6bc53de96779bef7",
+      "functional_config_artifact_script_members_identical": 360
+    },
+    "D:\\AI-Dev\\audits\\018b-20261202\\btc-trading-agent-review-018b.zip": {
+      "sha256": "636bd373a8d68adc4c37fe8919d66a75d7fa292b3e7a14e72ba95082c31e48f7",
+      "functional_config_artifact_script_members_identical": 3
+    }
+  },
+  "functional_changes": [],
+  "all_preexisting_files_preserved_except_authorized_document_edits": true,
+  "modified_baseline_documents": [
+    {
+      "path": ".env.example",
+      "before_sha256": "ef99e4f9c13f95d8570f408c6fd599b287346789369bb388a5cdc7440a9ff0b5",
+      "after_sha256": "8d37ae44664bad1bb8b54769301eed5e65e64ad653742647855617754f110c31"
+    },
+    {
+      "path": "README.md",
+      "before_sha256": "ced91ef53a047a421b17fd09ab6625ce61fcc16fd8fb5e4b4e012baff157b6e8",
+      "after_sha256": "ba56beb158add3146b5bda8e3b0d9cdca14256ebb6d20f4333dbaa13a146b580"
+    },
+    {
+      "path": "docs/academic-rubric.md",
+      "before_sha256": "d65600776bb7d9b0213cfdb032a2b6f2bedd422493d0a00b42821a99580f1674",
+      "after_sha256": "93bc09c4c5efe5f3a9a658a67538b2ec68f4f0a898540c2a6a6108c6a648e16f"
+    },
+    {
+      "path": "docs/decisions.md",
+      "before_sha256": "418a50b575a9cd63a8113bdd394c6e9db221182a85a11f9daf3f3c6a6151dc9b",
+      "after_sha256": "5ffd0d97f89c9884658c50b0fcf723b3408952a4afc155c025bfe43548493a51"
+    },
+    {
+      "path": "docs/development-status.md",
+      "before_sha256": "af66998838594ee6e98594cc4b55af59c4aeebd52f1e9938effef526dce4e4a8",
+      "after_sha256": "b52f360682ebfbef735be6db1b9dddb9a0563f70f7d1dba90eeffba1260c9a11"
+    },
+    {
+      "path": "docs/evaluation-protocol.md",
+      "before_sha256": "0746897339a21caf9c0ee9a9e73b2a61fdc013c47eab8f88433c825472903160",
+      "after_sha256": "d2cc01dcd73cf5c039a0e22aa8e4ddc3de795635211125de33b355e4be3d8cab"
+    },
+    {
+      "path": "docs/requirements.md",
+      "before_sha256": "8d0c20f9c5517994922e087932f8a47949b163317231fefd7246b4a922919dfe",
+      "after_sha256": "81864d18f7e2de0e00d417c6d55eaacca46c8d5fa0653a8a8a3d6f98405320a0"
+    },
+    {
+      "path": "docs/traceability.md",
+      "before_sha256": "83df9c3ea94d33ee6da488f008ee27f9a4403ed2fa8e0b61c785fbbae09cf64c",
+      "after_sha256": "5997bcce6cbba8d177ce8d883c371420b130129b07d8947d5298afca9b1a6c87"
+    }
+  ],
+  "five_document_018b_correction": [
+    "docs/academic-rubric.md",
+    "docs/decisions.md",
+    "docs/development-status.md",
+    "docs/evaluation-protocol.md",
+    "docs/traceability.md"
+  ],
+  "frozen_artifacts_verified": [
+    {
+      "name": "lstm1_seed_101.pt",
+      "sha256": "faefd4282417f88a6296d62b0986b9c78b7d75213ad1e559d465529661c33d5c"
+    },
+    {
+      "name": "lstm1_seed_202.pt",
+      "sha256": "cfa71c008febf3523b21334f136059bbd0610861bccaf162a040875db1df1363"
+    },
+    {
+      "name": "lstm1_seed_303.pt",
+      "sha256": "3afd98c1701b0965de2056c54809a6bd7af1a8e2c9daf0d55c3a41c7f52fd986"
+    },
+    {
+      "name": "scaler_X_TR.joblib",
+      "sha256": "776822c6ce005d25ea2d62c1e4931a80f3e6cfb542bfa642cd98ddc7e18f220d"
+    },
+    {
+      "name": "scaler_y_TR.joblib",
+      "sha256": "864365c4e8083e1dbd8ed6fdf7a6bae982ddeed2abb1cd7292cee46f595bd5a7"
+    }
+  ],
+  "env_example_empty_secrets": true,
+  "gitignore_checks": [
+    ".env",
+    "data/runtime/agent.sqlite3",
+    "frontend/node_modules/x",
+    ".venv/x"
+  ],
+  "links": [
+    {
+      "document": "README.md",
+      "target": "docs/final-delivery.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/final-architecture.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/final-strategy.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/final-model-report.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/final-demo.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/evidence/validation-018b/validation-018b-resumen.png"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/evidence/dashboard-016-mercado.png"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/evidence/validation-018b/validation-018b-decision.png"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/evidence/validation-018b/validation-018b-finanzas.png"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/evidence/dashboard-016-operaciones.png"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/evidence/dashboard-016-sistema.png"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/final-architecture.md"
+    },
+    {
+      "document": "README.md",
+      "target": "backend/requirements.txt"
+    },
+    {
+      "document": "README.md",
+      "target": "backend/requirements-dev.txt"
+    },
+    {
+      "document": "README.md",
+      "target": "frontend/package.json"
+    },
+    {
+      "document": "README.md",
+      "target": "frontend/package-lock.json"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/evidence/final-019/versions.json"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/model-contract.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/evidence/security-012.1-verification.json"
+    },
+    {
+      "document": "README.md",
+      "target": "config/llm-qwen3-4b-2048-grounded-v1.json"
+    },
+    {
+      "document": "README.md",
+      "target": "config/llm.json"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/final-strategy.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/final-model-report.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/llm-integration.md"
+    },
+    {
+      "document": "README.md",
+      "target": ".env.example"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/agent-live-paper.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/final-demo.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/security.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/final-delivery.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/final-compliance.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/development-status.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/decisions.md"
+    },
+    {
+      "document": "README.md",
+      "target": "docs/evidence/validation-018a/validation-018a-resumen-mobile.png"
+    },
+    {
+      "document": "docs/academic-rubric.md",
+      "target": "docs/final-delivery.md"
+    },
+    {
+      "document": "docs/academic-rubric.md",
+      "target": "docs/final-compliance.md"
+    },
+    {
+      "document": "docs/academic-rubric.md",
+      "target": "docs/final-consolidation-note.md"
+    },
+    {
+      "document": "docs/academic-rubric.md",
+      "target": "docs/validation-018b-review.md"
+    },
+    {
+      "document": "docs/academic-rubric.md",
+      "target": "docs/validation-018a-review.md"
+    },
+    {
+      "document": "docs/academic-rubric.md",
+      "target": "docs/replay-017c-review.md"
+    },
+    {
+      "document": "docs/academic-rubric.md",
+      "target": "docs/experimental-protocol-v1.md"
+    },
+    {
+      "document": "docs/academic-rubric.md",
+      "target": "docs/dashboard-016.2-review.md"
+    },
+    {
+      "document": "docs/academic-rubric.md",
+      "target": "docs/dashboard-016-review.md"
+    },
+    {
+      "document": "docs/academic-rubric.md",
+      "target": "docs/agent-015b.3-review.md"
+    },
+    {
+      "document": "docs/academic-rubric.md",
+      "target": "docs/agent-015b-review.md"
+    },
+    {
+      "document": "docs/academic-rubric.md",
+      "target": "docs/agent-015a.2-review.md"
+    },
+    {
+      "document": "docs/academic-rubric.md",
+      "target": "docs/agent-orchestration.md"
+    },
+    {
+      "document": "docs/academic-rubric.md",
+      "target": "docs/agent-015a-review.md"
+    },
+    {
+      "document": "docs/academic-rubric.md",
+      "target": "docs/paper-014.2-review.md"
+    },
+    {
+      "document": "docs/academic-rubric.md",
+      "target": "docs/paper-broker.md"
+    },
+    {
+      "document": "docs/academic-rubric.md",
+      "target": "docs/paper-014-review.md"
+    },
+    {
+      "document": "docs/academic-rubric.md",
+      "target": "docs/risk-013.2-review.md"
+    },
+    {
+      "document": "docs/academic-rubric.md",
+      "target": "docs/risk-engine.md"
+    },
+    {
+      "document": "docs/academic-rubric.md",
+      "target": "docs/risk-013-review.md"
+    },
+    {
+      "document": "docs/academic-rubric.md",
+      "target": "docs/security-012.2-review.md"
+    },
+    {
+      "document": "docs/academic-rubric.md",
+      "target": "docs/requirements.md"
+    },
+    {
+      "document": "docs/academic-rubric.md",
+      "target": "docs/risk-policy.md"
+    },
+    {
+      "document": "docs/academic-rubric.md",
+      "target": "docs/evaluation-protocol.md"
+    },
+    {
+      "document": "docs/academic-rubric.md",
+      "target": "docs/traceability.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/final-delivery.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/final-compliance.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/final-consolidation-note.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/validation-018b-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/validation-018b-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/validation-018a-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/replay-017c-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/replay-017b.1.1-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/replay-017b.1-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/replay-017a.2-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/experimental-protocol-v1.1.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/experimental-protocol-v1.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/replay.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/replay-017a-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/dashboard-016.2-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/dashboard-016.1-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/dashboard.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/dashboard-016-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/agent-015b.3-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/agent-015b.2-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/agent-015b.1-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/agent-live-paper.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/agent-015b-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/agent-015a.2-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/agent-orchestration.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/agent-015a-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/paper-broker.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/paper-014.2-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/risk-engine.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/risk-013.2-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/security.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/security-012.2-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/llm-011.8-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/academic-rubric.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/llm-011.7-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/llm-011.6-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/llm-011.5-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/llm-011.4-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/llm-011.3-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/llm-011.2-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/llm-011.1-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/llm-integration.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/llm-011-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/forecasting-010-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/forecasting-010-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/forecasting-integration.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/market-009-review.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/market-integration.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/database-design.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/model-contract.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/data-contracts.md"
+    },
+    {
+      "document": "docs/decisions.md",
+      "target": "docs/api-contracts.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/final-delivery.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/final-compliance.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/final-consolidation-note.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/validation-018b-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/validation-018a-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/replay-017c-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/replay-017b.1.1-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/replay-execution-guide.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/replay-017b.1-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/replay-execution-guide.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/replay-017a.2-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/replay-017a.1-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/replay-017a-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/dashboard-016.2-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/dashboard-016.1-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/dashboard-016-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/agent-015b.3-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/agent-015b.2-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/agent-015b.1-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/agent-015b-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/agent-015a.2-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/agent-015a.1-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/agent-orchestration.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/agent-015a-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/paper-014.2-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/paper-014.1-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/paper-broker.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/paper-014-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/risk-013.2-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/risk-013.1-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/risk-013-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/security-012.2-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/security-012.1-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/security-012-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/security.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/academic-rubric.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/llm-011.8-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/llm-011.7-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/llm-011.6-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/llm-011.5-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/llm-011.4-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/llm-011.3-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/llm-011.2-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/llm-011.1-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/llm-integration.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/llm-011-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/forecasting-010-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/forecasting-010-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/forecasting-010-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/market-integration.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/market-009-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/market-009-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/backend-006-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/backend-006-review.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/data-contracts.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/api-contracts.md"
+    },
+    {
+      "document": "docs/development-status.md",
+      "target": "docs/database-design.md"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/final-delivery.md"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/final-compliance.md"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/final-consolidation-note.md"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/validation-018b-review.md"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/validation-018a-review.md"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/evidence/replay-017b.3/metricas_financieras.csv"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/evidence/replay-017b.3/comparison-017b.2-audited.json"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/replay-017c-review.md"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/replay-017b.1-review.md"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/replay-017a.2-review.md"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/experimental-protocol-v1.1.md"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/experimental-protocol-v1.md"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/replay.md"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/dashboard-016.2-review.md"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/dashboard-016-review.md"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/agent-015b.3-review.md"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/agent-015b.2-review.md"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/agent-015b.1-review.md"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/agent-015b-review.md"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/agent-015a.2-review.md"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/agent-orchestration.md"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/agent-015a-review.md"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/paper-014.2-review.md"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/paper-014.1-review.md"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/paper-broker.md"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/paper-014-review.md"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/risk-013.2-review.md"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/risk-013.1-review.md"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/risk-engine.md"
+    },
+    {
+      "document": "docs/evaluation-protocol.md",
+      "target": "docs/academic-rubric.md"
+    },
+    {
+      "document": "docs/final-architecture.md",
+      "target": "docs/agent-orchestration.md"
+    },
+    {
+      "document": "docs/final-architecture.md",
+      "target": "docs/agent-live-paper.md"
+    },
+    {
+      "document": "docs/final-architecture.md",
+      "target": "docs/dashboard.md"
+    },
+    {
+      "document": "docs/final-architecture.md",
+      "target": "docs/replay.md"
+    },
+    {
+      "document": "docs/final-architecture.md",
+      "target": "docs/security.md"
+    },
+    {
+      "document": "docs/final-compliance.md",
+      "target": "docs/validation-018a-review.md"
+    },
+    {
+      "document": "docs/final-compliance.md",
+      "target": "docs/validation-018b-review.md"
+    },
+    {
+      "document": "docs/final-compliance.md",
+      "target": "docs/final-strategy.md"
+    },
+    {
+      "document": "docs/final-compliance.md",
+      "target": "docs/final-model-report.md"
+    },
+    {
+      "document": "docs/final-compliance.md",
+      "target": "docs/security.md"
+    },
+    {
+      "document": "docs/final-compliance.md",
+      "target": "docs/final-demo.md"
+    },
+    {
+      "document": "docs/final-compliance.md",
+      "target": "docs/final-architecture.md"
+    },
+    {
+      "document": "docs/final-compliance.md",
+      "target": "docs/academic-rubric.md"
+    },
+    {
+      "document": "docs/final-compliance.md",
+      "target": "docs/requirements.md"
+    },
+    {
+      "document": "docs/final-compliance.md",
+      "target": "docs/traceability.md"
+    },
+    {
+      "document": "docs/final-consolidation-note.md",
+      "target": "docs/evidence/validation-018b/preservation.json"
+    },
+    {
+      "document": "docs/final-consolidation-note.md",
+      "target": "docs/evidence/final-019/verification.json"
+    },
+    {
+      "document": "docs/final-consolidation-note.md",
+      "target": "docs/final-compliance.md"
+    },
+    {
+      "document": "docs/final-delivery.md",
+      "target": "README.md"
+    },
+    {
+      "document": "docs/final-delivery.md",
+      "target": ".env.example"
+    },
+    {
+      "document": "docs/final-delivery.md",
+      "target": ".github/workflows/ci.yml"
+    },
+    {
+      "document": "docs/final-delivery.md",
+      "target": "docs/final-architecture.md"
+    },
+    {
+      "document": "docs/final-delivery.md",
+      "target": "docs/final-strategy.md"
+    },
+    {
+      "document": "docs/final-delivery.md",
+      "target": "docs/evidence/replay-017b.3/Informe_017_B_3_Evaluacion_Historica.pdf"
+    },
+    {
+      "document": "docs/final-delivery.md",
+      "target": "docs/evidence/replay-017b.3/metricas_financieras.csv"
+    },
+    {
+      "document": "docs/final-delivery.md",
+      "target": "docs/final-model-report.md"
+    },
+    {
+      "document": "docs/final-delivery.md",
+      "target": "docs/model-contract.md"
+    },
+    {
+      "document": "docs/final-delivery.md",
+      "target": "docs/evidence/replay-017b.3/metricas_predictivas.csv"
+    },
+    {
+      "document": "docs/final-delivery.md",
+      "target": "docs/final-demo.md"
+    },
+    {
+      "document": "docs/final-delivery.md",
+      "target": "docs/validation-018b-review.md"
+    },
+    {
+      "document": "docs/final-delivery.md",
+      "target": "docs/final-compliance.md"
+    },
+    {
+      "document": "docs/final-delivery.md",
+      "target": "docs/replay-017c-review.md"
+    },
+    {
+      "document": "docs/final-delivery.md",
+      "target": "docs/validation-018a-review.md"
+    },
+    {
+      "document": "docs/final-delivery.md",
+      "target": "docs/evidence/replay-017b.3/replay-017b.3-analysis.md"
+    },
+    {
+      "document": "docs/final-delivery.md",
+      "target": "docs/validation-018b-review.md"
+    },
+    {
+      "document": "docs/final-delivery.md",
+      "target": "docs/final-compliance.md"
+    },
+    {
+      "document": "docs/final-delivery.md",
+      "target": "docs/final-consolidation-note.md"
+    },
+    {
+      "document": "docs/final-delivery.md",
+      "target": "docs/evidence/final-019/verification.json"
+    },
+    {
+      "document": "docs/final-delivery.md",
+      "target": "docs/evidence/final-019/baseline.json"
+    },
+    {
+      "document": "docs/final-delivery.md",
+      "target": "docs/evidence/final-019/versions.json"
+    },
+    {
+      "document": "docs/final-delivery.md",
+      "target": "docs/evidence/validation-018a/check-frontend-build.json"
+    },
+    {
+      "document": "docs/final-delivery.md",
+      "target": "docs/llm-integration.md"
+    },
+    {
+      "document": "docs/final-delivery.md",
+      "target": "docs/replay-017c-review.md"
+    },
+    {
+      "document": "docs/final-delivery.md",
+      "target": "README.md"
+    },
+    {
+      "document": "docs/final-delivery.md",
+      "target": "docs/final-demo.md"
+    },
+    {
+      "document": "docs/final-demo.md",
+      "target": "README.md"
+    },
+    {
+      "document": "docs/final-demo.md",
+      "target": "docs/validation-018b-review.md"
+    },
+    {
+      "document": "docs/final-demo.md",
+      "target": "docs/evidence/validation-018b/summary.json"
+    },
+    {
+      "document": "docs/final-demo.md",
+      "target": "docs/evidence/validation-018b/final-readonly.json"
+    },
+    {
+      "document": "docs/final-demo.md",
+      "target": "docs/evidence/validation-018b/validation-018b-decision.png"
+    },
+    {
+      "document": "docs/final-demo.md",
+      "target": "docs/evidence/validation-018a/coverage-plan.md"
+    },
+    {
+      "document": "docs/final-demo.md",
+      "target": "docs/validation-018a-review.md"
+    },
+    {
+      "document": "docs/final-model-report.md",
+      "target": "docs/experimental-protocol-v1.md"
+    },
+    {
+      "document": "docs/final-model-report.md",
+      "target": "docs/replay-017b.1-review.md"
+    },
+    {
+      "document": "docs/final-model-report.md",
+      "target": "artifacts/lstm-v1/manifest.json"
+    },
+    {
+      "document": "docs/final-model-report.md",
+      "target": "docs/model-contract.md"
+    },
+    {
+      "document": "docs/final-model-report.md",
+      "target": "docs/forecasting-integration.md"
+    },
+    {
+      "document": "docs/final-model-report.md",
+      "target": "docs/forecasting-010-review.md"
+    },
+    {
+      "document": "docs/final-model-report.md",
+      "target": "docs/evidence/replay-017b.3/metricas_predictivas.csv"
+    },
+    {
+      "document": "docs/final-model-report.md",
+      "target": "docs/final-strategy.md"
+    },
+    {
+      "document": "docs/final-strategy.md",
+      "target": "docs/risk-engine.md"
+    },
+    {
+      "document": "docs/final-strategy.md",
+      "target": "config/risk.json"
+    },
+    {
+      "document": "docs/final-strategy.md",
+      "target": "docs/evidence/replay-017b.3/metricas_financieras.csv"
+    },
+    {
+      "document": "docs/final-strategy.md",
+      "target": "docs/evidence/replay-017b.3/replay-017b.3-analysis.md"
+    },
+    {
+      "document": "docs/final-strategy.md",
+      "target": "docs/evidence/replay-017b.3/Informe_017_B_3_Evaluacion_Historica.pdf"
+    },
+    {
+      "document": "docs/final-strategy.md",
+      "target": "docs/replay-017c-review.md"
+    },
+    {
+      "document": "docs/final-strategy.md",
+      "target": "docs/evidence/replay-017b.3/equity_official.png"
+    },
+    {
+      "document": "docs/final-strategy.md",
+      "target": "docs/evidence/replay-017b.3/equity_sensitivity.png"
+    },
+    {
+      "document": "docs/final-strategy.md",
+      "target": "docs/evidence/replay-017b.3/drawdown_pct_official.png"
+    },
+    {
+      "document": "docs/final-strategy.md",
+      "target": "docs/evidence/replay-017b.3/drawdown_pct_sensitivity.png"
+    },
+    {
+      "document": "docs/final-strategy.md",
+      "target": "docs/final-compliance.md"
+    },
+    {
+      "document": "docs/requirements.md",
+      "target": "docs/final-delivery.md"
+    },
+    {
+      "document": "docs/requirements.md",
+      "target": "docs/final-compliance.md"
+    },
+    {
+      "document": "docs/requirements.md",
+      "target": "docs/final-consolidation-note.md"
+    },
+    {
+      "document": "docs/requirements.md",
+      "target": "docs/validation-018a-review.md"
+    },
+    {
+      "document": "docs/requirements.md",
+      "target": "docs/experimental-protocol-v1.md"
+    },
+    {
+      "document": "docs/requirements.md",
+      "target": "docs/dashboard-016.2-review.md"
+    },
+    {
+      "document": "docs/requirements.md",
+      "target": "docs/dashboard.md"
+    },
+    {
+      "document": "docs/requirements.md",
+      "target": "docs/dashboard-016-review.md"
+    },
+    {
+      "document": "docs/requirements.md",
+      "target": "docs/agent-015b.3-review.md"
+    },
+    {
+      "document": "docs/requirements.md",
+      "target": "docs/agent-015b-review.md"
+    },
+    {
+      "document": "docs/requirements.md",
+      "target": "docs/agent-015a.2-review.md"
+    },
+    {
+      "document": "docs/requirements.md",
+      "target": "docs/agent-orchestration.md"
+    },
+    {
+      "document": "docs/requirements.md",
+      "target": "docs/agent-015a-review.md"
+    },
+    {
+      "document": "docs/requirements.md",
+      "target": "docs/paper-014.2-review.md"
+    },
+    {
+      "document": "docs/requirements.md",
+      "target": "docs/paper-broker.md"
+    },
+    {
+      "document": "docs/requirements.md",
+      "target": "docs/paper-014-review.md"
+    },
+    {
+      "document": "docs/requirements.md",
+      "target": "docs/risk-013.2-review.md"
+    },
+    {
+      "document": "docs/requirements.md",
+      "target": "docs/risk-engine.md"
+    },
+    {
+      "document": "docs/requirements.md",
+      "target": "docs/risk-013-review.md"
+    },
+    {
+      "document": "docs/requirements.md",
+      "target": "docs/security.md"
+    },
+    {
+      "document": "docs/requirements.md",
+      "target": "docs/security-012.2-review.md"
+    },
+    {
+      "document": "docs/requirements.md",
+      "target": "docs/academic-rubric.md"
+    },
+    {
+      "document": "docs/requirements.md",
+      "target": "docs/risk-policy.md"
+    },
+    {
+      "document": "docs/requirements.md",
+      "target": "docs/evaluation-protocol.md"
+    },
+    {
+      "document": "docs/requirements.md",
+      "target": "docs/risk-policy.md"
+    },
+    {
+      "document": "docs/requirements.md",
+      "target": "docs/evaluation-protocol.md"
+    },
+    {
+      "document": "docs/requirements.md",
+      "target": "docs/traceability.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/final-delivery.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/final-compliance.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/final-consolidation-note.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/validation-018b-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/evidence/validation-018b/summary.json"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/evidence/validation-018a/coverage-plan.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/evidence/validation-018a/summary.json"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/validation-018a-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/replay-017c-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/replay-017b.1.1-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/replay-017b.1-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/replay-execution-guide.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/replay-017a.2-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/replay-017a.1-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/replay-017a-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/dashboard-016.2-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/dashboard-016.1-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/dashboard-016-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/agent-015b.3-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/agent-015b.2-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/agent-015b.1-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/agent-015b-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/agent-015a.2-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/agent-015a.1-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/agent-orchestration.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/agent-015a-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/paper-014.2-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/paper-014.1-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/paper-broker.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/paper-014-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/risk-013.2-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/risk-013.1-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/risk-013-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/security-012.2-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/evidence/security-012.2-manual-acceptance.json"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/security-012.1-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/evidence/security-012.1-http.json"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/evidence/security-012.1-verification.json"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/security-012-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/security.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/evidence/security-012-http.json"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/llm-011.8-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/academic-rubric.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/llm-011.7-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/llm-011.6-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/llm-011.5-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/llm-011.4-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/llm-011.3-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/llm-011.2-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/llm-011.1-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/llm-011-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/forecasting-010-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/forecasting-010-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/forecasting-010-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/evidence/forecasting-010-parity.json"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/market-009-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/market-009-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/market-integration.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/market-009-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/database-design.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/database-design.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/development-status.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/backend-006-review.md"
+    },
+    {
+      "document": "docs/traceability.md",
+      "target": "docs/data-contracts.md"
+    }
+  ],
+  "link_scope": "Local file existence including HTML images; remote URLs and anchor fragments not validated",
+  "screenshots_reviewed": "All seven README images visually inspected; authentic and controlled explicitly labelled; no visible credentials/private secrets; no login capture found",
+  "diff_check": {
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "warning: in the working copy of 'backend/app/replay/broker.py', CRLF will be replaced by LF the next time Git touches it\nwarning: in the working copy of 'backend/app/replay/checkpoints.py', CRLF will be replaced by LF the next time Git touches it\nwarning: in the working copy of 'backend/app/replay/export.py', CRLF will be replaced by LF the next time Git touches it\nwarning: in the working copy of 'docs/security.md', CRLF will be replaced by LF the next time Git touches it\n"
+  },
+  "new_python_syntax_ast": [
+    "scripts/consolidate-final-019.py",
+    "scripts/package-final-019.py"
+  ],
+  "workflow_review": "Manual YAML structure and static command/permission checks; no YAML/actionlint installed, no runner execution, no local installs",
+  "ci": "CONFIGURED_PENDING_REMOTE_EXECUTION; reuse 018.A successful local build; Python syntax is not backend functional testing",
+  "head": "30ca85342797df35cf69ab0e1118de0025f4856b",
+  "index_sha256": "5aee7a88a7fab5ec5629b66667f447565ce803fdac4db38f6253750925627b81",
+  "branch": "main",
+  "backup_ref": "2baf983f32506e73fb568d701d967190dbba9085",
+  "status": "M .env.example\n M .gitignore\n M README.md\n M backend/app/agent/live/llm.py\n M backend/app/replay/broker.py\n M backend/app/replay/checkpoints.py\n M backend/app/replay/commit.py\n M backend/app/replay/engine.py\n M backend/app/replay/export.py\n M backend/app/replay/metrics.py\n M backend/app/replay/phases.py\n M docs/academic-rubric.md\n M docs/decisions.md\n M docs/development-status.md\n M docs/evaluation-protocol.md\n M docs/replay.md\n M docs/requirements.md\n M docs/security.md\n M docs/traceability.md\n?? .github/\n?? backend/app/replay/academic.py\n?? backend/app/replay/authentic.py\n?? backend/app/replay/authentic_store.py\n?? backend/app/replay/local_llm.py\n?? backend/app/replay/manual.py\n?? backend/app/replay/pause.py\n?? backend/tests/integration/test_validation_018a.py\n?? backend/tests/unit/test_replay_authentic.py\n?? backend/tests/unit/test_replay_initial_decimal.py\n?? backend/tests/unit/test_replay_pause.py\n?? backend/tests/unit/test_replay_provenance.py\n?? config/evaluation-authentic-v1.json\n?? docs/evidence/final-019/\n?? docs/evidence/replay-017b.1-preparation.json\n?? docs/evidence/replay-017b.1-verification.json\n?? docs/evidence/replay-017b.1.1-baseline.json\n?? docs/evidence/replay-017b.1.1-preparation.json\n?? docs/evidence/replay-017b.1.1-verification.json\n?? docs/evidence/replay-017b.3/\n?? docs/evidence/replay-017c/\n?? docs/evidence/validation-018a/\n?? docs/evidence/validation-018b/\n?? docs/final-architecture.md\n?? docs/final-compliance.md\n?? docs/final-consolidation-note.md\n?? docs/final-delivery.md\n?? docs/final-demo.md\n?? docs/final-model-report.md\n?? docs/final-strategy.md\n?? docs/replay-017b.1-review.md\n?? docs/replay-017b.1.1-review.md\n?? docs/replay-017b.1.2-review.md\n?? docs/replay-017b.1.3-review.md\n?? docs/replay-017c-review.md\n?? docs/replay-execution-guide.md\n?? docs/validation-018a-review.md\n?? docs/validation-018b-review.md\n?? scripts/audit-replay-017c-history.py\n?? scripts/check-replay-017c.py\n?? scripts/consolidate-final-019.py\n?? scripts/consolidate-replay-017c.py\n?? scripts/inspect-validation-018a.py\n?? scripts/package-final-019.py\n?? scripts/package-replay-017b1.py\n?? scripts/package-replay-017b11.py\n?? scripts/package-replay-017c.py\n?? scripts/package-validation-018a.py\n?? scripts/package-validation-018b.py\n?? scripts/real-agent-018b.py\n?? scripts/run-historical-evaluation.cmd\n?? scripts/run-historical-evaluation.ps1\n?? scripts/summarize-validation-018a.py\n?? scripts/validation-018a-browser.mjs\n?? scripts/validation-018a-stop-browser.mjs\n?? scripts/validation-018a-stop-server.py\n?? scripts/validation-018a.py\n?? scripts/validation-018b-browser.mjs\n?? scripts/verify-replay-017b1.py\n?? scripts/verify-replay-017b11.py",
+  "disks_after_verification": {
+    "C:/": {
+      "total": 128849014784,
+      "used": 122524794880,
+      "free": 6324219904
+    },
+    "D:/": {
+      "total": 366390276096,
+      "used": 82584875008,
+      "free": 283805401088
+    }
+  },
+  "not_performed": [
+    "services",
+    "new inference",
+    "MEXC connections",
+    "TE evaluation",
+    "training",
+    "suites",
+    "local build",
+    "dependencies installation",
+    "git writes",
+    "academic demo"
+  ]
+}

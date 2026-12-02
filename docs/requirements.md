@@ -1,5 +1,28 @@
 # Requisitos reportados
 
+## Consolidación final 018.C/D y 019 — pendiente de auditoría externa
+
+La responsable comunica aprobación independiente de 018.A y 018.B en el prompt
+final y autoriza consolidar 018.C/D y 019. Documentación, guion y entrega final
+preparados sin cambios funcionales, nuevas pruebas, inferencias, servicios ni
+Git de escritura. La demostración de diez minutos ante el profesor y publicación
+por la responsable permanecen pendientes; CI configurado, pendiente ejecución
+remota. No se asigna nota ni aprobación propia. Resolución académica: históricos
+auténticos más demostración Live Paper para veinte ciclos, sin nuevos veinte
+prospectivos. F01 cerrado y 017.C-R01 resuelto; límites preservados.
+[Índice único](final-delivery.md), [matriz final](final-compliance.md) y
+[nota nueva de preservación 018.B](final-consolidation-note.md).
+Las entradas siguientes conservan antecedentes históricos y sus estados de etapa.
+
+## 018.A — evidencia controlada; sin aceptación académica definitiva
+
+017.C/017 aprobadas técnicamente según comunicación de la responsable en Prompt
+018.A. RF/RS y CP-01..09 tienen validación controlada por niveles documentada en
+[018.A](validation-018a-review.md), sin cambiar requisitos ni declararlos todos
+cumplidos por conteo de pruebas. Veinte ciclos pendientes: un candidato previo,
+cero nuevos. Matriz provisional ACAD-01..05 sin puntos. 018.A ejecutada y pendiente
+de auditoría independiente; 018.B/C/D y 019 no iniciadas. Antecedentes conservados.
+
 ## 017.A - alcance experimental
 
 RF y criterios academicos de evaluacion se preparan con fixtures, sin declararlos cumplidos por rentabilidad o veinte ciclos. TR conserva 2265 ejemplos mediante segmentacion exacta de 24 horas y exclusiones originales; no se exige continuidad absoluta del calendario TR. [Protocolo aprobado](experimental-protocol-v1.md).

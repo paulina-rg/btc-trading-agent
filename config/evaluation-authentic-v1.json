@@ -1,0 +1,25 @@
+{
+  "composition": "AUTHENTIC_REPLAY_017B1",
+  "protocol": "2fc57248cdad6478f8eae5f3f146341e0178a46fa6a6525432d980f078212b6e",
+  "revision": "301577e9951e43c6be00f15cbac454f739cc174448481fc4f46f56ed9dde8cd4",
+  "observations": "original_academic_csv",
+  "extended_volume_differences_require_approval": true,
+  "market_convention": {
+    "min_quantity": "0.000001",
+    "quantity_step": "0.000001",
+    "min_notional": "1",
+    "max_notional": "4000000",
+    "max_quantity": null,
+    "quantity_precision": 8,
+    "money_precision": 2
+  },
+  "market_evidence": "docs/evidence/agent-015b-market-rules-final.json",
+  "market_scope": "PAPER_CONVENTION_NOT_HISTORICAL_EXCHANGE_METADATA",
+  "residence_policy": "verified_identity_cpu_context_expiry_budget_before_each_chat_v1",
+  "retry_policy": "NO_AUTOMATIC_RETRY; SENT_WITHOUT_RESULT_REQUIRES_DOCUMENTED_RESOLUTION",
+  "entry_ram_bytes": 5100273664,
+  "floor_ram_bytes": 1610612736,
+  "minimum_c_free_bytes": 4294967296,
+  "concurrency": 1,
+  "execution_requires_external_exact_identity_authorization": true
+}

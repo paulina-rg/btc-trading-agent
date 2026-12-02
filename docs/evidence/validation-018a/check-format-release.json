@@ -1,0 +1,17 @@
+{
+  "command": [
+    "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+    "-m",
+    "ruff",
+    "format",
+    "--check",
+    "backend",
+    "scripts"
+  ],
+  "cwd": "D:\\GitHub\\btc-trading-agent",
+  "started_at": "2026-12-02T18:17:04.696116+00:00",
+  "seconds": 0.12085790000855923,
+  "returncode": 0,
+  "stdout": "271 files already formatted\n",
+  "stderr": ""
+}

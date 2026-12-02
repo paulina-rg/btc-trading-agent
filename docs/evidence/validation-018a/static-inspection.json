@@ -1,0 +1,247 @@
+{
+  "versions": {
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "scikit-learn": "1.6.1",
+    "sqlalchemy": "2.0.58",
+    "pytest": "9.2.0",
+    "ruff": "0.17.6",
+    "pip": "25.0.1",
+    "httpx": "0.29.0",
+    "fastapi": "0.165.0",
+    "pydantic": "2.14.4",
+    "joblib": "1.5.3"
+  },
+  "sources": {
+    "backend/app/api/routes/__init__.py": {
+      "sha256": "4e974a6aaf81b0730d31e65941140a98ce492f90b6fd0e1ece99b3f57e062eb1",
+      "routes": []
+    },
+    "backend/app/api/routes/agent.py": {
+      "sha256": "2754f23c26e372ea3423c520ca1317af0e5130098a3ac511ea07fb36448fcadc",
+      "routes": [
+        {
+          "method": "get",
+          "path": "/agent/status"
+        },
+        {
+          "method": "post",
+          "path": "/agent/start"
+        },
+        {
+          "method": "post",
+          "path": "/agent/pause"
+        },
+        {
+          "method": "post",
+          "path": "/agent/stop"
+        },
+        {
+          "method": "get",
+          "path": "/market/snapshot"
+        },
+        {
+          "method": "get",
+          "path": "/portfolio"
+        },
+        {
+          "method": "get",
+          "path": "/decisions"
+        },
+        {
+          "method": "get",
+          "path": "/orders"
+        },
+        {
+          "method": "get",
+          "path": "/equity"
+        },
+        {
+          "method": "get",
+          "path": "/events"
+        },
+        {
+          "method": "post",
+          "path": "/llm/propose"
+        }
+      ]
+    },
+    "backend/app/api/routes/auth.py": {
+      "sha256": "37844cc7239d54faee3017084e0af83bd3b67bc743f31e020152d94d595f6141",
+      "routes": [
+        {
+          "method": "post",
+          "path": "/login"
+        },
+        {
+          "method": "get",
+          "path": "/session"
+        },
+        {
+          "method": "post",
+          "path": "/logout"
+        }
+      ]
+    },
+    "backend/app/api/routes/dashboard.py": {
+      "sha256": "972ba1c5c2c475b87328d3ea15dcca42d61e0e4b4a532b177656df965ab9ab81",
+      "routes": [
+        {
+          "method": "get",
+          "path": "/dashboard"
+        },
+        {
+          "method": "get",
+          "path": "/dashboard/decisions/{decision_id}"
+        },
+        {
+          "method": "get",
+          "path": "/dashboard/history/{resource}"
+        }
+      ]
+    },
+    "backend/app/api/routes/diagnostic.py": {
+      "sha256": "6801de3672b626f25fedabc5a6c503327a67e4c66a172d1daff7e8213f1112b4",
+      "routes": [
+        {
+          "method": "post",
+          "path": "/propose"
+        }
+      ]
+    },
+    "backend/app/api/routes/health.py": {
+      "sha256": "3a0289aae8eae0591885dc0914d926a7cd3dd4353283b38a11803e2166d03b68",
+      "routes": [
+        {
+          "method": "get",
+          "path": "/health"
+        }
+      ]
+    },
+    "backend/app/market/__init__.py": {
+      "sha256": "05f7328556fbd942e4153ff8f16c740ac0f06d6750925dfab8b9aad460e1c776",
+      "routes": []
+    },
+    "backend/app/market/client.py": {
+      "sha256": "c97666d6660020669066067f55bf8f85f0c0211caa2d77f709a632bf3de3e25b",
+      "routes": []
+    },
+    "backend/app/market/config.py": {
+      "sha256": "06ca1fe914d2d7663e19425d14f2c632dcf3853ac0f8ac8282db01bc0ca9f79f",
+      "routes": []
+    },
+    "backend/app/market/diagnostics.py": {
+      "sha256": "d2c7032923572d083e0861a3d873f3cf6016ab2ff9de7125e7efe4292909e609",
+      "routes": []
+    },
+    "backend/app/market/errors.py": {
+      "sha256": "ab8b9b8e4cff3321ecd126a5eb77379f655493a75c98606ba377b266c10eca34",
+      "routes": []
+    },
+    "backend/app/market/indicators.py": {
+      "sha256": "53828d60a3dab97479e52f4e7f586b6b2f4079e8ff9412d9eedc6cff4e75063c",
+      "routes": []
+    },
+    "backend/app/market/normalization.py": {
+      "sha256": "5cd973454d70a3b26d84cbb7b382e56cafad318dbbd37ccb7992e42c2362abe1",
+      "routes": []
+    },
+    "backend/app/market/receipt.py": {
+      "sha256": "53fcc21edb797109ac450f0536706687858223d9969600432716ade3002e51e1",
+      "routes": []
+    },
+    "backend/app/market/service.py": {
+      "sha256": "325c27b225e3c2ba9031d685c04dfeaf50828e0914d6b6eacf0fe72581496c5c",
+      "routes": []
+    },
+    "backend/app/market/timing.py": {
+      "sha256": "07f9efb782341b037ea0f0fbb1fdedcdc574d1f0894798b2b7d0af7290778784",
+      "routes": []
+    },
+    "backend/app/market/types.py": {
+      "sha256": "2a01696547c06f6f7510a991b957c009e8a19fc255896af44240d981c197f714",
+      "routes": []
+    },
+    "backend/app/llm/__init__.py": {
+      "sha256": "d9b6b4fe6a6248e111f0d2ae52e4f1a971ec78753724dfe7f2df55fbd109db9c",
+      "routes": []
+    },
+    "backend/app/llm/assessment_0116.py": {
+      "sha256": "22750e6af26cc608e65a412d31b1fffd11ad64997c2ebafd8fb474ac00a38f00",
+      "routes": []
+    },
+    "backend/app/llm/assessment_grounded.py": {
+      "sha256": "57982b1c434b1a31a09d83e15224eb75165985c63d964f7bbbd97ae3d7d1cb04",
+      "routes": []
+    },
+    "backend/app/llm/client.py": {
+      "sha256": "b00303cfe2720ed9a8ac88237a39ede5f0e90e5f507377a50b4666aac64815c5",
+      "routes": []
+    },
+    "backend/app/llm/config.py": {
+      "sha256": "e724ec95e349dd40a423396a8aaf937bf40f089cdbdf5b681a138c85129a3cc2",
+      "routes": []
+    },
+    "backend/app/llm/context.py": {
+      "sha256": "d328a4e7e31807d4083e6602f2b11609b18129e2bd06abec4aa3df5d59f8e614",
+      "routes": []
+    },
+    "backend/app/llm/diagnostics.py": {
+      "sha256": "15472fe0c767ef43cf7225b47ea8f52a2eca106499d4452d782e1addfc16fbcc",
+      "routes": []
+    },
+    "backend/app/llm/errors.py": {
+      "sha256": "9fc7aec17c46132e101ccfe355bc289766a4dfd376221bf7f5d63f086a7ed76f",
+      "routes": []
+    },
+    "backend/app/llm/generation.py": {
+      "sha256": "a133dea782278717206d2bfd62b66077962ad4969ebdbdea9227e8c9ae81568c",
+      "routes": []
+    },
+    "backend/app/llm/generation_v5.py": {
+      "sha256": "c9c0f28fbd7671e211187860ec72201ae243c2f5dc929d73dd9e7681916bc0ba",
+      "routes": []
+    },
+    "backend/app/llm/grounded_reasons.py": {
+      "sha256": "ee55e357fa48ef78fd5a52cb548f16d776e9e778b38c4efc605722ca12373ef8",
+      "routes": []
+    },
+    "backend/app/llm/prompts.py": {
+      "sha256": "6313818fb5b8955b22f825d1ba4a4b3e8cff7850c92be862ad13dfb026b4847a",
+      "routes": []
+    },
+    "backend/app/llm/prompts_v5.py": {
+      "sha256": "dc1f2f67dc0d3c2c3d27f0a8985c2d37492166e0741d514f9a2b6247b32aa496",
+      "routes": []
+    },
+    "backend/app/llm/resources.py": {
+      "sha256": "d6e6b03a7b0c836278dbf190ce8c7728ac284dc48c5c0c66565cf46ce224d967",
+      "routes": []
+    },
+    "backend/app/llm/service.py": {
+      "sha256": "cc1d900c15b290cf3327e72da32ec6d58243fdecf04c8df37834db282143c174",
+      "routes": []
+    },
+    "backend/app/llm/tools.py": {
+      "sha256": "7eec8c4fab7b8134e9a81e4295cf4baada07092fa01e5d0c9270e24e9c6b2561",
+      "routes": []
+    },
+    "backend/app/llm/validation.py": {
+      "sha256": "0844a15b977179f312cc90c549111adc51382ac8627cbbcf85afbc42122fb747",
+      "routes": []
+    }
+  },
+  "exchange_allowlist": [
+    "/api/v3/time",
+    "/api/v3/klines",
+    "/api/v3/exchangeInfo",
+    "/api/v3/ticker/price"
+  ],
+  "exchange_http_methods": [
+    "close",
+    "get"
+  ],
+  "review": "MexcClient allows four public GETs only, rejects other paths; no signed order client or real-order route observed. Tools NAMES/execute expose market, portfolio and reference read-only context. Negative authorization/schema/tool contracts are tested separately; static inspection is not a universal security proof.",
+  "browser_fixture": "scripts/dashboard-016-controlled.py, real React/API, existing controlled forecast/LLM, actual risk/broker; not authentic Live Paper",
+  "live_fixture_label_limit": "Raw LiveRuntime contracts retain LIVE_PAPER_015B; scenario envelopes are CONTROLLED/SYNTHETIC_TEST and retain SIMULATED_HTTP. Do not count raw internal labels as authentic execution evidence."
+}

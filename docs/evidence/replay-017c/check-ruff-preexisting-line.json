@@ -1,0 +1,19 @@
+{
+  "command": [
+    "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+    "-m",
+    "ruff",
+    "check",
+    ".",
+    "../scripts/consolidate-replay-017c.py",
+    "../scripts/audit-replay-017c-history.py",
+    "../scripts/check-replay-017c.py",
+    "../scripts/package-replay-017c.py"
+  ],
+  "cwd": "D:\\GitHub\\btc-trading-agent\\backend",
+  "at": "2026-12-02T17:47:18.559098+00:00",
+  "seconds": 0.14451019978150725,
+  "exit_code": 1,
+  "output": "E501 Line too long (92 > 88)\n  --> tests\\unit\\test_replay_initial_decimal.py:41:89\n   |\n39 |     state.update(cash=\"38000.00\", quantity=\"0.200000\")\n40 |     with localcontext(ARITHMETIC):\n41 |         expected = Decimal(state[\"cash\"]) + Decimal(state[\"quantity\"]) * view.snapshot.close\n   |                                                                                         ^^^^\n42 |         assert Decimal(prepare_day(state, view, 2)[\"daily_reference\"]) == expected\n   |\n\nFound 1 error.\n",
+  "temp_on_d": "D:\\GitHub\\btc-trading-agent\\.cache\\replay-017c\\test-temp"
+}

@@ -1,0 +1,94 @@
+{
+  "backend_installed": {
+    "fastapi": "0.165.0",
+    "uvicorn": "0.55.0",
+    "pydantic": "2.14.4",
+    "sqlalchemy": "2.0.58",
+    "alembic": "1.20.1",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.5.3",
+    "pytest": "9.2.0",
+    "ruff": "0.17.6",
+    "httpx": "0.29.0",
+    "pip": "25.0.1",
+    "python": "3.12.10",
+    "sqlite": "3.49.1",
+    "pandas": "not installed in runtime; not declared"
+  },
+  "frontend": {
+    "react": {
+      "locked": "19.3.1",
+      "declared": "^19.3.1",
+      "installed": "19.3.1"
+    },
+    "react-dom": {
+      "locked": "19.3.1",
+      "declared": "^19.3.1",
+      "installed": "19.3.1"
+    },
+    "@eslint/js": {
+      "locked": "10.0.1",
+      "declared": "^10.0.1",
+      "installed": "10.0.1"
+    },
+    "@types/node": {
+      "locked": "26.6.11",
+      "declared": "^26.6.6",
+      "installed": "26.6.11"
+    },
+    "@types/react": {
+      "locked": "19.3.3",
+      "declared": "^19.3.0",
+      "installed": "19.3.3"
+    },
+    "@types/react-dom": {
+      "locked": "19.3.0",
+      "declared": "^19.3.0",
+      "installed": "19.3.0"
+    },
+    "@vitejs/plugin-react": {
+      "locked": "6.3.0",
+      "declared": "^6.3.0",
+      "installed": "6.3.0"
+    },
+    "eslint": {
+      "locked": "10.16.0",
+      "declared": "^10.15.0",
+      "installed": "10.16.0"
+    },
+    "eslint-plugin-react-hooks": {
+      "locked": "7.1.1",
+      "declared": "^7.1.1",
+      "installed": "7.1.1"
+    },
+    "eslint-plugin-react-refresh": {
+      "locked": "0.5.8",
+      "declared": "^0.5.8",
+      "installed": "0.5.8"
+    },
+    "globals": {
+      "locked": "17.14.0",
+      "declared": "^17.14.0",
+      "installed": "17.14.0"
+    },
+    "typescript": {
+      "locked": "6.0.3",
+      "declared": "~6.0.3",
+      "installed": "6.0.3"
+    },
+    "typescript-eslint": {
+      "locked": "8.74.0",
+      "declared": "^8.73.0",
+      "installed": "8.74.0"
+    },
+    "vite": {
+      "locked": "8.4.0",
+      "declared": "^8.4.0",
+      "installed": "8.4.0"
+    }
+  },
+  "historical_environment": "docs/evidence/security-012.1-verification.json",
+  "git_installed": "git version 2.52.0.windows.1"
+}

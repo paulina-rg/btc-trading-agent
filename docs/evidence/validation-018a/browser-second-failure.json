@@ -1,0 +1,11 @@
+{
+  "kind": "CONTROLLED/SYNTHETIC_TEST",
+  "browser": "installed Chrome headless / native CDP",
+  "screenshots": [],
+  "checks": [],
+  "external_requests": [],
+  "errors": [],
+  "verified": false,
+  "failure": "CDP_TIMEOUT:Page.enable",
+  "services_stopped": true
+}

@@ -65,7 +65,11 @@ def prepare_day(previous, view, number):
         daily_locked=False,
         opening_protection=None,
         phase_processing_ms={},
-        daily_reference=str(D(state["cash"]) + D(state["quantity"]) * snapshot.close),
+        daily_reference=str(
+            D(state["cash"])
+            if D(state["quantity"]) == 0
+            else D(state["cash"]) + D(state["quantity"]) * snapshot.close
+        ),
         clock=dict(
             observed_date=snapshot.candle_date.isoformat(),
             target_date=target.isoformat(),
@@ -78,7 +82,7 @@ def prepare_day(previous, view, number):
     return state
 
 
-def transition(state, phase, view, data, index, proof):
+def transition(state, phase, view, data, index, proof, composition=None):
     phase_started = perf_counter()
     processing_started_at = datetime.now(UTC).isoformat()
     predecessor = PHASES[PHASES.index(phase) - 1]
@@ -93,7 +97,12 @@ def transition(state, phase, view, data, index, proof):
     state = deepcopy(state)
     number = state["target_number"]
     strategy = state["identity"]["strategy"]
-    if phase == "CONTEXT_PREPARED":
+    if composition is not None and phase in (
+        "PREDICTION_PERSISTED",
+        "DECISION_COMMITTED",
+    ):
+        composition.transition(state, phase, view)
+    elif phase == "CONTEXT_PREPARED":
         state["context"] = dict(
             snapshot=view.snapshot.model_dump(mode="json"),
             observed_date=view.snapshot.candle_date.isoformat(),
@@ -365,6 +374,8 @@ def transition(state, phase, view, data, index, proof):
         state["reconciliation"] = reconcile(state)
     else:
         raise ValueError("Unknown phase")
+    if composition is not None:
+        composition.label(state, phase)
     state["phase_processing_ms"][phase] = str((perf_counter() - phase_started) * 1000)
     state["processing"] = dict(
         started_at=processing_started_at,
@@ -378,7 +389,14 @@ def transition(state, phase, view, data, index, proof):
     return state
 
 
-def run(store: Store, *, resume=False, interrupt=None, checkpoint_budget=None):
+def run(
+    store: Store,
+    *,
+    resume=False,
+    interrupt=None,
+    checkpoint_budget=None,
+    composition=None,
+):
     """interrupt is an injected test callback; it cannot enable real data/providers."""
     load_config()
     total = store.manifest()["target_count"]
@@ -387,8 +405,19 @@ def run(store: Store, *, resume=False, interrupt=None, checkpoint_budget=None):
     ):
         raise ValueError("Checkpoint budget must be an integer from 1 to 800")
     committed = 0
-    data = HistoricalData(synthetic_candles(store.manifest()["fixture"]))
+    if composition is None:
+        if store.manifest()["provenance"] != "SYNTHETIC_TEST":
+            raise ValueError("Authentic composition required")
+        data = HistoricalData(synthetic_candles(store.manifest()["fixture"]))
+    else:
+        composition.authorize(store)
+        data = composition.data
     with store.lease(), store.connect(write=True) as con, localcontext(ARITHMETIC):
+        if composition is not None:
+            from app.replay.pause import confirm as confirm_pause
+            from app.replay.pause import resume as resume_pauses
+
+            store.manual_recovery = resume
         heads = {}
         event_count = 0
         for entry in store.iter_events(con):
@@ -402,6 +431,9 @@ def run(store: Store, *, resume=False, interrupt=None, checkpoint_budget=None):
         )
         if events and not already_complete and not resume:
             raise ValueError("Partial experiment requires explicit synthetic recovery")
+        if composition is not None:
+            if resume:
+                resume_pauses(store)
         recovered_heads = {e["combination"]: e for e in events}
         uncertain = [
             e
@@ -416,22 +448,31 @@ def run(store: Store, *, resume=False, interrupt=None, checkpoint_budget=None):
             )
         ]
         if uncertain:
+            if composition is not None:
+                composition.recovery_check(store, con, uncertain)
             if not resume:
                 raise ValueError(
                     "Uncertain synthetic attempt requires explicit recovery"
                 )
-            for head in uncertain:
+            for head in uncertain if composition is None else []:
                 store.fail(
                     con,
                     head["combination"],
                     head["target"],
                     head["phase"],
-                    "INTERRUPTED_OR_UNCERTAIN_SYNTHETIC_ATTEMPT",
+                    "EXPLICIT_AUTHENTIC_RECOVERY"
+                    if composition is not None
+                    else "INTERRUPTED_OR_UNCERTAIN_SYNTHETIC_ATTEMPT",
                 )
         if any(f["recovery"] is None for f in store.failures(con)):
+            if composition is not None:
+                composition.recover(store, con)
             if not resume:
                 raise ValueError("Explicit synthetic recovery required")
-            store.recover(con)
+            if composition is None:
+                store.recover(con)
+        if composition is not None and confirm_pause(store, con):
+            return inspect(store)
         latest = {e["combination"]: e for e in events}
         for strategy in STRATEGIES:
             for scenario in SCENARIOS:
@@ -441,6 +482,8 @@ def run(store: Store, *, resume=False, interrupt=None, checkpoint_budget=None):
                 state = initial(identity) if event is None else event["state"]
                 reconcile(state)
                 for number in range(1, total + 1):
+                    if composition is not None and confirm_pause(store, con):
+                        return inspect(store)
                     if event and (
                         event["target"] > number
                         or (
@@ -463,19 +506,27 @@ def run(store: Store, *, resume=False, interrupt=None, checkpoint_budget=None):
                         try:
                             if interrupt:
                                 interrupt("before", combination, number, phase)
+                            if composition is not None and confirm_pause(store, con):
+                                return inspect(store)
                             proof = PhaseProof(
                                 store, combination, event["event_hash"], connection=con
                             )
-                            state = transition(state, phase, view, data, index, proof)
+                            state = transition(
+                                state, phase, view, data, index, proof, composition
+                            )
                             store.append(con, combination, number, phase, state)
                             committed += 1
                             event = store.latest(con)
                             state = event["state"]
+                            if composition is not None:
+                                composition.progress(store, con, event)
                             if interrupt:
                                 interrupt("after", combination, number, phase)
+                            if composition is not None and confirm_pause(store, con):
+                                return inspect(store)
                             if committed == checkpoint_budget:
                                 return inspect(store)
-                        except Exception as error:
+                        except BaseException as error:
                             store.fail(
                                 con, combination, number, phase, type(error).__name__
                             )
@@ -501,13 +552,28 @@ def inspect(store):
             and e["target"] == store.manifest()["target_count"]
             for e in latest.values()
         )
-        return dict(
-            provenance="SYNTHETIC_TEST",
+        report = dict(
+            provenance=store.manifest()["provenance"],
             experiment_id=str(store.id),
             status="FAILED"
             if unresolved
-            else ("COMPLETED_SYNTHETIC" if complete else "PARTIAL"),
+            else (
+                (
+                    "COMPLETED_SYNTHETIC"
+                    if store.manifest()["provenance"] == "SYNTHETIC_TEST"
+                    else "COMPLETED_AUTHENTIC"
+                )
+                if complete
+                else "PARTIAL"
+            ),
             checkpoint_count=count,
             states=states,
             failures=failures,
         )
+        if store.manifest()["provenance"] != "SYNTHETIC_TEST":
+            from app.replay.pause import status as pause_status
+
+            report.update(pause_status(store))
+            if not unresolved and report["operator_state"] != "RUNNABLE":
+                report["status"] = report["operator_state"]
+        return report

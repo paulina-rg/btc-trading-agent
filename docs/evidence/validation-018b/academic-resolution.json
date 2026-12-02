@@ -1,0 +1,22 @@
+{
+  "date_local": "2026-12-02",
+  "source": "Confirmación comunicada por la responsable en conversación posterior a la ejecución de 018.B",
+  "professor_authorization_reported": true,
+  "requirement": "Veinte ciclos válidos",
+  "authorized_method": "Evaluación histórica auténtica complementada con demostración operativa Live Paper",
+  "requirement_status": "Acreditado bajo la modalidad autorizada comunicada por la responsable",
+  "additional_twenty_prospective_cycles_required": false,
+  "historical_evidence": "017.B.3/017.C; evaluación auténtica, distinta de Live Paper",
+  "live_paper_run_ids": [
+    "b3b5b980-7c9c-4500-a472-27d8cf422dc5",
+    "090dcefc-26e1-4697-a448-a7f4d96bba02"
+  ],
+  "live_paper_unique_cycles": 2,
+  "professor_quote_or_document": null,
+  "supersedes": "Únicamente el pendiente metodológico de veinte ciclos en informes y evidencias anteriores; esos registros se conservan sin reescribir",
+  "additional_operational_checks": 0,
+  "additional_inferences": 0,
+  "unchanged_limits": "Sin nota definitiva; +20% no alcanzado; robustez Qwen no demostrada; 018.B pendiente de auditoría independiente",
+  "next_stages": "018.C y 018.D se consolidarán posteriormente bajo autorización; no iniciadas. Sin avance a 019.",
+  "packaging": "Se actualiza el único paquete incremental en su destino autorizado; versión anterior preservada privadamente en .cache/validation-018b/previous-deliverables/"
+}

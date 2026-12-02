@@ -3,20 +3,24 @@
 from decimal import Decimal, localcontext
 from hashlib import sha256
 
-from app.replay.config import SCENARIOS, canonical
-from app.replay.data import synthetic_candles
+from app.replay.config import SCENARIOS, canonical, strict_json
 from app.replay.engine import inspect
 from app.replay.metrics import financial, paired, predictive
 from app.risk.config import ARITHMETIC, load_policy
 
 
 def results(store):
+    provenance = store.manifest()["provenance"]
+    latency_key = (
+        "decision_fixture_latency_ms"
+        if provenance == "SYNTHETIC_TEST"
+        else "decision_latency_ms"
+    )
     report = inspect(store)
     policy = load_policy()
     summaries = {}
     expected_dates = [
-        c.candle_date.isoformat()
-        for c in synthetic_candles(store.manifest()["fixture"])[21:]
+        strict_json(c)["candle_date"] for c in store.authorized_rows()[21:]
     ]
     target_count = len(expected_dates)
     with localcontext(ARITHMETIC):
@@ -47,12 +51,12 @@ def results(store):
                         ],
                         expected,
                         model,
-                        "SYNTHETIC_TEST",
+                        provenance,
                     )
                     for model in ("ZERO_RETURN", "LINEAR_REFERENCE", "LSTM_ENSEMBLE")
                 }
                 summaries[combination] = dict(
-                    provenance="SYNTHETIC_TEST",
+                    provenance=provenance,
                     scenario=state["identity"]["scenario"],
                     strategy=state["identity"]["strategy"],
                     dates=[h["target_date"] for h in history],
@@ -131,11 +135,18 @@ def results(store):
                     p["latency_ms"] for p in state["predictions_history"]
                 ],
                 decision_fixture_latency_ms=[
-                    d["decision_fixture_latency_ms"] for d in state["decisions_history"]
+                    d[latency_key] for d in state["decisions_history"]
                 ],
                 cycle_processing_ms=[h["cycle_processing_ms"] for h in history],
                 latency_scope="Fixtures; phase sums exclude commits and stopped time",
             )
+            if provenance != "SYNTHETIC_TEST":
+                metrics["decision_latency_ms"] = metrics.pop(
+                    "decision_fixture_latency_ms"
+                )
+                metrics["latency_scope"] = (
+                    "Local processing; phase sums exclude commits and stopped time"
+                )
             expected = expected_dates
             forecasts = {}
             for model in ("ZERO_RETURN", "LINEAR_REFERENCE", "LSTM_ENSEMBLE"):
@@ -143,9 +154,9 @@ def results(store):
                     (p["target_date"], p["actual_return"], p["values"][model])
                     for p in state["predictions_history"]
                 ]
-                forecasts[model] = predictive(rows, expected, model, "SYNTHETIC_TEST")
+                forecasts[model] = predictive(rows, expected, model, provenance)
             summaries[combination] = dict(
-                provenance="SYNTHETIC_TEST",
+                provenance=provenance,
                 scenario=state["identity"]["scenario"],
                 dates=expected,
                 metrics=metrics,
@@ -186,16 +197,24 @@ def results(store):
                     identical_context_action_comparison=False,
                     additional_authentic_llm_latency_ms=None,
                     additional_fixture_decision_latency_ms=str(
-                        sum(
-                            Decimal(d["decision_fixture_latency_ms"])
-                            for d in a["decisions_history"]
-                        )
-                        - sum(
-                            Decimal(d["decision_fixture_latency_ms"])
-                            for d in b["decisions_history"]
-                        )
+                        sum(Decimal(d[latency_key]) for d in a["decisions_history"])
+                        - sum(Decimal(d[latency_key]) for d in b["decisions_history"])
                     ),
                 )
+                if provenance != "SYNTHETIC_TEST":
+                    comparison["additional_decision_processing_ms"] = comparison.pop(
+                        "additional_fixture_decision_latency_ms"
+                    )
+                    comparison["additional_authentic_llm_latency_ms"] = str(
+                        sum(
+                            (
+                                Decimal(str(r["evidence"]["result"]["total_seconds"]))
+                                * 1000
+                                for r in a["inferences"]
+                            ),
+                            Decimal(0),
+                        )
+                    )
                 for key in (
                     "maximum_drawdown",
                     "total_pnl",
@@ -223,8 +242,9 @@ def _export_locked(store):
     import os
     from uuid import uuid4
 
+    provenance = store.manifest()["provenance"]
     report, metrics, comparison = results(store)
-    if report["status"] != "COMPLETED_SYNTHETIC":
+    if report["status"] not in ("COMPLETED_SYNTHETIC", "COMPLETED_AUTHENTIC"):
         raise ValueError("Export requires a complete reconciled synthetic experiment")
     directory = store.directory / "export"
     if directory.is_symlink():
@@ -267,7 +287,7 @@ def _export_locked(store):
         "metrics.json",
         [
             dict(
-                provenance="SYNTHETIC_TEST",
+                provenance=provenance,
                 status=report["status"],
                 combinations=metrics,
             )
@@ -291,25 +311,48 @@ def _export_locked(store):
         write(
             name + ".jsonl",
             (
-                dict(
-                    identity=state["identity"], provenance="SYNTHETIC_TEST", record=row
-                )
+                dict(identity=state["identity"], provenance=provenance, record=row)
                 for _, state in sorted(report["states"].items())
                 for row in state[key]
             ),
         )
     with store.connect() as con:
+        if provenance == "AUTHENTIC_HISTORICAL_REPLAY":
+            for table in (
+                "inference_attempts",
+                "inference_results",
+                "inference_errors",
+                "inference_resolutions",
+                "inference_submissions",
+                "inference_retries",
+            ):
+                write(
+                    table.replace("_", "-") + ".jsonl",
+                    (
+                        dict(provenance=provenance, record=dict(row))
+                        for row in con.execute(
+                            f"SELECT * FROM {table} ORDER BY identity"
+                            + (
+                                ",error_id"
+                                if table == "inference_errors"
+                                else ",retry_id"
+                                if table == "inference_retries"
+                                else ""
+                            )
+                        )
+                    ),
+                )
         write(
             "failures.jsonl",
             (
-                dict(provenance="SYNTHETIC_TEST", **dict(row))
+                dict(provenance=provenance, **dict(row))
                 for row in con.execute("SELECT * FROM failures ORDER BY attempt")
             ),
         )
         write(
             "recoveries.jsonl",
             (
-                dict(provenance="SYNTHETIC_TEST", **dict(row))
+                dict(provenance=provenance, **dict(row))
                 for row in con.execute("SELECT * FROM recoveries ORDER BY recovery_id")
             ),
         )
@@ -317,9 +360,9 @@ def _export_locked(store):
             "events.jsonl",
             (
                 {k: v for k, v in event.items() if k not in ("state", "payload")}
-                | {"provenance": "SYNTHETIC_TEST"}
+                | {"provenance": provenance}
                 for event in store.iter_events(con)
             ),
         )
-    write("inventory.json", [dict(provenance="SYNTHETIC_TEST", files=dict(inventory))])
+    write("inventory.json", [dict(provenance=provenance, files=dict(inventory))])
     return directory

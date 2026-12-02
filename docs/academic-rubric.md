@@ -1,5 +1,63 @@
 # Rúbrica académica comunicada — Prompt 011.8
 
+## Consolidación final 018.C/D y 019 — pendiente de auditoría externa
+
+La responsable comunica aprobación independiente de 018.A y 018.B en el prompt
+final y autoriza consolidar 018.C/D y 019. Documentación, guion y entrega final
+preparados sin cambios funcionales, nuevas pruebas, inferencias, servicios ni
+Git de escritura. La demostración de diez minutos ante el profesor y publicación
+por la responsable permanecen pendientes; CI configurado, pendiente ejecución
+remota. No se asigna nota ni aprobación propia. Resolución académica: históricos
+auténticos más demostración Live Paper para veinte ciclos, sin nuevos veinte
+prospectivos. F01 cerrado y 017.C-R01 resuelto; límites preservados.
+[Índice único](final-delivery.md), [matriz final](final-compliance.md) y
+[nota nueva de preservación 018.B](final-consolidation-note.md).
+Las entradas siguientes conservan antecedentes históricos y sus estados de etapa.
+
+## Resolución vigente — 2 diciembre 2026
+
+La responsable confirma autorización del profesor para acreditar los veinte
+ciclos válidos mediante evaluación histórica auténtica complementada con
+demostración operativa Live Paper. No se requieren veinte ciclos prospectivos
+adicionales. Se mantiene la separación de procedencias y no se asigna nota.
+Es una confirmación comunicada, sin cita textual ni documento del profesor.
+[Registro y evidencia](validation-018b-review.md#contador-académico-y-entrega).
+Los pendientes de ciclos en las entradas siguientes son antecedentes sustituidos
+por esta resolución; los demás límites académicos permanecen vigentes.
+
+## 018.A — matriz provisional sin puntos obtenidos
+
+La aprobación técnica externa comunicada de 017.C cierra técnicamente 017,
+sin calificación académica. El [informe 018.A](validation-018a-review.md) relaciona
+ACAD-01/20, ACAD-02/25, ACAD-03/20, ACAD-04/15 y ACAD-05/20 con evidencia técnica,
+histórica auténtica, integral controlada, operativa previa y pendientes.
+Se conserva literalmente el texto del profesor y sus niveles siguientes.
+
+Veinte ciclos pendientes: un candidato previo HOLD_CASH/NO_ORDER, ninguno nuevo
+en 018.A. Se mantienen no +20%, superioridad LSTM sobre lineal en MAE/RMSE/retorno,
+no superioridad sobre Zero Return en MAE y aporte Qwen positivo solo en oficial,
+negativo en sensibilidad; robustez/causalidad/significancia no demostradas.
+018.A ejecutada, pendiente de auditoría independiente. 018.B/C/D y 019 no iniciadas.
+
+## 017.C — evidencia comparativa incorporada; sin calificación
+
+ACAD-02/03 cuentan con resultados históricos auténticos comparativos del periodo
+2025-07-09 a 2026-11-06. Agente +8.6181% oficial y +4.2566% sensibilidad: positivo,
+sin cumplir el objetivo de +20%. LSTM supera regresión lineal en MAE/RMSE y en
+retorno en ambos escenarios; no supera rendimiento cero en MAE. Qwen mejora frente
+a LSTM solo en oficial; sin robustez, causalidad o significancia demostradas.
+
+Esta evidencia no concede puntos ni aprobación académica definitiva. ACAD-01/04/05
+requieren la demostración integral correspondiente a 018; los 4860 días-portafolio,
+972 inferencias y 602 movimientos históricos no sustituyen 20 ciclos Live Paper
+ni nueve escenarios operativos de fallo. Se preservan las rúbricas originales y
+se distinguen sus requisitos de las convenciones posteriores de capital, costos,
+valoración y liquidación. Consulta previa de TE y posible conocimiento histórico
+Qwen limitan la interpretación fuera de muestra. [Informe y límites](replay-017c-review.md).
+017.C implementada, pendiente de auditoría independiente; 018 pendiente.
+Los estados anteriores se conservan como antecedentes.
+
+
 ## 017.A - evidencia de infraestructura
 
 Las fixtures de replay no son los veinte ciclos academicos ni demuestran rentabilidad, superioridad, significancia o aprobacion del profesor. Se preparan formulas, cobertura y comparaciones bajo el [protocolo](experimental-protocol-v1.md); evaluacion real y nota siguen pendientes. La convencion de liquidacion teorica fue aprobada por la responsable, no atribuida al profesor.

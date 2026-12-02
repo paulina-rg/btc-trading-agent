@@ -1,0 +1,136 @@
+{
+  "activation": {
+    "activation_id": "live-paper-v1",
+    "mode": "LIVE_PAPER",
+    "strategy": "LLM_AGENT",
+    "scenario": "OFFICIAL",
+    "risk_fingerprint": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+    "agent_fingerprint": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789",
+    "llm_profile": "qwen3-4b-2048-grounded-v1",
+    "llm_tag": "qwen3:4b-instruct-2507-q4_K_M",
+    "llm_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+    "database": "data/runtime/agent.sqlite3",
+    "execution": "PAPER_ONLY"
+  },
+  "lstm": [
+    {
+      "name": "lstm1_seed_101.pt",
+      "sha256": "faefd4282417f88a6296d62b0986b9c78b7d75213ad1e559d465529661c33d5c"
+    },
+    {
+      "name": "lstm1_seed_202.pt",
+      "sha256": "cfa71c008febf3523b21334f136059bbd0610861bccaf162a040875db1df1363"
+    },
+    {
+      "name": "lstm1_seed_303.pt",
+      "sha256": "3afd98c1701b0965de2056c54809a6bd7af1a8e2c9daf0d55c3a41c7f52fd986"
+    },
+    {
+      "name": "scaler_X_TR.joblib",
+      "sha256": "776822c6ce005d25ea2d62c1e4931a80f3e6cfb542bfa642cd98ddc7e18f220d"
+    },
+    {
+      "name": "scaler_y_TR.joblib",
+      "sha256": "864365c4e8083e1dbd8ed6fdf7a6bae982ddeed2abb1cd7292cee46f595bd5a7"
+    }
+  ],
+  "previous_run": [
+    {
+      "run_id": "b3b5b980-7c9c-4500-a472-27d8cf422dc5",
+      "session_id": "16f8f862-b41a-4a99-a051-0460641d24f7",
+      "portfolio_id": "a111f559-46b3-4f8f-9e52-44f30a3a44e4",
+      "symbol": "BTCUSDT",
+      "mode": "LIVE_PAPER",
+      "candle_date": "2026-11-30",
+      "status": "COMPLETED",
+      "started_at": "2026-12-01T21:40:58.591041+00:00",
+      "finished_at": "2026-12-01T21:41:44.173248+00:00",
+      "simulated_at": null,
+      "total_ms": null
+    }
+  ],
+  "portfolio": [
+    {
+      "portfolio_id": "a111f559-46b3-4f8f-9e52-44f30a3a44e4",
+      "session_id": "16f8f862-b41a-4a99-a051-0460641d24f7",
+      "mode": "LIVE_PAPER",
+      "strategy": "LLM_AGENT",
+      "base_currency": "BTC",
+      "quote_currency": "USDT",
+      "initial_capital": "50000",
+      "cash": "50000",
+      "quantity_btc": "0",
+      "average_entry_price": null,
+      "valuation_price": null,
+      "equity": "50000",
+      "updated_at": "2026-12-01T21:41:44.155235+00:00"
+    }
+  ],
+  "control": [
+    {
+      "context_id": "live",
+      "status": "STOPPED",
+      "mode": "LIVE_PAPER",
+      "session_id": "16f8f862-b41a-4a99-a051-0460641d24f7",
+      "portfolio_id": "a111f559-46b3-4f8f-9e52-44f30a3a44e4",
+      "last_candle_date": null,
+      "changed_at": "2026-12-01T21:42:02.059542+00:00",
+      "reason": "APPLICATION_SHUTDOWN"
+    }
+  ],
+  "receipts": [
+    {
+      "request_id": "91059cd7-53c4-4a52-93d0-e4d8756b3890",
+      "portfolio_id": "a111f559-46b3-4f8f-9e52-44f30a3a44e4",
+      "request_hash": "b02366fb4d5d154ec143c51596c734150c159d49c6bd3496cd0e7ec6b6e6bf5a",
+      "request": "{\"operation\": \"SIGNAL\", \"input\": {\"request_id\": \"91059cd7-53c4-4a52-93d0-e4d8756b3890\", \"context\": {\"identity\": {\"session_id\": \"16f8f862-b41a-4a99-a051-0460641d24f7\", \"portfolio_id\": \"a111f559-46b3-4f8f-9e52-44f30a3a44e4\", \"mode\": \"LIVE_PAPER\", \"policy_id\": \"risk-v1\", \"policy_hash\": \"e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66\", \"scenario\": \"OFFICIAL\", \"strategy\": \"LLM_AGENT\"}, \"state\": {\"status\": \"RUNNING\", \"mode\": \"LIVE_PAPER\", \"portfolio_id\": \"a111f559-46b3-4f8f-9e52-44f30a3a44e4\", \"session_id\": \"16f8f862-b41a-4a99-a051-0460641d24f7\", \"last_candle_date\": null, \"changed_at\": \"2026-12-01T21:40:58.064940Z\", \"reason\": \"ADMIN_CONTROL\"}, \"portfolio\": {\"portfolio_id\": \"a111f559-46b3-4f8f-9e52-44f30a3a44e4\", \"mode\": \"LIVE_PAPER\", \"strategy\": \"LLM_AGENT\", \"base_currency\": \"BTC\", \"quote_currency\": \"USDT\", \"initial_capital\": \"50000\", \"cash\": \"50000\", \"quantity_btc\": \"0\", \"average_entry_price\": null, \"valuation_price\": null, \"equity\": \"50000\", \"updated_at\": \"2026-12-01T18:07:26.741312Z\"}, \"effective_at\": \"2026-12-01T21:41:44.155235Z\", \"decision_at\": \"2026-12-01T21:41:44.148702Z\", \"candle\": {\"symbol\": \"BTCUSDT\", \"interval\": \"1d\", \"candle_date\": \"2026-11-30\", \"open_time\": \"2026-11-30T00:00:00Z\", \"close_time\": \"2026-12-01T00:00:00Z\", \"open\": \"60015.69\", \"high\": \"60643.69\", \"low\": \"57882.88\", \"close\": \"59607.11\", \"volume_base\": \"6798.66685316\", \"volume_quote\": \"402581253.96\"}, \"snapshot\": {\"symbol\": \"BTCUSDT\", \"candle_date\": \"2026-11-30\", \"close\": \"59607.11\", \"returns20\": [0.002964694441048848, -0.03433357916546971, -0.04408502983437907, -0.06109203136852158, 0.01886109711440602, -0.007287167146096967, 0.0010181017096709951, -0.028798141840780552, -0.017298465598323428, -0.04882071685507285, 0.02133712563515062, 0.017549695710720244, 0.0001767610616435841, -0.023653238790221538, 0.010428291518825428, 0.001727747374717225, -0.010506632469650615, -0.009119093924798349, 0.010770480687710122, -0.006807886404371923], \"sma20\": \"62981.686\", \"sma20_distance\": -0.0535802741133351, \"volatility20\": 0.023433937674983935}, \"prediction\": {\"prediction_id\": \"6be2c91d-2f03-4f4c-a626-5081018859db\", \"symbol\": \"BTCUSDT\", \"observed_candle_date\": \"2026-11-30\", \"target_date\": \"2026-12-01\", \"predicted_return\": 0.000647989145363681, \"model_version\": \"lstm-v1\", \"generated_at\": \"2026-12-01T21:40:58.610933Z\", \"inference_ms\": 7, \"seed_predictions\": {\"seed_101\": -0.0001494518801337108, \"seed_202\": 0.0010391907999292016, \"seed_303\": 0.0010542285162955523}}, \"proposal\": {\"action\": \"HOLD_CASH\", \"symbol\": \"BTCUSDT\", \"candle_date\": \"2026-11-30\", \"reason\": \"En la vela 2026-11-30, el pron\\u00f3stico es 0.0647989145363681% y el cierre es inferior a la SMA20. Sin BTC, prefiero permanecer sin exposici\\u00f3n ante la incertidumbre. La referencia indica HOLD_CASH; mi propuesta coincide con ella.\"}, \"daily\": {\"identity\": {\"session_id\": \"16f8f862-b41a-4a99-a051-0460641d24f7\", \"portfolio_id\": \"a111f559-46b3-4f8f-9e52-44f30a3a44e4\", \"mode\": \"LIVE_PAPER\", \"policy_id\": \"risk-v1\", \"policy_hash\": \"e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66\", \"scenario\": \"OFFICIAL\", \"strategy\": \"LLM_AGENT\"}, \"utc_day\": \"2026-12-01\", \"reference_equity\": \"50000\", \"reference_at\": \"2026-12-01T00:00:00Z\", \"reference_evidence\": \"initial capital; first UTC day of new Live Paper portfolio\", \"observed_equity\": \"50000\", \"observed_at\": \"2026-12-01T18:07:26.741312Z\", \"loss\": \"0\", \"loss_fraction\": \"0\", \"locked\": false, \"activated_at\": null}, \"quote\": null, \"constraints\": {\"symbol\": \"BTCUSDT\", \"verified\": true, \"spot_allowed\": true, \"acquired_at\": \"2026-12-01T21:40:49.248957Z\", \"source\": \"https://api.mexc.com/api/v3/exchangeInfo?symbol=BTCUSDT\", \"synthetic\": false, \"quantity_precision\": 8, \"money_precision\": 2, \"quantity_step\": \"0.000001\", \"min_quantity\": \"0.000001\", \"max_quantity\": null, \"min_notional\": \"1\", \"max_notional\": \"4000000\", \"unverified_reason\": null}, \"protection\": null, \"duplicate_cycle\": false, \"evidence_scope\": \"REAL_MARKET\", \"replay_timing\": null}, \"run_id\": \"b3b5b980-7c9c-4500-a472-27d8cf422dc5\", \"origin\": \"LLM_PROPOSAL\", \"execution_phase_id\": null}}",
+      "result": "{\"status\": \"NO_ORDER\", \"decision_id\": \"1da81916-e7b9-4064-8b6a-ac7ada69cfe0\", \"action\": \"HOLD_CASH\", \"signal_origin\": \"LLM_PROPOSAL\", \"risk\": {\"result\": \"NOT_APPLICABLE\", \"rejection_codes\": [], \"detail\": null, \"authorized_quantity\": null, \"validated_at\": \"2026-12-01T21:41:44.155235Z\"}, \"protective_intent\": null, \"temporal\": {\"revision\": 1, \"effective_at\": \"2026-12-01T21:41:44.155235+00:00\", \"interval_consumed\": false}}",
+      "authorization": "null",
+      "order_id": null,
+      "origin": "SIGNAL_EXIT",
+      "side": null,
+      "effective_at": "2026-12-01T21:41:44.155235+00:00",
+      "recorded_at": "2026-12-01T21:41:44.177234+00:00",
+      "quantity": "0",
+      "price": "0",
+      "gross": "0",
+      "commission": "0",
+      "slippage": "0",
+      "realized_pnl": "0"
+    }
+  ],
+  "ollama_record_exists": false,
+  "ollama_manifest_sha256": "6214d088d3846e16c9fe00adcbabdbfddc61ce4a70daacc46cb2310c38603054",
+  "ollama_blobs": [
+    {
+      "digest": "sha256:b72accf9724e93698c57cbd3b1af2d3341b3d05ec2089d86d273d97964853cd2",
+      "bytes": 487
+    },
+    {
+      "digest": "sha256:85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9",
+      "bytes": 2497280480
+    },
+    {
+      "digest": "sha256:eade0a07cac7712787bbce23d12f9306adb4781d873d1df6e16f7840fa37afec",
+      "bytes": 1379
+    },
+    {
+      "digest": "sha256:d18a5cc71b84bc4af394a31116bd3932b42241de70c77d2b76d69a314ec8aa12",
+      "bytes": 11338
+    },
+    {
+      "digest": "sha256:0914c7781e001948488d937994217538375b4fd8c1466c5e7a625221abd3ea7a",
+      "bytes": 119
+    },
+    {
+      "digest": "sha256:0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "bytes": 859
+    }
+  ],
+  "ollama_manifest_note": "Tag manifest wraps original manifest as a layer; file hash is not asserted to equal API model digest. Frozen client must verify effective /api/tags identity before inference.",
+  "backup": {
+    "private": true,
+    "mechanism": "sqlite3.Connection.backup from mode=ro",
+    "sha256": "a9b7ac3a190e5ebdb07471412860e59ddfc98cbee731972fe861e0af236bdeb2"
+  }
+}

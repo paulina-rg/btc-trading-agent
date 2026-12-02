@@ -1,0 +1,900 @@
+{
+  "provenance": "CONTROLLED/SYNTHETIC_TEST",
+  "scenario": "REJECTION",
+  "forecast": "Existing synthetic Forecast, not an authentic LSTM prediction",
+  "llm": "Existing controlled grounded tool fixture, no Qwen inference",
+  "database": "D:\\GitHub\\btc-trading-agent\\.cache\\agent-015a\\simulation-6f3540ba-604c-43e0-9f52-44838813f046\\controlled.sqlite3",
+  "before_rejection": {
+    "portfolio": {
+      "portfolio_id": "d56297b1-8926-43e0-8172-c449ad07650e",
+      "mode": "LIVE_PAPER",
+      "strategy": "LLM_AGENT",
+      "base_currency": "BTC",
+      "quote_currency": "USDT",
+      "initial_capital": "50000",
+      "cash": "50000",
+      "quantity_btc": "0",
+      "average_entry_price": null,
+      "valuation_price": null,
+      "equity": "50000",
+      "updated_at": "2026-11-25T00:00:00Z"
+    },
+    "position_id": null,
+    "protection": null,
+    "unrealized_pnl": "0",
+    "portfolio_return": "0",
+    "reconciliation": {
+      "ok": true,
+      "errors": [],
+      "cash": "50000",
+      "quantity_btc": "0",
+      "realized_pnl": "0"
+    }
+  },
+  "result": {
+    "status": "REJECTED",
+    "reason": "MINIMUM_ORDER_NOT_MET",
+    "temporal": {
+      "revision": 1,
+      "effective_at": "2026-11-25T01:00:00.100000+00:00",
+      "interval_consumed": false
+    }
+  },
+  "portfolio": {
+    "portfolio": {
+      "portfolio_id": "d56297b1-8926-43e0-8172-c449ad07650e",
+      "mode": "LIVE_PAPER",
+      "strategy": "LLM_AGENT",
+      "base_currency": "BTC",
+      "quote_currency": "USDT",
+      "initial_capital": "50000",
+      "cash": "50000",
+      "quantity_btc": "0",
+      "average_entry_price": null,
+      "valuation_price": "60000",
+      "equity": "50000",
+      "updated_at": "2026-11-25T01:00:00.100000Z"
+    },
+    "position_id": null,
+    "protection": null,
+    "unrealized_pnl": "0",
+    "portfolio_return": "0",
+    "reconciliation": {
+      "ok": true,
+      "errors": [],
+      "cash": "50000",
+      "quantity_btc": "0",
+      "realized_pnl": "0"
+    }
+  },
+  "tables": {
+    "agent_test_provenance": [
+      {
+        "simulation_id": "6f3540ba-604c-43e0-9f52-44838813f046",
+        "kind": "CONTROLLED_015A",
+        "created_at": "2026-12-02 18:05:41.718534+00:00"
+      }
+    ],
+    "market_candles": [
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-04",
+        "open_time": "2026-11-04 00:00:00+00:00",
+        "close_time": "2026-11-05 00:00:00+00:00",
+        "open": "60000",
+        "high": "61000",
+        "low": "59000",
+        "close": "60000",
+        "volume_base": "1",
+        "volume_quote": null
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-05",
+        "open_time": "2026-11-05 00:00:00+00:00",
+        "close_time": "2026-11-06 00:00:00+00:00",
+        "open": "60000",
+        "high": "61000",
+        "low": "59000",
+        "close": "60000",
+        "volume_base": "1",
+        "volume_quote": null
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-06",
+        "open_time": "2026-11-06 00:00:00+00:00",
+        "close_time": "2026-11-07 00:00:00+00:00",
+        "open": "60000",
+        "high": "61000",
+        "low": "59000",
+        "close": "60000",
+        "volume_base": "1",
+        "volume_quote": null
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-07",
+        "open_time": "2026-11-07 00:00:00+00:00",
+        "close_time": "2026-11-08 00:00:00+00:00",
+        "open": "60000",
+        "high": "61000",
+        "low": "59000",
+        "close": "60000",
+        "volume_base": "1",
+        "volume_quote": null
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-08",
+        "open_time": "2026-11-08 00:00:00+00:00",
+        "close_time": "2026-11-09 00:00:00+00:00",
+        "open": "60000",
+        "high": "61000",
+        "low": "59000",
+        "close": "60000",
+        "volume_base": "1",
+        "volume_quote": null
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-09",
+        "open_time": "2026-11-09 00:00:00+00:00",
+        "close_time": "2026-11-10 00:00:00+00:00",
+        "open": "60000",
+        "high": "61000",
+        "low": "59000",
+        "close": "60000",
+        "volume_base": "1",
+        "volume_quote": null
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-10",
+        "open_time": "2026-11-10 00:00:00+00:00",
+        "close_time": "2026-11-11 00:00:00+00:00",
+        "open": "60000",
+        "high": "61000",
+        "low": "59000",
+        "close": "60000",
+        "volume_base": "1",
+        "volume_quote": null
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-11",
+        "open_time": "2026-11-11 00:00:00+00:00",
+        "close_time": "2026-11-12 00:00:00+00:00",
+        "open": "60000",
+        "high": "61000",
+        "low": "59000",
+        "close": "60000",
+        "volume_base": "1",
+        "volume_quote": null
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-12",
+        "open_time": "2026-11-12 00:00:00+00:00",
+        "close_time": "2026-11-13 00:00:00+00:00",
+        "open": "60000",
+        "high": "61000",
+        "low": "59000",
+        "close": "60000",
+        "volume_base": "1",
+        "volume_quote": null
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-13",
+        "open_time": "2026-11-13 00:00:00+00:00",
+        "close_time": "2026-11-14 00:00:00+00:00",
+        "open": "60000",
+        "high": "61000",
+        "low": "59000",
+        "close": "60000",
+        "volume_base": "1",
+        "volume_quote": null
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-14",
+        "open_time": "2026-11-14 00:00:00+00:00",
+        "close_time": "2026-11-15 00:00:00+00:00",
+        "open": "60000",
+        "high": "61000",
+        "low": "59000",
+        "close": "60000",
+        "volume_base": "1",
+        "volume_quote": null
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-15",
+        "open_time": "2026-11-15 00:00:00+00:00",
+        "close_time": "2026-11-16 00:00:00+00:00",
+        "open": "60000",
+        "high": "61000",
+        "low": "59000",
+        "close": "60000",
+        "volume_base": "1",
+        "volume_quote": null
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-16",
+        "open_time": "2026-11-16 00:00:00+00:00",
+        "close_time": "2026-11-17 00:00:00+00:00",
+        "open": "60000",
+        "high": "61000",
+        "low": "59000",
+        "close": "60000",
+        "volume_base": "1",
+        "volume_quote": null
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-17",
+        "open_time": "2026-11-17 00:00:00+00:00",
+        "close_time": "2026-11-18 00:00:00+00:00",
+        "open": "60000",
+        "high": "61000",
+        "low": "59000",
+        "close": "60000",
+        "volume_base": "1",
+        "volume_quote": null
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-18",
+        "open_time": "2026-11-18 00:00:00+00:00",
+        "close_time": "2026-11-19 00:00:00+00:00",
+        "open": "60000",
+        "high": "61000",
+        "low": "59000",
+        "close": "60000",
+        "volume_base": "1",
+        "volume_quote": null
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-19",
+        "open_time": "2026-11-19 00:00:00+00:00",
+        "close_time": "2026-11-20 00:00:00+00:00",
+        "open": "60000",
+        "high": "61000",
+        "low": "59000",
+        "close": "60000",
+        "volume_base": "1",
+        "volume_quote": null
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-20",
+        "open_time": "2026-11-20 00:00:00+00:00",
+        "close_time": "2026-11-21 00:00:00+00:00",
+        "open": "60000",
+        "high": "61000",
+        "low": "59000",
+        "close": "60000",
+        "volume_base": "1",
+        "volume_quote": null
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-21",
+        "open_time": "2026-11-21 00:00:00+00:00",
+        "close_time": "2026-11-22 00:00:00+00:00",
+        "open": "60000",
+        "high": "61000",
+        "low": "59000",
+        "close": "60000",
+        "volume_base": "1",
+        "volume_quote": null
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-22",
+        "open_time": "2026-11-22 00:00:00+00:00",
+        "close_time": "2026-11-23 00:00:00+00:00",
+        "open": "60000",
+        "high": "61000",
+        "low": "59000",
+        "close": "60000",
+        "volume_base": "1",
+        "volume_quote": null
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-23",
+        "open_time": "2026-11-23 00:00:00+00:00",
+        "close_time": "2026-11-24 00:00:00+00:00",
+        "open": "60000",
+        "high": "61000",
+        "low": "59000",
+        "close": "60000",
+        "volume_base": "1",
+        "volume_quote": null
+      },
+      {
+        "symbol": "BTCUSDT",
+        "interval": "1d",
+        "candle_date": "2026-11-24",
+        "open_time": "2026-11-24 00:00:00+00:00",
+        "close_time": "2026-11-25 00:00:00+00:00",
+        "open": "60000",
+        "high": "61000",
+        "low": "59000",
+        "close": "60000",
+        "volume_base": "1",
+        "volume_quote": null
+      }
+    ],
+    "sessions": [
+      {
+        "session_id": "d6536307-0308-410f-9745-cae814ef1486",
+        "mode": "LIVE_PAPER",
+        "created_at": "2026-12-02 18:05:41.741563+00:00",
+        "label": "controlled simulation"
+      }
+    ],
+    "portfolios": [
+      {
+        "portfolio_id": "d56297b1-8926-43e0-8172-c449ad07650e",
+        "session_id": "d6536307-0308-410f-9745-cae814ef1486",
+        "mode": "LIVE_PAPER",
+        "strategy": "LLM_AGENT",
+        "base_currency": "BTC",
+        "quote_currency": "USDT",
+        "initial_capital": "50000",
+        "cash": "50000",
+        "quantity_btc": "0",
+        "average_entry_price": null,
+        "valuation_price": "60000",
+        "equity": "50000",
+        "updated_at": "2026-11-25 01:00:00.100000+00:00"
+      }
+    ],
+    "predictions": [
+      {
+        "prediction_id": "fb9ad467-b84f-461b-aa9e-428ed921c982",
+        "symbol": "BTCUSDT",
+        "observed_candle_date": "2026-11-24",
+        "target_date": "2026-11-25",
+        "predicted_return": 0.001,
+        "model_version": "lstm-v1",
+        "generated_at": "2026-11-25 01:00:00+00:00",
+        "inference_ms": null,
+        "seed_predictions": null
+      }
+    ],
+    "agent_runs": [
+      {
+        "run_id": "47102f56-ebf6-43df-9d9e-6e276d5a150c",
+        "session_id": "d6536307-0308-410f-9745-cae814ef1486",
+        "portfolio_id": "d56297b1-8926-43e0-8172-c449ad07650e",
+        "symbol": "BTCUSDT",
+        "mode": "LIVE_PAPER",
+        "candle_date": "2026-11-24",
+        "status": "COMPLETED",
+        "started_at": "2026-12-02 18:05:41.811676+00:00",
+        "finished_at": "2026-12-02 18:05:41.874542+00:00",
+        "simulated_at": null,
+        "total_ms": null
+      }
+    ],
+    "agent_state": [
+      {
+        "context_id": "live",
+        "status": "RUNNING",
+        "mode": "LIVE_PAPER",
+        "session_id": "d6536307-0308-410f-9745-cae814ef1486",
+        "portfolio_id": "d56297b1-8926-43e0-8172-c449ad07650e",
+        "last_candle_date": null,
+        "changed_at": "2026-11-25 00:00:00+00:00",
+        "reason": "ADMIN_CONTROL"
+      }
+    ],
+    "broker_accounts": [
+      {
+        "portfolio_id": "d56297b1-8926-43e0-8172-c449ad07650e",
+        "identity": {
+          "session_id": "d6536307-0308-410f-9745-cae814ef1486",
+          "portfolio_id": "d56297b1-8926-43e0-8172-c449ad07650e",
+          "mode": "LIVE_PAPER",
+          "policy_id": "risk-v1",
+          "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+          "scenario": "OFFICIAL",
+          "strategy": "LLM_AGENT"
+        },
+        "replay_status": null,
+        "changed_at": "2026-11-25 00:00:00+00:00",
+        "blocked_reason": null
+      }
+    ],
+    "equity_snapshots": [
+      {
+        "equity_snapshot_id": "35a41ef7-87fb-4259-8779-a8e0f3f3a8df",
+        "portfolio_id": "d56297b1-8926-43e0-8172-c449ad07650e",
+        "mode": "LIVE_PAPER",
+        "valued_at": "2026-11-25 00:00:00+00:00",
+        "cash": "50000",
+        "quantity_btc": "0",
+        "valuation_price": null,
+        "equity": "50000",
+        "recorded_at": "2026-12-02 18:05:41.753583+00:00"
+      },
+      {
+        "equity_snapshot_id": "03b3e4ee-0dce-46c9-9b84-c70170dd1d92",
+        "portfolio_id": "d56297b1-8926-43e0-8172-c449ad07650e",
+        "mode": "LIVE_PAPER",
+        "valued_at": "2026-11-25 01:00:00.100000+00:00",
+        "cash": "50000",
+        "quantity_btc": "0",
+        "valuation_price": "60000",
+        "equity": "50000",
+        "recorded_at": "2026-12-02 18:05:41.871548+00:00"
+      }
+    ],
+    "agent_controls": [
+      {
+        "portfolio_id": "d56297b1-8926-43e0-8172-c449ad07650e",
+        "generation": 2,
+        "policy_hash": "04c7311d50fbf8361dc23371f3b804f688c36f520893bb1c924887ed52544789",
+        "recovery_error": null,
+        "cooldown": {}
+      }
+    ],
+    "agent_evidence": [
+      {
+        "evidence_id": "cd004f33-0274-4b30-8be7-6b88b90d9496",
+        "portfolio_id": "d56297b1-8926-43e0-8172-c449ad07650e",
+        "run_id": null,
+        "at": "2026-11-25 00:00:00+00:00",
+        "code": "PROCESS_RECOVERY",
+        "generation": 1,
+        "payload": {
+          "status": "STOPPED"
+        }
+      },
+      {
+        "evidence_id": "92535836-48ed-4309-825a-19a5969c60ac",
+        "portfolio_id": "d56297b1-8926-43e0-8172-c449ad07650e",
+        "run_id": null,
+        "at": "2026-11-25 00:00:00+00:00",
+        "code": "RECOVERY_CHECKED",
+        "generation": 1,
+        "payload": {
+          "ok": true,
+          "errors": [],
+          "cancelled": 0
+        }
+      },
+      {
+        "evidence_id": "d4a52303-e9e4-4d78-8cf1-6d834bec8ec0",
+        "portfolio_id": "d56297b1-8926-43e0-8172-c449ad07650e",
+        "run_id": null,
+        "at": "2026-11-25 00:00:00+00:00",
+        "code": "ADMIN_CONTROL",
+        "generation": 2,
+        "payload": {
+          "status": "RUNNING"
+        }
+      },
+      {
+        "evidence_id": "a01ee44f-5276-4821-ac8e-aca6f7f632e5",
+        "portfolio_id": "d56297b1-8926-43e0-8172-c449ad07650e",
+        "run_id": "47102f56-ebf6-43df-9d9e-6e276d5a150c",
+        "at": "2026-11-25 01:00:00+00:00",
+        "code": "CYCLE_RESERVED",
+        "generation": 2,
+        "payload": {
+          "provenance": "SYNTHETIC_FIXTURE"
+        }
+      },
+      {
+        "evidence_id": "b68d8042-4d35-48bf-917e-841da1207ced",
+        "portfolio_id": "d56297b1-8926-43e0-8172-c449ad07650e",
+        "run_id": "47102f56-ebf6-43df-9d9e-6e276d5a150c",
+        "at": "2026-11-25 01:00:00+00:00",
+        "code": "CONTEXT_PREPARED",
+        "generation": 2,
+        "payload": {
+          "context_id": "166807c3-13b2-4cc1-ab96-98de63981189",
+          "market": {
+            "symbol": "BTCUSDT",
+            "candle_date": "2026-11-24",
+            "close": "60000",
+            "sma20": "60000",
+            "sma20_distance": 0.0,
+            "volatility20": 0.0,
+            "predicted_return": 0.001,
+            "target_date": "2026-11-25",
+            "model_version": "lstm-v1"
+          },
+          "portfolio": {
+            "mode": "LIVE_PAPER",
+            "strategy": "LLM_AGENT",
+            "cash": "50000",
+            "quantity_btc": "0",
+            "average_entry_price": null,
+            "valuation_price": null,
+            "equity": "50000",
+            "position": "CASH"
+          },
+          "reference": {
+            "date": "2026-11-24",
+            "threshold": 0.0005,
+            "forecast_condition": true,
+            "sma_condition": false,
+            "signal": "CASH",
+            "reason": "Exposici\u00f3n comprada requiere ambas condiciones estrictas."
+          },
+          "prediction": {
+            "prediction_id": "fb9ad467-b84f-461b-aa9e-428ed921c982",
+            "symbol": "BTCUSDT",
+            "observed_candle_date": "2026-11-24",
+            "target_date": "2026-11-25",
+            "predicted_return": 0.001,
+            "model_version": "lstm-v1",
+            "generated_at": "2026-11-25T01:00:00Z",
+            "inference_ms": null,
+            "seed_predictions": null
+          },
+          "inference": "SYNTHETIC_NOT_EXECUTED",
+          "context_immutable": true
+        }
+      },
+      {
+        "evidence_id": "140573ee-98b9-4e7c-a53b-2f0b26b2283a",
+        "portfolio_id": "d56297b1-8926-43e0-8172-c449ad07650e",
+        "run_id": "47102f56-ebf6-43df-9d9e-6e276d5a150c",
+        "at": "2026-11-25 01:00:00+00:00",
+        "code": "PROPOSAL_VALIDATED",
+        "generation": 2,
+        "payload": {
+          "proposal": {
+            "action": "BUY",
+            "symbol": "BTCUSDT",
+            "candle_date": "2026-11-24",
+            "reason": "En la vela 2026-11-24, el pron\u00f3stico es 0.1% y el cierre es igual a la SMA20. Sin BTC, prefiero abrir exposici\u00f3n pese a la incertidumbre. La referencia indica HOLD_CASH; mi propuesta discrepa de ella."
+          },
+          "tools": {
+            "get_market_snapshot": {
+              "symbol": "BTCUSDT",
+              "candle_date": "2026-11-24",
+              "close": "60000",
+              "sma20": "60000",
+              "sma20_distance": 0.0,
+              "volatility20": 0.0,
+              "predicted_return": 0.001,
+              "target_date": "2026-11-25",
+              "model_version": "lstm-v1"
+            },
+            "get_portfolio_state": {
+              "mode": "LIVE_PAPER",
+              "strategy": "LLM_AGENT",
+              "cash": "50000",
+              "quantity_btc": "0",
+              "average_entry_price": null,
+              "valuation_price": null,
+              "equity": "50000",
+              "position": "CASH"
+            },
+            "get_reference_signal": {
+              "date": "2026-11-24",
+              "threshold": 0.0005,
+              "forecast_condition": true,
+              "sma_condition": false,
+              "signal": "CASH",
+              "reason": "Exposici\u00f3n comprada requiere ambas condiciones estrictas."
+            }
+          },
+          "provenance": "CONTROLLED_EXECUTOR"
+        }
+      },
+      {
+        "evidence_id": "94893410-e331-4d8f-aa0e-befefc6ff66f",
+        "portfolio_id": "d56297b1-8926-43e0-8172-c449ad07650e",
+        "run_id": "47102f56-ebf6-43df-9d9e-6e276d5a150c",
+        "at": "2026-11-25 01:00:00.100000+00:00",
+        "code": "CYCLE_FINISHED",
+        "generation": 2,
+        "payload": {
+          "result": {
+            "status": "REJECTED",
+            "reason": "MINIMUM_ORDER_NOT_MET",
+            "temporal": {
+              "revision": 1,
+              "effective_at": "2026-11-25T01:00:00.100000+00:00",
+              "interval_consumed": false
+            }
+          },
+          "synthetic_elapsed_seconds": 0.09999999999990905,
+          "prediction_id": "fb9ad467-b84f-461b-aa9e-428ed921c982"
+        }
+      }
+    ],
+    "broker_clocks": [
+      {
+        "portfolio_id": "d56297b1-8926-43e0-8172-c449ad07650e",
+        "effective_at": "2026-11-25 01:00:00.100000+00:00",
+        "processed_interval_end": null,
+        "revision": 1,
+        "evidence": {
+          "kind": "SIGNAL",
+          "request_id": "624254e3-129e-4665-8bf3-32c676fc6296",
+          "quote": {
+            "symbol": "BTCUSDT",
+            "reference_price": "60000",
+            "acquired_at": "2026-11-25T01:00:00.100000Z",
+            "source": "SYNTHETIC",
+            "max_age_seconds": 30,
+            "freshness_evidence": "015.A synthetic controlled receipt",
+            "freshness_scope": "SYNTHETIC_DIAGNOSTIC"
+          },
+          "candle": null
+        }
+      }
+    ],
+    "broker_daily": [
+      {
+        "portfolio_id": "d56297b1-8926-43e0-8172-c449ad07650e",
+        "utc_day": "2026-11-25",
+        "evidence": {
+          "identity": {
+            "session_id": "d6536307-0308-410f-9745-cae814ef1486",
+            "portfolio_id": "d56297b1-8926-43e0-8172-c449ad07650e",
+            "mode": "LIVE_PAPER",
+            "policy_id": "risk-v1",
+            "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+            "scenario": "OFFICIAL",
+            "strategy": "LLM_AGENT"
+          },
+          "utc_day": "2026-11-25",
+          "reference_equity": "50000",
+          "reference_at": "2026-11-25T00:00:00Z",
+          "reference_evidence": "initial capital; new empty controlled portfolio",
+          "observed_equity": "50000",
+          "observed_at": "2026-11-25T01:00:00.100000Z",
+          "loss": "0",
+          "loss_fraction": "0",
+          "locked": false,
+          "activated_at": null
+        }
+      }
+    ],
+    "decisions": [
+      {
+        "decision_id": "75b84993-1155-42db-b8c7-a79a8eda7c49",
+        "run_id": "47102f56-ebf6-43df-9d9e-6e276d5a150c",
+        "portfolio_id": "d56297b1-8926-43e0-8172-c449ad07650e",
+        "candle_date": "2026-11-24",
+        "mode": "LIVE_PAPER",
+        "prediction_id": null,
+        "llm_proposal": {
+          "action": "BUY",
+          "symbol": "BTCUSDT",
+          "candle_date": "2026-11-24",
+          "reason": "En la vela 2026-11-24, el pron\u00f3stico es 0.1% y el cierre es igual a la SMA20. Sin BTC, prefiero abrir exposici\u00f3n pese a la incertidumbre. La referencia indica HOLD_CASH; mi propuesta discrepa de ella."
+        },
+        "action": "BUY",
+        "risk": {
+          "result": "REJECTED",
+          "rejection_codes": [
+            "MINIMUM_ORDER_NOT_MET"
+          ],
+          "detail": null,
+          "authorized_quantity": null,
+          "validated_at": "2026-11-25T01:00:00.100000Z"
+        },
+        "result": "REJECTED",
+        "decided_at": "2026-11-25 01:00:00+00:00",
+        "recorded_at": "2026-12-02 18:05:41.874542+00:00"
+      }
+    ],
+    "broker_receipts": [
+      {
+        "request_id": "624254e3-129e-4665-8bf3-32c676fc6296",
+        "portfolio_id": "d56297b1-8926-43e0-8172-c449ad07650e",
+        "request_hash": "103858cbc1160fdc8e30e51b198dd6204e8fa6c1724edc62819c84e869113860",
+        "request": {
+          "operation": "SIGNAL",
+          "input": {
+            "request_id": "624254e3-129e-4665-8bf3-32c676fc6296",
+            "context": {
+              "identity": {
+                "session_id": "d6536307-0308-410f-9745-cae814ef1486",
+                "portfolio_id": "d56297b1-8926-43e0-8172-c449ad07650e",
+                "mode": "LIVE_PAPER",
+                "policy_id": "risk-v1",
+                "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+                "scenario": "OFFICIAL",
+                "strategy": "LLM_AGENT"
+              },
+              "state": {
+                "status": "RUNNING",
+                "mode": "LIVE_PAPER",
+                "portfolio_id": "d56297b1-8926-43e0-8172-c449ad07650e",
+                "session_id": "d6536307-0308-410f-9745-cae814ef1486",
+                "last_candle_date": null,
+                "changed_at": "2026-11-25T00:00:00Z",
+                "reason": "ADMIN_CONTROL"
+              },
+              "portfolio": {
+                "portfolio_id": "d56297b1-8926-43e0-8172-c449ad07650e",
+                "mode": "LIVE_PAPER",
+                "strategy": "LLM_AGENT",
+                "base_currency": "BTC",
+                "quote_currency": "USDT",
+                "initial_capital": "50000",
+                "cash": "50000",
+                "quantity_btc": "0",
+                "average_entry_price": null,
+                "valuation_price": null,
+                "equity": "50000",
+                "updated_at": "2026-11-25T00:00:00Z"
+              },
+              "effective_at": "2026-11-25T01:00:00.100000Z",
+              "decision_at": "2026-11-25T01:00:00Z",
+              "candle": {
+                "symbol": "BTCUSDT",
+                "interval": "1d",
+                "candle_date": "2026-11-24",
+                "open_time": "2026-11-24T00:00:00Z",
+                "close_time": "2026-11-25T00:00:00Z",
+                "open": "60000",
+                "high": "61000",
+                "low": "59000",
+                "close": "60000",
+                "volume_base": "1",
+                "volume_quote": null
+              },
+              "snapshot": {
+                "symbol": "BTCUSDT",
+                "candle_date": "2026-11-24",
+                "close": "60000",
+                "returns20": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "sma20": "60000",
+                "sma20_distance": 0.0,
+                "volatility20": 0.0
+              },
+              "prediction": {
+                "prediction_id": "fb9ad467-b84f-461b-aa9e-428ed921c982",
+                "symbol": "BTCUSDT",
+                "observed_candle_date": "2026-11-24",
+                "target_date": "2026-11-25",
+                "predicted_return": 0.001,
+                "model_version": "lstm-v1",
+                "generated_at": "2026-11-25T01:00:00Z",
+                "inference_ms": null,
+                "seed_predictions": null
+              },
+              "proposal": {
+                "action": "BUY",
+                "symbol": "BTCUSDT",
+                "candle_date": "2026-11-24",
+                "reason": "En la vela 2026-11-24, el pron\u00f3stico es 0.1% y el cierre es igual a la SMA20. Sin BTC, prefiero abrir exposici\u00f3n pese a la incertidumbre. La referencia indica HOLD_CASH; mi propuesta discrepa de ella."
+              },
+              "daily": {
+                "identity": {
+                  "session_id": "d6536307-0308-410f-9745-cae814ef1486",
+                  "portfolio_id": "d56297b1-8926-43e0-8172-c449ad07650e",
+                  "mode": "LIVE_PAPER",
+                  "policy_id": "risk-v1",
+                  "policy_hash": "e4b2d9c07e301b919560f57fd55491f54722e99d49288c34c1730c50ce2f1c66",
+                  "scenario": "OFFICIAL",
+                  "strategy": "LLM_AGENT"
+                },
+                "utc_day": "2026-11-25",
+                "reference_equity": "50000",
+                "reference_at": "2026-11-25T00:00:00Z",
+                "reference_evidence": "initial capital; new empty controlled portfolio",
+                "observed_equity": "50000",
+                "observed_at": "2026-11-25T00:00:00Z",
+                "loss": "0",
+                "loss_fraction": "0",
+                "locked": false,
+                "activated_at": null
+              },
+              "quote": {
+                "symbol": "BTCUSDT",
+                "reference_price": "60000",
+                "acquired_at": "2026-11-25T01:00:00.100000Z",
+                "source": "SYNTHETIC",
+                "max_age_seconds": 30,
+                "freshness_evidence": "015.A synthetic controlled receipt",
+                "freshness_scope": "SYNTHETIC_DIAGNOSTIC"
+              },
+              "constraints": {
+                "symbol": "BTCUSDT",
+                "verified": true,
+                "spot_allowed": true,
+                "acquired_at": "2026-11-25T01:00:00.100000Z",
+                "source": "015.A synthetic lattice; not MEXC",
+                "synthetic": true,
+                "quantity_precision": 6,
+                "money_precision": 2,
+                "quantity_step": "0.000001",
+                "min_quantity": "0.000001",
+                "max_quantity": null,
+                "min_notional": "60000",
+                "max_notional": "4000000",
+                "unverified_reason": null
+              },
+              "protection": null,
+              "duplicate_cycle": false,
+              "evidence_scope": "SYNTHETIC_DIAGNOSTIC",
+              "replay_timing": null
+            },
+            "run_id": "47102f56-ebf6-43df-9d9e-6e276d5a150c",
+            "origin": "LLM_PROPOSAL",
+            "execution_phase_id": null
+          }
+        },
+        "result": {
+          "status": "REJECTED",
+          "reason": "MINIMUM_ORDER_NOT_MET",
+          "temporal": {
+            "revision": 1,
+            "effective_at": "2026-11-25T01:00:00.100000+00:00",
+            "interval_consumed": false
+          }
+        },
+        "authorization": null,
+        "order_id": null,
+        "origin": "SIGNAL_ENTRY",
+        "side": null,
+        "effective_at": "2026-11-25 01:00:00.100000+00:00",
+        "recorded_at": "2026-12-02 18:05:41.878543+00:00",
+        "quantity": "0",
+        "price": "0",
+        "gross": "0",
+        "commission": "0",
+        "slippage": "0",
+        "realized_pnl": "0"
+      }
+    ]
+  }
+}

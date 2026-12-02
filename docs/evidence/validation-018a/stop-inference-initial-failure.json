@@ -1,0 +1,16 @@
+{
+  "kind": "CONTROLLED/SYNTHETIC_TEST",
+  "browser": "installed Chrome headless / native CDP",
+  "screenshots": [],
+  "checks": [
+    {
+      "name": "login-and-real-controlled-dashboard",
+      "passed": true
+    }
+  ],
+  "external_requests": [],
+  "errors": [],
+  "verified": false,
+  "failure": "TIMEOUT:admitted-phase-barrier",
+  "services_stopped": true
+}

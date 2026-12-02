@@ -1,0 +1,17 @@
+{
+  "command": [
+    "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+    "-m",
+    "pytest",
+    "backend/tests/integration/test_validation_018a.py",
+    "-q",
+    "--tb=short",
+    "--basetemp=D:\\GitHub\\btc-trading-agent\\.cache\\validation-018a\\pytest-new"
+  ],
+  "cwd": "D:\\GitHub\\btc-trading-agent",
+  "started_at": "2026-12-02T18:01:56.731916+00:00",
+  "seconds": 25.455266300123185,
+  "returncode": 0,
+  "stdout": "....                                                                     [100%]\n============================== warnings summary ===============================\n.venv\\Lib\\site-packages\\fastapi\\testclient.py:1\n  D:\\GitHub\\btc-trading-agent\\.venv\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n4 passed, 1 warning in 23.53s\n",
+  "stderr": ""
+}

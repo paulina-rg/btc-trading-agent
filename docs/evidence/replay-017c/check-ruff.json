@@ -1,0 +1,19 @@
+{
+  "command": [
+    "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+    "-m",
+    "ruff",
+    "check",
+    ".",
+    "../scripts/consolidate-replay-017c.py",
+    "../scripts/audit-replay-017c-history.py",
+    "../scripts/check-replay-017c.py",
+    "../scripts/package-replay-017c.py"
+  ],
+  "cwd": "D:\\GitHub\\btc-trading-agent\\backend",
+  "at": "2026-12-02T17:47:35.927675+00:00",
+  "seconds": 0.1461577001027763,
+  "exit_code": 0,
+  "output": "All checks passed!\n",
+  "temp_on_d": "D:\\GitHub\\btc-trading-agent\\.cache\\replay-017c\\test-temp"
+}

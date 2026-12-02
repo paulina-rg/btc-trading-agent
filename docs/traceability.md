@@ -1,5 +1,85 @@
 # Trazabilidad documental
 
+## Consolidación final 018.C/D y 019 — pendiente de auditoría externa
+
+La responsable comunica aprobación independiente de 018.A y 018.B en el prompt
+final y autoriza consolidar 018.C/D y 019. Documentación, guion y entrega final
+preparados sin cambios funcionales, nuevas pruebas, inferencias, servicios ni
+Git de escritura. La demostración de diez minutos ante el profesor y publicación
+por la responsable permanecen pendientes; CI configurado, pendiente ejecución
+remota. No se asigna nota ni aprobación propia. Resolución académica: históricos
+auténticos más demostración Live Paper para veinte ciclos, sin nuevos veinte
+prospectivos. F01 cerrado y 017.C-R01 resuelto; límites preservados.
+[Índice único](final-delivery.md), [matriz final](final-compliance.md) y
+[nota nueva de preservación 018.B](final-consolidation-note.md).
+Las entradas siguientes conservan antecedentes históricos y sus estados de etapa.
+
+## 018.B — aprobación externa 018.A y validación auténtica
+
+Prompt 018.B — hashes 018.A/fuentes actuales id?nticos — recursos/identidades y
+SQLite solo lectura — backup privado consistente — preflight MEXC — única fecha
+2026-12-01 — LSTM CPU — tres herramientas Qwen locales — HOLD_CASH — riesgo
+NOT_APPLICABLE — NO_ORDER persistido — STOP HTTP autenticado — tres vistas reales
+? integridad/unicidad/Decimal/reconciliación — cierre y paquete incremental.
+RF de integración/RS de autoridad reciben evidencia auténtica acotada; CP-01..09
+reutilizan 018.A. Dos ciclos operativos únicos; requisito de veinte acreditado por
+evaluación histórica auténtica más demostración Live Paper, conforme a autorización
+del profesor comunicada por la responsable el 2 diciembre 2026; sin cita ni
+documento atribuido. No requiere veinte ciclos prospectivos adicionales,
+sin nota, superioridad Qwen o +20% acreditados. Incidencias y cadena reconstruible
+en [informe](validation-018b-review.md) y [resumen](evidence/validation-018b/summary.json).
+018.A aprobada externamente segón responsable; 018.B pendiente de auditoría.
+
+## 018.A — integración controlada y cierre técnico externo de 017
+
+Prompt 018.A → aprobación externa comunicada de 017.C/017 → baseline de hashes,
+1504 miembros y raíz actual → matriz previa de cobertura → 1280 pruebas
+existentes resueltas + seis escenarios reconstruibles → navegador/CDP, barreras
+STOP y contabilidad Decimal independiente → preservación y paquete 018.A.
+
+CP-01..09 y RF-01..20/RS-01..10 reciben evidencia controlada por niveles, detallada
+en la [matriz previa](evidence/validation-018a/coverage-plan.md), [resultados por
+nodeid](evidence/validation-018a/summary.json) e [informe](validation-018a-review.md).
+ACAD-01..05 se relacionan sin puntos; 017.B.3 permanece evidencia histórica
+auténtica y un ciclo 015.B.1 candidato operativo previo no se multiplica.
+018.A no aprobada; veinte ciclos y 018.B/C/D/019 pendientes. Antecedentes abajo.
+
+## 017.C — trazabilidad de consolidación auténtica
+
+Prompt 017.C + resolución 017.C-R01 — seis hashes externos y hash del inventario
+interno → baseline/preservación → copia histórica íntegra y auditoría con código
+original → F01 en metrics.paired → test_replay_provenance (10 casos) → derivados
+ChatGPT originales en evidence/replay-017b.3 → informe y paquete 017.C.
+
+ACAD-02/03 y RF de evaluación reciben evidencia histórica comparativa del mismo
+experimento, sin asignar puntos ni afirmar cumplimiento integral. Rentabilidad
+positiva inferior a +20%; LSTM supera lineal en errores y finanzas, pero no cero
+en MAE. Aporte Qwen de distinto signo por escenario; sin robustez demostrada.
+Cadenas, procedencia, exportación e identidad preservadas; fallo de fixture nuevo
+y advertencia heredada registrados. [Matriz de aceptación](replay-017c-review.md).
+018 y demostración integral siguen pendientes. Entradas anteriores: antecedentes.
+
+
+## 017.B.1.1 — correcciones acotadas
+
+Hallazgos independientes comunicados → pause.py/engine/manual (solicitud,
+confirmación y Resume) → local_llm/authentic_store (evidencia durable de envío y
+tres muestras nuevas) → test_replay_pause y suite auténtica con HTTP controlado
+→ evidencia 017b.1.1 y preparación versionada con coeficientes oficiales iguales.
+Las 299 evidencias anteriores y los archivos congelados se conservan por bytes.
+[Revisión](replay-017b.1.1-review.md). No constituye evaluación TE.
+
+## 017.B.1 — preparación auténtica, sin evaluación TE
+
+Prompt 017.B.1 y rutas proporcionadas → academic.py (hashes/pipeline/particiones
+y fit TR) → authentic.py/local_llm.py (composición validada y guardias propuestas)
+→ authentic_store.py y hooks del motor aprobado (recibos e identidades) →
+manual.py/run-historical-evaluation.ps1 → test_replay_authentic.py (fixtures
+2035 y transportes controlados) → verify-replay-017b1.py y evidencia 017b.1.
+[Revisión](replay-017b.1-review.md) y [ejecución posterior](replay-execution-guide.md).
+No se convierte esta preparación en cumplimiento financiero de RF-13/14/16,
+evaluación TE, ciclos académicos ni aprobación de las propuestas ADR-020.
+
 ## 017.A.2 — aprobación externa trazada
 
 Prompt 017.A.2 → ZIP aprobado 017.A.1 (694 archivos; SHA-256

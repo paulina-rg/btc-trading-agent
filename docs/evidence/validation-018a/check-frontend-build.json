@@ -1,0 +1,13 @@
+{
+  "command": [
+    "npm.cmd",
+    "run",
+    "build"
+  ],
+  "cwd": "D:\\GitHub\\btc-trading-agent\\frontend",
+  "started_at": "2026-12-02T18:04:39.612147+00:00",
+  "seconds": 4.515556100290269,
+  "returncode": 0,
+  "stdout": "\n> btcusdt-ai-trading-agent-frontend@0.0.0 build\n> tsc -b && vite build\n\nvite v8.4.0 building client environment for production...\ntransforming...\n✓ 40 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                   0.66 kB │ gzip:  0.40 kB\ndist/assets/index-o_FkJW3K.css    9.78 kB │ gzip:  2.74 kB\ndist/assets/index-Cr98w7Eb.js   268.03 kB │ gzip: 83.53 kB\n\n✓ built in 1.36s\n",
+  "stderr": ""
+}

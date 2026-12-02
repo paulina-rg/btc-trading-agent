@@ -1,0 +1,13 @@
+{
+  "command": [
+    "npm.cmd",
+    "run",
+    "typecheck"
+  ],
+  "cwd": "D:\\GitHub\\btc-trading-agent\\frontend",
+  "started_at": "2026-12-02T18:03:57.238936+00:00",
+  "seconds": 9.838737899903208,
+  "returncode": 0,
+  "stdout": "\n> btcusdt-ai-trading-agent-frontend@0.0.0 typecheck\n> tsc -b --pretty false\n\n",
+  "stderr": ""
+}

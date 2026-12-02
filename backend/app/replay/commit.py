@@ -59,9 +59,8 @@ def validate_commit(old, state, phase):
         if D(state["daily_reference"]) != expected or state["daily_locked"]:
             raise ValueError("Unverified new UTC daily reference")
     store = before["receipts"].store
-    row = strict_json(
-        authorized_rows(store.manifest()["fixture"])[state["target_number"] + 20]
-    )
+    rows = store.authorized_rows()
+    row = strict_json(rows[state["target_number"] + 20])
     if phase == "CONTEXT_PREPARED":
         from app.market.indicators import build_snapshot
         from app.schemas.market import MarketCandle
@@ -70,9 +69,7 @@ def validate_commit(old, state, phase):
         expected = build_snapshot(
             [
                 MarketCandle.model_validate(strict_json(c))
-                for c in authorized_rows(store.manifest()["fixture"])[
-                    index - 21 : index
-                ]
+                for c in rows[index - 21 : index]
             ]
         )
         context = state["context"]
@@ -121,7 +118,7 @@ def validate_commit(old, state, phase):
                 not in ("STRATEGY_SIGNAL", "PASSIVE_ENTRY", "STOP_LOSS", "TAKE_PROFIT")
                 or receipt["mode"] != "HISTORICAL_REPLAY"
                 or receipt["authorization_kind"] != "HISTORICAL_INTERNAL"
-                or receipt["provenance"] != "SYNTHETIC_TEST"
+                or receipt["provenance"] != state["identity"]["provenance"]
             ):
                 raise ValueError("Receipt label cannot authorize an unknown movement")
             if (
@@ -190,6 +187,20 @@ def validate_commit(old, state, phase):
                 state["identity"]["scenario"],
                 policy,
             )
+            if state["identity"]["provenance"] == "AUTHENTIC_HISTORICAL_REPLAY":
+                from app.replay.broker import market_constraints
+
+                rules = market_constraints(
+                    before,
+                    datetime.fromisoformat(before["clock"]["execution_effective_time"]),
+                )
+                size, gross = D(m["quantity"]), D(m["quantity"]) * D(computed["price"])
+                if (
+                    size < rules.min_quantity
+                    or gross < rules.min_notional
+                    or (rules.max_notional is not None and gross > rules.max_notional)
+                ):
+                    raise ValueError("Paper market convention blocks financial commit")
             if stringify(computed) != m:
                 raise ValueError("Financial movement altered")
             if m["side"] == "BUY":

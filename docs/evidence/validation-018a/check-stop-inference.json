@@ -1,0 +1,13 @@
+{
+  "command": [
+    "node",
+    "scripts/validation-018a-stop-browser.mjs",
+    "inference"
+  ],
+  "cwd": "D:\\GitHub\\btc-trading-agent",
+  "started_at": "2026-12-02T18:10:02.454752+00:00",
+  "seconds": 33.490459099877626,
+  "returncode": 1,
+  "stdout": "Controlled backend and Vite ready\nChrome debugging endpoint ready\nChrome protocol connected\nBrowser opened local interface\nSTOP browser failed: TIMEOUT:admitted-phase-barrier\n{\"phase\":\"inference\",\"verified\":false,\"services_stopped\":true}\n",
+  "stderr": ""
+}

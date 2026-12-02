@@ -1,0 +1,123 @@
+{
+  "kind": "CONTROLLED/SYNTHETIC_TEST",
+  "browser": "installed Chrome headless / native CDP",
+  "screenshots": [
+    "validation-018a-a-preparacion.png",
+    "validation-018a-f-preparacion-otra-vista.png",
+    "validation-018a-b-stop-desconocido.png",
+    "validation-018a-f-incertidumbre-otra-vista.png",
+    "validation-018a-c-start-tardio.png",
+    "validation-018a-d-dashboard-desactualizado.png",
+    "validation-018a-e-stop-confirmado.png",
+    "validation-018a-resumen-desktop.png",
+    "validation-018a-resumen-laptop.png",
+    "validation-018a-resumen-tablet.png",
+    "validation-018a-resumen-mobile.png"
+  ],
+  "checks": [
+    {
+      "name": "login-and-real-controlled-dashboard",
+      "passed": true
+    },
+    {
+      "name": "A-STOP-confirmed-during-START-preparation",
+      "passed": true
+    },
+    {
+      "name": "F-navigation-preserves-preparation",
+      "passed": true
+    },
+    {
+      "name": "F-navigation-preserves-global-warning",
+      "passed": true
+    },
+    {
+      "name": "B-lost-genuine-STOP-response",
+      "passed": true
+    },
+    {
+      "name": "C-late-genuine-START-preserves-unknown",
+      "passed": true
+    },
+    {
+      "name": "D-financial-failure-does-not-disable-STOP",
+      "passed": true
+    },
+    {
+      "name": "E-manual-STOP-confirmed-fences-old-work",
+      "passed": true
+    },
+    {
+      "name": "H-equivalent-controls-one-POST",
+      "passed": true
+    },
+    {
+      "name": "layout-desktop",
+      "width": 1440,
+      "scrollWidth": 1425,
+      "passed": true
+    },
+    {
+      "name": "layout-laptop",
+      "width": 1280,
+      "scrollWidth": 1265,
+      "passed": true
+    },
+    {
+      "name": "layout-tablet",
+      "width": 768,
+      "scrollWidth": 753,
+      "passed": true
+    },
+    {
+      "name": "layout-mobile",
+      "width": 390,
+      "scrollWidth": 390,
+      "passed": true
+    },
+    {
+      "name": "accessible-global-controls-and-memory-only-session",
+      "passed": true
+    },
+    {
+      "name": "two-real-tabs-share-authenticated-session",
+      "passed": true
+    },
+    {
+      "name": "real-browser-offline-retains-stale-warning",
+      "passed": true
+    },
+    {
+      "name": "slow-network-and-recovery-no-control-POST-from-reads",
+      "passed": true
+    },
+    {
+      "name": "logout-during-pending-fetch-cannot-restore-financial-ui",
+      "passed": true
+    },
+    {
+      "name": "session-revoked-from-another-tab-rejected-on-next-request",
+      "passed": true
+    },
+    {
+      "name": "G-logout-clears-financial-ui",
+      "passed": true
+    }
+  ],
+  "external_requests": [],
+  "errors": [],
+  "verified": true,
+  "transport": {
+    "posts": {
+      "start": 2,
+      "pause": 0,
+      "stop": 3
+    },
+    "responseCounts": {
+      "start": 2,
+      "stop": 3
+    },
+    "mechanism": "CDP Fetch barriers: hold genuine START response; fail genuine STOP response; isolated CONTROLLED_015A; no automatic POST retries"
+  },
+  "services_stopped": true
+}

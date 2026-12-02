@@ -1,5 +1,109 @@
 # Decisiones
 
+## Consolidación final 018.C/D y 019 — pendiente de auditoría externa
+
+La responsable comunica aprobación independiente de 018.A y 018.B en el prompt
+final y autoriza consolidar 018.C/D y 019. Documentación, guion y entrega final
+preparados sin cambios funcionales, nuevas pruebas, inferencias, servicios ni
+Git de escritura. La demostración de diez minutos ante el profesor y publicación
+por la responsable permanecen pendientes; CI configurado, pendiente ejecución
+remota. No se asigna nota ni aprobación propia. Resolución académica: históricos
+auténticos más demostración Live Paper para veinte ciclos, sin nuevos veinte
+prospectivos. F01 cerrado y 017.C-R01 resuelto; límites preservados.
+[Índice único](final-delivery.md), [matriz final](final-compliance.md) y
+[nota nueva de preservación 018.B](final-consolidation-note.md).
+Las entradas siguientes conservan antecedentes históricos y sus estados de etapa.
+
+## Resolución académica comunicada — 2 diciembre 2026
+
+La responsable confirma que el profesor autorizó acreditar el requisito de
+veinte ciclos válidos mediante evaluación histórica auténtica complementada con
+demostración operativa Live Paper. Se registra esta confirmación comunicada,
+sin atribuir cita textual ni documento de aprobación inexistente. No se requieren
+veinte ciclos prospectivos adicionales; las evidencias mantienen su procedencia.
+No concede nota definitiva ni aprobación independiente de 018.B. Se reutilizan
+las verificaciones concluidas, sin nuevas pruebas o mejoras opcionales.
+018.C/D se consolidarán posteriormente bajo autorización; no se inicia 019.
+[Aplicación y límites](validation-018b-review.md#contador-académico-y-entrega).
+
+## 018.B — aprobación externa de 018.A y ciclo Live Paper acotado
+
+La responsable comunica aprobación independiente de 018.A en Prompt 018.B;
+no se repiten las suites aprobadas. Autoriza m?ximo un ciclo diario nuevo y sus
+controles, backup SQLite consistente privado y un paquete incremental. Se reutiliza
+el harness 015.B.1, adaptando verificación 018.A, fecha elegible exacta, eliminación
+de recuperación repetida y tres vistas reales posteriores a STOP. Error inicial
+de selección del ciclo antiguo y preflight sin conectividad quedan preservados;
+no se cuentan como ciclos nuevos ni justifican cambios funcionales.
+018.B ejecutada, pendiente de auditoría independiente; modelos/política intactos,
+sin aprobación académica o avance a 018.C. [Informe](validation-018b-review.md).
+
+## 018.A — aprobación externa de ADR-021 y validación controlada
+
+Prompt 018.A comunica aprobación técnica independiente de 017.C y cierre técnico
+de 017. ADR-021 queda aprobada en su alcance de corrección mínima F01,
+preservación y auditoría histórica; las verificaciones de ChatGPT comunicadas no
+se atribuyen a nuevas ejecuciones Codex. El texto previo se conserva como historia.
+
+Decisión de validación autorizada: reutilizar fixtures, fronteras aisladas,
+transportes y relojes existentes; infraestructura nueva solo de pruebas/evidencia,
+sin cambios funcionales, parámetros, dependencias, TE o Git de escritura.
+018.A ejecutada, pendiente de auditoría independiente; criterios de ciclo válido
+son propuesta documental y no aceptación académica. 018.B/C/D y 019 requieren
+autorización posterior. [Informe y límites](validation-018a-review.md).
+
+## ADR-021 — Consolidación 017.C y separación del código histórico
+
+**Estado: implementada en 017.C; pendiente de auditoría independiente y autorización
+posterior de la responsable.** Contexto: F01 fija erróneamente procedencia sintética
+en comparaciones auténticas; `metrics.py` está protegido por la identidad histórica.
+Decisión autorizada: devolver `left["provenance"]`, manteniendo validaciones y
+aritmética. Conservar copia íntegra del código 017.B.2 y manifiesto original,
+auditable con sus 280 hashes y dependencias originales; no cambiar los validadores.
+Los derivados de ChatGPT se incorporan por bytes en `docs/evidence/replay-017b.3/`.
+
+Justificación: corregir la etiqueta sin reescribir resultados, autorizaciones o
+la implementación ejecutada. Consecuencias: código nuevo incompatible con la
+identidad antigua de forma deliberada; auditoría histórica desde copia aislada,
+sin Start/Resume/inferencias. ZIP final incluye `audit/historical-source/` completo.
+017.C-R01 autoriza exclusivamente el PDF interno de hash `146f0992…b95ba3f5`;
+PDF externo `a2c871f8…804b7fc` intacto. No es una excepción general de integridad.
+[Informe, hashes completos y verificación](replay-017c-review.md). 018 pendiente.
+
+
+## Actualización 017.B.1.1 de la preparación ADR-020
+
+La responsable autoriza corregir dos hallazgos, sin activar TE: pausa cooperativa
+por solicitud ligada al manifiesto, confirmada por el único escritor tras un
+checkpoint seguro; y admisión de nueva carga con tres muestras frescas de RAM
+cuando desaparece el residente verificado, más revalidación inmediata y deadline.
+La recuperación manual exige prueba completa del transporte de que no se envió
+ningún chat; se conservan errores e intentos. No hay reintentos automáticos ni
+reenvío tras respuesta inválida o envío incierto. La preparación académica previa
+fue considerada adecuada externamente; no se extiende esa conclusión a una
+aprobación de TE o de todas las convenciones. Nueva identidad sin sobrescribir
+la anterior y sin volver a ajustar los coeficientes Windows.
+[Alcance, pruebas y limitaciones](replay-017b.1.1-review.md).
+
+## ADR-020 — preparación auténtica y autorización exacta (017.B.1)
+
+**Estado: implementación de preparación autorizada; revisión externa y ejecución
+auténtica pendientes.** Contexto: reutilizar ADR-019 sin evaluar TE durante el
+desarrollo. Decisión de infraestructura: conservar protocolos v1/v1.1, schema 2
+con tablas aditivas aisladas, predictor congelado y grounded original; persistir
+regresión ajustada solo con TR e identidad completa para activación manual
+posterior. El runner mantiene UUID, recibos válidos y separación de carteras.
+
+Propuestas pendientes: observaciones del CSV original ante 31 diferencias de
+volumen con el extendido; reglas Paper desde evidencia 015b; verificación de
+residencia antes de cada chat sin reducir umbrales; cero reintentos automáticos y
+resolución terminal documentada de incertidumbre. Ninguna queda aprobada por
+estar implementada o figurar en configuración. Justificación: conservar
+causalidad, recursos y recuperación sin intervención de Codex en una futura
+evaluación. Consecuencias: autorización externa ligada a la identidad exacta y
+preflight conocido separado antes de TE; no hay ejecución ni resultados TE en
+017.B.1. [Detalles](replay-017b.1-review.md).
+
 ## 017.A.2 — aprobación externa y consolidación
 
 La responsable aprueba ADR-019 y 017.A.1 exclusivamente para infraestructura

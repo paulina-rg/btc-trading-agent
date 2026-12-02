@@ -1,0 +1,16 @@
+{
+  "command": [
+    "D:\\GitHub\\btc-trading-agent\\.venv\\Scripts\\python.exe",
+    "-m",
+    "ruff",
+    "check",
+    "backend",
+    "scripts"
+  ],
+  "cwd": "D:\\GitHub\\btc-trading-agent",
+  "started_at": "2026-12-02T18:15:56.008229+00:00",
+  "seconds": 0.1149532999843359,
+  "returncode": 0,
+  "stdout": "All checks passed!\n",
+  "stderr": ""
+}
