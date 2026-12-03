@@ -2,8 +2,6 @@
 
 Aplicación académica que observa **BTCUSDT Spot de MEXC**, pronostica el rendimiento diario con un ensemble LSTM y consulta Qwen3 local para proponer decisiones. Un motor determinista controla el riesgo y un broker simula exclusivamente con **dinero virtual**. Interfaz en español, ejecución local Windows y persistencia SQLite.
 
-**018.C/D y 019 consolidadas, pendientes de auditoría final externa.** 018.A y 018.B aprobadas independientemente según comunicación de la responsable. La demostración de diez minutos ante el profesor permanece pendiente; sin calificación atribuida.
-
 [Entregables](docs/final-delivery.md) · [Arquitectura](docs/final-architecture.md) · [Estrategia](docs/final-strategy.md) · [Modelo](docs/final-model-report.md) · [Demostración](docs/final-demo.md)
 
 ## Características implementadas
@@ -16,8 +14,6 @@ Aplicación académica que observa **BTCUSDT Spot de MEXC**, pronostica el rendi
 - Scheduler diario 00:05 UTC e idempotencia por vela; dashboard de lectura persistida mediante polling REST.
 
 ## Interfaz de la aplicación
-
-Capturas existentes, sin nuevas imágenes ni inferencias. **018.B: Live Paper auténtico**, cartera virtual detenida. **016 y 018.A: pruebas controladas con datos sintéticos**, sus importes y predicciones no son resultados operativos.
 
 ![Dashboard principal y portafolio virtual](docs/evidence/validation-018b/validation-018b-resumen.png)
 *018.B auténtica: 50000 USDT, STOPPED y controles del agente.*
@@ -38,8 +34,6 @@ Capturas existentes, sin nuevas imágenes ni inferencias. **018.B: Live Paper au
 *016 controlada: dependencias y eventos; controles también visibles en Resumen.*
 
 <img src="docs/evidence/validation-018a/validation-018a-resumen-mobile.png" alt="Resumen móvil del dashboard en prueba controlada 018.A" width="340">
-
-*018.A controlada: diseño móvil. No se localizó captura existente del login; se omite.*
 
 ## Arquitectura
 
